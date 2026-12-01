@@ -1977,20 +1977,20 @@ Description: Mozilla-based javascript bindings for the Cinnamon platform
 
 Package: cliphist
 Architecture: amd64
-Version: 0.5.0-1+b11
-Built-Using: golang-1.26 (= 1.26.2-1), golang-github-coreos-bbolt (= 1.4.2-1), golang-golang-x-image (= 0.39.0-1), golang-golang-x-sys (= 0.42.0-1)
+Version: 0.5.0-1+b12
+Built-Using: golang-1.27 (= 1.27.4-1), golang-github-coreos-bbolt (= 1.4.3-1), golang-golang-x-image (= 0.48.0-1), golang-golang-x-sys (= 0.50.0+dfsg-1)
 Priority: optional
 Section: golang
 Source: cliphist (0.5.0-1)
 Maintainer: Debian Go Packaging Team <team+pkg-go@tracker.debian.org>
-Installed-Size: 2350
+Installed-Size: 2279
 Depends: wl-clipboard, xdg-utils
-Filename: ./cliphist_0.5.0-1+b11_amd64.deb
-Size: 860756
-MD5sum: ae07ec13777bc2986c17ad644527e0e5
-SHA1: 3f11e583c1b81b895fbae0b78cb176629b9f2988
-SHA256: ae859b2f4d983630d96fd670f778168ee6c1db99d0993b0bb7a7288e8edd313e
-SHA512: 17136eafc6893795c3b86af2a7663437556ae2647da145fe5609c99edaf9bf027924e2d98404511a4cacd4aa6a351c07c4d83e7145a6eda41ddf03281c339eef
+Filename: ./cliphist_0.5.0-1+b12_amd64.deb
+Size: 845280
+MD5sum: 008c881bb1b7e39569ac30c6e93840e0
+SHA1: 16c63f15c5f64f096db6666a6c6c26e1c6e6897a
+SHA256: 65f1dc00fff7bc69ea41ecb614899cce7732317c766758f1a6655925c61ea785
+SHA512: 4662bffc107070f299fe1ba0286d2c1f93b66e29e0c80118a3ae41a88a10c25081115b078f9f930a40a40f21b453212e32a6518e8d1fe67ae97ecc01b38a105e
 Homepage: https://github.com/sentriz/cliphist
 Description: wayland clipboard manager (program)
  cliphist is a clipboard history manager for wayland, with support for both text
@@ -25804,7 +25804,7 @@ Description: ID3 tag reading library from the MAD project
 
 Package: libimath-3-2-30
 Architecture: amd64
-Version: 3.2.3-5
+Version: 3.2.3-5.1
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -25812,12 +25812,12 @@ Source: imath
 Maintainer: Debian PhotoTools Maintainers <pkg-phototools-devel@lists.alioth.debian.org>
 Installed-Size: 343
 Depends: libc6 (>= 2.4), libstdc++6 (>= 13.1)
-Filename: ./libimath-3-2-30_3.2.3-5_amd64.deb
-Size: 58880
-MD5sum: 6e95fca1cfb7d92d82f254d04c53841c
-SHA1: 866d58a54fbd1ee1d6f69c1ed316b81f785af6e2
-SHA256: e9249bdcc4d831042058b4ccd1b92f96892f888f9f27afca3e8ac9426e5cd772
-SHA512: cb7463e184b661884999c9aafd4378504ec183a932daee36290d11c0813e7370cf292d61b5b6d62ddfc20c31ab8c7f91cdeefc4ee27e31998285505659f7b38a
+Filename: ./libimath-3-2-30_3.2.3-5.1_amd64.deb
+Size: 51844
+MD5sum: 5a885a29e2fd2b7edca8c108f252a3fb
+SHA1: f4cc47bf8e1d8b49581ca957794d3a662b6d6270
+SHA256: dfc375032d023053cfaf4da7fbe1a536ae9e70c5db8f2fc2c377bbc2e482190f
+SHA512: 82bb10b2e90f242d3bba73475ff1dc13c4b8969b58d56bb14d72d0a131e01bbbcc6db90d1cab1fd69ad7426f67efb2a56fa12c551750dc81abcc0ec3e6337b31
 Homepage: https://www.openexr.com
 Description: Utility libraries from ASF used by OpenEXR - runtime
  Imath is a basic, light-weight, and efficient C++ representation of
