@@ -3045,20 +3045,20 @@ Description: Document (PostScript, PDF) viewer
 
 Package: evolution-data-server-common
 Architecture: all
-Version: 3.62.1-4
+Version: 3.62.2-1
 Multi-Arch: foreign
 Priority: optional
 Section: gnome
 Source: evolution-data-server
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 10172
+Installed-Size: 10213
 Depends: dconf-gsettings-backend | gsettings-backend
-Filename: ./evolution-data-server-common_3.62.1-4_all.deb
-Size: 1509656
-MD5sum: 2a3fcd951aa6b7b7cafc78a82be1c9b8
-SHA1: dea83bb1cd0d5a68c4d7ba13d33da52a5da88b54
-SHA256: 812ef82428d29fa127a5112a28dee9a139cf675d3694e5e2736805ed0d32e0c1
-SHA512: 73672a74cc7b54902b703b97ba8c78004e140784926d2033c5ce9bc47b34005539864d7c9277e944734b4923dc33790ccf0f22b8e8dbd4f12bf2c1ae8c4e67f9
+Filename: ./evolution-data-server-common_3.62.2-1_all.deb
+Size: 1512556
+MD5sum: 3385bf516fea61f7daa7c6d065f484c4
+SHA1: 7217f4e3454a0bea1e07fc1ef90c997c5bdf2586
+SHA256: 1848679892876d1e43c717e2fb493a951ca37495b74d1c42eaee29b19d385ea9
+SHA512: 3b58633447518c1e0b138ddb02b69b8be91de9ef7ea3798b2075178c25f9875a624d7dd0e82a24dc525f09240396ae1a625d5d3bab90214a5043da399b670607
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: architecture independent files for Evolution Data Server
  The data server, called "Evolution Data Server" is responsible for managing
@@ -3069,19 +3069,19 @@ Description: architecture independent files for Evolution Data Server
 
 Package: evolution-data-server
 Architecture: amd64
-Version: 3.62.1-4
+Version: 3.62.2-1
 Priority: optional
 Section: gnome
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 2458
-Depends: evolution-data-server-common (>= 3.62.1-4), gnome-keyring, libcamel-1.2-68 (= 3.62.1-4), init-system-helpers (>= 1.66~), perl:any, libc6 (>= 2.38), libcanberra-gtk3-0 (>= 0.25), libcanberra0 (>= 0.2), libdb5.3t64, libebackend-1.2-11t64 (>= 3.38.0), libebook-1.2-21t64 (>= 3.17), libebook-contacts-1.2-5 (>= 3.62.0), libecal-2.0-3 (>= 3.62.1), libedata-book-1.2-27t64 (>= 3.49.2), libedata-cal-2.0-2t64 (>= 3.48.1), libedataserver-1.2-28 (>= 3.62.0), libedataserverui-1.2-4t64 (>= 3.45.3), libglib2.0-0t64 (>= 2.70.0), libgoa-1.0-0b (>= 3.11.90), libgtk-3-0t64 (>= 3.3.16), libgweather-4-0t64 (>= 3.91.0), libical3t64 (>= 3.0.0), libjson-glib-1.0-0 (>= 1.5.2), libldap2 (>= 2.6.2), libpango-1.0-0 (>= 1.14.0), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 3.0.3), libxml2-16 (>= 2.14.1)
+Installed-Size: 2459
+Depends: evolution-data-server-common (>= 3.62.2-1), gnome-keyring, libcamel-1.2-68 (= 3.62.2-1), init-system-helpers (>= 1.66~), perl:any, libc6 (>= 2.38), libcanberra-gtk3-0 (>= 0.25), libcanberra0 (>= 0.2), libdb5.3t64, libebackend-1.2-11t64 (>= 3.38.0), libebook-1.2-21t64 (>= 3.17), libebook-contacts-1.2-5 (>= 3.62.0), libecal-2.0-3 (>= 3.62.0), libedata-book-1.2-27t64 (>= 3.49.2), libedata-cal-2.0-2t64 (>= 3.62.2), libedataserver-1.2-28 (>= 3.62.2), libedataserverui-1.2-4t64 (>= 3.45.3), libglib2.0-0t64 (>= 2.70.0), libgoa-1.0-0b (>= 3.11.90), libgtk-3-0t64 (>= 3.3.16), libgweather-4-0t64 (>= 3.91.0), libical3t64 (>= 3.0.0), libjson-glib-1.0-0 (>= 1.5.2), libldap2 (>= 2.6.2), libpango-1.0-0 (>= 1.14.0), libsecret-1-0 (>= 0.7), libsoup-3.0-0 (>= 3.0.3), libxml2-16 (>= 2.14.1)
 Suggests: evolution
-Filename: ./evolution-data-server_3.62.1-4_amd64.deb
-Size: 704388
-MD5sum: 73df8973e6f762eabedacf65346b31aa
-SHA1: 5db77c745e06d82ef86c155bdb13d17c7d9ea7ad
-SHA256: 3d4322b420f1ba56c7989d3e7129f5da2adc347bdb5b04ab2bd2373ebd03b23a
-SHA512: 21f9b3d0a2de732f71d30b0857e3657f865c9c8e7b5ae678f5ed3cc8059e14f575ee75e50e68e9c7fdbda62f984941dae96ea9dc535d89f76af9badbeb95d81e
+Filename: ./evolution-data-server_3.62.2-1_amd64.deb
+Size: 705376
+MD5sum: 2a8f2e9e65603c35864cd5acce5a9c5d
+SHA1: 1b33e9e7bf29c42cc96f0b887b8904e85501e801
+SHA256: ca480509ff276ac4aaf3a6e69a75eb9c26fb50209f813f6bf5bb3175b4622428
+SHA512: 8d13973d61b8f3ee52331d06367dde901ee997ec38b61e8ac16520c08cae2b5715b5f5edf5bdf0877610350c4663f644423e46a7135d236ddc6d699f96b421ab
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: evolution database backend server
  The data server, called "Evolution Data Server" is responsible for managing
@@ -7300,7 +7300,7 @@ Description: GObject introspection data for Caja
 
 Package: gir1.2-camel-1.2
 Architecture: amd64
-Version: 3.62.1-4
+Version: 3.62.2-1
 Multi-Arch: same
 Priority: optional
 Section: introspection
@@ -7308,12 +7308,12 @@ Source: evolution-data-server
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 258
 Depends: gir1.2-gio-2.0, gir1.2-gobject-2.0, gir1.2-libxml2-2.0, libcamel-1.2-68 (>= 3.62.0)
-Filename: ./gir1.2-camel-1.2_3.62.1-4_amd64.deb
-Size: 60116
-MD5sum: ebd5b1362bbca5261e64a55ed2a3b8b7
-SHA1: ce7fb45b58b39146cca726965cd7c49e0299305d
-SHA256: 609587f9b9041863e7cb1863307a6a8722a1645bb7949c8227828de4561aa743
-SHA512: aed09cb619d968e22db8510b0af4023f00cefe8b1f473b230f4c47f64358a0c1f22a5e30e3a0d7ea7e2fe764884100176c1196f435083d248e164734bfe3402b
+Filename: ./gir1.2-camel-1.2_3.62.2-1_amd64.deb
+Size: 60168
+MD5sum: 55e6132f476bad695e478689780f33a7
+SHA1: 93216b87015888bd2725c642bed1392c3f7e93e2
+SHA256: 2e428d364c8c8b410a874fd4b3c2f743a1098ef023115698e3e0e083c5beca6a
+SHA512: 031a54ebc6b137c86c5eb99a0a4d97e512f423b4cdacfe8cce28e8c2695ff0f6f2c5da95f8f425ceefb726440dce116454d19a999add526b6c3115e332c3c3da
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: GObject introspection for the Camel library
  Camel is a generic messaging library. It supports the standard
@@ -7451,20 +7451,20 @@ Description: Introspection data for Cinnamon pulseaudio abstraction
 
 Package: gir1.2-ecal-2.0
 Architecture: amd64
-Version: 3.62.1-4
+Version: 3.62.2-1
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: evolution-data-server
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 98
-Depends: gir1.2-camel-1.2 (= 3.62.1-4), gir1.2-edataserver-1.2 (= 3.62.1-4), gir1.2-gio-2.0, gir1.2-gobject-2.0, gir1.2-icalglib-3.0, libecal-2.0-3 (>= 3.62.1)
-Filename: ./gir1.2-ecal-2.0_3.62.1-4_amd64.deb
-Size: 24868
-MD5sum: 2793c6e817e330c0e259d347fc4e1f91
-SHA1: e96562c60e52cd230a385bd7a5593387f66c879d
-SHA256: 1e80ea009f72a39ff7749dfdcc989208cf061ebd8a7d5d9c7e469003b441d90e
-SHA512: c8cebf7b2eacea6a74a7020e3738c3146404b96fad1376df115411ace1df11a3b3ebd1cf68e00e34265a7ac0e6e6ba15776f7616f8a99e48c48cd4d55cdf04fe
+Depends: gir1.2-camel-1.2 (= 3.62.2-1), gir1.2-edataserver-1.2 (= 3.62.2-1), gir1.2-gio-2.0, gir1.2-gobject-2.0, gir1.2-icalglib-3.0, libecal-2.0-3 (>= 3.62.2)
+Filename: ./gir1.2-ecal-2.0_3.62.2-1_amd64.deb
+Size: 24928
+MD5sum: 3dd0f54947670c4a81798787a0bd6b24
+SHA1: d23f8d953ccaee8e837108a45fb6865f29c9a3bf
+SHA256: a705c2b9082463de604720fb0d6ccc7ec74470a13b03b1f40813f503eea683c0
+SHA512: 3bdf0bd121138885a40ef0803be91d8bfe96347a46c337c99e670bd24cb6678c46b8e9ad7cd68378b670f7805cec2c31be9c8ccc1166b1f913dff994c8aa7ea5
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: GObject introspection for the ECal library
  The data server, called "Evolution Data Server" is responsible for managing
@@ -7476,20 +7476,20 @@ Description: GObject introspection for the ECal library
 
 Package: gir1.2-edataserver-1.2
 Architecture: amd64
-Version: 3.62.1-4
+Version: 3.62.2-1
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: evolution-data-server
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 181
-Depends: gir1.2-camel-1.2 (= 3.62.1-4), gir1.2-gio-2.0, gir1.2-gobject-2.0, gir1.2-json-1.0, gir1.2-libxml2-2.0, gir1.2-soup-3.0, libedataserver-1.2-28 (>= 3.62.0)
-Filename: ./gir1.2-edataserver-1.2_3.62.1-4_amd64.deb
-Size: 42440
-MD5sum: f5a9663a7eb84e4759323a795829e5d8
-SHA1: a8dccb63953a1ee56fac657d5dc943696b5025b8
-SHA256: f47aeae61b094d74d7f2123e08512b60cb5f21737a8ce2969caaab5a4e3fdccc
-SHA512: 66489f1d2a8d294ef0d47ee5d964d05ee3d808301422e936096ee80cafbef6a562a20aa086b9f33e94025fbe4584d1336c8773c591b8616dad7e8ba999824e11
+Depends: gir1.2-camel-1.2 (= 3.62.2-1), gir1.2-gio-2.0, gir1.2-gobject-2.0, gir1.2-json-1.0, gir1.2-libxml2-2.0, gir1.2-soup-3.0, libedataserver-1.2-28 (>= 3.62.2)
+Filename: ./gir1.2-edataserver-1.2_3.62.2-1_amd64.deb
+Size: 42512
+MD5sum: 4100e08a9934ff54f8e0b6e16c52d4b4
+SHA1: d91608544a5837f94659c4cef0726a1269fe9d7b
+SHA256: a300de395f9bb849ce8f96a8a0420cba01436d263b1e1f9450faf8b70d6a0584
+SHA512: edf50ac848ce8bc299c8aae7ec85c453f98532b0becadfbb9ea5525966b0256c9fd4bf9a9a306b22162b56e866243d7e4e265cd2aafcb1816d10999e57eb8f2d
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: GObject introspection for the EDataServer library
  The data server, called "Evolution Data Server" is responsible for managing
@@ -12407,20 +12407,20 @@ Description: GStreamer plugin to install codecs using PackageKit
 
 Package: gstreamer1.0-pipewire
 Architecture: amd64
-Version: 1.6.11-2
+Version: 1.6.12-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: pipewire
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 274
-Depends: pipewire (= 1.6.11-2), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.23.1), libgstreamer1.0-0 (>= 1.16.0), libpipewire-0.3-0t64 (= 1.6.11-2)
-Filename: ./gstreamer1.0-pipewire_1.6.11-2_amd64.deb
-Size: 93268
-MD5sum: d555c5c6a514ae52faa7eac083f9f5be
-SHA1: ea0741451e2c4068348c4a9b99ca8a9b7a9dc006
-SHA256: dfc11d9ce96f40c405b12f9095f65f8eb247503fc0d6b9887bb58b539ffcb77a
-SHA512: ff636547d6270ed4288fe4df7954202a462421e4eac4505832916c52e5db7c3b987bea49333e38c23bea772a6b77154d203c4e95ecf45e6f6085a01129a457c2
+Depends: pipewire (= 1.6.12-1), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.23.1), libgstreamer1.0-0 (>= 1.16.0), libpipewire-0.3-0t64 (= 1.6.12-1)
+Filename: ./gstreamer1.0-pipewire_1.6.12-1_amd64.deb
+Size: 93836
+MD5sum: dc014742dd003773d6c437a60dc3eeda
+SHA1: 96cb27a0989fd0d33fe76d9b57aeb06c5aae0bed
+SHA256: 1f6f039fc64c32513ef108f676dcecdfb5773080454de0e3a351d913ab3575ac
+SHA512: 77046256f4a09a33a5922e1e34ea678662f5ed0ab4c8a0710fc99c9141a2c4f1e5a1a72729a906e18afe9276f70c33c1518c6daef509db12e57431e333879ebd
 Homepage: https://pipewire.org/
 Description: GStreamer 1.0 plugin for the PipeWire multimedia server
  PipeWire is a server and user space API to deal with multimedia
@@ -19025,23 +19025,23 @@ Description: library for reading and converting various  e-book formats
 
 Package: libebackend-1.2-11t64
 Architecture: amd64
-Version: 3.62.1-4
+Version: 3.62.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: evolution-data-server
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 395
-Provides: libebackend-1.2-11 (= 3.62.1-4)
+Provides: libebackend-1.2-11 (= 3.62.2-1)
 Depends: libc6 (>= 2.38), libcamel-1.2-68 (>= 3.19.92), libdb5.3t64, libedataserver-1.2-28 (>= 3.45.2), libglib2.0-0t64 (>= 2.68.0), libsoup-3.0-0 (>= 2.4.0), libsqlite3-0 (>= 3.6.0)
-Breaks: libebackend-1.2-11 (<< 3.62.1-4)
+Breaks: libebackend-1.2-11 (<< 3.62.2-1)
 Replaces: libebackend-1.2-11
-Filename: ./libebackend-1.2-11t64_3.62.1-4_amd64.deb
-Size: 121240
-MD5sum: a116e65b06a9f6103e1c41f6e89b6036
-SHA1: 2240ccf4cb78916fdf6c9996d4a6ffd899bde85e
-SHA256: 43e2459ba51632ac4cbc173ebbb1619d9ff044e89a907903096cabde3dc61d52
-SHA512: 84048e3b3deb326da47dbe6ec72ac7c5dc6bb2667aedee1a54c2cd380e9bdb1525bc05caa675b4318c17ec4f80427df28a882f57228d5fb86303eccf6f56c8e5
+Filename: ./libebackend-1.2-11t64_3.62.2-1_amd64.deb
+Size: 121328
+MD5sum: cb2c0020dff8d1b4f7a511ce53ca9da9
+SHA1: 8e3ed0fb1429bcef19b8e86222edd32dd2381995
+SHA256: caaf0f4fb76e0a2eb48c1153ee5da444bb70711374a11b377e5cc48643973c0c
+SHA512: 262c2d956aa131af7f4adf74dd6ce65c6bb46812f1a69653d75937e2da1819109be792ac55daa04f7edf023ed5757046b228882aa5624b333736550b43eb5fdd
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: Utility library for evolution data servers
  This package is a utility library for evolution-data-servers providing
@@ -19078,23 +19078,23 @@ Description: access library for the EBML format (shared library)
 
 Package: libebook-1.2-21t64
 Architecture: amd64
-Version: 3.62.1-4
+Version: 3.62.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: evolution-data-server
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 376
-Provides: libebook-1.2-21 (= 3.62.1-4)
+Provides: libebook-1.2-21 (= 3.62.2-1)
 Depends: libc6 (>= 2.38), libcamel-1.2-68 (>= 3.42.1), libebook-contacts-1.2-5 (>= 3.62.0), libedata-book-1.2-27t64 (>= 3.43.2), libedataserver-1.2-28 (>= 3.17), libglib2.0-0t64 (>= 2.68.0), libnss3 (>= 2:3.13.4-2~), libxml2-16 (>= 2.14.1)
-Breaks: libebook-1.2-21 (<< 3.62.1-4)
+Breaks: libebook-1.2-21 (<< 3.62.2-1)
 Replaces: libebook-1.2-21
-Filename: ./libebook-1.2-21t64_3.62.1-4_amd64.deb
-Size: 95304
-MD5sum: 5006603c4e46f6d12f967c567d415d3e
-SHA1: c6258d3f815e710d635dcb0bfa6656eb2789efcf
-SHA256: 43edbad29c1032e944976a3efb6e8b212c85047741a842b3ef975b502b2791a2
-SHA512: 41c6db8f729e3074ac933ab516f1cf1267fe4a80d927e5f59ec084cfc0f67ddd397c57c018d0c01886a18423831b8d2ae8ca0dae3659cf8297e228cce1629c1f
+Filename: ./libebook-1.2-21t64_3.62.2-1_amd64.deb
+Size: 95616
+MD5sum: d25d8f684c194ed578ca8a7847e01e0b
+SHA1: 75bf829f380d540df3de6b77dfc214d47c88bae2
+SHA256: 51310dbf2aac525e1721c1e40c5e6bc87b63f70641097ee394c3ce74d9fe5aaf
+SHA512: 6c5ab6ef5e736c98f1f390e5c969b8c8691ec2fc6ca0e220075ebd707389413a8d3fe5f57f685622eb90fa8bb932d47f386edb550eead843fbc662af04491b88
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: Client library for evolution address books
  This package is a client library for evolution addressbooks.
@@ -19130,7 +19130,7 @@ Description: Client library for evolution contacts books
 
 Package: libecal-2.0-3
 Architecture: amd64
-Version: 3.62.1-4
+Version: 3.62.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -19138,12 +19138,12 @@ Source: evolution-data-server
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 664
 Depends: libc6 (>= 2.33), libcamel-1.2-68 (>= 3.24.1), libedataserver-1.2-28 (>= 3.51.2), libglib2.0-0t64 (>= 2.62.0), libical3t64 (>= 3.0.15)
-Filename: ./libecal-2.0-3_3.62.1-4_amd64.deb
-Size: 186800
-MD5sum: 51d9f7c14f1a6ca5695ade96379cb5ed
-SHA1: b819dfb4922f146874a51cec4313dbc3eb05cb2f
-SHA256: 8cd559cab252c2ea4ab3f78fd436f399b61c59b74010e153e30997fa36f2d940
-SHA512: a9046aba155dc1683559090e5c9aec09a596e94dd784f6ea00a75105413650d4d0ac974e59600c71c6f83ebb1d5b9085c378d749659be97a060c0ced7a682804
+Filename: ./libecal-2.0-3_3.62.2-1_amd64.deb
+Size: 187420
+MD5sum: e96c2e9b6daa8cb49a886bfc76288eda
+SHA1: 1bce706d9955e48671954b81ed48dee91f625c48
+SHA256: 0b85d77e1dcd8848236a00acec899246e92319c1bf8ad1d9ad56e302ef41c6e3
+SHA512: f13214aaa2b2d815c8c8c1f2f52eefc680def9f4fc453b111e71c48ea6474a00e986f817011a4485984894248c5431701907577de3a04f7f246b893aca2be33a
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: Client library for evolution calendars
  Evolution is the integrated mail, calendar, task and address book
@@ -19550,23 +19550,23 @@ Description: EFL vector graphics capabilities
 
 Package: libedata-book-1.2-27t64
 Architecture: amd64
-Version: 3.62.1-4
+Version: 3.62.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: evolution-data-server
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 948
-Provides: libedata-book-1.2-27 (= 3.62.1-4)
+Provides: libedata-book-1.2-27 (= 3.62.2-1)
 Depends: libc6 (>= 2.38), libcamel-1.2-68 (>= 3.24.1), libebackend-1.2-11t64 (>= 3.49.2), libebook-contacts-1.2-5 (>= 3.62.0), libedataserver-1.2-28 (>= 3.62.0), libglib2.0-0t64 (>= 2.70.0), libsoup-3.0-0 (>= 2.4.0), libsqlite3-0 (>= 3.5.9)
-Breaks: libedata-book-1.2-27 (<< 3.62.1-4)
+Breaks: libedata-book-1.2-27 (<< 3.62.2-1)
 Replaces: libedata-book-1.2-27
-Filename: ./libedata-book-1.2-27t64_3.62.1-4_amd64.deb
-Size: 270944
-MD5sum: 963a77322e6e4806284bfd837bb4521e
-SHA1: 50f40edf51774ed42c1d4a554d3b65278f3f298b
-SHA256: 286fae5614e41e4c4c6fb3bd6a1794aab7c562a11e95fc568f0905ed44826fe4
-SHA512: 73537ce731069b9ac6b0e4887071db5c866c0534cb482219bff6f7a68c06f179555d72fc916c7ea22e6f698a0daddd1bbdd184c3cdab0f56230b913c1f9c84aa
+Filename: ./libedata-book-1.2-27t64_3.62.2-1_amd64.deb
+Size: 271040
+MD5sum: fb21725580eebac033b2ad5f8051ed2b
+SHA1: c1310cf0ecb94a873a68128472206cc1c64c0bf5
+SHA256: 79b1d1af0d31ec1f96d9f3a88967b9885bb5953e3e2b9144cb49ec5b6c52500f
+SHA512: 913def0be1c617910caffed2b20e96326f855f547b06d5de8d1bf28269ccc311189a1f9c600108f58fa5f9240234369f0dcc9b2d8d8353f00c24ec1887c70d0d
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: Backend library for evolution address books
  Evolution is the integrated mail, calendar, task and address book
@@ -19576,23 +19576,23 @@ Description: Backend library for evolution address books
 
 Package: libedata-cal-2.0-2t64
 Architecture: amd64
-Version: 3.62.1-4
+Version: 3.62.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: evolution-data-server
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 513
-Provides: libedata-cal-2.0-2 (= 3.62.1-4)
-Depends: libc6 (>= 2.14), libcamel-1.2-68 (>= 3.24.1), libebackend-1.2-11t64 (>= 3.49.2), libecal-2.0-3 (>= 3.62.1), libedataserver-1.2-28 (>= 3.56.2-8~), libglib2.0-0t64 (>= 2.70.0), libical3t64 (>= 3.0.0), libsoup-3.0-0 (>= 2.4.0), libsqlite3-0 (>= 3.5.9)
-Breaks: libedata-cal-2.0-2 (<< 3.62.1-4)
+Installed-Size: 517
+Provides: libedata-cal-2.0-2 (= 3.62.2-1)
+Depends: libc6 (>= 2.14), libcamel-1.2-68 (>= 3.24.1), libebackend-1.2-11t64 (>= 3.49.2), libecal-2.0-3 (>= 3.62.2), libedataserver-1.2-28 (>= 3.56.2-8~), libglib2.0-0t64 (>= 2.70.0), libical3t64 (>= 3.0.0), libsoup-3.0-0 (>= 2.4.0), libsqlite3-0 (>= 3.5.9)
+Breaks: libedata-cal-2.0-2 (<< 3.62.2-1)
 Replaces: libedata-cal-2.0-2
-Filename: ./libedata-cal-2.0-2t64_3.62.1-4_amd64.deb
-Size: 143140
-MD5sum: 203d7ef4ce4afb3f19fda0e46650d16f
-SHA1: 40687098e3a10af6f88e547a52b777b3201ca464
-SHA256: de2b095fca9f84352a76e3764e0167b369cde61e9c3b2b146c8e6f50f03e8392
-SHA512: 9ef9f684ecbfef27f17bd81d0bb7a0c26940ed7d1e593690d2c98e652e48b42d2ebc15bf429e4ca1d0b494515d7d76a69c0985b56f103ea8cf795ca28b4ccf66
+Filename: ./libedata-cal-2.0-2t64_3.62.2-1_amd64.deb
+Size: 144768
+MD5sum: c9f8527db9502d5cf4293fa279754962
+SHA1: 5f8ba5e69b6406fd9121f60a1aaccc8c55701fb6
+SHA256: b957c983be10778b5192c7ba63f3230cb9d139204663390620073816006c614c
+SHA512: 860fe770ef0ff733a47501fdb4c77dfb3816b77793309ef4a42ab3ffc26bb05a3ff5cc5467939ffe04b7de926d1d1a38c26f245d7916a3b0eb89e5dc8ea542d2
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: Backend library for evolution calendars
  Evolution is the integrated mail, calendar, task and address book
@@ -19628,23 +19628,23 @@ Description: Utility library for evolution data servers
 
 Package: libedataserverui-1.2-4t64
 Architecture: amd64
-Version: 3.62.1-4
+Version: 3.62.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: evolution-data-server
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 263
-Provides: libedataserverui-1.2-4 (= 3.62.1-4)
+Provides: libedataserverui-1.2-4 (= 3.62.2-1)
 Depends: evolution-data-server-common (>= 3.62), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcamel-1.2-68 (>= 3.19.92), libecal-2.0-3 (>= 3.45.2), libedataserver-1.2-28 (>= 3.53.2), libglib2.0-0t64 (>= 2.66.0), libgtk-3-0t64 (>= 3.19.12), libical3t64 (>= 3.0.0), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.13.4-2~), libpango-1.0-0 (>= 1.14.0), libsoup-3.0-0 (>= 2.24.3), libwebkit2gtk-4.1-0 (>= 2.31.1)
-Breaks: libedataserverui-1.2-4 (<< 3.62.1-4)
+Breaks: libedataserverui-1.2-4 (<< 3.62.2-1)
 Replaces: libedataserverui-1.2-4
-Filename: ./libedataserverui-1.2-4t64_3.62.1-4_amd64.deb
-Size: 83536
-MD5sum: a85726a346e2f95ac1a45053ae40109c
-SHA1: 43fbb6fc8f4f57ac0a5c9ac80b86425a1a4ebb1c
-SHA256: e84905f6e031726143c986de03e42c58e08cb0ca39c1a211cca86104ad1e3c21
-SHA512: cc4121570834ecf24818adb86010e81738fc5d2215795e13955a797f19fe0ef9d5e987c1648e24cb7141deb219b6e67845e0c72d868f4cd1291a9aa6927cf052
+Filename: ./libedataserverui-1.2-4t64_3.62.2-1_amd64.deb
+Size: 83952
+MD5sum: 0bc1dcc456235f010a0e5f962cd9edbe
+SHA1: 31ba184a83e08f71a8e98decba8e7ba8586c3cb6
+SHA256: 16ff5cddd425a40237e11b383687cd771ed90aef9776b81875e9fa37611f9b17
+SHA512: dbddc8dfbd40bc37a62dd6790f16dc51df01770fe2c85f7fceb8a76033ace138631e316a7c02dd1e73c9f4b23152c7b8f3e82c0eec87c639a86e4559ddc997b7
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: Utility library for evolution data servers
  The data server, called "Evolution Data Server" is responsible for managing
@@ -19654,23 +19654,23 @@ Description: Utility library for evolution data servers
 
 Package: libedataserverui4-1.0-0t64
 Architecture: amd64
-Version: 3.62.1-4
+Version: 3.62.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: evolution-data-server
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 263
-Provides: libedataserverui4-1.0-0 (= 3.62.1-4)
+Provides: libedataserverui4-1.0-0 (= 3.62.2-1)
 Depends: evolution-data-server-common (>= 3.62), libc6 (>= 2.38), libcamel-1.2-68 (>= 3.19.92), libecal-2.0-3 (>= 3.45.2), libedataserver-1.2-28 (>= 3.53.2), libglib2.0-0t64 (>= 2.66.0), libgtk-4-1 (>= 4.0.0), libical3t64 (>= 3.0.0), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.13.4-2~), libpango-1.0-0 (>= 1.14.0), libsoup-3.0-0 (>= 2.24.3), libwebkitgtk-6.0-4 (>= 2.39.7)
-Breaks: libedataserverui4-1.0-0 (<< 3.62.1-4)
+Breaks: libedataserverui4-1.0-0 (<< 3.62.2-1)
 Replaces: libedataserverui4-1.0-0
-Filename: ./libedataserverui4-1.0-0t64_3.62.1-4_amd64.deb
-Size: 83892
-MD5sum: 6b58fcfd08c6342c63b3c47e5e383bdc
-SHA1: 2d0792f8d8e99d949803b5467e7a0b77d2d7e2e3
-SHA256: 41375b0ae6c71ee50a80ea4cbece7a8136022a5c37c8f97114222b6eb8dba7e8
-SHA512: ecc55fcb952e167fafe180cafb7e0b0cb9099079e4db291fcef7f84e640069569ec6a5a97a00f8a692b5876a8ae9679bcdc37a0da0ef163592e8814d00c5d160
+Filename: ./libedataserverui4-1.0-0t64_3.62.2-1_amd64.deb
+Size: 83768
+MD5sum: 634ab43a9ef20dab04da0d9ec7148dcb
+SHA1: 2735b2cb47e65a11291586bd64526b882b5bed15
+SHA256: 72fcd4c93f1600ab2adc8600a7bd55ada544e88d01744496b941dd9d98cd5e87
+SHA512: 10252d2e9a6cc4bd6fbd7971d21aae4bfa8254a2e1599a93fc2113ff56d91f74408537c196ec3b53b0dafe132105b569ea898d4ad9fe14e88570cd7d53ba9da2
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: GTK4 utility library for evolution data servers
  The data server, called "Evolution Data Server" is responsible for managing
@@ -19948,20 +19948,20 @@ Description: distributed cache library
 
 Package: libei1
 Architecture: amd64
-Version: 1.5.0-3+b1
+Version: 1.6.0-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: libei (1.5.0-3)
+Source: libei
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 160
+Installed-Size: 171
 Depends: libc6 (>= 2.17)
-Filename: ./libei1_1.5.0-3+b1_amd64.deb
-Size: 44640
-MD5sum: 290f5a6444f894640bd1fd19177270b8
-SHA1: 17101c3a92c93c6c2e0988eae1744b75aa59f02b
-SHA256: 663cbfd1e9d1f35672a5017a2f73d234b2a2e2383b1cb5db7674788b176c12c3
-SHA512: 6b1c387c2fdbfe6ca45dabfb7c30b94ade0a4e5edbaa1fedd65a707eae449ca0aa587db7016217a269e208e2fe0be1ff10c897c7866c23e40d766d244b8837e4
+Filename: ./libei1_1.6.0-2_amd64.deb
+Size: 48380
+MD5sum: 3cca2883bcef4f19c448848e7b7f167c
+SHA1: cbdebec630033bf195d4ab51ae3bdc8ce104b3b6
+SHA256: 66d34d72c7ff65e7d45a20af7e0652e4e2096e75fc526b45a53fd9a927d6b041
+SHA512: 221dd90db09c43b7ba0c83aa132837b7276fa06ca062ec7141bc28977455d4d50cb2ddf6f444822e80e6479dd375239af11a658df927035d5a0e772f5732464d
 Homepage: https://gitlab.freedesktop.org/libinput/libei
 Description: Emulated Input client library
  libei is a library for Emulated Input, primarily aimed at the Wayland
@@ -20032,20 +20032,20 @@ Description: EFL non-blocking, threaded I/O
 
 Package: libeis1
 Architecture: amd64
-Version: 1.5.0-3+b1
+Version: 1.6.0-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: libei (1.5.0-3)
+Source: libei
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 161
+Installed-Size: 172
 Depends: libc6 (>= 2.33)
-Filename: ./libeis1_1.5.0-3+b1_amd64.deb
-Size: 45028
-MD5sum: 75b4d33e1a0b988ceea5f2b5e5279429
-SHA1: dc29e9beece077437f5abb1ae3f3b80b24146188
-SHA256: 2f2416c08fd448334f854773086fe7f658a4a14ad92ed326fda403c332be9c1e
-SHA512: 4d3e60653d1702bb720a26e81b259d89f6bef2038120b4e4b58154e268a26b848bcc7ffbf0caa59fb2015c56d27862ebf295b73fcce8ac1fe3d9b004ff5bbb04
+Filename: ./libeis1_1.6.0-2_amd64.deb
+Size: 50340
+MD5sum: 44e09bffe1de6c672509e2abae24cb74
+SHA1: aa61b2ccdd33eaac0e9a285eb2d8445b0363bc76
+SHA256: d7535acfefeb3afb807ceca3d1683fa9fb7dd6a9846fae82bc86695ed6fa8c95
+SHA512: 3b103b66bd89a85c72811bfccc237bff27eb4c809bea5e60e7c9120f3915eebd77278a8036e2716ff4b264bb38aef8dce80803c7612f4a2f7a5d73b9edf29d8d
 Homepage: https://gitlab.freedesktop.org/libinput/libei
 Description: Emulated Input server library
  libei is a library for Emulated Input, primarily aimed at the Wayland
@@ -35548,19 +35548,19 @@ Description: nss module providing dynamic user and group name resolution
 
 Package: libnss3-tools
 Architecture: amd64
-Version: 2:3.132-1
+Version: 2:3.134-1
 Priority: optional
 Section: admin
 Source: nss
 Maintainer: Maintainers of Mozilla-related packages <team+pkg-mozilla@tracker.debian.org>
-Installed-Size: 5397
+Installed-Size: 5151
 Depends: libc6 (>= 2.34), libnspr4 (>= 2:4.34), libnss3 (>= 2:3.130), zlib1g (>= 1:1.2.0)
-Filename: ./libnss3-tools_2%3a3.132-1_amd64.deb
-Size: 1165936
-MD5sum: 888b866711c6633b3d119dd588fed607
-SHA1: 5419ea9ff9c156de94aea384d51ea4c00801f735
-SHA256: 8088c3f82ac7ccf8c77a500b21993a28e22474d9c7d066b211240cbffd357ded
-SHA512: 022e12eabf3204052ab39dd824e844e8d37fa8bbf4ff59768cfebd9b15d878d3ae3d9166547034fd801a870bfe6164f9027eca5603811f0e62ab3104cbbbf55d
+Filename: ./libnss3-tools_2%3a3.134-1_amd64.deb
+Size: 1101024
+MD5sum: 3c7617ec851a4b947ad321e59f3d629e
+SHA1: fde5fcbd54116a4d0bee199d88635ce4595d1f11
+SHA256: 9362d53e322d85c8f6b977f81e82d44bcc2b2cde29f73313cbec9a0b6e038ba8
+SHA512: 6cb6f4834e1b6eeefa49142df933b016bc5533c7306a345cf74ed035a9c768addac5074840d9d8d6e343c46c3e17111af267980070756446afc4f19910edfb4a
 Homepage: http://www.mozilla.org/projects/security/pki/nss/tools/
 Description: Network Security Service tools
  This is a set of tools on top of the Network Security Service libraries.
@@ -35570,27 +35570,25 @@ Description: Network Security Service tools
   * pk12util: imports/exports keys and certificates between the cert/key
     databases and files in PKCS12 format.
   * shlibsign: creates .chk files for use in FIPS mode.
-  * signtool: creates digitally-signed jar archives containing files and/or
-    code.
   * ssltap: proxy requests for an SSL server and display the contents of
     the messages exchanged between the client and server.
 
 Package: libnss3
 Architecture: amd64
-Version: 2:3.132-1
+Version: 2:3.134-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: nss
 Maintainer: Maintainers of Mozilla-related packages <team+pkg-mozilla@tracker.debian.org>
-Installed-Size: 4968
+Installed-Size: 4984
 Depends: libc6 (>= 2.34), libnspr4 (>= 2:4.34), libsqlite3-0 (>= 3.5.9)
-Filename: ./libnss3_2%3a3.132-1_amd64.deb
-Size: 1544752
-MD5sum: f61cc1e9f2da59f2f8151d005937499f
-SHA1: 77a2188c92c37a724eb33790e2d3bd1c55bcd7cb
-SHA256: c3cfd0fade27d433b902cc3b49f4de324ce4771c7367ef880c022b3babcde1b4
-SHA512: 64a420aefab4db795194bbca5479fc7c3deb48ea231a392edda45f9f5eda995aad483ed7e44c49737f87aa4cf68ec9a6ef6bd9e85f6c979af78003c45c7b7701
+Filename: ./libnss3_2%3a3.134-1_amd64.deb
+Size: 1552408
+MD5sum: 47c84b4efd8c5a9df0d33b6c4adc3dd0
+SHA1: 55ffaecedda86aad02e86616b2c5348f4a8f56f0
+SHA256: 5d14c40a9fff9b27d5064df1090137afaf72ec5f4f75001c7258546ae39160e2
+SHA512: f910573d88e0a348393b7dc184327740d58900635f18319400fd615293bcec8c1b63114a52d2275da0e868d16184fe28683483796e0063a00632b250a8e86eea
 Homepage: https://developer.mozilla.org/en-US/docs/Mozilla/Projects/NSS
 Description: Network Security Service libraries
  This is a set of libraries designed to support cross-platform development
@@ -35773,20 +35771,20 @@ Description: parsing library for openbox
 
 Package: liboeffis1
 Architecture: amd64
-Version: 1.5.0-3+b1
+Version: 1.6.0-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: libei (1.5.0-3)
+Source: libei
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 48
+Installed-Size: 47
 Depends: libc6 (>= 2.28), libsystemd0 (>= 237)
-Filename: ./liboeffis1_1.5.0-3+b1_amd64.deb
-Size: 13136
-MD5sum: 3400d8925b65a77924ef8ddbc0eb4049
-SHA1: 097313716f06988321aea5bb63afa53390f7386e
-SHA256: 52aa1a939ff5f9b13b1220890af70bced2b93ed6146ac1de4ed43d67aa0d0da9
-SHA512: f0170600fc61fa1c7083b2ec8140bc661c005bd285c8c6d8ea7c0d8cdc8c237a5a1307cf2248f6abf9773d25eafc8161c40d9844652473fcb3ab3bed0d9f6261
+Filename: ./liboeffis1_1.6.0-2_amd64.deb
+Size: 13212
+MD5sum: da6b5bdf1013033c4abc898bd4a5f195
+SHA1: 84570675c90ed5055f7c064a3de33e37458c9bc5
+SHA256: 9fafcb9d826fc0c034b5860f0ef4e31c6574515ba72b626eda060844c04b50e0
+SHA512: ca35e86d51ed561fdff668ad06074e8f8173bb81a00779535f83fee9254ed83d81c69600a935a92b5b737cfb3c5417a8edde422edb4d3167064f6ca3879744c4
 Homepage: https://gitlab.freedesktop.org/libinput/libei
 Description: RemoteDesktop portal DBus helper library
  libei is a library for Emulated Input, primarily aimed at the Wayland
@@ -37055,25 +37053,25 @@ Description: Common library for KDE PIM - data files
 
 Package: libpipewire-0.3-0t64
 Architecture: amd64
-Version: 1.6.11-2
+Version: 1.6.12-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: pipewire
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 1100
-Provides: libpipewire-0.3-0 (= 1.6.11-2)
-Depends: libspa-0.2-modules (= 1.6.11-2), libc6 (>= 2.38)
+Installed-Size: 1104
+Provides: libpipewire-0.3-0 (= 1.6.12-1)
+Depends: libspa-0.2-modules (= 1.6.12-1), libc6 (>= 2.38)
 Recommends: libpipewire-0.3-common
-Suggests: pipewire (= 1.6.11-2)
-Breaks: libpipewire-0.3-0 (<< 1.6.11-2)
+Suggests: pipewire (= 1.6.12-1)
+Breaks: libpipewire-0.3-0 (<< 1.6.12-1)
 Replaces: libpipewire-0.3-0
-Filename: ./libpipewire-0.3-0t64_1.6.11-2_amd64.deb
-Size: 326216
-MD5sum: 5911ec8af6ab6a3732799e1d8215dfee
-SHA1: 5700ed9539aa30ed9a60e75cb78d1328246e285c
-SHA256: 0ad7c4aaf19d9a9ebaa55f54a50194cf44f8dfcdf1fed9fa5d3e112831033499
-SHA512: 0f81bc5f7ab0e3803fd812e2f8a3aa4048b715e77e8b7f6eb6475f22f0916c403151283d59d42edbb7e9aa4ad12a84756ec50dcf2292f8904ac3b8eea0948ba2
+Filename: ./libpipewire-0.3-0t64_1.6.12-1_amd64.deb
+Size: 327024
+MD5sum: 896bec5a193715345a0949cae8d3a1b0
+SHA1: b9e5d66a253a9a3ff91039106065a434df0e82f2
+SHA256: ebf6b9e145fec7f6ebc36b3bf2109ebeae2079ff463836b6f23cf49d386c5c11
+SHA512: 7823c923e1c028526cea3c320c2119274acad70920ec92b1b7df3b3b0e484a496cea718079b0373f87478dcb492007dafdc105ee2595ce3ba51ae7a42054ce3f
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server
  PipeWire is a server and user space API to deal with multimedia
@@ -37086,19 +37084,19 @@ Description: libraries for the PipeWire multimedia server
 
 Package: libpipewire-0.3-common
 Architecture: all
-Version: 1.6.11-2
+Version: 1.6.12-1
 Multi-Arch: foreign
 Priority: optional
 Section: libs
 Source: pipewire
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 710
-Filename: ./libpipewire-0.3-common_1.6.11-2_all.deb
-Size: 79980
-MD5sum: 3cee78681af75d22c030b6a0e9cc683c
-SHA1: 5c62d779e4a8e1aad54a12a5b03bb99d78f5bd37
-SHA256: 28131c87664d3e973fa1b11b41aec0063ffc26344da9e354df1ce594ac822b8f
-SHA512: 766d3289c81dfd4194d6c1ece03ca7e910b6995245c0676d151862e55d0bc709b64ab1d3248d06cd165cfad4f67251d056acb13b4f0ea55cae683da1d9914795
+Filename: ./libpipewire-0.3-common_1.6.12-1_all.deb
+Size: 80116
+MD5sum: 5960f8e06979a5c4309c2a13c51f6dbf
+SHA1: a33135bbf159d9cf8709af6653a5e690db0cc3c4
+SHA256: 5f2e11752dca52e4265cff36e0a65601394a04d517b118b3678ec853c164219c
+SHA512: edd8a57efac5c5b21cb16d39b6291e32ecc9485c7fbc367e2b754a95865444f81922452d44b3e6ad048cbdbacb8e77edaee1f92222d75ffc56a4bfa33592e016
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server - common files
  PipeWire is a server and user space API to deal with multimedia
@@ -37114,23 +37112,23 @@ Description: libraries for the PipeWire multimedia server - common files
 
 Package: libpipewire-0.3-modules
 Architecture: amd64
-Version: 1.6.11-2
+Version: 1.6.12-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: pipewire
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 4682
-Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libglib2.0-0t64 (>= 2.32.0), libopus0 (>= 1.3.1-2~), libpipewire-0.3-0t64 (= 1.6.11-2), libpulse0 (>= 0.99.1), libroc0.4 (>= 0.4.0), libselinux1 (>= 3.1~), libssl3t64 (>= 3.0.0)
+Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libglib2.0-0t64 (>= 2.32.0), libopus0 (>= 1.3.1-2~), libpipewire-0.3-0t64 (= 1.6.12-1), libpulse0 (>= 0.99.1), libroc0.4 (>= 0.4.0), libselinux1 (>= 3.1~), libssl3t64 (>= 3.0.0)
 Suggests: libpipewire-0.3-modules-extra
 Breaks: pipewire (<< 0.3.5)
 Replaces: pipewire (<< 0.3.5)
-Filename: ./libpipewire-0.3-modules_1.6.11-2_amd64.deb
-Size: 859160
-MD5sum: 0e558e4ed4f749c99bff4c66599f1a17
-SHA1: 5df7fe0703f2c4c24582fa74a797d9cde34e1bf7
-SHA256: de218a4b5aa89c5437f828e5fdcdbeea821034d34422dd6d792dc11a7e682b8a
-SHA512: 61d2adfebcd34b6cd6db7d437d3f52b1d95a04a30bc5876d3133ccbeb5ffe99be2bde3d9a03b0e78f376d19e537f5ee4ee166d47461a397387119b54781ff359
+Filename: ./libpipewire-0.3-modules_1.6.12-1_amd64.deb
+Size: 860600
+MD5sum: 265e8c71a91df6d7dbaa65fc12b7d598
+SHA1: c72f0349c2081f0b59e4a1714118c13561d4b987
+SHA256: f66c275b85d9a3e9cb2501db4f9d36aac6dfb91852fa9438485d469fa339c70b
+SHA512: 4ab68a8b5cae3d32b546a5877e85fa42ffa8734c4834b9a19a2b70c25dddfda4815c8b2a70dad120b71b6f69a72ef994640dd95665017db3e7b71b977b59e282
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server - modules
  PipeWire is a server and user space API to deal with multimedia
@@ -37889,20 +37887,20 @@ Description: library for password quality checking and generation
 
 Package: libpython3-stdlib
 Architecture: amd64
-Version: 3.14.7-3
+Version: 3.14.8-1
 Multi-Arch: same
 Priority: optional
 Section: python
 Source: python3-defaults
 Maintainer: Matthias Klose <doko@debian.org>
 Installed-Size: 26
-Depends: libpython3.14-stdlib (>= 3.14.7)
-Filename: ./libpython3-stdlib_3.14.7-3_amd64.deb
-Size: 8252
-MD5sum: c27d4bd28e306ee8792583e1f52935ff
-SHA1: 6ea451d3ea1263cb502e72446e7432beb7585039
-SHA256: ebd261012bb7edfd4d0a6be183d12c0bb79f3b3da9c733dc023c6f26a902d63d
-SHA512: a8bddf77513687f339bbc365e26c21bd01bc2e28539a8fcfce44f40f17196523101de6eef0fadc7bbdee79ca43e43518eff34ae036a5068a8bac302200662683
+Depends: libpython3.14-stdlib (>= 3.14.8)
+Filename: ./libpython3-stdlib_3.14.8-1_amd64.deb
+Size: 8520
+MD5sum: 1ee51db669c7e23a0adcbd0db91fd8ff
+SHA1: d467495aefb1e0370a40e97498653526e7e3ff61
+SHA256: 636eee79c271b19b7ce5486833bb1580b2ff4592194b4535f1596f1b85045b93
+SHA512: 1f38e81327412a5d629a4963cb5f39218a539fb05ab1677388f220c7c478afd2cb635f1345ad433bdda8a6c135457d30de5b9d95fd175462b31b7df4ef2f8ce2
 Homepage: https://www.python.org/
 Description: interactive high-level object-oriented language (default python3 version)
  This package contains the majority of the standard library for the Python
@@ -38094,25 +38092,25 @@ Description: tool for generating and solving Sudoku puzzles (library)
 
 Package: libqt5core5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-8
+Version: 5.15.19+dfsg-9
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 6349
-Provides: libqt5core5a (= 5.15.19+dfsg-8), qtbase-abi-5-15-19
+Installed-Size: 6350
+Provides: libqt5core5a (= 5.15.19+dfsg-9), qtbase-abi-5-15-19
 Depends: shared-mime-info, libc6 (>= 2.35), libdouble-conversion3 (>= 2.0.0), libgcc-s1 (>= 3.4), libglib2.0-0t64 (>= 2.22.0), libicu78 (>= 78.1-1~), libpcre2-16-0 (>= 10.47), libstdc++6 (>= 14), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
 Recommends: qttranslations5-l10n
 Suggests: libthai0
-Breaks: libqt5core5a (<< 5.15.19+dfsg-8)
+Breaks: libqt5core5a (<< 5.15.19+dfsg-9)
 Replaces: libqt5core5a
-Filename: ./libqt5core5t64_5.15.19+dfsg-8_amd64.deb
-Size: 1972596
-MD5sum: b4c42d1acaaf62deaf8c674c6de995c7
-SHA1: 4d643ab34b94a9af21e3852e339951238ed1ed1a
-SHA256: 1b6dfab5365a29e559113c06ff10708db16b7fa0d3c3ea4ffe3e21372d8d1750
-SHA512: 4fb2a355026d7e39b50fbdeea4f54f7a6e69c5a88e0bba9e32492aeb0bcefae08e8b11ccc70025bb2a578e4468c1d24869683cd8f156e3daac7647c506020e0b
+Filename: ./libqt5core5t64_5.15.19+dfsg-9_amd64.deb
+Size: 1972700
+MD5sum: 1ba3155bfc074808d119dc21cc729d54
+SHA1: a57abb37a41ed1c56c941173d294bc5f8d59dfc1
+SHA256: 1943a231cc4d8c754a558ea3060cdc3619e9805a69e339621571891396b3c004
+SHA512: 263ca998ef1ebb28f2d5cc223ca20404e490b40289e00e0aacfd9c26537600c3fc7bbf894978f67ba2b743e6863480d02d308658cde7bcf759f69e7b634fc7c5
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 core module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38122,23 +38120,23 @@ Description: Qt 5 core module
 
 Package: libqt5dbus5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-8
+Version: 5.15.19+dfsg-9
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 765
-Provides: libqt5dbus5 (= 5.15.19+dfsg-8)
+Installed-Size: 766
+Provides: libqt5dbus5 (= 5.15.19+dfsg-9)
 Depends: libc6 (>= 2.14), libdbus-1-3 (>= 1.10), libqt5core5t64 (>= 5.15.1), libstdc++6 (>= 5), qtbase-abi-5-15-19
-Breaks: libqt5dbus5 (<< 5.15.19+dfsg-8)
+Breaks: libqt5dbus5 (<< 5.15.19+dfsg-9)
 Replaces: libqt5dbus5
-Filename: ./libqt5dbus5t64_5.15.19+dfsg-8_amd64.deb
-Size: 217388
-MD5sum: fef780c37fe297300755506ec46d50c8
-SHA1: 213e8f96f24be1560342f1dd207ab8672219712c
-SHA256: 2d5c577cb162d7ae5df226f57fbec01fe255a634f286d5d0e669f61abc134887
-SHA512: 131d30974b10250dcc77cc113563cdf8f7d73999d1e0e9724e4ad5495e14d40b2d73fb47f8e9e37d0b8afe340fa5076d744012c5f0b649e365e1e070fdc5d03a
+Filename: ./libqt5dbus5t64_5.15.19+dfsg-9_amd64.deb
+Size: 217416
+MD5sum: 52fe37bb324e40ee2ed755abed0d15bb
+SHA1: 22061f3b9ae9b4d17457a67ec1935cff8b1a021e
+SHA256: 9e7aefc79b8ff828276f7b169540675ba096b92abf08c168929f23417a754dcd
+SHA512: 2c8100988b7a603b1b666f466c614e5282ac11bc14b059e55b189ba7339277114a83d8b48e31f67b3c34681e1e961396c59ff73ac1e5fb1ed71334a241148653
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 D-Bus module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38153,26 +38151,26 @@ Description: Qt 5 D-Bus module
 
 Package: libqt5gui5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-8
+Version: 5.15.19+dfsg-9
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 13258
-Provides: libqt5gui5 (= 5.15.19+dfsg-8)
+Installed-Size: 13255
+Provides: libqt5gui5 (= 5.15.19+dfsg-9)
 Depends: fontconfig, libc6 (>= 2.43), libdrm2 (>= 2.4.62), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.6), libgbm1 (>= 8.1~0), libgcc-s1 (>= 3.4), libgl1, libglib2.0-0t64 (>= 2.12.0), libharfbuzz0b (>= 1.6.0), libice6 (>= 1:1.0.0), libinput10 (>= 0.15.0), libjpeg62-turbo (>= 1.3.1), libmd4c0 (>= 0.2.7), libmtdev1t64 (>= 1.0.8), libpng16-16t64 (>= 1.6.46), libqt5core5t64 (>= 5.15.15), libqt5dbus5t64 (>= 5.14.1), libqt5network5t64 (>= 5.0.2), libsm6 (>= 2:1.2.6), libstdc++6 (>= 11), libudev1 (>= 183), libx11-6, libx11-xcb1, libxcb-glx0, libxcb-icccm4 (>= 0.4.2), libxcb-image0 (>= 0.2.1), libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.3), libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-sync1, libxcb-xfixes0, libxcb-xinerama0, libxcb-xinput0 (>= 1.17.0), libxcb-xkb1, libxcb1 (>= 1.8), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), libxrender1 (>= 1:0.9.13), qtbase-abi-5-15-19, zlib1g (>= 1:1.1.4)
 Recommends: libqt5svg5, qt5-gtk-platformtheme, qtwayland5
 Suggests: qgnomeplatform-qt5, qt5-image-formats-plugins
 Conflicts: libqt5gui5-gles
-Breaks: libqt5gui5 (<< 5.15.19+dfsg-8)
+Breaks: libqt5gui5 (<< 5.15.19+dfsg-9)
 Replaces: libqt5gui5
-Filename: ./libqt5gui5t64_5.15.19+dfsg-8_amd64.deb
-Size: 3655508
-MD5sum: daccc1b9dba0c6cc8219175394f82691
-SHA1: 736835c3174fcd137a91477b9ff7bffe6541132a
-SHA256: 2958a5e171a9a199970f2345cff4c1e51cbb9860b8e53be15e91118e5376cf5e
-SHA512: 4a1f8a076fb65cba970c9d9c5115f06b3525d9bbc920a4a4ce5d7bc1fb5124ab19624dd9adc94bedc529926b83543c19cde39a03f6488e4f93820a2a234bd10c
+Filename: ./libqt5gui5t64_5.15.19+dfsg-9_amd64.deb
+Size: 3653892
+MD5sum: 313d78100efddb2349e36ccab914bc7e
+SHA1: b7210a62cc8aff2d297307b9be1ebb41790b4a3e
+SHA256: f57a7318d177f0b505bc7c2b4a8de0cbde9a10746195202ac6c3c324a1a24f9a
+SHA512: 652916b36276c8da5daa5c03d768dbba57800be614b11ce81a0dfae8aab03d0a63881200ab600bec88b01d07ef698846e8a1daff6d668b582b9bb71aaac80084
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 GUI module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38182,23 +38180,23 @@ Description: Qt 5 GUI module
 
 Package: libqt5network5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-8
+Version: 5.15.19+dfsg-9
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 2554
-Provides: libqt5network5 (= 5.15.19+dfsg-8)
+Installed-Size: 2555
+Provides: libqt5network5 (= 5.15.19+dfsg-9)
 Depends: libssl3t64, libc6 (>= 2.38), libgssapi-krb5-2 (>= 1.17), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libstdc++6 (>= 11), qtbase-abi-5-15-19, zlib1g (>= 1:1.1.4)
-Breaks: libqt5network5 (<< 5.15.19+dfsg-8)
+Breaks: libqt5network5 (<< 5.15.19+dfsg-9)
 Replaces: libqt5network5
-Filename: ./libqt5network5t64_5.15.19+dfsg-8_amd64.deb
-Size: 703764
-MD5sum: c944f86fefb15dd2a9eec1aebb3bd257
-SHA1: 543e2893029ee7de917ca5d42a565b303d82ef71
-SHA256: a87773ce561622792bd6253107f29f467ad814b1ce698559e183accaba30e3d9
-SHA512: a7ce9967b3cdea4c1d4c8c504e92dc2f23f761f92d53233e278681edc7697cebc250ee4577dbcb055b695e112ff70fd2f22f2320e9287fcef59fd3656a273f4d
+Filename: ./libqt5network5t64_5.15.19+dfsg-9_amd64.deb
+Size: 703396
+MD5sum: cbd7abd95e369ac0e9d11c872cd0849c
+SHA1: a20125cc7a9ac872b975d6fd24de2c034fe90e7c
+SHA256: b8b00535ff905553518e705e91f2e82baedcd8afad35dbba32d5914d464ae25c
+SHA512: 080d7beef3eb7a95a525a3214c9ca8f06327a30ee0b92a406ba96d9f54b0188c861b252b3e5024929a7fb419da26c818a4cded02f97e1062df47d53cd630faed
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 network module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38209,24 +38207,24 @@ Description: Qt 5 network module
 
 Package: libqt5printsupport5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-8
+Version: 5.15.19+dfsg-9
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 741
-Provides: libqt5printsupport5 (= 5.15.19+dfsg-8)
+Installed-Size: 742
+Provides: libqt5printsupport5 (= 5.15.19+dfsg-9)
 Depends: libc6 (>= 2.14), libcups2t64 (>= 1.4.0), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5widgets5t64 (>= 5.2.0), libstdc++6 (>= 5), qtbase-abi-5-15-19
 Recommends: libcups2
-Breaks: libqt5printsupport5 (<< 5.15.19+dfsg-8)
+Breaks: libqt5printsupport5 (<< 5.15.19+dfsg-9)
 Replaces: libqt5printsupport5
-Filename: ./libqt5printsupport5t64_5.15.19+dfsg-8_amd64.deb
-Size: 203724
-MD5sum: 1ef03714eb557f4ce7175997bc7a4ea2
-SHA1: 117538c16d267963d16ea5109c33f5354366c31a
-SHA256: 315359ccfeccbe7d75f9890984ddd5ee8231e8c772a099e707cf9711b07599e1
-SHA512: b393da4d2de07f705262a5b02c67b8b952a7ecabf2e5788353b9a5a53cc86bda22951f739687f4e879cade545d38f9efa17ac7f231ede963aa8738d224f0bc8e
+Filename: ./libqt5printsupport5t64_5.15.19+dfsg-9_amd64.deb
+Size: 204256
+MD5sum: 2fc72dce3b64bbd538c95294e3c0d9a2
+SHA1: a4f50a70c5476694eaef7aaa2e084ce8474ae782
+SHA256: 021bb3afce2382c85b7ba28ef1ae71c9194e5431ec0e2565faa53e8a18bbb9c6
+SHA512: 3fdd6aef9ddcdd88d84eed39e7d33509c8c57a010be7df786e067f65b14fa372aa4249eafe8445318cb4cd40b437684c107cfdca2bcbdf9c978a2100d3c16d6d
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 print support module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38482,23 +38480,23 @@ Description: QtWayland compositor library
 
 Package: libqt5widgets5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-8
+Version: 5.15.19+dfsg-9
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 7701
-Provides: libqt5widgets5 (= 5.15.19+dfsg-8)
+Installed-Size: 7702
+Provides: libqt5widgets5 (= 5.15.19+dfsg-9)
 Depends: libc6 (>= 2.29), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.15.1) | libqt5gui5-gles (>= 5.15.1), libstdc++6 (>= 11), qtbase-abi-5-15-19
-Breaks: libqt5widgets5 (<< 5.15.19+dfsg-8)
+Breaks: libqt5widgets5 (<< 5.15.19+dfsg-9)
 Replaces: libqt5widgets5
-Filename: ./libqt5widgets5t64_5.15.19+dfsg-8_amd64.deb
-Size: 2496776
-MD5sum: 7d03bf867487ed67a214f88d7bf36740
-SHA1: ef982ebcd9ddbf22d92b3a9bef0ad3d03d614088
-SHA256: 33634deaf28ed12531451dc6f2e4e5a78b1f996db133c13126112a0b0070cfd8
-SHA512: 62e17f3311e1c47f47d5c00bb528a7aaffafcf7be89fa4f5f734109c9a9b08c1dce16867ec17e191b880c860cb153c0db7a2e2dbb12cbf3ade60a975ff5e852b
+Filename: ./libqt5widgets5t64_5.15.19+dfsg-9_amd64.deb
+Size: 2504308
+MD5sum: e17ad96327db7aeaa6aa01c7bd3dc708
+SHA1: fe153c0e6a104289ffa89589d9c76dbdf25b0880
+SHA256: 4bbace244886a1af86854325dad2ebf2acb29277fa788814865486c1e8b0829c
+SHA512: 3430743ba445207127615abca2e11a5c49a8f94a0e1327052ebf35fce193d633023fc14748a4df18ca87357edbcd197a6a1a639dcf02c17d3012978000a1b48e
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 widgets module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38508,23 +38506,23 @@ Description: Qt 5 widgets module
 
 Package: libqt5xml5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-8
+Version: 5.15.19+dfsg-9
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 460
-Provides: libqt5xml5 (= 5.15.19+dfsg-8)
+Installed-Size: 461
+Provides: libqt5xml5 (= 5.15.19+dfsg-9)
 Depends: libc6 (>= 2.14), libqt5core5t64 (>= 5.15.1), libstdc++6 (>= 11), qtbase-abi-5-15-19
-Breaks: libqt5xml5 (<< 5.15.19+dfsg-8)
+Breaks: libqt5xml5 (<< 5.15.19+dfsg-9)
 Replaces: libqt5xml5
-Filename: ./libqt5xml5t64_5.15.19+dfsg-8_amd64.deb
-Size: 126036
-MD5sum: ae22d4ca6aff155f9a13d5fcc70419be
-SHA1: 092af6cd0934738e1111bb2e194cf70fd47a42e5
-SHA256: 6527663da10eafe6ddfe292155b96eab177bfb41bfa15a1297eb54c182ae5cda
-SHA512: f7e0e989cad833622a2a8de78ecb4e668dc75ca597000f0cbecbc50d9c84ad93f856fe945df9b5a0831ac4fc29f8bde63b2c9b77fd6607c52991d2ee6e6bf549
+Filename: ./libqt5xml5t64_5.15.19+dfsg-9_amd64.deb
+Size: 126508
+MD5sum: 0419e629e0740cbb2400413464895aa4
+SHA1: 3e9b6881dd18029382105d1324ea5d1964ac714f
+SHA256: 2231bd3c85aec2264ad4e29e506e796ecec58b6d4a830fa363f09f7e76f53285
+SHA512: 62be416933eb85e96f6807fdd56d6626d2c85f1d92c66f059959f9fea7737be621430653d443cd22f08a002e0dce781614934d2193eccd8d5fb6aaa4b405d65f
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 XML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -47834,20 +47832,20 @@ Description: HTTP library implementation in C -- Common files
 
 Package: libspa-0.2-bluetooth
 Architecture: amd64
-Version: 1.6.11-2
+Version: 1.6.12-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: pipewire
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 1728
-Depends: libspa-0.2-modules (= 1.6.11-2), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libfreeaptx0 (>= 0.1.1), libglib2.0-0t64 (>= 2.83.0), liblc3-1 (>= 1.0.1), libldacbt-abr2 (>= 2.0.2), libldacbt-enc2 (>= 2.0.2), libopus0 (>= 1.1), libsbc1 (>= 2.1), libspandsp2t64 (>= 0.0.6~pre18), libusb-1.0-0 (>= 2:1.0.16)
-Filename: ./libspa-0.2-bluetooth_1.6.11-2_amd64.deb
-Size: 482308
-MD5sum: 6f0d7afb50eafb6a9a405892d6caa5fd
-SHA1: 6567be553661acd5d0bad4ca0caba060840cd6e4
-SHA256: 3731605c367214c413e75c76d7f7e6e0adc06f97a82e851dc9f452a810045db9
-SHA512: e9cfe086c3a9e130ab68820dac03ea7c1fa83855cdb8fe064dba053475cbf74837e9e3719e6b710ab20a1f89db5fbecd016813ee43ae21c9c42863888138a35c
+Depends: libspa-0.2-modules (= 1.6.12-1), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libfreeaptx0 (>= 0.1.1), libglib2.0-0t64 (>= 2.83.0), liblc3-1 (>= 1.0.1), libldacbt-abr2 (>= 2.0.2), libldacbt-enc2 (>= 2.0.2), libopus0 (>= 1.1), libsbc1 (>= 2.1), libspandsp2t64 (>= 0.0.6~pre18), libusb-1.0-0 (>= 2:1.0.16)
+Filename: ./libspa-0.2-bluetooth_1.6.12-1_amd64.deb
+Size: 482376
+MD5sum: 7833c352cd4018934665e4525009e9dc
+SHA1: 39be9c71ed0a9f75f6abbd43be1d728b60525fb8
+SHA256: 33d305b230abd856bdb6cdb68282778106981299c928dafdab732fb8cad9888e
+SHA512: f676c7dca7878f2aab4db850c6701e23061a37cde0a0a6bdb51068207bbf4889f4d6158b2be3c7550cf35034a8329cfe85462bbac10c52e5801d1853a5c283ff
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server - bluetooth plugins
  PipeWire is a server and user space API to deal with multimedia
@@ -47863,7 +47861,7 @@ Description: libraries for the PipeWire multimedia server - bluetooth plugins
 
 Package: libspa-0.2-libcamera
 Architecture: amd64
-Version: 1.6.11-2
+Version: 1.6.12-1
 Multi-Arch: same
 Priority: optional
 Section: video
@@ -47871,15 +47869,15 @@ Source: pipewire
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 187
 Provides: pipewire-libcamera
-Depends: libspa-0.2-modules (= 1.6.11-2), libc6 (>= 2.32), libcamera0.7 (>= 0.7.2), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Depends: libspa-0.2-modules (= 1.6.12-1), libc6 (>= 2.32), libcamera0.7 (>= 0.7.2), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Breaks: pipewire-libcamera (<< 0.3.72-1~)
 Replaces: pipewire-libcamera (<< 0.3.72-1~)
-Filename: ./libspa-0.2-libcamera_1.6.11-2_amd64.deb
-Size: 73660
-MD5sum: 0f7e20c98ac236b9b8e747415e8e7517
-SHA1: 1f16503220df44f98c18abbbd822754cc3a5e366
-SHA256: b47a5eb107df13233768803f50d30a0d46efb5f89f65477990b3b7493d15f4a1
-SHA512: b4b2aaf774ce817dce084bafe87677468e21110ddb55908b7aab44ffe8ff355db2c8ad855c77b740429f681890a1782e1dfaad71343a30aa9f32bec3dc6303a7
+Filename: ./libspa-0.2-libcamera_1.6.12-1_amd64.deb
+Size: 73848
+MD5sum: ad083af6a98424c701372e7603b2ec67
+SHA1: ed8092345ba3372cdfed13bf57537eaa0d37d8a9
+SHA256: 3453c5f3bc9c785d01dd03d3edd2c2cc7b4419765ab3ad99cd716358528d9592
+SHA512: 8d23538a4434224ca351929f4843d57b280483ff052758081cf3072e2b84fd86ee22c7d97be6a34b424fe02700ee047bea6e658b00a1b7899eff22d06d581d5a
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server - libcamera plugin
  PipeWire is a server and user space API to deal with multimedia
@@ -47895,23 +47893,23 @@ Description: libraries for the PipeWire multimedia server - libcamera plugin
 
 Package: libspa-0.2-modules
 Architecture: amd64
-Version: 1.6.11-2
+Version: 1.6.12-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: pipewire
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 4667
+Installed-Size: 4675
 Depends: libasound2t64 (>= 1.2.10), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libfftw3-single3 (>= 3.3.11), libgcc-s1 (>= 3.0), libsndfile1 (>= 1.0.20), libstdc++6 (>= 12), libsystemd0, libudev1 (>= 183), libwebrtc-audio-processing-1-3 (>= 1.3)
 Suggests: libspa-0.2-modules-extra
 Breaks: pipewire (<< 0.3.5)
 Replaces: pipewire (<< 0.3.5)
-Filename: ./libspa-0.2-modules_1.6.11-2_amd64.deb
-Size: 1135160
-MD5sum: 59d9f6394c046bcaf85666117c5b4113
-SHA1: a03144597a0a8d9dc6a55cd563ccae0702dcb529
-SHA256: f1eb83e53e202a27f6e315079a826ee1d34e3499ce1120f1faf58b8b3e7457b4
-SHA512: 72d2ce098dbc4d15710126afca494acb78368e317d288d71dadcc3014232b5f4e7fd082c75febe11a7e36d10819b8896e64ea91a388415719533c16dfa8f3d1d
+Filename: ./libspa-0.2-modules_1.6.12-1_amd64.deb
+Size: 1135420
+MD5sum: dffd5fc6b3b1c6a6e8c5ffd72194da83
+SHA1: cab6004174dad6088b7f1c48d342cfd3ad0be1aa
+SHA256: 1c053d83bd6a767d76568bca2feb493f6e32cfe1e5baff24a118d743da5c98f9
+SHA512: be4f64112676fb714acbeb407628eec4cd934d2c114b8d0a7a745c5ce8ad4075f9df961566bffb9d18a12ab329a081ac7d9fbe9dc0560a24f769e6c4f91f23a3
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server Simple Plugin API - modules
  PipeWire is a server and user space API to deal with multimedia
@@ -49681,7 +49679,7 @@ Description: libudev shared library
 
 Package: libudfread3
 Architecture: amd64
-Version: 1.2.0-3
+Version: 1.2.0-4
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -49689,12 +49687,12 @@ Source: libudfread
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 55
 Depends: libc6 (>= 2.14)
-Filename: ./libudfread3_1.2.0-3_amd64.deb
-Size: 16716
-MD5sum: 69140f0200b16ea400c3ac0299523942
-SHA1: ca38f1c8ee18b94b39a79080394b408296fbc6d8
-SHA256: 3d0c5c78879740f4d3ac2b39c044ca7c71b9ed12c37d014d7b1fe700e957e762
-SHA512: 5e710cbe2ac886d108f29d6e8b840b1c67529ca489b4144a148982680a19a1e0bfaad5de6d64d209da7d4eccb63b375f4edaa13029bbd3e7239337d5af2c8331
+Filename: ./libudfread3_1.2.0-4_amd64.deb
+Size: 17600
+MD5sum: 30d3d2fcb5eafd0e6ef68273c6e11caa
+SHA1: 826b6653356fc127a2e262455565f110db6ba052
+SHA256: d17b1e5aa70b5d83c912d2a3b6024bdd4d9570a814e91b5781769ad366fc1509
+SHA512: eec72f15bbe443a40496617bc938ce63b4648eda58e61e62941f477beff57565a9c33bafbd1f6d47bd48dc79980bc3e098fc78fd047294be14f475010877fd6e
 Homepage: https://code.videolan.org/videolan/libudfread
 Description: UDF reader library
  This library allows reading UDF filesystems, like raw devices and image files.
@@ -56921,21 +56919,21 @@ Description: universal document viewer
 
 Package: open-vm-tools-desktop
 Architecture: amd64
-Version: 2:13.0.10-1.1+b1
+Version: 2:13.0.10-1.2
 Priority: optional
 Section: admin
-Source: open-vm-tools (2:13.0.10-1.1)
+Source: open-vm-tools
 Maintainer: Bernd Zeimetz <bzed@debian.org>
 Installed-Size: 550
-Depends: libatkmm-1.6-1v5 (>= 2.28.5), libc6 (>= 2.38), libcairomm-1.0-1v5 (>= 1.14.6), libdrm2 (>= 2.4.3), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.16.0), libglibmm-2.4-1t64 (>= 2.66.10), libgtk-3-0t64 (>= 3.19.12), libgtkmm-3.0-1t64 (>= 3.24.11), libice6 (>= 1:1.0.0), libsigc++-2.0-0v5 (>= 2.8.0), libsm6 (>= 2:1.2.6), libstdc++6 (>= 13.1), libtirpc3t64 (>= 1.0.2), libudev1 (>= 183), libx11-6 (>= 2:1.4.99.1), libxext6, libxi6, libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.2.0), libxtst6 (>= 2:1.2.6), open-vm-tools (= 2:13.0.10-1.1+b1), fuse3, kmod
+Depends: libatkmm-1.6-1v5 (>= 2.28.5), libc6 (>= 2.38), libcairomm-1.0-1v5 (>= 1.14.6), libdrm2 (>= 2.4.3), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.16.0), libglibmm-2.4-1t64 (>= 2.66.10), libgtk-3-0t64 (>= 3.19.12), libgtkmm-3.0-1t64 (>= 3.24.11), libice6 (>= 1:1.0.0), libsigc++-2.0-0v5 (>= 2.8.0), libsm6 (>= 2:1.2.6), libstdc++6 (>= 13.1), libtirpc3t64 (>= 1.0.2), libudev1 (>= 183), libx11-6 (>= 2:1.4.99.1), libxext6, libxi6, libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.2.0), libxtst6 (>= 2:1.2.6), open-vm-tools (= 2:13.0.10-1.2), fuse3, kmod
 Recommends: xauth, xserver-xorg-video-vmware
 Suggests: xdg-utils
-Filename: ./open-vm-tools-desktop_2%3a13.0.10-1.1+b1_amd64.deb
-Size: 157816
-MD5sum: 1ece6c0f597a3cfcefcd3f2c4360e7a8
-SHA1: 57085d0690100d0080671a7436892373d4fc6527
-SHA256: fe7690ccdc3e2fb234f2dc183dc360524e663b5e21481dde317a9c142bbd4101
-SHA512: 817830d55212a69d0f89aaf8f4c93b0f3b1a20344a5957ad831cdae61bb059d75e6ddd376dbf3595d2e4d274730b25265503241ea524289e4995ec9657886c03
+Filename: ./open-vm-tools-desktop_2%3a13.0.10-1.2_amd64.deb
+Size: 157484
+MD5sum: 91d2eaf19f0b4aa2baa1bd49b2c84295
+SHA1: f7095ab144758017bd7a097a9cde64e9287fd891
+SHA256: c3f7ca5cc827384220adcd7cf3d8b564e02e19337086167d1813f4554ff22403
+SHA512: fa103a6ad1a20a6d6a79b3a44ad65bf919a4e2f5e4caf9305d98875a527177f7a4b11a2dfaeb992844e449d5fa578b14238e9cc6af3d53dec509341232eb3a8e
 Homepage: https://github.com/vmware/open-vm-tools
 Description: Open VMware Tools for virtual machines hosted on VMware (GUI)
  The Open Virtual Machine Tools (open-vm-tools) project is an open source
@@ -56948,10 +56946,9 @@ Description: Open VMware Tools for virtual machines hosted on VMware (GUI)
 
 Package: open-vm-tools
 Architecture: amd64
-Version: 2:13.0.10-1.1+b1
+Version: 2:13.0.10-1.2
 Priority: optional
 Section: admin
-Source: open-vm-tools (2:13.0.10-1.1)
 Maintainer: Bernd Zeimetz <bzed@debian.org>
 Installed-Size: 3190
 Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.3), libfuse3-4 (>= 3.17.2), libgcc-s1 (>= 3.3), libglib2.0-0t64 (>= 2.76.0), libmspack0t64 (>= 0.4), libssl3t64 (>= 3.0.0), libtirpc3t64 (>= 1.0.2), libudev1 (>= 183), libxml2-16 (>= 2.14.1), libxmlsec1-10312 (>= 1.2.31), libxmlsec1-openssl10312 (>= 1.2.31), pciutils, iproute2, lsb-release
@@ -56959,12 +56956,12 @@ Recommends: ethtool, zerofree, fuse3
 Suggests: open-vm-tools-desktop, cloud-init, open-vm-tools-containerinfo, open-vm-tools-salt-minion
 Breaks: open-vm-tools-sdmp (<< 2:12.1.0-2~)
 Replaces: open-vm-tools-sdmp (<< 2:12.1.0-2~)
-Filename: ./open-vm-tools_2%3a13.0.10-1.1+b1_amd64.deb
-Size: 703172
-MD5sum: f31146e00149e5ff1f16c71490eb0408
-SHA1: 71b72a905432902a5cf99c08d7c219a9817e6a8c
-SHA256: 313b8071ec79d2af4fd4dad4aa3ca8b8e1cd4e4722ad472abcbc235d00118e50
-SHA512: 0bd246c7a77efcdf9606bf94f8e872fe769be0f528eef4fb05cfc6d688abf5905d266f74976342304982c82b5744fb9a63755e59bc31cb2eb58c4aaa2bc0a8ce
+Filename: ./open-vm-tools_2%3a13.0.10-1.2_amd64.deb
+Size: 702828
+MD5sum: 261682cd358935c00a01423c5f6c0c9b
+SHA1: 2df1a63018bd4d5f49e49595dc12172237ae4b9d
+SHA256: dc0030b37a36ae96650807cb431f926b73ebeb630ffd1ce4157e88d213e5d343
+SHA512: d376c3d2e733df2b4366b6b0a44729fd6a5f8fb50e35a61ed02350d8fddf31b16575039a5d5862442716f31c578b7d5cc870b54e33185c90321f18795eb5b77f
 Homepage: https://github.com/vmware/open-vm-tools
 Description: Open VMware Tools for virtual machines hosted on VMware (CLI)
  The Open Virtual Machine Tools (open-vm-tools) project is an open source
@@ -57766,23 +57763,23 @@ Commands: sieveeditor
 
 Package: pipewire-alsa
 Architecture: amd64
-Version: 1.6.11-2
+Version: 1.6.12-1
 Multi-Arch: same
 Priority: optional
 Section: sound
 Source: pipewire
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 197
-Depends: pipewire (= 1.6.11-2), libasound2t64 (>= 1.2.15), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.11-2)
+Depends: pipewire (= 1.6.12-1), libasound2t64 (>= 1.2.15), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.12-1)
 Conflicts: pulseaudio
 Breaks: pipewire-audio-client-libraries (<< 0.3.54-1~)
 Replaces: pipewire-audio-client-libraries (<< 0.3.54-1~)
-Filename: ./pipewire-alsa_1.6.11-2_amd64.deb
-Size: 55008
-MD5sum: 7efe3ce17e0cea8e149f6e0703100afe
-SHA1: 375e3135e7bf5aa08179cd96ebfd1f5d8748d0d2
-SHA256: 31719dc64caf440ab6ee316326ed398c97c5d073c30326eb690c1119d649941c
-SHA512: 06274e2b1c6b5a56cafe72d7c74adeff8c5e7f6e2c913c109e5a62e31ab5073c60ad5765d0a41f0cbbfeb5397c20d4290ba1b1c90bc483e160beb7ace090777d
+Filename: ./pipewire-alsa_1.6.12-1_amd64.deb
+Size: 55000
+MD5sum: d86d734352ece18dd79c68044e95085a
+SHA1: 94abca133e09111640133d9ddbb652081e731a71
+SHA256: d90a245c09266cd63cc718f3ccb65bec91bb779412bba35f0f261925cdacd639
+SHA512: 781e926cc471dd497ee81f36a086445214ee775534d68d8419364784dd86cdf53ae45546981966f8ba2256b7d131f9e68613b6059912a64f75ac6e7f72739f92
 Homepage: https://pipewire.org/
 Description: PipeWire ALSA plugin, for ALSA applications to output via PipeWire
  PipeWire is a server and user space API to deal with multimedia
@@ -57797,19 +57794,19 @@ Description: PipeWire ALSA plugin, for ALSA applications to output via PipeWire
 
 Package: pipewire-audio-client-libraries
 Architecture: all
-Version: 1.6.11-2
+Version: 1.6.12-1
 Priority: optional
 Section: oldlibs
 Source: pipewire
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 24
 Depends: pipewire-alsa, pipewire-jack
-Filename: ./pipewire-audio-client-libraries_1.6.11-2_all.deb
-Size: 10692
-MD5sum: aef8f1ad48903f7534f63d61eb4384cf
-SHA1: bd501f6e2b3ccf409ef2ac8a138d401cce283030
-SHA256: ceab8e50279f605a576b9619c0c412aa7abe1c121114d6049f40bf52e45838eb
-SHA512: 06af7d7acce33657b1ded11cdadb46dd20d20d92e815520fbb6f80088c4305176d90a18f0ecc0be84d0cb235ca054aee00f32f71c89838e88b886e7ff32badb2
+Filename: ./pipewire-audio-client-libraries_1.6.12-1_all.deb
+Size: 10840
+MD5sum: cd5c75b9eec1828fddc5fa78f0e6c36b
+SHA1: 6f00050458c8ebfd36f07e5b6584a394af1f4917
+SHA256: e4ee17f8fa87880387fe1fc0a23f6d62c99ea95bcba4e059fac41d6b07f6827d
+SHA512: a25d20cdcd74c65164542f0af6b2a26dec06451c8b9483bd2d692c79d31621e3d77c17c259267e21fc575389e0a1137e766d8edfe8da43c189e98c2a342f5a2d
 Homepage: https://pipewire.org/
 Description: transitional package for pipewire-alsa and pipewire-jack
  PipeWire is a server and user space API to deal with multimedia
@@ -57820,7 +57817,7 @@ Description: transitional package for pipewire-alsa and pipewire-jack
 
 Package: pipewire-audio
 Architecture: all
-Version: 1.6.11-2
+Version: 1.6.12-1
 Priority: optional
 Section: sound
 Source: pipewire
@@ -57829,12 +57826,12 @@ Installed-Size: 24
 Depends: libspa-0.2-bluetooth, pipewire-alsa, pipewire-pulse, wireplumber (>= 0.5.0)
 Conflicts: pulseaudio, pulseaudio-module-bluetooth
 Replaces: pulseaudio, pulseaudio-module-bluetooth
-Filename: ./pipewire-audio_1.6.11-2_all.deb
-Size: 10892
-MD5sum: d88ca5d87a5256f7cf30e2d448a45575
-SHA1: 71ffdc19fdb46d039a870a260b80415510becff1
-SHA256: a7efed2c5cec952375e392c5fc6a9cc6100f030c45b93f6fa3bd396b5a72ad8a
-SHA512: 11f3c8236e57a1b23c9772ce32bfdfd3caf433982a11b2abba7a682adc83587994d846cc67890540be1b9fb02ea2220b1f3f731b93fb0aa89c13cb0d491e7c52
+Filename: ./pipewire-audio_1.6.12-1_all.deb
+Size: 11032
+MD5sum: e4bd2ddb1758fd8ca2b8654322822710
+SHA1: c986512fc46a1533ab9923c0ab370bc34ab0c316
+SHA256: 607c2ea7bfb9cd605add862a5126b07f48c3fd9d43d8a8120c8f085324a75771
+SHA512: 15003f60ed4d334592ecf27862278890b0bb6bbccde7497ce303d538bee2409c4f5379920714788be4cc78221724b1eb3fa2bae5b7133cabc7d53035518beffc
 Homepage: https://pipewire.org/
 Description: recommended set of PipeWire packages for a standard audio desktop use
  PipeWire is a server and user space API to deal with multimedia
@@ -57850,23 +57847,23 @@ Description: recommended set of PipeWire packages for a standard audio desktop u
 
 Package: pipewire-bin
 Architecture: amd64
-Version: 1.6.11-2
+Version: 1.6.12-1
 Multi-Arch: foreign
 Priority: optional
 Section: video
 Source: pipewire
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 2254
-Depends: libpipewire-0.3-modules (= 1.6.11-2), libasound2t64 (>= 1.2.6), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libncursesw6 (>= 6), libpipewire-0.3-0t64 (= 1.6.11-2), libreadline8t64 (>= 6.0), libsndfile1 (>= 1.0.20), libtinfo6 (>= 6)
+Depends: libpipewire-0.3-modules (= 1.6.12-1), libasound2t64 (>= 1.2.6), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libncursesw6 (>= 6), libpipewire-0.3-0t64 (= 1.6.12-1), libreadline8t64 (>= 6.0), libsndfile1 (>= 1.0.20), libtinfo6 (>= 6)
 Recommends: dbus-user-session, rtkit, wireplumber
 Breaks: pipewire (<< 0.3.5)
 Replaces: pipewire (<< 0.3.5)
-Filename: ./pipewire-bin_1.6.11-2_amd64.deb
-Size: 620312
-MD5sum: eb02504d8e05c8bd9680972294db59e9
-SHA1: ce30095c3ad6e5cf66312ed985907041ded8a504
-SHA256: 628989bc8c5ecd5c4e193ebe692af2f179eaf4bf5d7ed5d1c0c15a0b929b3f8c
-SHA512: 38c879e637e043d518c343a8203e04de629e1a3ae6b094b143d9991922c6c5563b016bf892dd9756e525381378e12f7f1564fe51a7c75b716e551fe836a856df
+Filename: ./pipewire-bin_1.6.12-1_amd64.deb
+Size: 614820
+MD5sum: f3df395e8cf6ff55a0717c7b777f0c26
+SHA1: d7c5199c7ee44c79a25355131a19f130ac073dd3
+SHA256: f5300500833a22561b1d1a0ee27302a139c73e9abf051d5fdd2016c26f6452a9
+SHA512: 47553e73086f2788f7de697e035f583256a6459a317ce5ff653aa7952f7832a093b56e7b1893b16bce7c3040ab14051dcf9e94c0209380917d3f94c17a9e2cb0
 Homepage: https://pipewire.org/
 Description: PipeWire multimedia server - programs
  PipeWire is a server and user space API to deal with multimedia
@@ -57883,22 +57880,22 @@ Description: PipeWire multimedia server - programs
 
 Package: pipewire-jack
 Architecture: amd64
-Version: 1.6.11-2
+Version: 1.6.12-1
 Multi-Arch: same
 Priority: optional
 Section: sound
 Source: pipewire
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 571
-Depends: pipewire (= 1.6.11-2), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.11-2)
+Depends: pipewire (= 1.6.12-1), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.12-1)
 Breaks: pipewire-audio-client-libraries (<< 0.3.54-1~)
 Replaces: pipewire-audio-client-libraries (<< 0.3.54-1~)
-Filename: ./pipewire-jack_1.6.11-2_amd64.deb
-Size: 133356
-MD5sum: 2ea1680fdf034b00aa107ab2f5f7a06c
-SHA1: d58dc8c98818717b9882749e0594b084abdfd842
-SHA256: 06644e15ab644b439023e1710aba19294f73089baa33fb499d93dc1e59c8ebad
-SHA512: 39d3a2099dae57ec7cb952945d2a9a06294b7605e2d74a6aa870b243e1c63e25a19fe8d39e2373c11b9b464813210d7b81e4d2734090b06fcb58271806f9da0b
+Filename: ./pipewire-jack_1.6.12-1_amd64.deb
+Size: 132112
+MD5sum: 1cc709bdf00df92169483e386490c2b1
+SHA1: 8d7d088142dd8d986b389a74d165b18b2f72a4b6
+SHA256: e4c40a72d09fa92a84bc97c939e00198ed5dc64601a313b72337ee02ca6d8363
+SHA512: 91dc6c5df1bacd1b42fbdfa62fad1ee93ab169303399a4deb6af2df5bd979fa54505d2bc8ab7633233079397026d929249fbf6b8d3d219f52adb90e0b85b8a7a
 Homepage: https://pipewire.org/
 Description: PipeWire JACK plugin, for JACK applications to output via PipeWire
  PipeWire is a server and user space API to deal with multimedia
@@ -57913,25 +57910,25 @@ Description: PipeWire JACK plugin, for JACK applications to output via PipeWire
 
 Package: pipewire-pulse
 Architecture: amd64
-Version: 1.6.11-2
+Version: 1.6.12-1
 Multi-Arch: foreign
 Priority: optional
 Section: sound
 Source: pipewire
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 56
-Depends: pipewire (= 1.6.11-2), dconf-gsettings-backend | gsettings-backend
+Depends: pipewire (= 1.6.12-1), dconf-gsettings-backend | gsettings-backend
 Recommends: wireplumber
 Suggests: libspa-0.2-bluetooth, pulseaudio-utils
 Conflicts: pulseaudio-module-gsettings
 Breaks: pipewire-bin (<< 0.3.27-2)
 Replaces: pipewire-bin (<< 0.3.27-2)
-Filename: ./pipewire-pulse_1.6.11-2_amd64.deb
-Size: 16052
-MD5sum: 57ec5a6d8f168886db6c9ebb42e35fee
-SHA1: 8a70b75cfe12af598c92713237cd8e19ef2cb117
-SHA256: e5411f61628d171bb09d1a719fb16d48034e644b2fb0c5a4a1f0f2865fb2e2b0
-SHA512: cb70793fe296839fd6c0f8811489df0e681206b39d2ed57ff9a1f7f011c0f67ddea30f3bb5a80efe87df84a24e13a97068c89654fe2a9f77f3ec7ae93ade98f5
+Filename: ./pipewire-pulse_1.6.12-1_amd64.deb
+Size: 16184
+MD5sum: 3247759984452ce94a5173501a26bfdd
+SHA1: 61ee7ed7edd21b62ee6ca2233980fe32559df82f
+SHA256: 0f289dab4b10fbd88d8acf68cd9ba3defdddd7dd519d1ed431d5a40ebd8d8c86
+SHA512: 1671b416e2d5acf12da8836feb18e0811be95a0b1df12cd3e6835ead5882e75240eccab0b18ca3c37c231e1700016e5c4bba9bf8d0222c136b4561fca0d58d9e
 Homepage: https://pipewire.org/
 Description: PipeWire PulseAudio daemon
  PipeWire is a server and user space API to deal with multimedia
@@ -57946,19 +57943,19 @@ Description: PipeWire PulseAudio daemon
 
 Package: pipewire
 Architecture: amd64
-Version: 1.6.11-2
+Version: 1.6.12-1
 Multi-Arch: same
 Priority: optional
 Section: video
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 140
-Depends: libpipewire-0.3-modules (= 1.6.11-2), pipewire-bin (= 1.6.11-2), systemd | systemd-standalone-sysusers | systemd-sysusers
-Filename: ./pipewire_1.6.11-2_amd64.deb
-Size: 118748
-MD5sum: bdf39cba3e91b3186472b144ad3b5740
-SHA1: 55577cf39c24cce65436c9bcfac5a37088f4fbc2
-SHA256: ded2cb524391468ab10b363f8d3eec33a531b3f9a0ca6a8c91be8e972b0fc5d8
-SHA512: e8005abbef0757cc346ae7a39c252c38360debcb520d0a05c1fcfe6f19d0f727fd173248947a839da6b0fbf193d12324c80aedf37182b0f3e1939efec3c4edce
+Depends: libpipewire-0.3-modules (= 1.6.12-1), pipewire-bin (= 1.6.12-1), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: ./pipewire_1.6.12-1_amd64.deb
+Size: 119260
+MD5sum: d68d9300c8c50144816b01d94b1dcbf7
+SHA1: 26658122ecc17e1e079b55bd4340fef8816325bc
+SHA256: 9b59a5516eed27994aacec802acee2d0ad923b957c49c8341519767267aaffcf
+SHA512: 3ea19879d4837060f1ca63f13ea7fb67e5bf577a02b501fc03e7000d023d3309b4d60874bd76f30ba177ff709995fa1db0654927b61632b5754c8999b6a03aa5
 Homepage: https://pipewire.org/
 Description: audio and video processing engine multimedia server
  PipeWire is a server and user space API to deal with multimedia
@@ -59742,20 +59739,20 @@ Description: HTML/XHTML/XML string library
 
 Package: python3-minimal
 Architecture: amd64
-Version: 3.14.7-3
+Version: 3.14.8-1
 Multi-Arch: allowed
 Priority: optional
 Section: python
 Source: python3-defaults
 Maintainer: Matthias Klose <doko@debian.org>
-Installed-Size: 111
-Pre-Depends: python3.14-minimal (>= 3.14.7)
-Filename: ./python3-minimal_3.14.7-3_amd64.deb
-Size: 25272
-MD5sum: d0bfd87f360b683513a09ba8fe8ead49
-SHA1: 8efe1530d8e6137fa809782ef73ef93e25203286
-SHA256: 0f7001b63a3dd44d65e57c49ebd6edae16d3026fb3689e3e65fb45af0adf1f05
-SHA512: 09ba3978a45b54a897c1292e70da731b573daf844de542f7077d9493ea5d66ec78da85b09a58a48b7b97dda9b816f467fc8d8a3d6c36df4ee752495d7cf0bee2
+Installed-Size: 113
+Pre-Depends: python3.14-minimal (>= 3.14.8)
+Filename: ./python3-minimal_3.14.8-1_amd64.deb
+Size: 25772
+MD5sum: 81b94ac18fb1497699a3d839a39fc639
+SHA1: 659f7aec0b7ad89246224b9f85c992b89eadb82a
+SHA256: c7bd041f484f9c5b5193d7f4c6e1dacd2384543b20b132d6bd15d4c4e1c953c5
+SHA512: 72853bdd7704ae32430e16578ca8ea8cdb469a5685abf1116f23ed97c900d063cc225476b3237ff5e6c19198cffdae3a4714eca792d733972e384717ffb1a555
 Homepage: https://www.python.org/
 Description: minimal subset of the Python language (default python3 version)
  This package contains the interpreter and some essential modules.  It's used
@@ -60517,20 +60514,20 @@ Description: Python-UNO bridge
 
 Package: python3-venv
 Architecture: amd64
-Version: 3.14.7-3
+Version: 3.14.8-1
 Multi-Arch: allowed
 Priority: optional
 Section: python
 Source: python3-defaults
 Maintainer: Matthias Klose <doko@debian.org>
 Installed-Size: 6
-Depends: python3.14-venv (>= 3.14.7), python3 (= 3.14.7-3)
-Filename: ./python3-venv_3.14.7-3_amd64.deb
-Size: 1180
-MD5sum: 79e7632f0bbc1e45525e3fcdd0991465
-SHA1: 47aad799519dbe3d0bcc1b0b1d5480d0ef23eada
-SHA256: 44ef476af360afa9da10393abfdf77a798229c15a715713c0995186664832770
-SHA512: 1ad52c43043d807f39a43c624ed796e1991379fb17cc15cedec87d6d6651475b2b6a238ee5b1cf4949dabcb3493e4ae534a264b6b64044fc41402e9c9ccff105
+Depends: python3.14-venv (>= 3.14.8), python3 (= 3.14.8-1)
+Filename: ./python3-venv_3.14.8-1_amd64.deb
+Size: 1184
+MD5sum: 71fe76dc70f6984c3b4d253c13b1e9f8
+SHA1: ea8decc837eaaafa2550a443c2bcd45229674da7
+SHA256: fccd19c24b861db5975b65063579782bd286fac14132062a8b469f7a559997ca
+SHA512: 4cc4fc26ed2516590ef69ae548bd0fe41a72aa6d3a4d19f79a80159f1e019daaf1bf61773010768a9560c456820bf7cc60b739332afdf5603ff91834fd2be3b5
 Homepage: https://www.python.org/
 Description: venv module for python3 (default python3 version)
  This package contains the venv module for the Python language (default python3
@@ -60797,25 +60794,25 @@ Description: Interactive high-level object-oriented language (version 3.14)
 
 Package: python3
 Architecture: amd64
-Version: 3.14.7-3
+Version: 3.14.8-1
 Multi-Arch: allowed
 Priority: optional
 Section: python
 Source: python3-defaults
 Maintainer: Matthias Klose <doko@debian.org>
 Installed-Size: 81
-Provides: python3-profiler, python3-supported-max (= 3.14), python3-supported-min (= 3.14)
-Pre-Depends: python3-minimal (= 3.14.7-3)
-Depends: python3.14 (>= 3.14.7), libpython3-stdlib (= 3.14.7-3)
-Suggests: python3-doc (>= 3.14.7-3), python3-tk (>= 3.14.7), python3-venv (>= 3.14.7-3)
+Provides: python3-profiler, python3-supported-max (= 3.15), python3-supported-min (= 3.14)
+Pre-Depends: python3-minimal (= 3.14.8-1)
+Depends: python3.14 (>= 3.14.8), libpython3-stdlib (= 3.14.8-1)
+Suggests: python3-doc (>= 3.14.8-1), python3-tk (>= 3.14.8), python3-venv (>= 3.14.8-1)
 Conflicts: python3-distutils
 Replaces: python3-minimal (<< 3.1.2-2)
-Filename: ./python3_3.14.7-3_amd64.deb
-Size: 26016
-MD5sum: d402dd712e9669bb45eb9df4230433b7
-SHA1: 74f8bbe586753a2cf48babfddcb8a6c0e50959ec
-SHA256: 7a4b84ade717f6038ba089baff035f4353dc5a0375f65f98ee67a25ff72fa7b9
-SHA512: 5b51168683895ff41c0e21f753f4ff72994d3d10fcc73df124c8338e91de1a8119d2cc3e66ebb71947c6cbe71b8e7bed435108892deaddb76250d2030ebc518c
+Filename: ./python3_3.14.8-1_amd64.deb
+Size: 26292
+MD5sum: cd016c2b830ec677e86cfe322b453d40
+SHA1: e40207b4f713cd8e74bc04c33adbdd299540508f
+SHA256: e6fbf5486378782f2789a1168c48f11927b470909bcceb44359af966622f9247
+SHA512: f065ef49ea9c2a37756cab82541970b2bbe3d2c3c495c121a1664cae5fbdf786dbd8ea68abbd9b644b0c485a5dfa2916109737d05136c26acc8dafd6b5d23200
 Homepage: https://www.python.org/
 Description: interactive high-level object-oriented language (default python3 version)
  Python, the high-level, interactive object oriented language,
@@ -63172,20 +63169,20 @@ Description: Kvantum style engine (binaries)
 
 Package: qt5-gtk-platformtheme
 Architecture: amd64
-Version: 5.15.19+dfsg-8
+Version: 5.15.19+dfsg-9
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 478
+Installed-Size: 479
 Depends: libc6 (>= 2.14), libglib2.0-0t64 (>= 2.34.0), libgtk-3-0t64 (>= 3.9.10), libpango-1.0-0 (>= 1.14.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libstdc++6 (>= 5), libx11-6, qtbase-abi-5-15-19
-Filename: ./qt5-gtk-platformtheme_5.15.19+dfsg-8_amd64.deb
-Size: 126268
-MD5sum: e88f92e6d847df860501460f1a58725e
-SHA1: 8a911f4cd870ff7976e38d6fd72c5f4e8b60fdbc
-SHA256: f82fe03e12b4643700b645e31066ca0340a6076d8ba5bc8f51eb4d41a5a8354e
-SHA512: f96436759f9a934742f598603f732b8de449e183996a9e65d58260645c1c8bf67b80fbcfdc67345473582905912bae9fcf061af90a32fe5db659508161d8a0ae
+Filename: ./qt5-gtk-platformtheme_5.15.19+dfsg-9_amd64.deb
+Size: 126644
+MD5sum: 454e154ffe13a7cf6394f7963c8bf410
+SHA1: 9835ff902a53a6f4bfea9371de5e5a1847405990
+SHA256: 1e48d5f0bd784321b7a733ebf2b522b33b4809ce491c6379ada6d450842f7e72
+SHA512: ac2138c8dc4c3feeed9f8ca0c3af3cde5703a867711e64f78ef556f78f4bc4136a1626f6600da17a4fa564eb5ab794e4cf2ae97a8d972a68af8f76b3e927c8a7
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 GTK+ 3 platform theme
  Qt is a cross-platform C++ application framework. Qt's primary feature
