@@ -9493,20 +9493,20 @@ Description: Web content engine library for GTK - GObject introspection data
 
 Package: gir1.2-xapp-1.0
 Architecture: amd64
-Version: 3.2.3-1
+Version: 3.4.3-1
 Priority: optional
 Section: introspection
 Source: xapp
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
-Installed-Size: 52
+Installed-Size: 53
 Depends: gir1.2-gobject-2.0, gir1.2-gtk-3.0, libxapp1 (>= 2.6.0), python3:any
 Breaks: cinnamon (<< 5.2), cinnamon-screensaver (<< 4.0)
-Filename: ./gir1.2-xapp-1.0_3.2.3-1_amd64.deb
-Size: 11368
-MD5sum: d80dee0f575668713559a6cd2b16f965
-SHA1: dae8a1ac4f42135b3c7a9cc0b7237e35eb77621a
-SHA256: 04ff60a7fd6e7df45f3de076d44c1c358e355faefc9738606a2133139ea61ae5
-SHA512: f68813dbc5673ca077913fac33f5717055d2d13bdb8e313027242eed1996cba1518dc08cf3ccb127f6e9d3a90491f1dca9b94c97450b93a363d5dcf8edaa8c35
+Filename: ./gir1.2-xapp-1.0_3.4.3-1_amd64.deb
+Size: 12172
+MD5sum: 5d6469b1e1a9f9b8ee3f5e7a6f45484d
+SHA1: f9b131900c1b911cd873869c68fef3452f793aab
+SHA256: fef6065551d81ba8e96c181b44b3362b538b945bc1fe7e3d6de5fecdd45c2e5f
+SHA512: 1863b3e9daa3fdff8be3915757b2d1a77e91932fd692f05140611c7df7e27f5d481f72eeb4c0e71e332514b3669a874fb33b3e608c299b084c6551836eb298b1
 Homepage: https://github.com/linuxmint/xapp
 Description: Introspection data for Xapp
  Xapp provides components which are common to multiple desktop environments
@@ -18902,7 +18902,7 @@ Description: EDID and DisplayID library (shared library)
 
 Package: libdjvulibre-text
 Architecture: all
-Version: 3.5.30.1-1
+Version: 3.5.30.1-2
 Multi-Arch: foreign
 Priority: optional
 Section: libs
@@ -18910,34 +18910,34 @@ Source: djvulibre
 Maintainer: Barak A. Pearlmutter <bap@debian.org>
 Installed-Size: 339
 Replaces: libdjvulibre15
-Filename: ./libdjvulibre-text_3.5.30.1-1_all.deb
-Size: 51740
-MD5sum: 8d089a737e85ea9c22c5ed61dff229cd
-SHA1: fe554af1d9ba3567a915c3881fa6d85068af7112
-SHA256: bbfdcf3c14488c662763388e2ac905801335454bc90f5bc4d25a5f1ad103112c
-SHA512: e04f907974df38bf4cf2d3d135673fbe95461890475fb65f1b16d06b02933182751735a834bfdc946f1a86cff8e068b114ef7173060392a81b588b0a711ef2e8
+Filename: ./libdjvulibre-text_3.5.30.1-2_all.deb
+Size: 51796
+MD5sum: 33309616ec885c1a9fc6d97fe2c8f657
+SHA1: dd818f57c536379f01039a3574ef0af734631285
+SHA256: 2b963bff0bea56535fb1d88487e6680451b4ce9ce4950b74a03521d01897bc97
+SHA512: e79e769faa321c9f075dd37d5a7ef9cb320b77dc13a0b1825e20a1c5a117645ec1cd35949a2d5bc5c543a1b00cec57537b84890659d500697a9e464847ff353c
 Homepage: https://djvu.sourceforge.net/
 Description: Linguistic support files for libdjvulibre
  Runtime linguistic support files for the libdjvulibre library.
 
 Package: libdjvulibre21
 Architecture: amd64
-Version: 3.5.30.1-1
+Version: 3.5.30.1-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: djvulibre
 Maintainer: Barak A. Pearlmutter <bap@debian.org>
 Installed-Size: 1932
-Depends: libdjvulibre-text (>= 3.5.30.1-1), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libjpeg62-turbo (>= 1.3.1), libstdc++6 (>= 14)
+Depends: libdjvulibre-text (>= 3.5.30.1-2), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libjpeg62-turbo (>= 1.3.1), libstdc++6 (>= 14)
 Conflicts: libdjvulibre1
 Replaces: libdjvulibre1, libdjvulibre15
-Filename: ./libdjvulibre21_3.5.30.1-1_amd64.deb
-Size: 655096
-MD5sum: 569abf0223d2897bd12c5376cb5da50c
-SHA1: 8aa1d3e480477a48119980fa7b72041f2b27d1e1
-SHA256: 4a2cc108e38f2531443f59b06da181f9c09830c24e196187a6f0389dc3af3756
-SHA512: 93ab2d8702ea4c07366e02b271ccad48c0b25afa68fc2a5aaabfd9e01e3964514da895cbd3dbcda9e26931d5a976a945977783d5070303b9a54e4910ed167862
+Filename: ./libdjvulibre21_3.5.30.1-2_amd64.deb
+Size: 655260
+MD5sum: 087768fbc8c17daf5a6e1fc2cc6b4b35
+SHA1: dd995df51f506a6ca7f78fe9fbce46afae606151
+SHA256: e376e25e1274447cd5e7c35eaccc6260a9f83ad3838b0f29a2ec71d3fbdc56ab
+SHA512: 9bcfae044a81919dd83abf1ce1bc6d5bd9ea27827e79c259d89c53a43847e0e3ac7c55a755b7ccad42ebaf99426a907ff58675fd07c2067d3bb3405432974e1c
 Homepage: https://djvu.sourceforge.net/
 Description: Runtime support for the DjVu image format
  DjVu runtime library.
@@ -32636,20 +32636,20 @@ Description: libkpimtextedit - arch independent files
 
 Package: libkquickimageeditor1
 Architecture: amd64
-Version: 0.6.2.1-1+b1
+Version: 0.7.0.1-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: kquickimageeditor (0.6.2.1-1)
+Source: kquickimageeditor
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 1296
-Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.0), libkf6configcore6 (>= 6.13.0~), libkf6configgui6 (>= 6.13.0~), libopencv-core410 (>= 4.10.0+dfsg), libopencv-imgproc410 (>= 4.10.0+dfsg), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.8.0~), libstdc++6 (>= 13.1), qt6-declarative-private-abi (= 6.11.2)
-Filename: ./libkquickimageeditor1_0.6.2.1-1+b1_amd64.deb
-Size: 287392
-MD5sum: f545436bc1d95a4590a7416a50013d1e
-SHA1: 88df45ca8cca02c0eec969e09b4d38a46a8d9cd0
-SHA256: fd5c42434393e556de56b382e8c9661d294c0caa2df7d21db5679838a7fda775
-SHA512: fafc4f44100bed83c117fa594a38b4cb48c5a4404eeb2ad456b27c8e893baf09f0d7b7fe17ed8bd0379edcb4462d0c24d5d88123d01eb5290e989d7465503712
+Installed-Size: 2451
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.0), libhwy1t64 (>= 1.3.0~), libkf6configcore6 (>= 6.13.0~), libkf6configgui6 (>= 6.13.0~), libqt6concurrent6 (>= 6.8.0~), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.8.0~), libstdc++6 (>= 16), qt6-declarative-private-abi (= 6.11.2)
+Filename: ./libkquickimageeditor1_0.7.0.1-1_amd64.deb
+Size: 457992
+MD5sum: 64c82d1149dfd35c11ab4c1cea98000d
+SHA1: 443b5a6f2288d8a046ea187804758b4de5e4a3f4
+SHA256: 12f591f26687eae2588ba941e36a3dad220b3bf491efdda371c1f8d115e41f23
+SHA512: bb215975f4ea68e5a8a766a196a136ca1a7f309f9ba6cef410d367c143d000873bedf172f4ecbbb06004de1826f80da7dbcc841a819ced2f380f77778a07780e
 Homepage: https://invent.kde.org/libraries/kquickimageeditor
 Description: Image editing components -- shared library
  A QtQuick plugin providing Image editing components.
@@ -38559,20 +38559,20 @@ Description: Qt 6 concurrent module
 
 Package: libqt6core5compat6
 Architecture: amd64
-Version: 6.11.2-5
+Version: 6.11.2-6
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qt6-5compat
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 434
+Installed-Size: 426
 Depends: libc6 (>= 2.14), libicu78 (>= 78.1-1~), libqt6core6t64 (>= 6.11.2+dfsg~), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2)
-Filename: ./libqt6core5compat6_6.11.2-5_amd64.deb
-Size: 147004
-MD5sum: 394f3ab4ca93f632a1cc44a2dbb27740
-SHA1: 68d95f72c61d2121a4765c530f3fb17bca074065
-SHA256: ab280a37601121dea9e46c7672657d6be661f15cc0fb2d2ac5eb32b4910934ef
-SHA512: 7a46a140323ba9f11f60f0446de299c138610c13c22bd184b66f0d8175147c9972e63fc9d63026987297f8006a350839a4177bf6c1dc02ce8309286d90f7f481
+Filename: ./libqt6core5compat6_6.11.2-6_amd64.deb
+Size: 145252
+MD5sum: 7b82b417a4da9fbe28e34f0d83d3479f
+SHA1: 26eb26d9b7442e8a50f1206db62f6aa129124f10
+SHA256: db0bc4654821fef892056800742c6292fe53ae22cb642c9a0dff39473774c373
+SHA512: c0ccd4ac6cd3501d8c8e23e7c951a223c241f4fcbadd59f4bdc770c30f26afc2f2f617255a51040e835dd7aa53833a5b78fcc769c6da1f538f49da84dc7d5abe
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Qt5Compat library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -47057,22 +47057,22 @@ Description: audio time-stretching and pitch-shifting library
 
 Package: libruby3.3
 Architecture: amd64
-Version: 3.3.8-2.2
+Version: 3.3.14-0.1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: ruby3.3
 Maintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 29868
-Provides: ruby-abbrev (= 0.1.2), ruby-benchmark (= 0.3.0), ruby-bigdecimal (= 3.1.5), ruby-cgi (= 0.4.2), ruby-date (= 3.3.4), ruby-debug (= 1.9.2), ruby-delegate (= 0.3.1), ruby-digest (= 3.1.1), ruby-drb (= 2.2.0), ruby-english (= 0.8.0), ruby-erb (= 4.0.3), ruby-error-highlight (= 0.6.0), ruby-etc (= 1.4.3), ruby-fcntl (= 1.1.0), ruby-fiddle (= 1.1.2), ruby-fileutils (= 1.7.2), ruby-find (= 0.2.0), ruby-forwardable (= 1.3.3), ruby-getoptlong (= 0.2.1), ruby-io-console (= 0.7.1), ruby-io-nonblock (= 0.3.0), ruby-io-wait (= 0.3.1), ruby-irb (= 1.13.1), ruby-logger (= 1.6.0), ruby-matrix (= 0.4.2), ruby-mutex-m (= 0.2.0), ruby-net-ftp (= 0.3.4), ruby-net-http (= 0.4.1), ruby-net-imap (= 0.4.19), ruby-net-pop (= 0.1.2), ruby-net-protocol (= 0.2.2), ruby-net-smtp (= 0.5.1), ruby-nkf (= 0.1.3), ruby-observer (= 0.1.2), ruby-open-uri (= 0.4.1), ruby-open3 (= 0.2.1), ruby-openssl (= 3.2.0), ruby-optparse (= 0.4.0), ruby-ostruct (= 0.6.0), ruby-pathname (= 0.3.0), ruby-pp (= 0.5.0), ruby-prettyprint (= 0.2.0), ruby-prime (= 0.1.2), ruby-prism (= 0.19.0), ruby-pstore (= 0.1.3), ruby-racc (= 1.7.3), ruby-rbs (= 3.4.0), ruby-rdoc (= 6.6.3.1), ruby-readline (= 0.0.4), ruby-reline (= 0.5.10), ruby-resolv (= 0.3.0), ruby-resolv-replace (= 0.1.1), ruby-rexml (= 3.3.9), ruby-rinda (= 0.2.0), ruby-rss (= 0.3.1), ruby-securerandom (= 0.3.1), ruby-set (= 1.1.0), ruby-shellwords (= 0.2.0), ruby-singleton (= 0.2.0), ruby-stringio (= 3.1.1), ruby-strscan (= 3.0.9), ruby-syntax-suggest (= 2.0.1), ruby-syslog (= 0.1.2), ruby-tempfile (= 0.2.1), ruby-time (= 0.3.0), ruby-timeout (= 0.4.1), ruby-tmpdir (= 0.2.0), ruby-tsort (= 0.2.0), ruby-typeprof (= 0.21.9), ruby-un (= 0.3.0), ruby-uri (= 0.13.2), ruby-weakref (= 0.1.3), ruby-yaml (= 0.3.0), ruby-zlib (= 3.1.1)
+Installed-Size: 29278
+Provides: ruby-abbrev (= 0.1.2), ruby-benchmark (= 0.3.0), ruby-bigdecimal (= 3.1.5), ruby-cgi (= 0.4.2), ruby-date (= 3.3.4), ruby-debug (= 1.9.2), ruby-delegate (= 0.3.1), ruby-digest (= 3.1.1), ruby-drb (= 2.2.0), ruby-english (= 0.8.0), ruby-erb (= 4.0.3.1), ruby-error-highlight (= 0.6.0), ruby-etc (= 1.4.3), ruby-fcntl (= 1.1.0), ruby-fiddle (= 1.1.2), ruby-fileutils (= 1.7.2), ruby-find (= 0.2.0), ruby-forwardable (= 1.3.3), ruby-getoptlong (= 0.2.1), ruby-io-console (= 0.7.1), ruby-io-nonblock (= 0.3.0), ruby-io-wait (= 0.3.1), ruby-irb (= 1.13.1), ruby-logger (= 1.6.0), ruby-matrix (= 0.4.2), ruby-mutex-m (= 0.2.0), ruby-net-ftp (= 0.3.4), ruby-net-http (= 0.4.1), ruby-net-imap (= 0.4.25), ruby-net-pop (= 0.1.2), ruby-net-protocol (= 0.2.2), ruby-net-smtp (= 0.5.1), ruby-nkf (= 0.1.3), ruby-observer (= 0.1.2), ruby-open-uri (= 0.4.1), ruby-open3 (= 0.2.1), ruby-openssl (= 3.2.4), ruby-optparse (= 0.4.0), ruby-ostruct (= 0.6.0), ruby-pathname (= 0.3.0), ruby-pp (= 0.5.0), ruby-prettyprint (= 0.2.0), ruby-prime (= 0.1.2), ruby-prism (= 0.19.0), ruby-pstore (= 0.2.1), ruby-racc (= 1.7.3), ruby-rbs (= 3.4.0), ruby-rdoc (= 6.6.3.1), ruby-readline (= 0.0.4), ruby-reline (= 0.5.10), ruby-resolv (= 0.3.2), ruby-resolv-replace (= 0.1.1), ruby-rexml (= 3.4.4), ruby-rinda (= 0.2.0), ruby-rss (= 0.3.1), ruby-securerandom (= 0.3.1), ruby-set (= 1.1.0), ruby-shellwords (= 0.2.0), ruby-singleton (= 0.2.0), ruby-stringio (= 3.1.1), ruby-strscan (= 3.0.9), ruby-syntax-suggest (= 2.0.3), ruby-syslog (= 0.1.2), ruby-tempfile (= 0.2.1), ruby-time (= 0.3.0), ruby-timeout (= 0.4.1), ruby-tmpdir (= 0.2.0), ruby-tsort (= 0.2.0), ruby-typeprof (= 0.21.9), ruby-un (= 0.3.0), ruby-uri (= 0.13.3), ruby-weakref (= 0.1.3), ruby-yaml (= 0.3.0), ruby-zlib (= 3.1.2)
 Depends: rake (>= 10.4.2), ruby-csv (>= 3.3.3), ruby-did-you-mean (>= 1.6.3-2~), ruby-net-telnet (>= 0.1.1), ruby-ruby2-keywords (>= 0.0.5-1~), ruby-xmlrpc (>= 0.3.3~), ruby-webrick (>= 1.9), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libffi8 (>= 3.4), libgmp10 (>= 2:6.3.0+dfsg), libssl3t64 (>= 3.4.0), libyaml-0-2, zlib1g (>= 1:1.2.11.dfsg)
 Recommends: ruby-sdbm (>= 1.0.0-3~)
-Filename: ./libruby3.3_3.3.8-2.2_amd64.deb
-Size: 6312276
-MD5sum: 421993979f0f93eee6bd87c4be1bae76
-SHA1: af84cdcb9e72f6768a9833af031c132c7d2ded10
-SHA256: c0dd14686c99a7c2708e07a2fa97717bcf0b2356fb6a456431de63ff47df975c
-SHA512: e4af0be97bec2b1e47cdc380ee6ac64e75588da3dbad02ad8c5d58bea7c07505e24a9b86c56ead935d28bc4dbd9f92c65da0de57b8e48c2b90d91362797ca6fd
+Filename: ./libruby3.3_3.3.14-0.1_amd64.deb
+Size: 5605516
+MD5sum: 3c2271badd57f93e1e93645be0933c38
+SHA1: 981cae804322df98abdb53627944cf2f46a167f2
+SHA256: a6ae68bc64fa5ea54ee23bc9ab635ae97be22a93953a780c5e37f4f2eb71ea6a
+SHA512: cc74a586430fa78f01e272b51fa7648b6e393d566dda1a1dfa6b6692c1f9a1adf7c6603b6861bf3a36303a23133c28ccc1bb55f915681595806f223524012fb5
 Homepage: https://www.ruby-lang.org/
 Description: Libraries necessary to run Ruby 3.3
  Ruby is the interpreted scripting language for quick and easy
@@ -50787,22 +50787,22 @@ Description: H.265/HEVC video stream encoder (shared library)
 
 Package: libxapp-gtk3-module
 Architecture: amd64
-Version: 3.2.3-1
+Version: 3.4.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: xapp
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
-Installed-Size: 36
-Depends: xapps-common (>= 3.2.3-1), libglib2.0-0t64 (>= 2.26.0), libgtk-3-0t64 (>= 3.9.10), libxapp1 (>= 2.0.0)
+Installed-Size: 37
+Depends: xapps-common (>= 3.4.3-1), libglib2.0-0t64 (>= 2.26.0), libgtk-3-0t64 (>= 3.9.10), libxapp1 (>= 2.0.0)
 Breaks: libxapp1 (<< 2.2.6-1~), xapp (<< 2.4.2-1~), xapps-common (<< 2.4.2-1~)
 Replaces: libxapp1 (<< 2.2.6-1~), xapp (<< 2.4.2-1~), xapps-common (<< 2.4.2-1~)
-Filename: ./libxapp-gtk3-module_3.2.3-1_amd64.deb
-Size: 6564
-MD5sum: 96227fa9ee32ea87b029eab2ca8c72ce
-SHA1: 0bd7c5fc922ffbfd2ed844add1341591f86358eb
-SHA256: 0b62a708b723195d73f0a03347ffc79a085ae7ad1401cd2031ffbf1a850d9a27
-SHA512: 8feb5cfe86bee466505590d7e84f607bd5cbd85224d290a9a702b217bd591ee075d7da64dd140817324f0eab413ffec5f2ef27c4f04e878a1245719638c7abaf
+Filename: ./libxapp-gtk3-module_3.4.3-1_amd64.deb
+Size: 7404
+MD5sum: fef4e959b1fc9640d4c072a8221157fa
+SHA1: ac454676ea7f84fa5996cf32b5700a1efc9120b0
+SHA256: 361c16d8846773736bc1ba0291bc2cca94a3feab46315d9f1eccc618d001f392
+SHA512: bcc1285047b5e6a03cb5466df824d50e530e16472058dd6f75a9f969e7aa2261954b716d9038e77e8aac6f41baa2291696b322b8e72eedb5563c2ce2026b0cc8
 Homepage: https://github.com/linuxmint/xapp
 Description: GTK 3.0 module for the XApp library
  Xapp provides components which are common to multiple desktop environments
@@ -50813,23 +50813,23 @@ Description: GTK 3.0 module for the XApp library
 
 Package: libxapp1
 Architecture: amd64
-Version: 3.2.3-1
+Version: 3.4.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: xapp
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
-Installed-Size: 268
-Depends: xapps-common (>= 3.2.3-1), libc6 (>= 2.14), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.23.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libx11-6
-Recommends: libxapp-gtk3-module (= 3.2.3-1), xapp-sn-watcher (= 3.2.3-1)
+Installed-Size: 279
+Depends: xapps-common (>= 3.4.3-1), libc6 (>= 2.14), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.23.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.23.0), libgtk-layer-shell0 (>= 0.6.0), libpango-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libx11-6
+Recommends: libxapp-gtk3-module (= 3.4.3-1), xapp-sn-watcher (= 3.4.3-1)
 Breaks: nemo (<< 5.2), xapps-common (<< 2.0.6-2~)
 Replaces: xapps-common (<< 2.0.6-2~)
-Filename: ./libxapp1_3.2.3-1_amd64.deb
-Size: 74972
-MD5sum: b0fb793a6f7936195ddf4709a34c4183
-SHA1: 108b2900cca27edfd7a941278b1d0abd47502f80
-SHA256: 9dde92e937ac3199cac8cb1d974800f652e5558e732f15dc2beb6c053fd95c5c
-SHA512: 53f8ab28b4db7865352bbc95a91fa42fd0207ea5b4a4bb2b152a3b67121df18ec868fec3e5775f7681e9d14a86a717856a5242773c00d9c8973b7b9249e6d70d
+Filename: ./libxapp1_3.4.3-1_amd64.deb
+Size: 78808
+MD5sum: 839d0322734df58178e4b476a2b6993f
+SHA1: a1a1440ce3a603a0424da0afda15b8197137eca8
+SHA256: 4cb1b943925e6d7e873e2c6ed510d5a37b7d6e7b24f6e004c62adac1ad49bed6
+SHA512: d14014ef8963f97d095c637fdad6fea0d4cc39221c17df954ba629c69084157a7135fa1468aaf5d97f09ce2a0bd3272e500a45837f7a07c1733ff3b4ba4f0dc8
 Homepage: https://github.com/linuxmint/xapp
 Description: XApp library
  Xapp provides components which are common to multiple desktop environments
@@ -60139,21 +60139,21 @@ Description: runtime module for Python extensions using SIP
 
 Package: python3-pyqt6
 Architecture: amd64
-Version: 6.12.0-2
+Version: 6.12.1+dfsg-1
 Priority: optional
 Section: python
 Source: pyqt6
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
-Installed-Size: 18349
+Installed-Size: 18264
 Depends: python3-pyqt6.sip (<< 14), python3-pyqt6.sip (>= 13.13), python3, python3:any, libc6 (>= 2.43), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.10.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.11.2), libqt6opengl6 (>= 6.3.0), libqt6openglwidgets6 (>= 6.6.0), libqt6printsupport6 (>= 6.8.2), libqt6sql6 (>= 6.9.1), libqt6test6 (>= 6.8.2), libqt6widgets6 (>= 6.11.2), libqt6xml6 (>= 6.9.1), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2)
 Breaks: pyqt6-dev-tools (<< 6.11.0-2~)
 Replaces: pyqt6-dev-tools (<< 6.11.0-2~)
-Filename: ./python3-pyqt6_6.12.0-2_amd64.deb
-Size: 2707680
-MD5sum: f890257b2ef5b1be35405cc0001b11e4
-SHA1: 50f7c676c4a4fb1e14cdcf62116e86a8c05557c4
-SHA256: 58efa18ccb08f1b3c231be78a421c33338ff28b1a387d0e726ae73e87b8cf800
-SHA512: ea25f21ece15e600c822d2cab75f1c5103dbac6427029f392f46f5c27a69ca17578f5a95d224bd16ac71b7d3c973fbf96193a53c2cc3a493ce005b9d4e991b8d
+Filename: ./python3-pyqt6_6.12.1+dfsg-1_amd64.deb
+Size: 2698540
+MD5sum: 60f7d7be5b057a609fff252007b98369
+SHA1: 0c2bafb3774c4825101f8cc7ec18cb5d04c7c3ce
+SHA256: a65ac9497e33dec13393869494b23e1060ae31920f7270e36663ea6eae4b37b3
+SHA512: 5af2ded0777010c886a0035788dea087e2fa1579819651260abb5a170808dfce468dadca6b924b92143c83d10e77b6e9e91c5c2da882fd70e9f90bd9aaeea2b7
 Homepage: https://riverbankcomputing.com/software/pyqt/intro
 Description: Python bindings for Qt 6
  PyQt6 exposes the Qt 6 API to Python.
@@ -60351,22 +60351,22 @@ Description: modern CSS selector implementation for BeautifulSoup (Python 3)
 
 Package: python3-talloc
 Architecture: amd64
-Version: 2:2.5.0+samba4.25.1+dfsg-1
+Version: 2:2.5.0+samba4.25.2+dfsg-1
 Multi-Arch: same
 Priority: optional
 Section: python
-Source: samba (2:4.25.1+dfsg-1)
+Source: samba (2:4.25.2+dfsg-1)
 Maintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>
-Installed-Size: 96
+Installed-Size: 97
 Depends: python3 (<< 3.15), python3 (>= 3.14~), libc6 (>= 2.4), libpython3.14 (>= 3.14.1), libtalloc2 (>= 2.0.4~git20101213)
 Breaks: python3-talloc-dev
 Replaces: python3-talloc-dev
-Filename: ./python3-talloc_2%3a2.5.0+samba4.25.1+dfsg-1_amd64.deb
-Size: 35368
-MD5sum: 11e4830e9cfdce0c060eb4ad17f78374
-SHA1: cd73508dff41d03fbcaabf6437732c40a86ddd48
-SHA256: 86e16e4c0377acdbafef3c997f5b55a29c4047d3401299d9479f79c1efb185e3
-SHA512: 8dc998406da98ec634406da6f7e61121e92da4763b27a0b938f93becea052b4fe3e594318b13002f4a32e6c7aba65e37a55a89537641f7a05e17205de7fe9e0e
+Filename: ./python3-talloc_2%3a2.5.0+samba4.25.2+dfsg-1_amd64.deb
+Size: 35524
+MD5sum: 50e93d292ccc4abbf8476e14a9942d4b
+SHA1: d857cb143c1eea32622e5f9a81f7bb1cd342ddfc
+SHA256: c704799b84317415c81fdf6700a9da888a0cb337f24d76bb9691507c8d3e84a7
+SHA512: d7220eaa00dd7f9a78246768629d1d9c2d49c6f4283ec89a5cd10591dee39ff98287a52bd8ad24d1f748eb8a8359997058defad381c42809c057a5c8ce9069a4
 Homepage: https://www.samba.org
 Description: hierarchical pool based memory allocator - Python3 bindings
  A hierarchical pool based memory allocator with destructors. It uses
@@ -60376,19 +60376,19 @@ Description: hierarchical pool based memory allocator - Python3 bindings
 
 Package: python3-tdb
 Architecture: amd64
-Version: 2:1.4.15+samba4.25.1+dfsg-1
+Version: 2:1.4.15+samba4.25.2+dfsg-1
 Priority: optional
 Section: python
-Source: samba (2:4.25.1+dfsg-1)
+Source: samba (2:4.25.2+dfsg-1)
 Maintainer: Debian Samba Maintainers <pkg-samba-maint@lists.alioth.debian.org>
-Installed-Size: 94
+Installed-Size: 95
 Depends: python3 (<< 3.15), python3 (>= 3.14~), python3:any, libc6 (>= 2.4), libtdb1 (>= 1.3.11)
-Filename: ./python3-tdb_2%3a1.4.15+samba4.25.1+dfsg-1_amd64.deb
-Size: 37864
-MD5sum: ce58b329b9ab6e9473e55d25fd34a4bc
-SHA1: 5ee47be44dd576b9d8a01ee4669c126912275c33
-SHA256: c31292c109e760873024cabebbcddbe4a65a4702ea0f7ad12568858bfde00965
-SHA512: 4b920938b89f59c9b9305dd4066a4cf4dbc17df93790503a84960c2f1f9141e14fdb07f9950d203a5e1141914968a0371b70535cf8db378ef65ff367dfbba6e2
+Filename: ./python3-tdb_2%3a1.4.15+samba4.25.2+dfsg-1_amd64.deb
+Size: 38032
+MD5sum: 0a63e3488cd742af5da2e0ae31d5a4b9
+SHA1: 6ea148b2a4e1c55c10cb64eb5d5c1aaf743cf166
+SHA256: 0d3c3276aee3938dd49fb7996fbff0246a924ea7a1940830fe214bfdffbfb077
+SHA512: 10e469bacf48fb052bff652e2f9aec62c6ac7d82849468d5ebfa6736d393719f826e4fccf28af365f4f8a8cef2925288ca24eef5da33f21032c46cf01ebb4329
 Homepage: https://www.samba.org
 Description: Python3 bindings for TDB
  This is a simple database API. It is modelled after the structure
@@ -61710,20 +61710,20 @@ Description: provides integration of QML and KDE Frameworks - kquickcontrolsaddo
 
 Package: qml6-module-org-kde-kquickimageeditor
 Architecture: amd64
-Version: 0.6.2.1-1+b1
+Version: 0.7.0.1-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: kquickimageeditor (0.6.2.1-1)
+Source: kquickimageeditor
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 178
+Installed-Size: 180
 Depends: qml6-module-org-kde-kirigami, qml6-module-qtqml, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-effects, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, libc6 (>= 2.2.5), libkquickimageeditor1 (>= 0.6.0), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.8.0~), libstdc++6 (>= 5)
-Filename: ./qml6-module-org-kde-kquickimageeditor_0.6.2.1-1+b1_amd64.deb
-Size: 25012
-MD5sum: 6ec2ad84551d1b12483b9e29cc36109c
-SHA1: 0391d0069498c5fd1dcd5ba8583813530f76312f
-SHA256: fe8f43ffa044120f55324663d90b28036517c6c0578e945a666749989396373a
-SHA512: 0cc28350512dc333147043f0e4dfe1c38901d8340ac6e1ae8aa1d8c9ba2936e58a5f89c58a7a8ea3ec53576cb75d121d2232922d688012d03a546ed5bfcab6fd
+Filename: ./qml6-module-org-kde-kquickimageeditor_0.7.0.1-1_amd64.deb
+Size: 25052
+MD5sum: 4dfe1e947766c56647e4cffe5666ca8b
+SHA1: b1cdaaf47dceecbaf9cd342a83158439dce48d99
+SHA256: aa7a92f7511bbcf4e056550e5da296a110f481ba21fcb9ae5d01b6491e923344
+SHA512: 469f956c8d4dd439f38184383b6b5afd7c65bb21592f59e1059bd5f3d368615c374f523166ba9b9ff613bfa7149f94b16442c525aaec21ccf35a3cc76d489a85
 Homepage: https://invent.kde.org/libraries/kquickimageeditor
 Description: Image editing components
  A QtQuick plugin providing  Image editing components.
@@ -62261,7 +62261,7 @@ Description: Qt 6 QML Models QML module
 
 Package: qml6-module-qt5compat-graphicaleffects
 Architecture: amd64
-Version: 6.11.2-5
+Version: 6.11.2-6
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62269,12 +62269,12 @@ Source: qt6-5compat
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1755
 Depends: qml6-module-qtquick, qml6-module-qtquick-window, libc6 (>= 2.29), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.11.2+dfsg~), libqt6quick6 (>= 6.11.2+dfsg~), libqt6shadertools6 (>= 6.11.2~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-shadertools-private-abi (= 6.11.2)
-Filename: ./qml6-module-qt5compat-graphicaleffects_6.11.2-5_amd64.deb
-Size: 344380
-MD5sum: 2059971392de921fa72724f31184d415
-SHA1: 3a998c0234049e4b450c0505bc34475b21b88f01
-SHA256: 1cce2109f9db2554312271a88ca164c2a951a3d6e8575d01bca804f1995f1d04
-SHA512: 69d4bf92fc84d63487c9f21c387dd3d28fafa4888442015c5c7e101adb9e3c2afae50cbeae76abcaa0a7b4eb401303ca697fd65b79b0581418a2fcce1787a380
+Filename: ./qml6-module-qt5compat-graphicaleffects_6.11.2-6_amd64.deb
+Size: 344356
+MD5sum: 2c327d7071c6ecac06aafd645a6901c8
+SHA1: 0c2dcf611f613c40c411aff3912739d67742d4bb
+SHA256: 61f4a9553fc9220eb67d608a6723afb09d7c4b50903f7f58b96a48145cb01ca5
+SHA512: 32a98d4fc92da0c87aec2b59747d1e4aa9563567597a9e211a15ee0406ba522791ad0cca4ee94b01ecf07910dacd62409e28ec4969e14187a36dc0235ed33b56
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Qt5Compat QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -63246,20 +63246,20 @@ Description: Qt5 Configuration Utility
 
 Package: qt6-5compat-dev
 Architecture: amd64
-Version: 6.11.2-5
+Version: 6.11.2-6
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: qt6-5compat
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 290
-Depends: libqt6core5compat6 (= 6.11.2-5), qml6-module-qt5compat-graphicaleffects (= 6.11.2-5), qt6-base-dev
-Filename: ./qt6-5compat-dev_6.11.2-5_amd64.deb
-Size: 31492
-MD5sum: f342a5bd0792f431b9d90db7bea78268
-SHA1: 9239f3caf60fa2a9f3b442d55b9d8d0cd4139e0d
-SHA256: 345afbcbf57aa7c9f6b51226d6a48347a6d7e2fbeb388ecf311230dba86407ee
-SHA512: e2f3d815d4b5b8fb70e7a83a03e2cc1f30820dc1d0231b80e6fbd26518f627a32f45c4e8de79e9380aae49f1bcd67dafbbd24cd0ccbcfccd557456a52298bf02
+Depends: libqt6core5compat6 (= 6.11.2-6), qml6-module-qt5compat-graphicaleffects (= 6.11.2-6), qt6-base-dev
+Filename: ./qt6-5compat-dev_6.11.2-6_amd64.deb
+Size: 31528
+MD5sum: 21879027cc2085d945ac85a8fd5e9924
+SHA1: a729b5c28b2a03d92795d75a666b05a1c8be8b54
+SHA256: c2cb6438b40847234980cea225e762d70f72f890657142b170d2ca4cc2faeb71
+SHA512: 4ae54f03dea58e16a56459f93f928afcd9d559ca8641d7830a97eb9786f8b6ef3d1b680a248e689c34f4a368f63b364360027000d6da7bf407a053dbcb7b57d2
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Qt5Compat - development files
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -64410,20 +64410,20 @@ Description: XMLRPC library for Ruby
 
 Package: ruby3.3
 Architecture: amd64
-Version: 3.3.8-2.2
+Version: 3.3.14-0.1
 Multi-Arch: allowed
 Priority: optional
 Section: ruby
 Maintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 894
+Installed-Size: 136
 Depends: rubygems-integration (>= 1.17.1~), libc6 (>= 2.34), libcrypt1 (>= 1:4.1.0), libgmp10 (>= 2:6.3.0+dfsg), libruby3.3 (>= 3.3.0~preview1), zlib1g (>= 1:1.1.4)
 Recommends: fonts-lato, libjs-jquery
-Filename: ./ruby3.3_3.3.8-2.2_amd64.deb
-Size: 829140
-MD5sum: 23731f4f0a5505148d9cda9b63ff14fc
-SHA1: 63ef05b3e7ca46ede24f2f671cd54f65949cc3f1
-SHA256: c49f1694cac17faffb0bc68872e9481c4ee8790d76c4493828b3215da8a784a6
-SHA512: cbeef097fca5ccb8a8396080677d11a17b1403563fc727c8cd4217d0b454a441abc461cc793f7d12d18ad64c8bbcd201dfc2a9bb4146d2a47aa51560491ca15e
+Filename: ./ruby3.3_3.3.14-0.1_amd64.deb
+Size: 52868
+MD5sum: b338cdc9b6541bd6c4f99d5e14805f5d
+SHA1: cbac3788741429d81338ecb2bab5dd46f3c6bc7f
+SHA256: 285bdc4f065ac20214c4b7f2e80ee1691d27d4be473f1f27bc87f085bd0253fd
+SHA512: 0d6f35e66f9f171981f26a7024fff277b1c3b3a7d418f370ca0ae58944172a8657160bfbec796f23b13fca07d567bf6debdc585dd4a988abafad23b5bc4916f4
 Homepage: https://www.ruby-lang.org/
 Description: Interpreter of object-oriented scripting language Ruby
  Ruby is the interpreted scripting language for quick and easy
@@ -72705,22 +72705,22 @@ Description: VNC server to allow remote access to an existing X session
 
 Package: xapp-sn-watcher
 Architecture: amd64
-Version: 3.2.3-1
+Version: 3.4.3-1
 Priority: optional
 Section: x11
 Source: xapp
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
-Installed-Size: 135
-Depends: default-dbus-session-bus | dbus-session-bus, xapps-common (>= 3.2.3-1), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libdbusmenu-gtk3-4 (>= 0.4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.9.10), libxapp1 (>= 2.4.0)
+Installed-Size: 136
+Depends: default-dbus-session-bus | dbus-session-bus, xapps-common (>= 3.4.3-1), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libdbusmenu-gtk3-4 (>= 0.4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.9.10), libxapp1 (>= 2.4.0)
 Suggests: mate-xapp-status-applet
 Breaks: libxapp1 (<< 2.2.6-1~), xapp (<< 2.4.2-1~), xapps-common (<< 2.4.2-1~)
 Replaces: libxapp1 (<< 2.2.6-1~), xapp (<< 2.4.2-1~), xapps-common (<< 2.4.2-1~)
-Filename: ./xapp-sn-watcher_3.2.3-1_amd64.deb
-Size: 32088
-MD5sum: 9d4d9c69679d056a9cbb78815d396515
-SHA1: b2dd618e1e668b53ac7dfbeb52596fac73e8e4a7
-SHA256: d2897344ed2853b1d22e8ce1957552d28195a3ce1742d535fac71a7ff1db4c94
-SHA512: 0474be2586234cbfb28db8e95a6170ef352702533a924b201a1a733fc30127c663e48f64f895bde98df7555cf94a6796cfaac55e176c4375aeb07be34c201fee
+Filename: ./xapp-sn-watcher_3.4.3-1_amd64.deb
+Size: 32520
+MD5sum: 63eff3cf80f360624cb6b6c27e2ba16b
+SHA1: 7bebefaa4612723dfee22dc0e202ec06f30194da
+SHA256: e177f0546aea274bedbed2dc044f6e95d196eb7a9dfca4c787bd4fbc1a3886ca
+SHA512: 4e9459e63570747c247ba8ba4a2a8f4abc3cc4bb04708c579aef39f109a51fd8ce3a16ce7b291d9846732ddfcedfaaf729c2a7c05ccea493a0380db3d2070112
 Homepage: https://github.com/linuxmint/xapp
 Description: D-Bus session bus service to support the XApp library
  Xapp provides components which are common to multiple desktop environments
@@ -72751,22 +72751,22 @@ Description: Set of symbolic icons for GTK applications
 
 Package: xapps-common
 Architecture: all
-Version: 3.2.3-1
+Version: 3.4.3-1
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Source: xapp
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
-Installed-Size: 584
+Installed-Size: 611
 Depends: python3, python3-gi, xapp-symbolic-icons, xdg-utils, dconf-gsettings-backend | gsettings-backend, python3:any
 Recommends: inxi, netcat
 Breaks: cinnamon (<< 4.0)
-Filename: ./xapps-common_3.2.3-1_all.deb
-Size: 55844
-MD5sum: 2b676acb054bd3ade44692c8a966c0ac
-SHA1: 2bedf369ca5d6cea87b6f15b8147115babb80a1f
-SHA256: f658e25470d4887ef9a86307a163a11b16f0d77ae3d8c41aac15eb48c92179ae
-SHA512: e776c9c747fc65b848fd3ecdcb93494f90c33a526ef0d8bdbf1572a7c2869c44fafae59cc18b87cb3bf19825ef8d2cc8eb28ebdbb47da9744f4aefbf978dea76
+Filename: ./xapps-common_3.4.3-1_all.deb
+Size: 58532
+MD5sum: 8213e420a476db6ee91c0b5405bd5f3f
+SHA1: 35c095070d98007e33ccf2d61e1bd5f52aa28b94
+SHA256: 8bfae06ed149b82b827f5b7ef0030659bed8298ebc34eabd180fc62ccbcbcc5d
+SHA512: 6cb6aaed354b81ef401afac9e9f57052ee39247b177cb3f8f2a2675d375294faa0868e0f290a1fee18595379fda447320a094b02d68f83e76ede7ce5f42e8c26
 Homepage: https://github.com/linuxmint/xapp
 Description: Files that are common across Xapp desktop applications
  Xapp provides components which are common to multiple desktop environments
