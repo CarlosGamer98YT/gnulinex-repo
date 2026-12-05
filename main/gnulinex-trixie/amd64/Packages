@@ -1648,7 +1648,7 @@ Description: web browser
 
 Package: cinnamon-common
 Architecture: all
-Version: 6.6.9-3
+Version: 6.6.9-4
 Priority: optional
 Section: x11
 Source: cinnamon
@@ -1658,12 +1658,12 @@ Depends: gettext, gir1.2-cinnamondesktop-3.0 (>= 6.6), gir1.2-meta-muffin-0.0 (>
 Recommends: xwayland
 Breaks: cinnamon (<< 6.0.4-2~)
 Replaces: cinnamon (<< 6.0.4-2~)
-Filename: ./cinnamon-common_6.6.9-3_all.deb
-Size: 1535500
-MD5sum: f1ea90a5e362e07606f36ecb9da62e4a
-SHA1: d3f72d3ad01581557b71f0476640ba09fb779640
-SHA256: 2ce040516f3b4d098356e29f947299f15954c0805b415960139cec09eba164bb
-SHA512: 4a031550973d2e2f2ed3e1507c57924a3bf4e06796af6fc17e2b648e1494c37d15ab6cba8d25a370f2607d8cdd2da0ccfd3069d977b2027b33779c7ffbf5e3bd
+Filename: ./cinnamon-common_6.6.9-4_all.deb
+Size: 1535408
+MD5sum: fe7b1a6b665ab7ca62b63a4cf3353c98
+SHA1: 35e15716a8645694467c75472a1c1d5c491da1ce
+SHA256: fd7c541d492a2c7eeceef28a1db7dd6c3f017ca1f7141bae5841530eceb976aa
+SHA512: d7f3925b9cb396a4db722b89a57e9e800651d91f2705837f503b742307a0d37c9438da0c5f6a1bd43429588c84a930791a9309d46d3cf869ccf97548c311d27c
 Homepage: https://github.com/linuxmint/cinnamon
 Description: Innovative and comfortable desktop (Common data files)
  Cinnamon is a desktop environment which provides advanced innovative
@@ -1923,23 +1923,23 @@ Description: daemon handling the Cinnamon session settings
 
 Package: cinnamon
 Architecture: amd64
-Version: 6.6.9-3
+Version: 6.6.9-4
 Priority: optional
 Section: x11
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
 Installed-Size: 1548
 Provides: notification-daemon, polkit-1-auth-agent, x-window-manager
-Depends: accountsservice, cinnamon-common (= 6.6.9-3), cinnamon-control-center (>= 6.6), cinnamon-desktop-data (>= 6.6), cinnamon-l10n (>= 6.6), cinnamon-screensaver (>= 6.6), cinnamon-session (>= 6.6), cinnamon-settings-daemon (>= 6.6), cjs (>= 140~), dbus-bin, default-dbus-session-bus | dbus-session-bus, gir1.2-accountsservice-1.0, gir1.2-cmenu-3.0 (>= 5.4), gir1.2-cvc-1.0 (>= 6.6), gir1.2-ecal-2.0, gir1.2-edataserver-1.2, gir1.2-gcr-3, gir1.2-gdkpixbuf-2.0, gir1.2-glib-2.0, gir1.2-graphene-1.0, gir1.2-gsound-1.0, gir1.2-gtk-3.0, gir1.2-ibus-1.0, gir1.2-ical-3.0, gir1.2-keybinder-3.0, gir1.2-nemo-3.0 (>= 6.6), gir1.2-nm-1.0, gir1.2-nma-1.0, gir1.2-notify-0.7, gir1.2-pango-1.0, gir1.2-polkit-1.0, gir1.2-soup-3.0, gir1.2-timezonemap-1.0, gir1.2-upowerglib-1.0, gir1.2-xapp-1.0 (>= 2.6.0), gnome-backgrounds, gsettings-desktop-schemas (>= 0.1.7), iso-flags-png-320x240, libcinnamon-menu-3-0 (>= 5.4), libcjs0 (>= 140~), libglib2.0-bin, libjxl-gdk-pixbuf, mate-icon-theme, mesa-utils, muffin (>= 6.6~), nemo (>= 6.6), nm-connection-editor, pkexec, psmisc, python3, python3-gi, python3-gi-cairo, python3-pampy, python3-pexpect, python3-pil, python3-pytz, python3-requests, python3-setproctitle, python3-tinycss2, tecla, xapp-symbolic-icons, dconf-gsettings-backend | gsettings-backend, libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libcinnamon-desktop4t64 (>= 6.6~), libgcr-base-3-1 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgirepository-2.0-0 (>= 2.86.0-7~), libgles2, libglib2.0-0t64 (>= 2.83.0), libgstreamer1.0-0 (>= 1.4.0), libgtk-3-0t64 (>= 3.9.12), libmuffin0t64 (>= 6.6~), libnm0 (>= 1.6), libpango-1.0-0 (>= 1.37.5), libpolkit-agent-1-0 (>= 0.100), libpolkit-gobject-1-0 (>= 0.94), libsecret-1-0 (>= 0.7), libx11-6, libxapp1 (>= 2.6.0), libxfixes3, libxml2-16 (>= 2.14.1)
-Recommends: blueman, cinnamon-core, cups-client, gnome-online-accounts-gtk, gnome-terminal, ibus, inxi, libcanberra-pulse, libxapp-gtk3-module, metacity, metacity-common, python3-babel, tint2, touchegg, xapp-sn-watcher, xdg-desktop-portal-gtk, xdg-desktop-portal-xapp
+Depends: accountsservice, cinnamon-common (= 6.6.9-4), cinnamon-control-center (>= 6.6), cinnamon-desktop-data (>= 6.6), cinnamon-l10n (>= 6.6), cinnamon-screensaver (>= 6.6), cinnamon-session (>= 6.6), cinnamon-settings-daemon (>= 6.6), cjs (>= 140~), dbus-bin, default-dbus-session-bus | dbus-session-bus, gir1.2-accountsservice-1.0, gir1.2-cmenu-3.0 (>= 5.4), gir1.2-cvc-1.0 (>= 6.6), gir1.2-ecal-2.0, gir1.2-edataserver-1.2, gir1.2-gcr-3, gir1.2-gdkpixbuf-2.0, gir1.2-glib-2.0, gir1.2-graphene-1.0, gir1.2-gsound-1.0, gir1.2-gtk-3.0, gir1.2-ibus-1.0, gir1.2-ical-3.0, gir1.2-keybinder-3.0, gir1.2-nemo-3.0 (>= 6.6), gir1.2-nm-1.0, gir1.2-nma-1.0, gir1.2-notify-0.7, gir1.2-pango-1.0, gir1.2-polkit-1.0, gir1.2-soup-3.0, gir1.2-timezonemap-1.0, gir1.2-upowerglib-1.0, gir1.2-xapp-1.0 (>= 2.6.0), gnome-backgrounds, gsettings-desktop-schemas (>= 0.1.7), iso-flags-png-320x240, libcinnamon-menu-3-0 (>= 5.4), libcjs0 (>= 140~), libglib2.0-bin, libjxl-gdk-pixbuf, mate-icon-theme, mesa-utils, muffin (>= 6.6~), nemo (>= 6.6), nm-connection-editor, pkexec, psmisc, python3, python3-gi, python3-gi-cairo, python3-pampy, python3-pexpect, python3-pil, python3-pytz, python3-requests, python3-setproctitle, python3-tinycss2, tecla, xapp-symbolic-icons, dconf-gsettings-backend | gsettings-backend, libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libcinnamon-desktop4t64 (>= 6.6~), libgcr-base-3-1 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgirepository-2.0-0 (>= 2.86.0-7~), libgles2, libglib2.0-0t64 (>= 2.83.0), libgstreamer1.0-0 (>= 1.4.0), libgtk-3-0t64 (>= 3.9.12), libmuffin0t64 (>= 6.6~), libnm0 (>= 1.6), libpango-1.0-0 (>= 1.37.5), libpolkit-agent-1-0 (>= 0.100), libpolkit-gobject-1-0 (>= 0.94), libsecret-1-0 (>= 0.7), libx11-6, libxapp1 (>= 2.6.0), libxfixes3, libxml2-16 (>= 2.14.1)
+Recommends: blueman, cinnamon-core, cups-client, gnome-online-accounts-gtk, gnome-terminal, ibus, inxi, libcanberra-pulse, libspa-0.2-bluetooth, libxapp-gtk3-module, mate-polkit, metacity, metacity-common, network-manager-applet, python3-babel, tint2, touchegg, xapp-sn-watcher, xdg-desktop-portal-gtk, xdg-desktop-portal-xapp
 Suggests: cinnamon-desktop-environment, cinnamon-doc, python3-opencv
 Breaks: cinnamon-common (<< 6.0.4-2~), cinnamon-core (<< 5.4~)
 Replaces: cinnamon-common (<< 6.0.4-2~)
-Filename: ./cinnamon_6.6.9-3_amd64.deb
-Size: 432528
-MD5sum: 90230b0783637deeabb301b741395b48
-SHA1: 635ce7dfb29bad1dee982189b26eb861ba9ea313
-SHA256: ff88b32865dffa92a36419fecd5aae67d7a560cc7b66788d99ebc09bf3192976
-SHA512: 41ff4004a0f4ed64138c783c15634c48c8c2a0548b20ae656db357369043d60688ccac33995bb68c4a7700d6ed2e15e0afe76dee525d56cc868eeaa6c2150ba3
+Filename: ./cinnamon_6.6.9-4_amd64.deb
+Size: 431920
+MD5sum: d6bc887cb162d1b805d2c0636849c720
+SHA1: dd189149ed270904dc85526925eb8d53c50b3df7
+SHA256: d9cd10048eaeaebe896e74535b910383b7186bae223d4564b05b1277f6b634cc
+SHA512: 4441a1bea0149a1a61022ba1178a93ff46889dda4f49032460cbcec4cfad27d26aa5b01136856991b61c91a298ed01da6945b84e2f04ee18cc67c7dd7b71481d
 Homepage: https://github.com/linuxmint/cinnamon
 Description: Innovative and comfortable desktop
  Cinnamon is a desktop environment which provides advanced innovative
@@ -6842,23 +6842,22 @@ Description: simple tool to view and install deb files - GNOME GUI
 
 Package: gdm3
 Architecture: amd64
-Version: 51.1-1+b1
+Version: 51.2-1
 Priority: optional
 Section: gnome
-Source: gdm3 (51.1-1)
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 2942
 Provides: x-display-manager
-Depends: accountsservice, dbus-bin | systemd-sysv, dconf-cli, dconf-gsettings-backend, default-dbus-system-bus | dbus-system-bus, default-logind | logind, gir1.2-gdm-1.0 (= 51.1-1+b1), gnome-session | x-session-manager | x-window-manager | x-terminal-emulator, gnome-session-bin (>= 50~alpha), gnome-session-common (>= 50~alpha), gnome-settings-daemon, gnome-shell (>= 50~alpha), gsettings-desktop-schemas, libgdm1 (= 51.1-1+b1), libglib2.0-bin, libnss-systemd (>= 258.1-2~), libpam-modules, libpam-runtime, librsvg2-common, polkitd, procps, ucf, x11-common, x11-xserver-utils, debconf (>= 0.5) | debconf-2.0, systemd | systemd-standalone-sysusers | systemd-sysusers, libaccountsservice1 (>= 26.27.3), libaudit1 (>= 1:2.2.1), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.83.0), libgudev-1.0-0 (>= 165), libjson-glib-1.0-0 (>= 1.5.2), libkeyutils1 (>= 1.5.9), libpam0g (>= 0.99.7.1), libpolkit-gobject-1-0 (>= 0.99), libselinux1 (>= 3.1~), libsystemd0 (>= 259), libxau6 (>= 1:1.0.11)
+Depends: accountsservice, dbus-bin | systemd-sysv, dconf-cli, dconf-gsettings-backend, default-dbus-system-bus | dbus-system-bus, default-logind | logind, gir1.2-gdm-1.0 (= 51.2-1), gnome-session | x-session-manager | x-window-manager | x-terminal-emulator, gnome-session-bin (>= 50~alpha), gnome-session-common (>= 50~alpha), gnome-settings-daemon, gnome-shell (>= 50~alpha), gsettings-desktop-schemas, libgdm1 (= 51.2-1), libglib2.0-bin, libnss-systemd (>= 258.1-2~), libpam-modules, libpam-runtime, librsvg2-common, polkitd, procps, ucf, x11-common, x11-xserver-utils, debconf (>= 0.5) | debconf-2.0, systemd | systemd-standalone-sysusers | systemd-sysusers, libaccountsservice1 (>= 26.27.3), libaudit1 (>= 1:2.2.1), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.83.0), libgudev-1.0-0 (>= 165), libjson-glib-1.0-0 (>= 1.5.2), libkeyutils1 (>= 1.5.9), libpam0g (>= 0.99.7.1), libpolkit-gobject-1-0 (>= 0.99), libselinux1 (>= 3.1~), libsystemd0 (>= 259), libxau6 (>= 1:1.0.11)
 Recommends: at-spi2-core, desktop-base, gnome-session | x-session-manager, x11-xkb-utils, zenity
 Suggests: libpam-fprintd, libpam-gnome-keyring, libpam-pkcs11, libpam-sss, orca
 Breaks: gnome-remote-desktop (<< 51~)
-Filename: ./gdm3_51.1-1+b1_amd64.deb
-Size: 480928
-MD5sum: 0e59d3511a8b09cd916da3f27818f6b7
-SHA1: f98eb0fb8e48295c4985048f56de258065dd5b11
-SHA256: 1174cb571f6fcc056bc5d21d70a8cd0aae77553c7a835457d95a5360680163b2
-SHA512: 40cae812d0a948b7f6dd8eb399f7148a73775212727cb762764aa2b162f8c6786937948227dd23ed42330c0a8319779aeba9c87de6426173f496b46a6133872f
+Filename: ./gdm3_51.2-1_amd64.deb
+Size: 481584
+MD5sum: 777c6fc7a3897d0e4de11c21bf9b043c
+SHA1: 1315749bc835610af7b28fb604a2a5a2d4242b48
+SHA256: 6ee20a057eacbd82e0755b8551b8890b5c94f0ad708e0eccdd10dfed5d1e8377
+SHA512: 99bbedc6540ef919fa4c2d4d51cd02cba434095b736813285dcef979525de659c961514cc258e9db388c9eb61d7bb9f6484e6887adcc34b5ac0d342c9e95d0b3
 Homepage: https://wiki.gnome.org/Projects/GDM/
 Description: GNOME Display Manager
  GDM provides the equivalent of a "login:" prompt for X displays: it
@@ -7775,19 +7774,19 @@ Description: GDK Pixbuf library - GObject-Introspection
 
 Package: gir1.2-gdm-1.0
 Architecture: amd64
-Version: 51.1-1+b1
+Version: 51.2-1
 Priority: optional
 Section: introspection
-Source: gdm3 (51.1-1)
+Source: gdm3
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 63
 Depends: gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gobject-2.0, libgdm1 (>= 50~beta)
-Filename: ./gir1.2-gdm-1.0_51.1-1+b1_amd64.deb
-Size: 16816
-MD5sum: 477a34395b379ea5a0bd2a51bbcce34b
-SHA1: d7cd15f666f0ee2a477e286b77211dcf52692220
-SHA256: b2dd4309d2de2134618c21f2aa7489297ab430e1f8400cdd01c36c2ce94b923a
-SHA512: 55f810e0546a583d4870057e44dbc81aceea0d2ac00bd34883f61ff90bb8910b03efff786c51f8f5d8f18a85fd7768917bd5014c6d17dc88685b0509c71b4db3
+Filename: ./gir1.2-gdm-1.0_51.2-1_amd64.deb
+Size: 16716
+MD5sum: 44864a43995c2b0514b4c40cea091173
+SHA1: a2b0f591777a2056b67a770e83102034ee01a9b2
+SHA256: 4fc565b39fdb3f1006a120f1e3fc7c7659d8e8c0a145d62d39b7d54cdc73aab2
+SHA512: 5734e59cde0e0b6b82d69f569b8a4f42f8d6d63ad9265f132b2c9187eeb06701a63535091fa4a789466af5ce23d7611833bd8f88726519877df9b5f37c14e970
 Homepage: https://wiki.gnome.org/Projects/GDM/
 Description: GObject introspection data for the GNOME Display Manager
  GDM provides the equivalent of a "login:" prompt for X displays: it
@@ -10724,20 +10723,20 @@ Description: service to manage online accounts for the GNOME desktop
 
 Package: gnome-panel-data
 Architecture: all
-Version: 3.58.1-2
+Version: 3.58.1-4
 Priority: optional
 Section: gnome
 Source: gnome-panel
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 6593
-Depends: dconf-gsettings-backend | gsettings-backend
+Installed-Size: 6595
+Depends: dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.66~)
 Recommends: gnome-panel
-Filename: ./gnome-panel-data_3.58.1-2_all.deb
-Size: 959788
-MD5sum: f935e0639c75685f20018fdf88183fc6
-SHA1: 770f7dbbcc3f32880f06793fa1dee2790892a2a8
-SHA256: a6a143b456c876a9ade27faed43e3e584d306e08ceca8f91b45fe0c88bd4b531
-SHA512: f938deb7223e97940400e4e8484e04bac38e2220fff41f4cb427f35bfc898994c57479e3db2b77dc449588a8a7b51e264222781a385b497afdf4572318f57f75
+Filename: ./gnome-panel-data_3.58.1-4_all.deb
+Size: 958108
+MD5sum: 26b3b22ac8b8380ba15fa95000c598ac
+SHA1: 92cbbeee6b1e2d70b7377c3732cd7494f341540e
+SHA256: a722fcc12ed2b10ac2e0069f6bd1991090205fbdfd263fc1ddbcf66ade86930e
+SHA512: d7d9123ed38b8667b919f56eb6752d5b39f9ca86d222b233e0c9c3f4f50e53327e3e572ab6ebf6e9b453382e3dc30997525d22dba7f841048586a4d5868dabfe
 Homepage: https://wiki.gnome.org/Projects/GnomePanel
 Description: common files for GNOME Panel
  GNOME Flashback continues the traditional desktop interface which was used
@@ -10748,22 +10747,21 @@ Description: common files for GNOME Panel
 
 Package: gnome-panel
 Architecture: amd64
-Version: 3.58.1-2+b3
+Version: 3.58.1-4
 Priority: optional
 Section: gnome
-Source: gnome-panel (3.58.1-2)
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 1446
-Depends: gnome-menus (>= 3.1.4), gnome-panel-data (= 3.58.1-2), nautilus-data, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.10.0), libdconf1 (>= 0.14.0), libecal-2.0-3 (>= 3.45), libedataserver-1.2-28 (>= 3.45), libgdk-pixbuf-2.0-0 (>= 2.26.0), libgdm1 (>= 3.8.3), libgeocode-glib-2-0 (>= 0.99.1), libglib2.0-0t64 (>= 2.83.0), libgnome-desktop-3-21 (>= 51~alpha), libgnome-menu-3-0 (>= 3.7.90), libgnome-panel3 (>= 3.49.1), libgtk-3-0t64 (>= 3.22.0), libgweather-4-0t64 (>= 4.1), libharfbuzz0b (>= 0.6.0), libical3t64 (>= 3.0.0), libjson-glib-1.0-0 (>= 1.5.2), libpango-1.0-0 (>= 1.37.2), libpangocairo-1.0-0 (>= 1.15.4), libpolkit-gobject-1-0 (>= 0.99), libsoup-3.0-0 (>= 2.4.0), libsystemd0 (>= 230), libwnck-3-0 (>= 43.2), libx11-6, libxext6, libxi6, libxml2-16 (>= 2.14.1), libxrandr2 (>= 2:1.2.99.3), zlib1g (>= 1:1.1.4)
+Depends: gnome-menus (>= 3.1.4), gnome-panel-data (= 3.58.1-4), nautilus-data, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.10.0), libdconf1 (>= 0.14.0), libecal-2.0-3 (>= 3.45), libedataserver-1.2-28 (>= 3.45), libgdk-pixbuf-2.0-0 (>= 2.26.0), libgdm1 (>= 3.8.3), libgeocode-glib-2-0 (>= 0.99.1), libglib2.0-0t64 (>= 2.83.0), libgnome-desktop-3-21 (>= 51~alpha), libgnome-menu-3-0 (>= 3.7.90), libgnome-panel3 (>= 3.49.1), libgtk-3-0t64 (>= 3.22.0), libgweather-4-0t64 (>= 4.1), libharfbuzz0b (>= 0.6.0), libical3t64 (>= 3.0.0), libjson-glib-1.0-0 (>= 1.5.2), libpango-1.0-0 (>= 1.37.2), libpangocairo-1.0-0 (>= 1.15.4), libpolkit-gobject-1-0 (>= 0.99), libsoup-3.0-0 (>= 2.4.0), libsystemd0 (>= 230), libwnck-3-0 (>= 43.2), libx11-6, libxext6, libxi6, libxml2-16 (>= 2.14.1), libxrandr2 (>= 2:1.2.99.3), zlib1g (>= 1:1.1.4)
 Recommends: alacarte, evolution-data-server, gnome-applets, gnome-control-center (>= 1:42.0), gnome-session-flashback (>= 3.14.0), gvfs
 Suggests: evolution-common (>= 3.4.3), gnome-terminal | x-terminal-emulator, gnome-user-docs, nautilus, yelp
 Breaks: libgnome-panel0 (<< 3.49)
-Filename: ./gnome-panel_3.58.1-2+b3_amd64.deb
-Size: 431504
-MD5sum: 99f64bf0835d5899738ad1d6926249a8
-SHA1: b54c7505e691e1c4ea077e0ffd770ac59bd9970a
-SHA256: bb629b6cb3723d6d762290860d7184ed8fa3ecd884f56b747ff2af57ac13b60a
-SHA512: 75fff8cb303f8ef009679b5198555f2107a261b12295f6429c0860ff0c9e8838b4c4ea83e4f5047d2c2a7ce123e0a0f08f1794d72565aa0888c2d8efa1eb9890
+Filename: ./gnome-panel_3.58.1-4_amd64.deb
+Size: 432552
+MD5sum: 38f774c84a5859c045ae8e0666c007b7
+SHA1: 8fbd00a5270692b55fa038e404862a3c499ad6b6
+SHA256: 6ff82c1367ff83f41fcf020eca6e57f8ddf66016d5dffadd89be2c979c206d63
+SHA512: 7d7b51321396894860d071b69d65ce60195de738fac61a261c57793b0ddbda7e52a194228b8800514e39190adfac3524114a67c2cc785b099e24a30dfd6b3f8e
 Homepage: https://wiki.gnome.org/Projects/GnomePanel
 Description: traditional panel, used in GNOME Flashback
  GNOME Flashback continues the traditional desktop interface which was used
@@ -10775,6 +10773,7 @@ Description: traditional panel, used in GNOME Flashback
  such as the menu bar, application launch icons, the clock, volume controls,
  and displays for network connectivity, battery level, and other system
  monitors.
+Commands: gnome-panel
 
 Package: gnome-remote-desktop
 Architecture: amd64
@@ -13253,21 +13252,21 @@ Description: hardware identification / configuration data
 
 Package: hyprland-guiutils
 Architecture: amd64
-Version: 0.2.2-1+b2
+Version: 0.2.2-1+b3
 Priority: optional
 Section: x11
 Source: hyprland-guiutils (0.2.2-1)
 Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
 Installed-Size: 869
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 13), libhyprtoolkit6 (>= 0.6.0), libhyprutils13 (>= 0.14.2), libstdc++6 (>= 16.2.0-3)
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 13), libhyprtoolkit7 (>= 0.7.0), libhyprutils13 (>= 0.14.4), libstdc++6 (>= 16.2)
 Breaks: hyprland-qtutils (<< 0.2.1-2~)
 Replaces: hyprland-qtutils (<< 0.2.1-2~)
-Filename: ./hyprland-guiutils_0.2.2-1+b2_amd64.deb
-Size: 157804
-MD5sum: 623fb5020ac407b12c4553c53919b25b
-SHA1: 5a852c90ed8c3369bc474d20d0fddccf3217aac8
-SHA256: 99df9dc2df9d6610f9189bc16552bf09f8d8d331df6667116f6060d0ee77d34d
-SHA512: da3057e64fde9ee87998ecce1253ef1d7db9bf1151c92f23d2c611135e0941cfb547ed52d75f66a11014c3b90fb2e793b82a38687c1c0cd020a725c6c832c943
+Filename: ./hyprland-guiutils_0.2.2-1+b3_amd64.deb
+Size: 157996
+MD5sum: 637a8e66ef7a109be72ef77cae490817
+SHA1: c86a0b3f71e35b028e6b93bdd591abf72b47fe0a
+SHA256: 237270f5eeb97d7a4b9fd4992d5003657a6e594fed32bdfc545db54328463e3f
+SHA512: 1a9282f381d0d377f9d4d045442f601d4c4bd35b4dd630124fe37bd9edecf2791995b5eec18301d39aa8a15e617d90c1959adf68e2303d43e0da5e30de5e53e2
 Homepage: https://github.com/hyprwm/hyprland-guiutils
 Description: GUI utilities for Hyprland
  Graphical helper tools (dialogs, update and donation screens)
@@ -13321,19 +13320,20 @@ Description: Dynamic tiling Wayland compositor
 
 Package: hyprpaper
 Architecture: amd64
-Version: 0.8.5-1
+Version: 0.8.5-1+b1
 Multi-Arch: foreign
 Priority: optional
 Section: x11
+Source: hyprpaper (0.8.5-1)
 Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
-Installed-Size: 561
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 13), libhyprlang2 (>= 0.6.8), libhyprtoolkit6 (>= 0.6.0), libhyprutils13 (>= 0.14.3), libhyprwire3 (>= 0.3.1), libmagic1t64 (>= 5.12), libstdc++6 (>= 16.2), libwayland-client0 (>= 1.20.0)
-Filename: ./hyprpaper_0.8.5-1_amd64.deb
-Size: 162116
-MD5sum: 75232a25a65bed0789b2419e3973d6f7
-SHA1: 66b3f9a0ded0173c00b3f2b567c1685440f61f1f
-SHA256: 2e88974d487a527863c4a1e58f9c455b62d330bc92145a3e1b43bb9942e704c5
-SHA512: 051b9b240831bdb1cb1421cb6f259ea9d523eb2f43408fec85cdcb3c1a1f36053bf59edaa0ac7f9bba9ef5d31e8b35d81e81622281d3aafdf55335f13b1b4886
+Installed-Size: 562
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 13), libhyprlang2 (>= 0.6.8), libhyprtoolkit7 (>= 0.7.0), libhyprutils13 (>= 0.14.4), libhyprwire3 (>= 0.3.1), libmagic1t64 (>= 5.12), libstdc++6 (>= 16.2), libwayland-client0 (>= 1.20.0)
+Filename: ./hyprpaper_0.8.5-1+b1_amd64.deb
+Size: 162124
+MD5sum: 689079c2ded8c7c6190c4d9bb5eb5e9a
+SHA1: 560aa569384f999bcd1fc3d41f2180bfeab355ab
+SHA256: 50b2beca15fd00a6e8ec81a9b0ec1afe5efb1c9aa747be1b75a6f5bcb58b4ef0
+SHA512: 1fa1b24afb0914cb156f1929048c778fde6943e444f1ae8fc90581efcec4a4c853dcef7a055d64b1bf80207f29586d047f78d4d4af82f45bfaa07e8c34d00305
 Homepage: https://github.com/hyprwm/hyprpaper
 Description: Wallpaper utility for Hyprland
  Hyprpaper is a blazing fast wallpaper utility for Hyprland
@@ -22266,20 +22266,20 @@ Description: GDK Pixbuf library - data files
 
 Package: libgdm1
 Architecture: amd64
-Version: 51.1-1+b1
+Version: 51.2-1
 Priority: optional
 Section: libs
-Source: gdm3 (51.1-1)
+Source: gdm3
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 215
 Depends: dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.33), libglib2.0-0t64 (>= 2.83.0), libsystemd0 (>= 259)
 Breaks: gnome-kiosk (<< 50)
-Filename: ./libgdm1_51.1-1+b1_amd64.deb
-Size: 54652
-MD5sum: 5653b692c323866933a811b5a295dab8
-SHA1: 80210b67fb15292087cbf87a85b8fef77ee9e19f
-SHA256: ab6e595f0ab1a7e72d7fb331ffda904f2b98df658c6ec5a1cecd23996c526908
-SHA512: 8e4be4e638f55ef0c0bd31fa9bc8585a660ae017d2ac59423bded83f2874ad8bcf238d1bf5b112f7b5f5ff9d48b75fa9210086080d3ce96f429e8ad8044d7d31
+Filename: ./libgdm1_51.2-1_amd64.deb
+Size: 54536
+MD5sum: f20b27679e0013625b3b868ced3bcd75
+SHA1: 7b4cfe8f0b03fd87e05a5dfe50a810697b745d8d
+SHA256: 959c5a84f73f5803bfcbf266549363b7c572939cf47af67036a57941d8a6c3ee
+SHA512: 97efe3a0885e26ef59ecb2b92024672459380af5947fff60c49844f23e4bd1fd033b8271e24d9af38d224d954f1c29ff6c62ccf221075a27b0fdb65c2144f0d6
 Homepage: https://wiki.gnome.org/Projects/GDM/
 Description: GNOME Display Manager (shared library)
  GDM provides the equivalent of a "login:" prompt for X displays: it
@@ -23466,20 +23466,20 @@ Description: GNOME implementation of the freedesktop menu specification
 
 Package: libgnome-panel3
 Architecture: amd64
-Version: 3.58.1-2+b3
+Version: 3.58.1-4
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gnome-panel (3.58.1-2)
+Source: gnome-panel
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 77
 Depends: libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.4), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.10.0), libgdk-pixbuf-2.0-0 (>= 2.26.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.22.0), libharfbuzz0b (>= 0.6.0), libpango-1.0-0 (>= 1.15.4), libpangocairo-1.0-0 (>= 1.15.4), zlib1g (>= 1:1.1.4)
-Filename: ./libgnome-panel3_3.58.1-2+b3_amd64.deb
-Size: 22764
-MD5sum: 93e8888f546d31e658c9f8975be54b2e
-SHA1: 8f889f1c459d0ea120354f98471dee25688b2849
-SHA256: ba8b544b162733e85d40ce5e68ae185f5af90f77dfdbdbdd0dd2b87304c8b26d
-SHA512: 407c123da437d08cc1d145433c2fac6209b16c85412346cb60a0ed726ea69acee1b2ea0a8b477459f342a7b2f8c4d275175e5ef35bb09ed164d8bcf752093271
+Filename: ./libgnome-panel3_3.58.1-4_amd64.deb
+Size: 22568
+MD5sum: 2a0ef8d10e0d48bbfc2400cb4f7269b4
+SHA1: e2406a2a235d25e5d3febfead918c8982e9a1b7b
+SHA256: b3e6b69e2d3e12509367c9e3c9757f44fc683582a283905c8b26045243a341a9
+SHA512: da3dcdb7a4a32663cbe92b2123399d9db2170422f88b92ef7a05331099ca61cb35d781b455ebba197088a4a74d12381bfdf6a653d2aaa6d9350628fbf2f2b040
 Homepage: https://wiki.gnome.org/Projects/GnomePanel
 Description: library for GNOME Panel modules
  GNOME Flashback continues the traditional desktop interface which was used
@@ -25033,17 +25033,17 @@ Description: handling and rendering XPS documents (library)
 
 Package: libhamcrest-java
 Architecture: all
-Version: 2.2-2
+Version: 2.2-3
 Priority: optional
 Section: java
 Maintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>
-Installed-Size: 172
-Filename: ./libhamcrest-java_2.2-2_all.deb
-Size: 120936
-MD5sum: c1f833a34c7325a02f6ee463f8eacd28
-SHA1: d12918746f2968c44882b0b36c716207bb6774c6
-SHA256: 8dfa3350f680af6990ab86deb10f9001e6fd5a6a735c9960eaaa7491ff27585f
-SHA512: baffcc1ee787cf0d379a977aa9144d03b346dc909a7643ce7e3e9a3d95bad01914577d9285797e8864880051c14fabc9bd91cc77e338fbe510980f261268ded9
+Installed-Size: 173
+Filename: ./libhamcrest-java_2.2-3_all.deb
+Size: 121516
+MD5sum: c14de9ae34c0d375192feae01327d027
+SHA1: bb43ab59b0a5007449cfaa3611d0c46edf154052
+SHA256: f07a6123a046b1d8ed578d04a569b75abab3152b69477e784e63fbb5e67b49e0
+SHA512: 28707c25863a64463f5cb08a427125caa98549b289dd5730471b26661cfdf2fe7ef9fc159348a1eaf945c608ed2088029db35c5e063ca00a5465ca81207386bc
 Homepage: http://hamcrest.org
 Description: library of matchers for building test expressions
  Provides a library of matcher objects (also known as constraints or
@@ -38384,20 +38384,20 @@ Description: Qt 5 Quick Templates 2 library
 
 Package: libqt5svg5
 Architecture: amd64
-Version: 5.15.19-2
+Version: 5.15.19-3
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtsvg-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 480
+Installed-Size: 488
 Depends: libc6 (>= 2.14), libqt5core5t64 (>= 5.15.19+dfsg~), libqt5gui5t64 (>= 5.15.19+dfsg~) | libqt5gui5-gles (>= 5.15.19+dfsg~), libqt5widgets5t64 (>= 5.15.19+dfsg~), libstdc++6 (>= 5), qtbase-abi-5-15-19, zlib1g (>= 1:1.1.4)
-Filename: ./libqt5svg5_5.15.19-2_amd64.deb
-Size: 136276
-MD5sum: 3f5ad12d1261dfe7aa6ad64325517c3e
-SHA1: d08e84160e3e6241bd1e8a44ec8ada955a7b90e7
-SHA256: b78d748561e83547d1937812b1d3c7eddf2d27db85be2b10a9a215c9318f32d1
-SHA512: ef986c0849fc71dc520f180e1a653d068956564fd507258cc43dcdb137b6a36f961fba80babeb9d58fd9a7452e931c41551ee2c5842ca561badb22fff755db32
+Filename: ./libqt5svg5_5.15.19-3_amd64.deb
+Size: 141560
+MD5sum: fcb0c961df6e9876f9636eecc5d56979
+SHA1: d5c520b702fc241b009dce5dc071d40fed84e071
+SHA256: a5d90012b04b41dba581cd07006c6444b08cb8eef3227fab3f109d1db3b3fe90
+SHA512: 7e00cf6b7502545ad0f29b35912af239743eb4ac2ef2cd137aac41727e096589683f4615c9f395394aa5f4e1f5baa2302fc21b4d89d2990938dd9fda0a85a717
 Homepage: https://doc.qt.io/qt-5/qtsvg-index.html
 Description: Qt 5 SVG module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -72887,19 +72887,20 @@ Description: GTK+/GNOME portal backend for xdg-desktop-portal
 
 Package: xdg-desktop-portal-hyprland
 Architecture: amd64
-Version: 1.5.0-2
+Version: 1.5.0-2+b1
 Priority: optional
 Section: x11
+Source: xdg-desktop-portal-hyprland (1.5.0-2)
 Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
-Installed-Size: 1416
-Depends: xdg-desktop-portal, init-system-helpers (>= 1.66~), libc6 (>= 2.38), libdrm2 (>= 2.4.109), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 13), libhyprlang2 (>= 0.6.8), libhyprtoolkit6 (>= 0.6.0), libhyprutils13 (>= 0.14.4), libpipewire-0.3-0t64 (>= 1.1.82), libsdbus-c++2 (>= 2.3.1), libstdc++6 (>= 16.2), libuuid1 (>= 2.16), libwayland-client0 (>= 1.20.0)
+Installed-Size: 1417
+Depends: xdg-desktop-portal, init-system-helpers (>= 1.66~), libc6 (>= 2.38), libdrm2 (>= 2.4.109), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 13), libhyprlang2 (>= 0.6.8), libhyprtoolkit7 (>= 0.7.0), libhyprutils13 (>= 0.14.4), libpipewire-0.3-0t64 (>= 1.1.82), libsdbus-c++2 (>= 2.3.1), libstdc++6 (>= 16.2), libuuid1 (>= 2.16), libwayland-client0 (>= 1.20.0)
 Recommends: xdg-desktop-portal-gtk
-Filename: ./xdg-desktop-portal-hyprland_1.5.0-2_amd64.deb
-Size: 399940
-MD5sum: ff3b62f77986e523da5c8b17f6fe7216
-SHA1: 0d4d425dcec77de131ad2087917c3c0c67ee8cec
-SHA256: 52dac7a7f4939adc49daae66ebdd6a8d00e869c065736f38c5e6e88ccdc60599
-SHA512: e252d60895deb81e736534d0564e8889f2a8aa327e90eaefbbe48a75001555feb214c3b002acb333efef9cf6db450cddb86efb05a4753143e641e0a8fb1ae49a
+Filename: ./xdg-desktop-portal-hyprland_1.5.0-2+b1_amd64.deb
+Size: 400672
+MD5sum: 60f906ce300bc95fa034e9e8c5f6b492
+SHA1: 7e71ad43ed0a98cbfa9b9dc2d95b1ac4d063216b
+SHA256: c51cb75237f6f9fe081dbcbfcee33049729751b6acd7c55ba8f0ceccab820bfc
+SHA512: 27d9c95ac3b01f6388b584470f02168702f6466dd96a9325eb5ab5c6c177bd871f0329afcf1cae7baebd53daa2b6978e2f7d5f930317a5abc392202e0605ba22
 Homepage: https://github.com/hyprwm/xdg-desktop-portal-hyprland
 Description: XDG Desktop Portal backend for Hyprland
  This package provides an XDG Desktop Portal backend for Hyprland.
