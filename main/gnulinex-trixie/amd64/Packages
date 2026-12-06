@@ -17363,20 +17363,20 @@ Description: integrate Cairo into the Glib type system in Perl
 
 Package: libcairo-gobject2
 Architecture: amd64
-Version: 1.18.4-3+b1
+Version: 1.18.6-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: cairo (1.18.4-3)
+Source: cairo
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 193
-Depends: libcairo2 (= 1.18.4-3+b1), libglib2.0-0t64 (>= 2.68.0)
-Filename: ./libcairo-gobject2_1.18.4-3+b1_amd64.deb
-Size: 128576
-MD5sum: cca9d78316776704cbbc5266fa8d57c4
-SHA1: be86625c82c64089c943c7ae81305f4768c2c3f5
-SHA256: 517a83dedf267b80638ca9ffcb3dcc091622dd587023ec586a10ffc2307ec028
-SHA512: 43e3b5d91cb25ddbf733a3f2a379a75f8ac558e0c280536d1e27f210e46609b5975b2249f1211661648215c95f8ed4226ea1325f903d6215a38a64491311928c
+Installed-Size: 85
+Depends: libcairo2 (= 1.18.6-1), libglib2.0-0t64 (>= 2.68.0)
+Filename: ./libcairo-gobject2_1.18.6-1_amd64.deb
+Size: 18808
+MD5sum: 40744fa930959e62d5ade4d79e97749b
+SHA1: 2c6cef84fd8514264f85ff9ae96e99ae23bbe8e5
+SHA256: 7681bcb1cfecbb67ad5be032c3e9e7290da4b5f824227dde8f4d0b71d1e89cdd
+SHA512: 6d7af864259504966a6bc1f757163012c52ce24449ef05df78097bfad37c3fc00b7a5f90b06e0573ba3b12909651012752d96c1c190c3853f22ed4230dc2adc9
 Homepage: https://cairographics.org/
 Description: Cairo 2D vector graphics library (GObject library)
  Cairo is a multi-platform library providing anti-aliased
@@ -17421,20 +17421,20 @@ Description: Perl interface to the Cairo graphics library
 
 Package: libcairo-script-interpreter2
 Architecture: amd64
-Version: 1.18.4-3+b1
+Version: 1.18.6-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: cairo (1.18.4-3)
+Source: cairo
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 200
-Depends: libc6 (>= 2.29), libcairo2 (= 1.18.4-3+b1), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), liblzo2-2 (>= 2.02), zlib1g (>= 1:1.1.4)
-Filename: ./libcairo-script-interpreter2_1.18.4-3+b1_amd64.deb
-Size: 58664
-MD5sum: f4629b7b883b8bb75b8a5634aa8407ff
-SHA1: 17e8ed2e3236a52ca589e6775fbe031eca37857d
-SHA256: f1b9a8cb3c34fbf1f2f4ac6bb2ef6ce3b353899b2050873556b46093935b24b4
-SHA512: 140eb826cb3293967e1459b99aa6f092e49b41756ea9e6c3e3768ca885e5074fec45fc63be9f473221243acbe84972f922cbef518eed0a648dde132a2d09abc8
+Installed-Size: 207
+Depends: libc6 (>= 2.29), libcairo2 (= 1.18.6-1), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), liblzo2-2 (>= 2.02), zlib1g (>= 1:1.1.4)
+Filename: ./libcairo-script-interpreter2_1.18.6-1_amd64.deb
+Size: 62872
+MD5sum: 4edc835f3cf29058b849e92533c07e99
+SHA1: 14da0a107a5bc066f407013136e8e02240e063df
+SHA256: 587902b26952415777e42a9b2fb2051e0c2f65ad8f52581d19d17f0ab1233058
+SHA512: 327c737172fe0cc5272ea32691cb3aa156aaf1692cadb6b2c73c54586d61d3327093781b9521f6b4f5c7b9722ad07f9c744576dc2ce8c2913f7d58a6c72e4259
 Homepage: https://cairographics.org/
 Description: Cairo 2D vector graphics library (script interpreter)
  Cairo is a multi-platform library providing anti-aliased
@@ -17445,22 +17445,22 @@ Description: Cairo 2D vector graphics library (script interpreter)
 
 Package: libcairo2-dev
 Architecture: amd64
-Version: 1.18.4-3+b1
+Version: 1.18.6-1
 Multi-Arch: same
 Priority: optional
 Section: libdevel
-Source: cairo (1.18.4-3)
+Source: cairo
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 234
+Installed-Size: 233
 Provides: libcairo-dev
-Depends: libcairo-gobject2 (= 1.18.4-3+b1), libcairo-script-interpreter2 (= 1.18.4-3+b1), libcairo2 (= 1.18.4-3+b1), libfontconfig-dev, libfreetype-dev (>= 2.13), libglib2.0-dev, libpixman-1-dev, libpng-dev, libsm-dev, libx11-dev, libxcb-render0-dev, libxcb-shm0-dev, libxcb1-dev, libxext-dev, libxrender-dev
+Depends: libcairo-gobject2 (= 1.18.6-1), libcairo-script-interpreter2 (= 1.18.6-1), libcairo2 (= 1.18.6-1), libfontconfig-dev, libfreetype-dev (>= 2.13), libglib2.0-dev, libpixman-1-dev, libpng-dev, libsm-dev, libx11-dev, libxcb-render0-dev, libxcb-shm0-dev, libxcb1-dev, libxext-dev, libxrender-dev
 Suggests: libcairo2-doc
-Filename: ./libcairo2-dev_1.18.4-3+b1_amd64.deb
-Size: 41784
-MD5sum: 4feacc7e5fa2a2cba35086da9ff818db
-SHA1: b40fbe5e56d9c77368254106b5fddb22093230fb
-SHA256: 25514f9e6d7b630a95910aee6ec4303afdd8aa20d80fd4c8d4a828edb6247fb3
-SHA512: e025397b73e606f8a41b247d2f271c03df9bf820eb2f820a76f1da294fcdb9853a9e96d794d82236b6019ef866b2e60e85197b7e7aae36b9b84b5d43e975ef08
+Filename: ./libcairo2-dev_1.18.6-1_amd64.deb
+Size: 41620
+MD5sum: 8e49a00c89a27f8dd74a7d48ff1a6e70
+SHA1: 764ed69912024ba294622e47bf8ae31d7ffd85a2
+SHA256: 0b1e5fe101201af9d2c535a6998505f3f56ca6a157efbf3a52ed9858733e9324
+SHA512: 3fc6c5b7359f54b80b6b71565b29a870931bc43463093c6fd1deb4b36e29c6132b0cc93939cdbe00f2cb23cbe2e64ed901e2bbf753ce670f916cb86236c77605
 Homepage: https://cairographics.org/
 Description: Development files for the Cairo 2D graphics library
  Cairo is a multi-platform library providing anti-aliased
@@ -17471,20 +17471,20 @@ Description: Development files for the Cairo 2D graphics library
 
 Package: libcairo2
 Architecture: amd64
-Version: 1.18.4-3+b1
+Version: 1.18.6-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: cairo (1.18.4-3)
+Source: cairo
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 1394
-Depends: libc6 (>= 2.38), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libpixman-1-0 (>= 0.40.0), libpng16-16t64 (>= 1.6.46), libx11-6, libxcb-render0, libxcb-shm0, libxcb1 (>= 1.6), libxext6, libxrender1 (>= 1:0.9.12), zlib1g (>= 1:1.1.4)
-Filename: ./libcairo2_1.18.4-3+b1_amd64.deb
-Size: 542656
-MD5sum: 703f8454d5de241a61a321ed0eaf7d90
-SHA1: 8e277555c7841367773123111e706aace9b1b17d
-SHA256: c00c80b54d0157659e9de5a0f9573c8ec32b16f54b8b62d1b969c5dbc00c8874
-SHA512: 99b400a0675716042dae8ae193515b3f37ce9a31e0ebf7738cffa6746f7e9dcccdf8be6b4a240ef5dfcea428475179710c3d0edf7c4fc7bab3e513e0a9bb8a94
+Installed-Size: 1548
+Depends: libc6 (>= 2.38), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libpixman-1-0 (>= 0.40.0), libpng16-16t64 (>= 1.6.46), libx11-6, libxcb-render0, libxcb-shm0, libxcb1 (>= 1.6), libxext6, libxrender1 (>= 1:0.9.13), zlib1g (>= 1:1.1.4)
+Filename: ./libcairo2_1.18.6-1_amd64.deb
+Size: 682896
+MD5sum: db6ae892abdbc46d929c846823ae9890
+SHA1: eef83247bdadd6286e9ca59f5e7f21d1f5dca113
+SHA256: 890d45b7cceeb0253ff1ea7c375aace0c93ffb776e7c1b7ff4bbfadab170c78a
+SHA512: f4b80da71168623b3bcf87ec4ee5ea36aa636d1b6588795cb03ebba7de35c0a08730e771ba52d991b59d025337a21441f7af6973ab5f208ea9c1d138567de0f9
 Homepage: https://cairographics.org/
 Description: Cairo 2D vector graphics library
  Cairo is a multi-platform library providing anti-aliased
@@ -18992,20 +18992,20 @@ Description: library to show version control in Dolphin
 
 Package: libe-book-0.1-1
 Architecture: amd64
-Version: 0.1.4-1
+Version: 0.1.5-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libe-book
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 784
+Installed-Size: 809
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), liblangtag1 (>= 0.5.0), librevenge-0.0-0 (>= 0.0.6), libstdc++6 (>= 13.1), libxml2-16 (>= 2.14.1), zlib1g (>= 1:1.1.4)
-Filename: ./libe-book-0.1-1_0.1.4-1_amd64.deb
-Size: 227380
-MD5sum: bf57f0e96b6b023c351cf1f1a2cec500
-SHA1: ff7ca435cad1e7af5f0e847de83c8fb1347f766a
-SHA256: 9b4767ac7e24cb7a662763abea20f9f6afc4861c50dea7316bea5f030fc506fe
-SHA512: 953ea849a73780763a735f030aecf878fc831428a3476f82ae533540c3045ee38b8f4f2bb353967819a62729203c14a221d9aa0cfbb18518d8d4319229d49aba
+Filename: ./libe-book-0.1-1_0.1.5-1_amd64.deb
+Size: 249436
+MD5sum: d18415a14bfe1744c4f8683310aeae8d
+SHA1: ffd04f9c4e23a59bbff6a6812d1cf26b4f6b0853
+SHA256: 0cafec427c3c38ad66b013732328c47c5930b7217fe925b452ca08bbdff9d0a0
+SHA512: 6473ddb70dc32103e4fe03839036bcc358144c2cd0299e58ed9e030a311012af98a4f01c4225b6d3070ad3bd8affa49d22afa2dabc345b2650b81bc43d82761d
 Homepage: http://www.freedesktop.org/wiki/Software/libe-book
 Description: library for reading and converting various  e-book formats
  libe-book is a library and a set of tools for reading and converting
@@ -20501,7 +20501,7 @@ Description: EFL for thumbnail image creation
 
 Package: libetonyek-0.1-1
 Architecture: amd64
-Version: 0.1.15-1
+Version: 0.1.15-2
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -20509,12 +20509,12 @@ Source: libetonyek
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
 Installed-Size: 3309
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), liblangtag1 (>= 0.5.0), librevenge-0.0-0 (>= 0.0.6), libstdc++6 (>= 13.1), libxml2-16 (>= 2.14.1), zlib1g (>= 1:1.1.4)
-Filename: ./libetonyek-0.1-1_0.1.15-1_amd64.deb
-Size: 897940
-MD5sum: 7731e58864be8395d438daa8382e77dc
-SHA1: 25b680f173a6aa7bf8504b58e723d76123b21ac3
-SHA256: 17cad9cdde24858001aa79d87a56fc024f94818bf1c66029d5efa72a9bf14938
-SHA512: b6c06dc1e27cf43cbea3b3099d60af81f0bc78310dab139a06187d43d5b90f01fd8ec06de831ba768c08c3879cc0276bfff37149d4dd2459bfbf4640da1c3f92
+Filename: ./libetonyek-0.1-1_0.1.15-2_amd64.deb
+Size: 897648
+MD5sum: 37bb4a467567aa79a3cab65f2db7030e
+SHA1: bba376e55876371614b96758c9619500c9170bda
+SHA256: 13ee2b4727e3b17fc2f4577f506f8da6e4261f358c9340fe3dd1d32680eed1e3
+SHA512: 838fd9ca0982f1ba9744c2650cefd2fbf3a46cc3b42560aab0bb823858371bfd1d315c95e6f395e0857f74a2427d78d9f5fd77440d0a4597fdac705fff65ba69
 Homepage: http://www.freedesktop.org/wiki/Software/libetonyek
 Description: library for reading and converting Apple Keynote presentations
  libetonyek is a library and a set of tools for reading and converting
@@ -25905,20 +25905,20 @@ Description: runtime library for the iniParser INI file reader/writer
 
 Package: libinput-bin
 Architecture: amd64
-Version: 1.31.3-1
+Version: 1.32.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: libs
 Source: libinput
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 170
+Installed-Size: 180
 Depends: libc6 (>= 2.38), libevdev2 (>= 1.10.0), libudev1 (>= 183), libwacom9 (>= 2.0.0)
-Filename: ./libinput-bin_1.31.3-1_amd64.deb
-Size: 28040
-MD5sum: 02d27007dff7c0d193726d78498de922
-SHA1: 1004abe0a8ce585e5cf9bd64af039b574bc9c5ca
-SHA256: c47ce8f67cc8519d711306223df74cd9e13bb67d684837e15668a04b8e3aeb4f
-SHA512: 55b9b997ab4533efa44f250dc5d45354cae61fe5c1530e9e8e2b76aa47592aed37cc244450835382dba03263ce9880d59c6750ad54d988d6697bfa6468df9476
+Filename: ./libinput-bin_1.32.0-1_amd64.deb
+Size: 29620
+MD5sum: 35ee601f33ee85fa87bba416d9312707
+SHA1: eb62d136197dc194f0515b1ba151b20439e88d46
+SHA256: c663dd1f03d9204344566b02156f347ca5db945fd2d8443fd1385b8fb9a73699
+SHA512: 96374996a7a3c347f95bf462aca1dcf04b7073a4bcf843839e9d2eaaf1a3f469439720e35e3519936ad4b948baa0b81e1bc2811ee87bee22107651d90b0f3e46
 Homepage: https://www.freedesktop.org/wiki/Software/libinput/
 Description: input device management and event handling library - udev quirks
  libinput is a library that handles input devices for display servers and
@@ -25933,20 +25933,20 @@ Description: input device management and event handling library - udev quirks
 
 Package: libinput10
 Architecture: amd64
-Version: 1.31.3-1
+Version: 1.32.0-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libinput
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
-Installed-Size: 473
-Depends: libc6 (>= 2.38), libevdev2 (>= 1.10.0), libmtdev1t64 (>= 1.1.0), libudev1 (>= 183), libwacom9 (>= 2.18.0), libinput-bin (>= 1.31.3-1)
-Filename: ./libinput10_1.31.3-1_amd64.deb
-Size: 160208
-MD5sum: 7ec9a073e5fd8f07b99a4cee7b99c57f
-SHA1: 56bf6edf90e0f410536821d4db1adec9de16a30d
-SHA256: 0e2628eec17c8cd54470718afad92976678767231dfcfefb6f012503bf58321a
-SHA512: d5717d851c094882b0281fd048321fc8ccdc07cdbfd031f56e276492dfdb19d3d4b70a066178a81d01a8a3bb4888deb0d156e38afd29c39965aea097e8c05eed
+Installed-Size: 490
+Depends: libc6 (>= 2.38), libevdev2 (>= 1.10.0), libmtdev1t64 (>= 1.1.0), libudev1 (>= 183), libwacom9 (>= 2.18.0), libinput-bin (>= 1.32.0-1)
+Filename: ./libinput10_1.32.0-1_amd64.deb
+Size: 168372
+MD5sum: d35537a83a2e152cbeeab96bdb59fe32
+SHA1: 897065ae50e53a86bdd26bfac9a38403ba789528
+SHA256: 592f6cdba5146e1646dd4fba47df9b6dcb1df1363d1a0abe5eadd3e73e8e218a
+SHA512: c1b45cc9b7f76dc3d2267d3a5ab9bb62256c2d0ed6947dd07d36d827ff2678129c229c7fec46d989f01ae37c6217de18c4f6a7f8c8501090244db84ed4ecab4f
 Homepage: https://www.freedesktop.org/wiki/Software/libinput/
 Description: input device management and event handling library - shared library
  libinput is a library that handles input devices for display servers and
@@ -26294,19 +26294,19 @@ Description: JavaScript display engine for LaTeX and MathML
 
 Package: libjs-sphinxdoc
 Architecture: all
-Version: 9.2.0-1
+Version: 9.2.0-2
 Multi-Arch: foreign
 Priority: optional
 Section: javascript
 Source: sphinx
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
-Installed-Size: 273
-Filename: ./libjs-sphinxdoc_9.2.0-1_all.deb
-Size: 46768
-MD5sum: b27e735aa273b4890fa1515c620b1998
-SHA1: 1a45cf1b054b6941b7e4b557d3b27194967c928f
-SHA256: e575732adda03ea3a1026b4fcd4c16baf9f6bc7ff09d60d45606b674a710759b
-SHA512: 3c3b126ea16ea509ecb35c8a5c0ca2992d034d53924ab60062f5893c88df6fc6159883a97fd4553fbf075b40abd628f3a592f703273932f7c59bde99336c5629
+Installed-Size: 274
+Filename: ./libjs-sphinxdoc_9.2.0-2_all.deb
+Size: 46940
+MD5sum: 23caabdda7dd8e1216d08387d848e267
+SHA1: e63cbc013fc553070517b39001593d7442e56b95
+SHA256: 55f5f5986102d2e50e1e0b41daff11d4bcd4a5c7dda051f16aab821fc996c622
+SHA512: bd3fc2b5cd4f39b7b4105ac8ce039c8756cd574e14ade7268ff5cc65fb8fae9c7f78756f1b57a0c9f97ac422bad7f170f9eb4ab33bfb5bfa2fee70af2ff2072b
 Homepage: https://www.sphinx-doc.org/
 Description: JavaScript support for Sphinx documentation
  Sphinx is a tool for producing documentation for Python projects, using
@@ -47416,20 +47416,20 @@ Description: library to read temperature/voltage/fan sensors
 
 Package: libserializer-java
 Architecture: all
-Version: 1.1.6-6
+Version: 1.1.6-7
 Priority: optional
 Section: java
 Source: libserializer
 Maintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>
-Installed-Size: 34
+Installed-Size: 35
 Depends: libbase-java, libcommons-logging-java
-Filename: ./libserializer-java_1.1.6-6_all.deb
-Size: 21668
-MD5sum: f6cbb95809b5f3e7cfeb22a208ed7575
-SHA1: b7230772ed271fe87abdd682cef274228cde31c7
-SHA256: 1d4b036e108e168351c76336bef7a489a9b8ff120093f0b3143bb1ba619083f7
-SHA512: 3dc2d6bf02deda8c9f03f376e28583a5aadd85b66370ba71737ef1ddf8a0fa01e31dc7279df9fa841d0cea0f1d4e85ad818d25e064b222f862571f4b73e1e69f
-Homepage: http://jfreereport.sourceforge.net/
+Filename: ./libserializer-java_1.1.6-7_all.deb
+Size: 21736
+MD5sum: 6f10b4b0e84f82b13e38e42f406b562c
+SHA1: 12ae29ee4070aaf649c67b2c538e58eba110c0df
+SHA256: 41cf76ef247a9be456e6b9aa058a03abca73210146b3b6aec0802809789638ab
+SHA512: 21085897025d46487f3a68ed9e8036c6ceb6d8ab1c1ca9ecbea0febe71f9eea3dd3adddb2786fd491645e2abcae8816da4dd0e86752754e4cddfe5ab9775b2ae
+Homepage: https://jfreereport.sourceforge.net/
 Description: general serializaton framework
  This library module contains a general serialization framework. It simplifies
  the task of writing custom serialization handlers for non-serializable classes.
@@ -60199,21 +60199,21 @@ Description: Python3 version of the Olson timezone database
 
 Package: python3-pyxattr
 Architecture: amd64
-Version: 0.8.1-1+b9
+Version: 0.8.2-1
 Multi-Arch: same
 Priority: optional
 Section: python
-Source: python-pyxattr (0.8.1-1)
+Source: python-pyxattr
 Maintainer: Iustin Pop <iustin@debian.org>
-Installed-Size: 97
+Installed-Size: 96
 Depends: python3 (<< 3.16), python3 (>= 3.14~), libc6 (>= 2.4)
 Suggests: python-pyxattr-doc
-Filename: ./python3-pyxattr_0.8.1-1+b9_amd64.deb
-Size: 18320
-MD5sum: 02335bbc1e74f0c3f5a2498d4a32a513
-SHA1: 430e699e4161db13bea7176de77b575d5260e021
-SHA256: 539952987278a796cd9c10902629a0c87e8f4e8a06f0410df9e20ff883918a4d
-SHA512: c7dbee363fbe5e25751fae0fdd445caede5582416448247a00da99675675117e55f9a4b9957b277b0bf4013be48dfdd9ee3302d77eefec8f86dcca0fc787f751
+Filename: ./python3-pyxattr_0.8.2-1_amd64.deb
+Size: 18544
+MD5sum: 8fe5dc0f79ff5c66252618ba890f3d7a
+SHA1: 9ccc6c454189d0d2b431b9668b96d289a0b3a41d
+SHA256: 36a599a533fb896e84f4928b0111b1638ff74ad8f53027798b6c74ee80300a3b
+SHA512: 7c652fec5dfbbc31eda4fc91812b3195d54a677e8f1c7db477d52f8859496b59f3b24d06d27db652cb4d6f0312a92d8b5b42d1c88eaa938e9395137436f07532
 Homepage: https://pyxattr.k1024.org/
 Description: module for manipulating filesystem extended attributes (Python3)
  pyxattr is a Python interface to the libattr library. It allows
