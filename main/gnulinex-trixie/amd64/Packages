@@ -3301,20 +3301,19 @@ Description: lightweight plain-text editor written in Qt
 
 Package: ffmpegthumbnailer
 Architecture: amd64
-Version: 2.3.1+dfsg-1+b1
+Version: 2.4.2+dfsg-3
 Priority: optional
 Section: video
-Source: ffmpegthumbnailer (2.3.1+dfsg-1)
 Maintainer: Nicolas Mora <babelouest@debian.org>
-Installed-Size: 53
-Depends: libc6 (>= 2.38), libffmpegthumbnailer4v5 (>= 2.3.1+dfsg), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
+Installed-Size: 58
+Depends: libavutil61 (>= 7:9.1), libc6 (>= 2.38), libffmpegthumbnailer5 (>= 2.4.2+dfsg), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
 Suggests: libglib2.0-0
-Filename: ./ffmpegthumbnailer_2.3.1+dfsg-1+b1_amd64.deb
-Size: 17500
-MD5sum: 74dc304643503aa390c8cbcbea2e9a2c
-SHA1: 39a5cee5104c6f2104bcf44ecfda547ebd21de4c
-SHA256: 9559e44936953e33d3a261fc83ff08ae1c1ac8d2ed491940917e1ce76a29333d
-SHA512: e62aaeacf16c327b87a730177512775df5e2930d759cab79046b5f21c209f4a6ee264bbf8608192baaf910a5cdda6c2b0510cfbaceb765725908d22709e104f4
+Filename: ./ffmpegthumbnailer_2.4.2+dfsg-3_amd64.deb
+Size: 20168
+MD5sum: 8e7ea86a58e8b31a4628efcb74696bc9
+SHA1: f6ce027d070daee059a8293985ba2e6557c2913f
+SHA256: e0e9291bee943280a2f3eb4fec0d494123acf90829655342cf3d0cdcd3eea481
+SHA512: ed5ffb2fa12a6579b9449368486341fc66c5aa31610754c09f66d2ab4eeaa1f5a96f77c3550106ffbd5c979ca9add712bee0fb0302e6edb7e5a1bbc07d8b9e32
 Homepage: https://github.com/dirkvdb/ffmpegthumbnailer
 Description: fast and lightweight video thumbnailer
  FFmpegthumbnailer is a lightweight video thumbnailer that can be used by file
@@ -12899,20 +12898,20 @@ Commands: gwenview, gwenview_importer
 
 Package: heif-gdk-pixbuf
 Architecture: amd64
-Version: 1.23.7-2
+Version: 1.23.7-2+b1
 Multi-Arch: same
 Priority: optional
 Section: graphics
-Source: libheif
+Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 43
-Depends: libheif1 (= 1.23.7-2), libc6 (>= 2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.12.0)
-Filename: ./heif-gdk-pixbuf_1.23.7-2_amd64.deb
-Size: 13604
-MD5sum: acefa309498c7d3e085ace1165e0fa7e
-SHA1: 966542661855eadcd594167adf317dca7542ca60
-SHA256: 28023b5f3c1a7999c50ae0231824c1b5d7ccb45d8223d2ac84870b0e355a9e86
-SHA512: 7509317b5149b75508b68a4a52c4243e4c909622d11e38663b15c18748861377ad2621e5012664e5bc4a23e68e0225743fcdedaf060fc63b343eda1b5205aadc
+Installed-Size: 44
+Depends: libheif1 (= 1.23.7-2+b1), libc6 (>= 2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.12.0)
+Filename: ./heif-gdk-pixbuf_1.23.7-2+b1_amd64.deb
+Size: 13880
+MD5sum: baa5c8e94d5d2e0a2df35910da958da7
+SHA1: 851db3b7e1bf516f8f44aaa936cb2d2f207006d7
+SHA256: e081b3b1cea6a8e4c5f74dae82a75c510d73459b6f6ab891ebeff01a5d67aa53
+SHA512: 9eff45523174ab757ce8cdbdf24b92cc481c031adbec0c64faeb8010e005848637d48afb13c22a89941397409dbe324793ee4b2344f4ae3619e973181bbeeb9a
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - gdk-pixbuf loader
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -12930,20 +12929,20 @@ Description: HEIF and AVIF file format decoder and encoder - gdk-pixbuf loader
 
 Package: heif-thumbnailer
 Architecture: amd64
-Version: 1.23.7-2
+Version: 1.23.7-2+b1
 Multi-Arch: foreign
 Priority: optional
 Section: graphics
-Source: libheif
+Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 68
-Depends: libheif1 (= 1.23.7-2), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 13.1)
-Filename: ./heif-thumbnailer_1.23.7-2_amd64.deb
-Size: 23196
-MD5sum: 9879e40d1974a08e66da9500e0489ce1
-SHA1: 235b892638c6c5c2872d43b17976a281844500ab
-SHA256: 2a0a96afddaa52a7b5a0949c2e3a43069085eda6fb3885bc749aee43a77786d2
-SHA512: b41884a22b76b380447235495506ca2dd87111f4fa8563916379e1acfe731a48e1af170b8a5a185700f42d15fb701930dfb2423170340165a1c087e9ab0bce9c
+Installed-Size: 69
+Depends: libheif1 (= 1.23.7-2+b1), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 13.1)
+Filename: ./heif-thumbnailer_1.23.7-2+b1_amd64.deb
+Size: 23472
+MD5sum: e1b281468d9a38f374c288fb63806059
+SHA1: 32bdce7e0b6d2baa9d3fd1f6b7c599f012d625d2
+SHA256: 91eafffd0b9845db42d7e214a68ab69166f408c47b499a80e5ce1c72b0336f14
+SHA512: a11cb425e60e1632dc7d33815ca4041c5461e551119d453038af3047e7e9e1346a416841874784696a208bd23743870a0de2bbea2cc4872e91259e141325be1b
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - thumbnailer
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -16258,21 +16257,21 @@ Description: Development files for the assistive technology service provider
 
 Package: libavcodec-dev
 Architecture: amd64
-Version: 7:9.0.2-6+b1
+Version: 7:9.1-3
 Multi-Arch: same
 Priority: optional
 Section: libdevel
-Source: ffmpeg (7:9.0.2-6)
+Source: ffmpeg
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 28344
-Depends: libavcodec63 (= 7:9.0.2-6+b1), libavutil-dev (= 7:9.0.2-6+b1), libswresample-dev (= 7:9.0.2-6+b1)
+Installed-Size: 29067
+Depends: libavcodec63 (= 7:9.1-3), libavutil-dev (= 7:9.1-3), libswresample-dev (= 7:9.1-3)
 Recommends: libvdpau-dev
-Filename: ./libavcodec-dev_7%3a9.0.2-6+b1_amd64.deb
-Size: 8465188
-MD5sum: 6c1a92dda207730667074acf577eceb7
-SHA1: 65bbcdb11ee984dd17d5fcca403c35d434490db6
-SHA256: b15436ca106a6516daf24661a9ff62ab8200d3f9884c51bfa358378ba9cbcfed
-SHA512: ee8b2898a68f8bdf7d5c186f1815c224678b97d8eb2b61354748b614ca33010c8bd63fbeb26cb72c265ec0d2c1ccc6815ccc5cf2e5801d7f2899c4d425fdbb9f
+Filename: ./libavcodec-dev_7%3a9.1-3_amd64.deb
+Size: 8882424
+MD5sum: 09b3e0c623f7ea44dcfcb55993b5276b
+SHA1: 072aaabe8b3af11d178899aa263940449ce19c2e
+SHA256: 7350652d871c26d5eed904ff51d22cec08032e162dc246c9d73343ea93129d0c
+SHA512: d23adb26f83b23e30799cfec4aa045d1fd19d2b6fd5f2d8a4ef08fd227ee733f0e02b7506b882af60edb12cff70db93c458a4c64630bf03eb1ac6c0a659facd1
 Homepage: https://ffmpeg.org/
 Description: FFmpeg library with de/encoders for audio/video codecs - development files
  FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
@@ -16326,20 +16325,20 @@ Description: FFmpeg library with de/encoders for audio/video codecs - runtime fi
 
 Package: libavfilter-dev
 Architecture: amd64
-Version: 7:9.0.2-6+b1
+Version: 7:9.1-3
 Multi-Arch: same
 Priority: optional
 Section: libdevel
-Source: ffmpeg (7:9.0.2-6)
+Source: ffmpeg
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 10840
-Depends: libavcodec-dev (= 7:9.0.2-6+b1), libavfilter12 (= 7:9.0.2-6+b1), libavformat-dev (= 7:9.0.2-6+b1), libavutil-dev (= 7:9.0.2-6+b1), libswresample-dev (= 7:9.0.2-6+b1), libswscale-dev (= 7:9.0.2-6+b1)
-Filename: ./libavfilter-dev_7%3a9.0.2-6+b1_amd64.deb
-Size: 2743324
-MD5sum: 3abc419b4918259cde7d5a44601663ca
-SHA1: c9dfbff67cf71194eada12695d44d19e5de18ed3
-SHA256: 51a5511fa8ffc4c54d9a43f3a9e3070a4fb119c4c56e217979e2bbaa61b97187
-SHA512: e50a2c4f6e773b10a1fd92041f8f72d6924f341c592641d972b409514706643b4ebcaeeccb7c1bc915a1db54e5830c38f2894421f3d3642a9714f75a17d1ed71
+Installed-Size: 11007
+Depends: libavcodec-dev (= 7:9.1-3), libavfilter12 (= 7:9.1-3), libavformat-dev (= 7:9.1-3), libavutil-dev (= 7:9.1-3), libswresample-dev (= 7:9.1-3), libswscale-dev (= 7:9.1-3)
+Filename: ./libavfilter-dev_7%3a9.1-3_amd64.deb
+Size: 2850824
+MD5sum: 9a2d326493bc987bdab8bf2490689d05
+SHA1: d175b970edeb1143b5be10397718c3236212f4e0
+SHA256: a4dd8120b34891ca29e48bd52b070e02ce4c43fbec9b0c41301d96462d80cf7a
+SHA512: 29f3f1e1948cdcb1c467201441aeba2e212fc940dcadde2a0f6c8f7050f88526a663c8c2dce105ad220d19431647729246a481b526aa5fe8bfa1481ba68a0c16
 Homepage: https://ffmpeg.org/
 Description: FFmpeg library containing media filters - development files
  FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
@@ -16383,20 +16382,20 @@ Description: FFmpeg library containing media filters - runtime files
 
 Package: libavformat-dev
 Architecture: amd64
-Version: 7:9.0.2-6+b1
+Version: 7:9.1-3
 Multi-Arch: same
 Priority: optional
 Section: libdevel
-Source: ffmpeg (7:9.0.2-6)
+Source: ffmpeg
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 6564
-Depends: libavcodec-dev (= 7:9.0.2-6+b1), libavformat63 (= 7:9.0.2-6+b1), libavutil-dev (= 7:9.0.2-6+b1), libswresample-dev (= 7:9.0.2-6+b1)
-Filename: ./libavformat-dev_7%3a9.0.2-6+b1_amd64.deb
-Size: 1598880
-MD5sum: d4b36980e2a0cff9facaca6e80f89d20
-SHA1: 6b1924b58be17378042ad904718727182c8c614c
-SHA256: edaf85335123e474acf060b265dfac82f2bd786183bc826693e99e25867af575
-SHA512: 59496603b56b9f890a0ab1069d2021df0d5bc1a3676e43a8e6c080ed8f779e970df5920bf42440d58f85d7a8b9613a85fed64e0cb65320acbb517b6e44321b2f
+Installed-Size: 6751
+Depends: libavcodec-dev (= 7:9.1-3), libavformat63 (= 7:9.1-3), libavutil-dev (= 7:9.1-3), libswresample-dev (= 7:9.1-3)
+Filename: ./libavformat-dev_7%3a9.1-3_amd64.deb
+Size: 1641736
+MD5sum: aee86346e3aa8e3251f2f3ffb8168706
+SHA1: c10efcb5501df0430b46bb0aa47a217ee2133f87
+SHA256: 13ea44ca3dbbc991460d68410b43f1e04591c5f463fad6682a9a4afc622cc986
+SHA512: 98b3b38a3a6a0c64f74d76faab6344a427044ce5532f1c1c833acabadc38d9ce275f9a79da47a717f075304d51febb5e33f3c3dc3ddfced2a15e970dd746016a
 Homepage: https://ffmpeg.org/
 Description: FFmpeg library with (de)muxers for multimedia containers - development files
  FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
@@ -16466,20 +16465,20 @@ Description: Library for handling .avif files
 
 Package: libavutil-dev
 Architecture: amd64
-Version: 7:9.0.2-6+b1
+Version: 7:9.1-3
 Multi-Arch: same
 Priority: optional
 Section: libdevel
-Source: ffmpeg (7:9.0.2-6)
+Source: ffmpeg
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 2689
-Depends: libavutil61 (= 7:9.0.2-6+b1)
-Filename: ./libavutil-dev_7%3a9.0.2-6+b1_amd64.deb
-Size: 630592
-MD5sum: 76ccd22fbeccaf454d796207eadea976
-SHA1: eabc7296c8be6bb9173486cedf66d63be292ab86
-SHA256: 4b64271fd5c3cd6773f13e03c6a59ed368baf0a5849adc01c26e554a89b06369
-SHA512: 5e59dbc584ca05161fe97c6115267473bd9c18d78730199d2c16faf9b20dd01dc567b31e051418c1d6c838f4d08ebceea7f1e79e42d1e7fab13172df21e372c0
+Installed-Size: 2742
+Depends: libavutil61 (= 7:9.1-3)
+Filename: ./libavutil-dev_7%3a9.1-3_amd64.deb
+Size: 640064
+MD5sum: 888b90f4a3bb5a694864a72c7bc26e8c
+SHA1: e1c3b6f9e767ddf4d6ff082053e8903a59d7a952
+SHA256: ac21446451e09a18592a0073140148854aaef607917f6777b0dbf6f502174ac2
+SHA512: 6042505040cded24579b0028d5d2c3edf5cb1bb8fc4d8672752e73750234cfa13b93daefd8cb85b30ed6e30ce7e38cb4b885c82560e737ae3ef472df18f6fecb
 Homepage: https://ffmpeg.org/
 Description: FFmpeg library with functions for simplifying programming - development files
  FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
@@ -25220,20 +25219,20 @@ Description: OpenType text shaping engine (shared library)
 
 Package: libheif-plugin-aomenc
 Architecture: amd64
-Version: 1.23.7-2
+Version: 1.23.7-2+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: libheif
+Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 90
-Depends: libheif1 (= 1.23.7-2), libaom3 (>= 3.2.0), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
-Filename: ./libheif-plugin-aomenc_1.23.7-2_amd64.deb
-Size: 32552
-MD5sum: 8feb86f604d885f25a0462be5b74fbbf
-SHA1: 75eb43fc32eea4c7187b396f7d1a8e0206452157
-SHA256: cca7e512c7793a6fd26559c5e913c21b85bec8490ebb177ab4335a533010bca6
-SHA512: c273464c6c4cebf6b3864ed63159a8d321f0059e579924fb7a3acc62c06e75fcdd0a034326a19284c459e8b201c8eea454851ffda6983b2903b55cfe70d4d0f1
+Installed-Size: 91
+Depends: libheif1 (= 1.23.7-2+b1), libaom3 (>= 3.2.0), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Filename: ./libheif-plugin-aomenc_1.23.7-2+b1_amd64.deb
+Size: 32924
+MD5sum: c5b75f8df0e009779f754200c906a0cf
+SHA1: 8219fd6330fb6f3f09fab136c01495d319174d98
+SHA256: f641d68bfd9e6ff0303426da981f5a3134330de54c6b3f51ff2c424c3b68f5d8
+SHA512: d908f3406a562baf440b61ee785713ccfe127ec9ceb33fd08d005028ab1fa9721d3a651055c1e642c388cb44e8ffde584847714838996ec040dfdf53add2bf08
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - aomenc plugin
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -25252,20 +25251,20 @@ Description: HEIF and AVIF file format decoder and encoder - aomenc plugin
 
 Package: libheif-plugin-dav1d
 Architecture: amd64
-Version: 1.23.7-2
+Version: 1.23.7-2+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: libheif
+Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 62
-Depends: libheif1 (= 1.23.7-2), libc6 (>= 2.14), libdav1d7 (>= 0.1.0), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
-Filename: ./libheif-plugin-dav1d_1.23.7-2_amd64.deb
-Size: 22880
-MD5sum: b65190ee2f6ae1c100a9c4e60978cd76
-SHA1: 2aabf6ac63a9a24b363e8b359d6fdf549b4523d8
-SHA256: d7760fc86aa3a7155070a2ae44f960e07aa8ef4c33cdfee0eb22fc1508591515
-SHA512: e05495dfe3a02b1febb3f8e366b1d757cab24c5224a39af01209e9d71d94b70a2a2576e91d773d421989dd56f44cd2136553cf898c304744a81d2603c49ae965
+Installed-Size: 63
+Depends: libheif1 (= 1.23.7-2+b1), libc6 (>= 2.14), libdav1d7 (>= 0.1.0), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Filename: ./libheif-plugin-dav1d_1.23.7-2+b1_amd64.deb
+Size: 23168
+MD5sum: 4bd1d7d84dc00bf2ff933b6a4c5a75e9
+SHA1: b2abfdaf28fe934366e61458b682f492cfbc23d9
+SHA256: f640eba20a86593fd5cdb197ae54ceb545dcf209d8b15ff2a89949e0057599c3
+SHA512: 102ca5e4c76b2e08faef4b3de8c6f6c56c7b57beef1238b339f69275efa26ec5fb92e19dcc3cc7fe5f18901d93ecceec9f605132de998ca233a1f3537f1e9b94
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - dav1d plugin
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -25284,20 +25283,20 @@ Description: HEIF and AVIF file format decoder and encoder - dav1d plugin
 
 Package: libheif-plugin-j2kdec
 Architecture: amd64
-Version: 1.23.7-2
+Version: 1.23.7-2+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: libheif
+Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 70
-Depends: libheif1 (= 1.23.7-2), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libopenjp2-7 (>= 2.0.0), libstdc++6 (>= 13)
-Filename: ./libheif-plugin-j2kdec_1.23.7-2_amd64.deb
-Size: 23800
-MD5sum: 97e4820fca6d930072907565b8278b35
-SHA1: df383b2855d4bcb75032c40d15bbdfc2061a7c68
-SHA256: 6ff925d16391a98f94b2e8c81c2757dea55c56fab0ed1f6aaba32f7f561d350c
-SHA512: 413faa6ed9c43110a02ad71c5b9d93636659921fdd066cc05524720185ec797cc9809ec9f220e56f2a99c97d022c3b1fc4d7e25e6ae6c1b336941ce0c91cef24
+Installed-Size: 71
+Depends: libheif1 (= 1.23.7-2+b1), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libopenjp2-7 (>= 2.0.0), libstdc++6 (>= 13)
+Filename: ./libheif-plugin-j2kdec_1.23.7-2+b1_amd64.deb
+Size: 24072
+MD5sum: 5619232d1e978e3987fa0958e035a0a8
+SHA1: 7092ef11d08d0594f5397742a08d39f8de0e07a9
+SHA256: 2d545fa029ab588c7d63c75c07056f04969ad13141b536e50b2221bca84b8f6a
+SHA512: 48d6b9835a399d23421cc2644a57a22247df144d1fa742e967c8f671da160a1b6e3403f08f842f02e2f31b4125c3a666997a39da24991d7ef9ecc87fa2922aa3
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - j2kdec plugin
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -25317,20 +25316,20 @@ Description: HEIF and AVIF file format decoder and encoder - j2kdec plugin
 
 Package: libheif-plugin-libde265
 Architecture: amd64
-Version: 1.23.7-2
+Version: 1.23.7-2+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: libheif
+Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 58
-Depends: libheif1 (= 1.23.7-2), libc6 (>= 2.14), libde265-0 (>= 1.1.1), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
-Filename: ./libheif-plugin-libde265_1.23.7-2_amd64.deb
-Size: 20532
-MD5sum: de08d5b2981779c3f3ef54108e3a2990
-SHA1: 36836cc454c0b176999e44457cfbb35f7518a7ad
-SHA256: 8446ebfb31002c8a7a23f9f662df3f9ef222d024af8eb432f469d1b84ea61ee7
-SHA512: 46f41a9e661515dbeae653beb26085738fd9e2a22920875e7e77f887c2c6c95476cedeaf60168cab7484f222c1ca2a7f69d379af2885eb7df309faa7cfb94a96
+Installed-Size: 59
+Depends: libheif1 (= 1.23.7-2+b1), libc6 (>= 2.14), libde265-0 (>= 1.1.1), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Filename: ./libheif-plugin-libde265_1.23.7-2+b1_amd64.deb
+Size: 20820
+MD5sum: 156cf799daa8a6a3f9d40931e5f49732
+SHA1: 80e527debca8e6d1dc383aa7f8375aacc8ac961b
+SHA256: bce14c7f98c31e18bd2136d31d201e7657595cff89adcaf2e6b73bbf6466a4a1
+SHA512: bc71d751c9df16c63f659bea556c05beca9f04451f7e7a9df868ad3202485f29286dd87e8374f03a12b6ba3f67aa62eb2d602c4e8fee8e35b173eb0bea4a5b11
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - libde265 plugin
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -25350,20 +25349,20 @@ Description: HEIF and AVIF file format decoder and encoder - libde265 plugin
 
 Package: libheif-plugin-x265
 Architecture: amd64
-Version: 1.23.7-2
+Version: 1.23.7-2+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: libheif
+Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 78
-Depends: libheif1 (= 1.23.7-2), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13), libx265-216 (>= 4.2)
-Filename: ./libheif-plugin-x265_1.23.7-2_amd64.deb
-Size: 28876
-MD5sum: fcea83c03521929a66ba5a2713637cc1
-SHA1: ae1e4b2d37282af1bcaa0f0d864a9f8c4588d667
-SHA256: f06c9ee89eeec5323cb636ecbea4dbc12ad651a6a106a4275e6e0bcbfd8452f2
-SHA512: 0098c7e9611a38a8d9c8a1be8f354a112ac5d8389dd7f9964a54b97e9acca043b4ab299224823e58e74ea5bb23fc1f9c7a30ef898054bd4e574c8c2d8f814aaf
+Installed-Size: 79
+Depends: libheif1 (= 1.23.7-2+b1), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13), libx265-217 (>= 4.3)
+Filename: ./libheif-plugin-x265_1.23.7-2+b1_amd64.deb
+Size: 29156
+MD5sum: 89a5eec157ecd51803f6ae480fa19d7c
+SHA1: 13b055304cda0472b511137d104ccf04b0173b55
+SHA256: 52fc7a5fd7c9d450913e5abd45b196f0e9d3927ddba16114deddd2fab7cf273b
+SHA512: 3a8b4e8c71cb08078fc951cedd950b36287e5f3847b4fa63cda8e56399db480b3bfe48f11cead0340244dec34c160685889145a0bf2430b401916822e66d2932
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - x265 plugin
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -25382,22 +25381,22 @@ Description: HEIF and AVIF file format decoder and encoder - x265 plugin
 
 Package: libheif1
 Architecture: amd64
-Version: 1.23.7-2
+Version: 1.23.7-2+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: libheif
+Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 2901
-Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsharpyuv0 (>= 1.6.0), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4), libheif-plugin-libde265 (= 1.23.7-2), libheif-plugin-dav1d (= 1.23.7-2) | libheif-plugin-aomdec (= 1.23.7-2)
-Recommends: libheif-plugin-x265 (= 1.23.7-2), libheif-plugin-aomenc (= 1.23.7-2)
-Suggests: libheif-plugin-ffmpegdec (= 1.23.7-2), libheif-plugin-jpegdec (= 1.23.7-2), libheif-plugin-jpegenc (= 1.23.7-2), libheif-plugin-j2kdec (= 1.23.7-2), libheif-plugin-j2kenc (= 1.23.7-2), libheif-plugin-kvazaar (= 1.23.7-2), libheif-plugin-rav1e (= 1.23.7-2), libheif-plugin-svtenc (= 1.23.7-2)
-Filename: ./libheif1_1.23.7-2_amd64.deb
-Size: 902892
-MD5sum: 179168ca8a8011e79fe89b5ac32b617e
-SHA1: 95d636b71a8012b7811a4c3491fd02a6073cff23
-SHA256: 7223aa246fdbbedd3b5b0e7c0ec3a14eb0d31de65f533d95b29028340acabf4d
-SHA512: ddc2288bc36dd360394e6e6d9040febdfbd85f963f171cb688fb1b36a81dffdf9f884c646918b222f94bdc6f02f0ce652a9221c930e77780b4775415b90bce36
+Installed-Size: 2902
+Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsharpyuv0 (>= 1.6.0), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4), libheif-plugin-libde265 (= 1.23.7-2+b1), libheif-plugin-dav1d (= 1.23.7-2+b1) | libheif-plugin-aomdec (= 1.23.7-2+b1)
+Recommends: libheif-plugin-x265 (= 1.23.7-2+b1), libheif-plugin-aomenc (= 1.23.7-2+b1)
+Suggests: libheif-plugin-ffmpegdec (= 1.23.7-2+b1), libheif-plugin-jpegdec (= 1.23.7-2+b1), libheif-plugin-jpegenc (= 1.23.7-2+b1), libheif-plugin-j2kdec (= 1.23.7-2+b1), libheif-plugin-j2kenc (= 1.23.7-2+b1), libheif-plugin-kvazaar (= 1.23.7-2+b1), libheif-plugin-rav1e (= 1.23.7-2+b1), libheif-plugin-svtenc (= 1.23.7-2+b1)
+Filename: ./libheif1_1.23.7-2+b1_amd64.deb
+Size: 903024
+MD5sum: ce42ed2a54da73d52ddb9d3cdca47f98
+SHA1: 969cabdef34ac633c62e8906c09ed9fb00e59b74
+SHA256: 0e7a8b07552214ce6a7d9180c17a9c0edbfa89e1b931759a8631a4d8d677bfb0
+SHA512: cfc899550e0d6655fabcb78e1427390586f2b4fd1f2f058308af019aae47a8f67dfb103f50479a76d3f91a1f0500f4dc16d42f0253db32550d57dc93c3d228e3
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - shared library
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -48208,20 +48207,20 @@ Description: Scalable Video Technology for AV1 (libsvtav1enc shared library)
 
 Package: libswresample-dev
 Architecture: amd64
-Version: 7:9.0.2-6+b1
+Version: 7:9.1-3
 Multi-Arch: same
 Priority: optional
 Section: libdevel
-Source: ffmpeg (7:9.0.2-6)
+Source: ffmpeg
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 411
-Depends: libavutil-dev (= 7:9.0.2-6+b1), libswresample7 (= 7:9.0.2-6+b1)
-Filename: ./libswresample-dev_7%3a9.0.2-6+b1_amd64.deb
-Size: 125044
-MD5sum: 71171bd8747915209f3dd27ecf6d9fad
-SHA1: ac911336b8ab90cee060adea7311f4f0708805fa
-SHA256: c0e7fbab1b2c204963ae572f3a91428984fe5cd4ddc9fd45da8f85bde3bb587c
-SHA512: 62e06be5c7a6fc6e8bc18882f0f24210391109875c403881e39be5d3c435d6c1e1a83fb3d02640b4ffb16651aa3d3610361491259af098b1969d79c64edf6fee
+Installed-Size: 418
+Depends: libavutil-dev (= 7:9.1-3), libswresample7 (= 7:9.1-3)
+Filename: ./libswresample-dev_7%3a9.1-3_amd64.deb
+Size: 125100
+MD5sum: 44883932b4e26021f98c2b6c88f89a37
+SHA1: 411bc976ccaed47fd60a4ed3d1b07104d79cb54b
+SHA256: c21f86a0e537b6b87a3034d4db6cc482f34f4fc63e44884ae8dc2ec57ceefc46
+SHA512: c9c30472854fd7d0fe1e1f4b900b48344fc6d46af7cc87b66c15f073f061387d47b4082a483181287e4b73d111ef90cd7342b7066190cb23a5ba9a5e1d2962ac
 Homepage: https://ffmpeg.org/
 Description: FFmpeg library for audio resampling, rematrixing etc. - development files
  FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
@@ -48296,20 +48295,20 @@ Description: FFmpeg library for audio resampling, rematrixing etc. - runtime fil
 
 Package: libswscale-dev
 Architecture: amd64
-Version: 7:9.0.2-6+b1
+Version: 7:9.1-3
 Multi-Arch: same
 Priority: optional
 Section: libdevel
-Source: ffmpeg (7:9.0.2-6)
+Source: ffmpeg
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 2830
-Depends: libavutil-dev (= 7:9.0.2-6+b1), libswscale10 (= 7:9.0.2-6+b1)
-Filename: ./libswscale-dev_7%3a9.0.2-6+b1_amd64.deb
-Size: 623588
-MD5sum: bf6cdc902a47611793918ff147f0f436
-SHA1: f62aa229883c70e77e47717d5a49670a90c4ef0c
-SHA256: 9a33322c23511fd05d30f719f29adbd36d744e1df2d8a22d615d3a07a874b72e
-SHA512: 32faa67a4c506d2b9a468f97752e940236bdbcd6312a1c92e2c3253d88b8d5c4999801e5bda316cfc33259925c88209bfdbe0b21d787eee0fef15fa311050336
+Installed-Size: 2979
+Depends: libavutil-dev (= 7:9.1-3), libswscale10 (= 7:9.1-3)
+Filename: ./libswscale-dev_7%3a9.1-3_amd64.deb
+Size: 633388
+MD5sum: b545ab9d7a570d23ca2310d6495af34a
+SHA1: c7b820df63c2499a887df3ca08e7643f0298dbf8
+SHA256: bd065ddbad4eb775bc61f9ca528543f53f035e47da4cea2be152946ace5259c1
+SHA512: df28681425a6ca10c9d8a0992280198a2c18ae55cbd2e66b65e2ea0b909aae79124574b73137e1087bc2f4ddf8ec1e915f4f4d05141ad53a6c6af816d8f7bd4b
 Homepage: https://ffmpeg.org/
 Description: FFmpeg library for image scaling and various conversions - development files
  FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
@@ -49557,23 +49556,23 @@ Description: TPM2 Software stack library - TSS and TCTI libraries
 
 Package: libtumbler-1-0t64
 Architecture: amd64
-Version: 4.20.2-1
+Version: 4.20.2-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: tumbler
+Source: tumbler (4.20.2-1)
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 102
-Provides: libtumbler-1-0 (= 4.20.2-1)
+Installed-Size: 103
+Provides: libtumbler-1-0 (= 4.20.2-1+b1)
 Depends: libc6 (>= 2.33), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.56.0), libxfce4util7 (>= 4.17.1~)
 Breaks: libtumbler-1-0 (<< 4.20.2-1)
 Replaces: libtumbler-1-0
-Filename: ./libtumbler-1-0t64_4.20.2-1_amd64.deb
-Size: 33000
-MD5sum: 0e101e2ab2554de8f306e6c5cfc3e498
-SHA1: 6c42fe9c7805ecbe9b3d889564f10a64e0e0ca2e
-SHA256: 34058b1c51f367b30cf3c1068f4a37033f7a38c3beb217ca3515339940970341
-SHA512: e16f2cf065083b0b95f3775f92665d57c04de5448b0d72153ba85927571d133a29115ca76d3946620695096d605999a015a1ec57866c72fb2f274ec2abc1edb0
+Filename: ./libtumbler-1-0t64_4.20.2-1+b1_amd64.deb
+Size: 34388
+MD5sum: 1c318e836f4834143e8332688983a5ce
+SHA1: 7492c11a6bbb9434b8a65a2a1debdd21e65ffd58
+SHA256: 5bf816cb7b5e8e63edde0e164d5f6dfd213bc126e047bd4e2f5a63417257c466
+SHA512: fe660143c8e3f3464bcf8a5ecebd1839c2cfd6830010012b3bca1f349380dfff50c57708fcdbed5b360bad3104b19bae57a8fbe45139feb49501fd2d10b9a5b9
 Homepage: https://docs.xfce.org/xfce/thunar/tumbler
 Description: library for tumbler, a D-Bus thumbnailing service
  Tumbler is a D-Bus service for applications to request thumbnails for various
@@ -49751,20 +49750,19 @@ Description: line breaking library for Unicode (shared library)
 
 Package: libunicode-map-perl
 Architecture: amd64
-Version: 0.112-13+b7
+Version: 0.112-14
 Priority: optional
 Section: perl
-Source: libunicode-map-perl (0.112-13)
 Maintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>
 Installed-Size: 784
 Depends: libc6 (>= 2.4), perl (>= 5.44.0-3), perlapi-5.44.0
 Suggests: libwww-perl
-Filename: ./libunicode-map-perl_0.112-13+b7_amd64.deb
-Size: 145000
-MD5sum: 20526ea9fa91c785f8181ba40d806eb3
-SHA1: f1dbb485fdbfc1e84d477abad3746df6110bd597
-SHA256: 33034e8aef3ac6bf6e46496acf3b352c6065f41ef0167539bae5c191aff30a19
-SHA512: 66b9615cf7096d9b12c6f164ed8a1cf545b935c957b48f1c7c3596c7120a8b442beb3f79c758a77365d3a8e39ad0d20e7fcce77db74b4642fbe637f337647c83
+Filename: ./libunicode-map-perl_0.112-14_amd64.deb
+Size: 144896
+MD5sum: d47ad9c2d554990d5c8661452dc1802c
+SHA1: 4c730ef99397080bbecf1b59b1dc7c4e458dd0f3
+SHA256: 538db4c1084abf1f2806d2a6b0fae8877c5e06438b40635fe365ce54b8d5e162
+SHA512: d296fd2907240a4757262e99038fcc63a331219732d2f5ddf2105c3c15cada002849217523b580678067a56c22d66c635291f537261cf78eebe8db45e79c1385
 Homepage: https://metacpan.org/release/Unicode-Map
 Description: Perl module for mapping charsets from and to UTF16 Unicode
  This module converts strings from and to 2-byte Unicode UCS2 format.
@@ -50028,20 +50026,20 @@ Description: library for parsing the visio file structure
 
 Package: libvlc-bin
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Multi-Arch: same
 Priority: optional
 Section: video
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 164
+Installed-Size: 163
 Depends: libc6 (>= 2.34), libvlc5 (>= 3.0.24)
-Filename: ./libvlc-bin_3.0.24-4+b1_amd64.deb
-Size: 94316
-MD5sum: 13b58339c0a3e25afae26cd7762f2a5e
-SHA1: d4e60da6a36916d0eeff4420c92cd4cfc9100117
-SHA256: 4fc65fb5892ecd9a898f5efbf64b007648ba7df883a8fe49cbe3a1e910eb97f2
-SHA512: 8dc768d7bd94bb2af88e26ae5cadebbb73212dcbe0875b543915806c36312d5726d327e3b1a13786a91e10566b7f56ce2fc7a7596bb1573d1598ee9a99c82695
+Filename: ./libvlc-bin_3.0.24-6_amd64.deb
+Size: 94108
+MD5sum: e62d39cb8f071a69a64c066fae08108c
+SHA1: 509dca5c8f6a9b8076c35639842ce67639de2132
+SHA256: 2381f2ce13e8f0b13e42fc490d9b5b7976eceaef1cb72b5042741bc4e7317298
+SHA512: 3aefccd71e6981ccd11fd47ad8858f1adad9df8ddda82fabb7ae8b1536a9b2364b7c5a08c38a7ff29528e8002356fb4e7199d1d0b2de6ef3a5136c6500bcffdb
 Homepage: https://www.videolan.org/vlc/
 Description: tools for VLC's base library
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -50052,21 +50050,21 @@ Description: tools for VLC's base library
 
 Package: libvlc5
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 307
+Installed-Size: 306
 Depends: libc6 (>= 2.34), libvlccore9 (>= 3.0.24)
-Recommends: libvlc-bin (= 3.0.24-4+b1)
-Filename: ./libvlc5_3.0.24-4+b1_amd64.deb
-Size: 145824
-MD5sum: 7f9f96dfa8dcc2761f249fec4a128285
-SHA1: 69658bba2bbf90ab99ef2bcbe28586ebc3c4684d
-SHA256: 0cdc5450b4cf6f8109977e2ca5724e44f71e836d1746e1aba0ad780811fbbb15
-SHA512: dc4a23011cdcaf46238bab5dc0671e029183f0f68c00ddc7c6ac1147d53be22db402504aedff293a7237f374c6d85f2387ee55161313c4cea4e18958ed9695e6
+Recommends: libvlc-bin (= 3.0.24-6)
+Filename: ./libvlc5_3.0.24-6_amd64.deb
+Size: 145688
+MD5sum: 4b87448d2d338a0b743f07e6c562bb3e
+SHA1: 95b1bea170305497a8acf8b4fc31b4295b5baceb
+SHA256: 82bd18767605a44714d1d42830776a46a2092d512a51cca7a6a0fa2531e7a761
+SHA512: ab7039e21807f7c85f07082f80930699aa5fd829edd3339779ac75a32c80dbba1d446b01b30c3029b971d2279cc917a07fc5e1802a74f7295f677f806d9e484f
 Homepage: https://www.videolan.org/vlc/
 Description: multimedia player and streamer library
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -50078,22 +50076,22 @@ Description: multimedia player and streamer library
 
 Package: libvlccore9
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 1314
+Installed-Size: 1313
 Provides: vlc-plugin-abi-3-0-0ft64
 Depends: libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libidn12 (>= 1.13)
 Recommends: libproxy-tools
-Filename: ./libvlccore9_3.0.24-4+b1_amd64.deb
-Size: 537724
-MD5sum: ef25d0e412092276b49894288bcc7a01
-SHA1: f561fe9c815f845ebdab3513328b32dca227b19d
-SHA256: b33f611109af8612daf33db4da5d5ebbbe68b11378ecb487133e25b8679a4876
-SHA512: f5b390ea864cbae8ce208eabdfab954fa952a651f7c7d92c6c827ee7c84f9f30f0e82f09371de894ee6bc291c1d924f13f5832257d0485490649536094032aa0
+Filename: ./libvlccore9_3.0.24-6_amd64.deb
+Size: 537816
+MD5sum: 86715a57a5f389ca8578a54e60c9353a
+SHA1: 054310139ddb522dad6f97caa55658f7f7e5526d
+SHA256: 4aae10b19bfcbd6f0d151a374ead7c0302bdb5fb3d6e24fee8aa8518233eb3ad
+SHA512: e7c5cfe4fa20c70f05cef08eab60266f1fdf321d90f26714e9155821b0cca37f86e77bcd206576588d0f18480cb7a52fa350f68f0e54e5f13570d423c2af832f
 Homepage: https://www.videolan.org/vlc/
 Description: base library for VLC and its modules
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -71560,19 +71558,20 @@ Description: D-Bus thumbnailing service (common files)
 
 Package: tumbler
 Architecture: amd64
-Version: 4.20.2-1
+Version: 4.20.2-1+b1
 Priority: optional
 Section: xfce
+Source: tumbler (4.20.2-1)
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 379
+Installed-Size: 384
 Depends: tumbler-common (= 4.20.2-1), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libfreetype6 (>= 2.2.1), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.68.0), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0), libjpeg62-turbo (>= 1.3.1), libpng16-16t64 (>= 1.6.46), libpoppler-glib8t64 (>= 0.85.0), libtumbler-1-0t64 (>= 4.17.2), libxfce4util7 (>= 4.17.1)
 Suggests: tumbler-plugins-extra
-Filename: ./tumbler_4.20.2-1_amd64.deb
-Size: 89104
-MD5sum: b6113e918946daaf5148329f8f2d2c79
-SHA1: 95f05cd0b5c58e29ba1cfbf76fc4cf42d486a3cc
-SHA256: bd77d83052be86eeb029733bb7ee8c58b1dc60499b3e90cac649190e01d00e89
-SHA512: 82ce9202810c8a8a12166a461a5488a19264f8ea25d02646de3c0d34f26b82cba746531c1b3b965d234e6f22a57dfb89a5bc7301477cf8d218de8c0afd58961d
+Filename: ./tumbler_4.20.2-1+b1_amd64.deb
+Size: 92804
+MD5sum: 999bc7241714bfc7a4a2ee14a908247b
+SHA1: 5676ee44921d8d12fc16f46e412263d70989dfdd
+SHA256: c53827d74f3499afc4be066fd57b5c18defef42f0cf580e093ef6a8fe3a68c6a
+SHA512: a6871e44208f1302c7e3af094d279b74ae04fb19107766c466c1367679eeeb915b616909a972368791d58ad9e16ed04b669008e594c3ead44f5cc72c16778f61
 Homepage: https://docs.xfce.org/xfce/thunar/tumbler
 Description: D-Bus thumbnailing service
  Tumbler is a D-Bus service for applications to request thumbnails for various
@@ -71973,19 +71972,19 @@ Description: Vi IMproved - enhanced vi editor
 
 Package: vlc-bin
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Priority: optional
 Section: video
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 181
-Depends: libvlc-bin (= 3.0.24-4+b1), libc6 (>= 2.38), libvlc5 (>= 3.0.24)
-Filename: ./vlc-bin_3.0.24-4+b1_amd64.deb
-Size: 100288
-MD5sum: 3ed5296bcdfd4c2a0dc3f2bb9fbdbffd
-SHA1: 0a9fc6ac603ff701bb79ee6a5340bbbc623a1752
-SHA256: acf8b5b28f9b97a0f18c2aac237adf98a7b14115d48f34f58ec9c5c89d996dcb
-SHA512: d9e088404acfe7d0b2fab502587cc46f68ec89d8985d4b21f96a4f5c64e6160304e2a1595f89e4e33dcc1a1f99d0fe9656dfc60a853413c84520c68443bbf4be
+Installed-Size: 180
+Depends: libvlc-bin (= 3.0.24-6), libc6 (>= 2.38), libvlc5 (>= 3.0.24)
+Filename: ./vlc-bin_3.0.24-6_amd64.deb
+Size: 100072
+MD5sum: 2486bb5ee69d8647e3af8d9b5f2690b3
+SHA1: 9b4e2f1f9f33d80983eacfff387454afd1100b79
+SHA256: f6b4abff4d73c2519c0cdd24de0dfb20f182c9e67fd6db8b91a9632d833a3a8d
+SHA512: 06e1a6c3ce6bbb6581761c2120629376374afa236a4f5af02c022ca2e2b0f23a19619df311822168c4ae338ae0a0b33b805ef3070e0d6b1ab3b6a06451bf7aeb
 Homepage: https://www.videolan.org/vlc/
 Description: binaries from VLC
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -71997,19 +71996,19 @@ Commands: cvlc, nvlc, rvlc, vlc, vlc-wrapper
 
 Package: vlc-data
 Architecture: all
-Version: 3.0.24-4
+Version: 3.0.24-6
 Multi-Arch: foreign
 Priority: optional
 Section: video
 Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 945
-Filename: ./vlc-data_3.0.24-4_all.deb
-Size: 412680
-MD5sum: 74aef8712aa214c788b4b3f06428a95a
-SHA1: 128c82eff203a496fe1645a38268aafe82122067
-SHA256: 8c9911efcf83650e13d3a114395b7ac3a0246f14852cab92a67595fe2059f93f
-SHA512: f90c1070e16f2d60bee155a576d707caec6a8f9408e1fe3717a46711579c51a53113a6bb4a9d03ae7b214bdacbf14ceec5b45b5b024757f902ca6c5edf740b1f
+Filename: ./vlc-data_3.0.24-6_all.deb
+Size: 412756
+MD5sum: 9061525a28288ae164304d3707b69bcc
+SHA1: 169d4c6a2750f047d822727e362c45c7f5196ba3
+SHA256: f7116798d500243294b7bb96b6a1ec70fa93c57976946397387b4f617a78713c
+SHA512: ce5c2ae9993a7469d9d7e74f10010643f7d2ab6f669ff05b55a5450f94d80bb843e7467a50c02a180897390b58a1d30c66cdba9d264bfaa34cc62484a5992480
 Homepage: https://www.videolan.org/vlc/
 Description: common data for VLC
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -72021,19 +72020,19 @@ Description: common data for VLC
 
 Package: vlc-l10n
 Architecture: all
-Version: 3.0.24-4
+Version: 3.0.24-6
 Multi-Arch: foreign
 Priority: optional
 Section: localization
 Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 43307
-Filename: ./vlc-l10n_3.0.24-4_all.deb
-Size: 6397528
-MD5sum: ace3cb263f51fc648d794e49f49e8608
-SHA1: 90ae1d55a135810c0adf4a909fdfc8066b51f13a
-SHA256: 190a25864da39b74d927b65b8d18ac9356a70d21f4337353a24325e7feb0cd40
-SHA512: b616b4f4bf16bb6cca80b879442209bbe3bfcddd24d6914c95b24d6eb9c729ac34d3a273e6a26cf58d3b9a59e1d41a8d0472df985d4038a889e549fe27d0ae4b
+Filename: ./vlc-l10n_3.0.24-6_all.deb
+Size: 6397192
+MD5sum: fdda2ac64978ffd7522872a89178f636
+SHA1: e00ed7f0d34743f1d133182a0781c60d4554d9f6
+SHA256: 9406718e378b1387f3d007ec380bcd226f219100cbcef13efbf0adf0698d9018
+SHA512: 56b0ca5b7be70add1bd8339c6d4a9758e85b5ef59a0dbe650f28b72d31e267c15a42b92cb2f73ee629b51e4d4dc0563ea06950c40f3b16e51d8d135e8725af25
 Homepage: https://www.videolan.org/vlc/
 Description: translations for VLC
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -72044,21 +72043,21 @@ Description: translations for VLC
 
 Package: vlc-plugin-access-extra
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Multi-Arch: same
 Priority: optional
 Section: video
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 300
-Depends: vlc-plugin-abi-3-0-0ft64, libbasicusageenvironment2 (>= 2026.10.29), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgroupsock33 (>= 2026.10.29), liblivemedia122 (>= 2026.10.29), libsrt1.5-gnutls (>= 1.5.7), libstdc++6 (>= 5), libusageenvironment3 (>= 2026.10.29), libvlccore9 (>= 3.0.24), libvncclient1 (>= 0.9.10), libxcb-composite0, libxcb-shm0, libxcb1 (>= 1.6)
+Installed-Size: 299
+Depends: vlc-plugin-abi-3-0-0ft64, libbasicusageenvironment2 (>= 2026.11.22), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libgroupsock33 (>= 2026.11.22), liblivemedia122 (>= 2026.11.22), libsrt1.5-gnutls (>= 1.5.7), libstdc++6 (>= 5), libusageenvironment3 (>= 2026.11.22), libvlccore9 (>= 3.0.24), libvncclient1 (>= 0.9.10), libxcb-composite0, libxcb-shm0, libxcb1 (>= 1.6)
 Enhances: vlc
-Filename: ./vlc-plugin-access-extra_3.0.24-4+b1_amd64.deb
-Size: 139756
-MD5sum: bb8116d2a2e90db6db1abc50010a4651
-SHA1: 0cdcef0ddd34a09c91a5b318d19857718ba0281b
-SHA256: 65bcfd6c3bb3b8b30072b03c6da2d0f8b57e6ab764ac4fdaba1fff48437fe3da
-SHA512: 679e3c97a42b299d0df0edc88324852be87d5db393d13610d092da48d5a8761053bda761d5831677f372f6c761da3511926442c40351929a8b8c7bc60d114dea
+Filename: ./vlc-plugin-access-extra_3.0.24-6_amd64.deb
+Size: 139608
+MD5sum: 7f7ed5dd2fd13eb41dccad0a0386ec10
+SHA1: 71f594e501605cb5d33a0cefde8340e2edb3e786
+SHA256: 99ce4db0f3029c436380c985d3859223ca4b79240ec742121bdc6321815d8a59
+SHA512: b481c3d7bc992e1ec5251a9287af4d8fad27d2badde53fb8a510f593d22ac5d949086489d298ad899079c4cca485fda1b1e71672b42ff0a021fd680125b74429
 Homepage: https://www.videolan.org/vlc/
 Description: multimedia player and streamer (extra access plugins)
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -72069,22 +72068,22 @@ Description: multimedia player and streamer (extra access plugins)
 
 Package: vlc-plugin-base
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Multi-Arch: same
 Priority: optional
 Section: video
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 13284
-Depends: vlc-data (= 3.0.24-4), vlc-plugin-abi-3-0-0ft64, libarchive13t64 (>= 3.1.2), libaribb24-0t64 (>= 1.0.3), libasound2t64 (>= 1.0.27), libass9 (>= 1:0.13.6), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libavc1394-0 (>= 0.5.3), libavcodec63 (>= 7:9.0.2), libavformat63 (>= 7:9.0.2), libavutil61 (>= 7:9.0.2), libbluray4 (>= 1:1.0.0), libc6 (>= 2.43), libcairo2 (>= 1.13.1), libcddb2 (>= 1.3.2), libchromaprint1 (>= 1.3.2), libdav1d7 (>= 1.1.0), libdbus-1-3 (>= 1.10), libdc1394-25 (>= 2.2.6), libdvbpsi10 (>= 1.3.0), libdvdnav4 (>= 6.1.0), libdvdread8t64 (>= 6.1.0), libebml5 (>= 1.4.7), libfaad2 (>= 2.7), libflac14 (>= 1.5.0), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libfribidi0 (>= 1.0.0), libgcc-s1 (>= 3.4), libgcrypt20 (>= 1.12.0), libglib2.0-0t64 (>= 2.28.0), libgnutls30t64 (>= 3.8.4), libgpg-error0 (>= 1.14), libharfbuzz0b (>= 0.9.4), libixml22 (>= 1:1.14.0), libjpeg62-turbo (>= 1.3.1), libkate1 (>= 0.3.0), liblirc-client0t64 (>= 0.10.2), liblua5.4-0 (>= 5.4.6), libmatroska7 (>= 1.7.2), libmpcdec6 (>= 1:0.1~r435), libmpg123-0t64 (>= 1.28.0), libmtp9t64 (>= 1.1.0), libncursesw6 (>= 6), libnfs14 (>= 1.9.7), libogg0 (>= 1.1.0), libopenmpt-modplug1 (>= 0.8.9), libopus0 (>= 1.3~beta+20180516), libpng16-16t64 (>= 1.6.46), libprotobuf-lite32t64 (>= 3.21.12), libpulse0 (>= 1.0), libraw1394-11 (>= 2.1.2), libresid-builder0c2a (>= 2.1.1), librist4 (>= 0.2.6+dfsg), librsvg2-2 (>= 2.14.4), libsamplerate0 (>= 0.1.7), libsecret-1-0 (>= 0.7), libshine3 (>= 3.1.0), libshout3 (>= 2.2.2), libsidplay2 (>= 2.1.1), libsoxr0 (>= 0.1.2), libspatialaudio2 (>= 0.4.1), libspeex1 (>= 1.2~), libspeexdsp1 (>= 1.2.1), libssh2-1t64 (>= 1.2.8), libstdc++6 (>= 14), libswscale10 (>= 7:9.0.2), libsystemd0, libtag2 (>= 2.0), libtheoradec2 (>= 1.2), libtheoraenc2 (>= 1.2), libtinfo6 (>= 6), libtwolame0 (>= 0.3.6), libudev1 (>= 183), libupnp22 (>= 1:1.14.0), libva-drm2 (>= 1.1.0), libva2 (>= 2.2.0), libvlccore9 (>= 3.0.24), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), libx264-165 (>= 2:0.165.3223+git20250910.0480cb0), libx265-216 (>= 4.2), libxcb-keysyms1 (>= 0.4.1), libxcb1, libxml2-16 (>= 2.14.1), libzvbi0t64 (>= 0.2.35), zlib1g (>= 1:1.1.4)
+Installed-Size: 13217
+Depends: vlc-data (= 3.0.24-6), vlc-plugin-abi-3-0-0ft64, libarchive13t64 (>= 3.1.2), libaribb24-0t64 (>= 1.0.3), libasound2t64 (>= 1.0.27), libass9 (>= 1:0.13.6), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libavc1394-0 (>= 0.5.3), libavcodec63 (>= 7:9.1), libavformat63 (>= 7:9.1), libavutil61 (>= 7:9.1), libbluray4 (>= 1:1.0.0), libc6 (>= 2.43), libcairo2 (>= 1.13.1), libcddb2 (>= 1.3.2), libchromaprint1 (>= 1.3.2), libdav1d7 (>= 1.1.0), libdbus-1-3 (>= 1.10), libdc1394-25 (>= 2.2.6), libdvbpsi10 (>= 1.3.0), libdvdnav4 (>= 6.1.0), libdvdread8t64 (>= 6.1.0), libebml5 (>= 1.4.7), libfaad2 (>= 2.7), libflac14 (>= 1.5.0), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libfribidi0 (>= 1.0.0), libgcc-s1 (>= 3.4), libgcrypt20 (>= 1.12.0), libglib2.0-0t64 (>= 2.28.0), libgnutls30t64 (>= 3.8.4), libgpg-error0 (>= 1.14), libharfbuzz0b (>= 0.9.4), libixml22 (>= 1:1.14.0), libjpeg62-turbo (>= 1.3.1), libkate1 (>= 0.3.0), liblirc-client0t64 (>= 0.10.2), liblua5.4-0 (>= 5.4.6), libmatroska7 (>= 1.7.2), libmpcdec6 (>= 1:0.1~r435), libmpg123-0t64 (>= 1.28.0), libmtp9t64 (>= 1.1.0), libncursesw6 (>= 6), libnfs14 (>= 1.9.7), libogg0 (>= 1.1.0), libopenmpt-modplug1 (>= 0.8.9), libopus0 (>= 1.3~beta+20180516), libpng16-16t64 (>= 1.6.46), libprotobuf-lite32t64 (>= 3.21.12), libpulse0 (>= 1.0), libraw1394-11 (>= 2.1.2), libresid-builder0c2a (>= 2.1.1), librist4 (>= 0.2.6+dfsg), librsvg2-2 (>= 2.14.4), libsamplerate0 (>= 0.1.7), libsecret-1-0 (>= 0.7), libshine3 (>= 3.1.0), libshout3 (>= 2.2.2), libsidplay2 (>= 2.1.1), libsoxr0 (>= 0.1.2), libspatialaudio2 (>= 0.4.1), libspeex1 (>= 1.2~), libspeexdsp1 (>= 1.2.1), libssh2-1t64 (>= 1.2.8), libstdc++6 (>= 14), libswscale10 (>= 7:9.1), libsystemd0, libtag2 (>= 2.0), libtheoradec2 (>= 1.2), libtheoraenc2 (>= 1.2), libtinfo6 (>= 6), libtwolame0 (>= 0.3.6), libudev1 (>= 183), libupnp22 (>= 1:1.14.0), libva-drm2 (>= 1.1.0), libva2 (>= 2.2.0), libvlccore9 (>= 3.0.24), libvorbis0a (>= 1.1.2), libvorbisenc2 (>= 1.1.2), libx264-165 (>= 2:0.165.3223+git20250910.0480cb0), libx265-217 (>= 4.3), libxcb-keysyms1 (>= 0.4.1), libxcb1, libxml2-16 (>= 2.14.1), libzvbi0t64 (>= 0.2.35), zlib1g (>= 1:1.1.4)
 Recommends: xdg-utils
 Suggests: libdvdcss2
-Filename: ./vlc-plugin-base_3.0.24-4+b1_amd64.deb
-Size: 3268816
-MD5sum: 969f20bdd8bf821fc68e06304f1ccee1
-SHA1: 1cbd058fff64038b442847f8d6e0aaf484c77d6b
-SHA256: 6cae96e4f63c73a8b571fc463eb4ebe5b2ac17745770ce7aed8b3281ae390ccc
-SHA512: 057ae76c801caa0297b830c2a6245850ff22487a3a987bf257d80cbe8072cb0ee2682403782450206dcc3d8a62d3c1d800c90dac7ec6702b8ebb4bffe603ffd9
+Filename: ./vlc-plugin-base_3.0.24-6_amd64.deb
+Size: 3245640
+MD5sum: 03a4aa8693464d125b8e146cc7c7a9fa
+SHA1: 6b1f57fd64c4ff2f43c23c446d5251c00514a38d
+SHA256: 0843ac1775c816ce9bae9b5e171f1a6319e37779a16e86294d894cc179dc99fb
+SHA512: 17b15999f996b80ec6ba84e238118649ad7145deca5a52bf5474caa0705d778556e25625d00ac07bc98ab6ef4e22d242a30dd26766a44ffbbfe59fe01263992d
 Homepage: https://www.videolan.org/vlc/
 Description: multimedia player and streamer (base plugins)
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -72096,21 +72095,21 @@ Description: multimedia player and streamer (base plugins)
 
 Package: vlc-plugin-notify
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Multi-Arch: same
 Priority: optional
 Section: video
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 162
+Installed-Size: 161
 Depends: vlc-plugin-abi-3-0-0ft64, libc6 (>= 2.8), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.12.0), libgtk-3-0t64 (>= 3.0.0), libnotify4 (>= 0.7.0), libvlccore9 (>= 3.0.24)
 Enhances: vlc
-Filename: ./vlc-plugin-notify_3.0.24-4+b1_amd64.deb
-Size: 95516
-MD5sum: c0f170b7fcf272cf1922f0b50fb3fc75
-SHA1: 0be47fbccaddfe15efc6e8849c6f61c039b280e0
-SHA256: eb0f2c81fda859fa05b4efee0a9f5b5e2d018b153371a449237259321c9986ee
-SHA512: 4943f1c41ce2d820df125fd42c0132f6448e3bdf89fbff82d383cf9a651c0adf01acad70fb866a90cab087124044037d9b8a805c8b35ee7cbad70cee8fb5a365
+Filename: ./vlc-plugin-notify_3.0.24-6_amd64.deb
+Size: 95308
+MD5sum: 5df0df38939d67da7b365a9db1e139d0
+SHA1: 7a3663422315f399590fd473af2d78dc0a0914fc
+SHA256: a3559a2948d4d54932e4965b08be4bf2f3e520196daf3ef344f0b5ce67f2f9d9
+SHA512: 7b262e5e611a6a7768a36fca33e71319b1ff3bee30727c4b9bf3b228693e5e3b79069e71ff24a89a27973636a01bff3e05ecd89e8c0737301bf6726714af8b6a
 Homepage: https://www.videolan.org/vlc/
 Description: LibNotify plugin for VLC
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -72122,21 +72121,21 @@ Description: LibNotify plugin for VLC
 
 Package: vlc-plugin-qt
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Multi-Arch: same
 Priority: optional
 Section: video
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 4147
+Installed-Size: 4150
 Depends: qt6-svg-plugins, vlc-plugin-abi-3-0-0ft64, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6svg6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 14), libvlccore9 (>= 3.0.24), libx11-6
 Recommends: vlc-bin
-Filename: ./vlc-plugin-qt_3.0.24-4+b1_amd64.deb
-Size: 1310436
-MD5sum: 71ec69f28e0fc467b587b242c4cc98c6
-SHA1: dfbbc87dd1e9d2008651331d0e137901e28abd4b
-SHA256: c20d55d698a81d8b6ee02451d0daef1ae0631188d2b394cc21d552b4cb43588a
-SHA512: 685ae582721bbf44de71748c6ec51413d947e0b8bc430e4b780148b7522441154b2b742d1a4a32b3a3d9f7117bfb5e5f454161147fe5a9b8aa25ca8fe4e8ffad
+Filename: ./vlc-plugin-qt_3.0.24-6_amd64.deb
+Size: 1311920
+MD5sum: 67f5ea05171d8d58dfc7795746775ac2
+SHA1: f82a8cc53f255cf2566d29566ea54812732f1e3c
+SHA256: 01b6682c7266e7d40d2e23869632657fad5ea80f6537f5f7c4eaf5120d872908
+SHA512: 86e84abbb6f6ba1df0f08deebde292316343f8932066bb73dc558fd28d10e9a0d722d2e753b4abd79ccaca83b4180d275e6e892bf453ced47696a80dcab7ab7b
 Homepage: https://www.videolan.org/vlc/
 Description: multimedia player and streamer (Qt plugin)
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -72148,21 +72147,21 @@ Commands: qvlc
 
 Package: vlc-plugin-samba
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Multi-Arch: same
 Priority: optional
 Section: video
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 162
+Installed-Size: 161
 Depends: vlc-plugin-abi-3-0-0ft64, libc6 (>= 2.8), libsmbclient0 (>= 2:4.0.3+dfsg1), libvlccore9 (>= 3.0.24)
 Enhances: vlc
-Filename: ./vlc-plugin-samba_3.0.24-4+b1_amd64.deb
-Size: 96408
-MD5sum: 9289485deb7d665c0ce921409d37a732
-SHA1: 57c0cae1c756182854c30a6162b3081cb229083d
-SHA256: 337fd455d4ef330cec6676922854ba4d12dba9557727640ff4288cc51a1af1aa
-SHA512: dc21dc0517c7420dc424a03235b2f69402b88f6212f22faf497310d2d201b221b1b111683e0a440630dc77429f352758985b1220d99bef4f28825288deb33b22
+Filename: ./vlc-plugin-samba_3.0.24-6_amd64.deb
+Size: 96184
+MD5sum: 7821c193a9765046846243633ee0526a
+SHA1: e7d9606e40a131c8b862480ef0f05a4cdc0d2e9f
+SHA256: 3ff3df79586556a0dc6510bb16d4eec69e84994444008180b031d4e3352db937
+SHA512: 539f72d7660a14912ed9382f26258dc0b1ce409ae4a8e3c5ca52a08a2b0ee5ae043c3d54fb00cc97b37686582236c1923d53a52ef4b83db01715d3d347ff36c3
 Homepage: https://www.videolan.org/vlc/
 Description: Samba plugin for VLC
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -72173,22 +72172,22 @@ Description: Samba plugin for VLC
 
 Package: vlc-plugin-skins2
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Multi-Arch: same
 Priority: optional
 Section: video
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 1289
-Depends: fonts-freefont-ttf, vlc-plugin-qt (= 3.0.24-4+b1), vlc-plugin-abi-3-0-0ft64, libc6 (>= 2.43), libfreetype6 (>= 2.2.1), libfribidi0 (>= 0.19.2), libgcc-s1 (>= 3.0), libstdc++6 (>= 13), libvlccore9 (>= 3.0.24), libx11-6, libxext6, libxinerama1 (>= 2:1.1.4), libxpm4
+Installed-Size: 1288
+Depends: fonts-freefont-ttf, vlc-plugin-qt (= 3.0.24-6), vlc-plugin-abi-3-0-0ft64, libc6 (>= 2.43), libfreetype6 (>= 2.2.1), libfribidi0 (>= 0.19.2), libgcc-s1 (>= 3.0), libstdc++6 (>= 13), libvlccore9 (>= 3.0.24), libx11-6, libxext6, libxinerama1 (>= 2:1.1.4), libxpm4
 Recommends: vlc-bin
 Enhances: vlc
-Filename: ./vlc-plugin-skins2_3.0.24-4+b1_amd64.deb
-Size: 593764
-MD5sum: 3a72a41f78a0e5b064aaf40c50919508
-SHA1: 1484326b7fe88b2591ccaa3b2a6adcbd12a1583e
-SHA256: 8e6732305c8db950c0c3bb66e87656f1ba199019d53249f69b3c5bb77003f6d0
-SHA512: b52c8c903e36d1d00483bcba6857f92dcde16f0bd5f6550ce0f2b91b42624b960e1697c2a6f00eb578a62ebe0c27e437a68bcac6eb315ef484680e6c11e737a9
+Filename: ./vlc-plugin-skins2_3.0.24-6_amd64.deb
+Size: 593580
+MD5sum: d79ca537e72df87d46591cd8bd166ea7
+SHA1: 19895c8e6b37770fc69fe03202115cb0a581fe08
+SHA256: b721a5cd20999aa0ff5c4b80e13fce80da78ae89e50dc1b59bd086cc7097dcf9
+SHA512: 8640a0fae8a85fc991a8e44a6d35f3c7bf770f97c5d95cbecfe386e23299272cba934cadd8335890d941a8b4980df43f21e7df8c00aceab2f3d6f498c45c7a89
 Homepage: https://www.videolan.org/vlc/
 Description: multimedia player and streamer (Skins2 plugin)
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -72200,21 +72199,21 @@ Commands: svlc
 
 Package: vlc-plugin-video-output
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Multi-Arch: same
 Priority: optional
 Section: video
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 903
-Depends: vlc-plugin-abi-3-0-0ft64, libaa1 (>= 1.4p5), libavcodec63 (>= 7:9.0.2), libavutil61 (>= 7:9.0.2), libc6 (>= 2.34), libegl1, libgl1, libgles2, libva-drm2 (>= 1.1.0), libva-wayland2 (>= 1.3.0), libva-x11-2 (>= 1.0.3), libva2 (>= 2.2.0), libvlccore9 (>= 3.0.24), libwayland-client0 (>= 1.20.0), libwayland-egl1 (>= 1.15.0), libx11-6, libxcb-keysyms1 (>= 0.4.1), libxcb-shm0, libxcb-xv0 (>= 1.2), libxcb1
+Installed-Size: 902
+Depends: vlc-plugin-abi-3-0-0ft64, libaa1 (>= 1.4p5), libavcodec63 (>= 7:9.1), libavutil61 (>= 7:9.1), libc6 (>= 2.34), libegl1, libgl1, libgles2, libva-drm2 (>= 1.1.0), libva-wayland2 (>= 1.3.0), libva-x11-2 (>= 1.0.3), libva2 (>= 2.2.0), libvlccore9 (>= 3.0.24), libwayland-client0 (>= 1.20.0), libwayland-egl1 (>= 1.15.0), libx11-6, libxcb-keysyms1 (>= 0.4.1), libxcb-shm0, libxcb-xv0 (>= 1.2), libxcb1
 Enhances: vlc
-Filename: ./vlc-plugin-video-output_3.0.24-4+b1_amd64.deb
-Size: 239688
-MD5sum: 7a8ac67f6aa5ce23a35592325c02c95e
-SHA1: 40296c0fb896b58f5def8b62cede91db21d5cd64
-SHA256: fd986f4b23b6830373f580b9574b2daa60b934729886af835ab8f7502c8d5c38
-SHA512: 55a49b0d831eb301d4d906fd87873a3ade4b5cc332bf04d904c5d6cd240349fbe591cc3ca5a9527ac1c63460f1804fe4d4090f7b8c1332c15e1f1819fc98c677
+Filename: ./vlc-plugin-video-output_3.0.24-6_amd64.deb
+Size: 239668
+MD5sum: e7e6c9701de4858898ff8e94bb860dc3
+SHA1: 7de4f93f19b3a395118e1047a15e4e639a891bfa
+SHA256: 7566a8787c7f47365f4a3b87649e4ccd1e1d760f7097948d226741ccaf2a8f3f
+SHA512: 6c9c81bf7e4cc10fc61414778af768c6d93c01bad1d87bf8eff0b7560f25bba429558fe97eb2e3be8dd7a49f3b86a947c30482f16731fc73330ec81f042ff1ee
 Homepage: https://www.videolan.org/vlc/
 Description: multimedia player and streamer (video output plugins)
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -72225,21 +72224,21 @@ Description: multimedia player and streamer (video output plugins)
 
 Package: vlc-plugin-video-splitter
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Multi-Arch: same
 Priority: optional
 Section: video
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 222
+Installed-Size: 221
 Depends: vlc-plugin-abi-3-0-0ft64, libc6 (>= 2.38), libvlccore9 (>= 3.0.24), libxcb-randr0 (>= 1.1), libxcb1
 Enhances: vlc
-Filename: ./vlc-plugin-video-splitter_3.0.24-4+b1_amd64.deb
-Size: 114168
-MD5sum: 58bf824dac932aa2febc158c824bc0bf
-SHA1: cfe30f94b49fb350157e4e4e3bdcfc1c95652e67
-SHA256: 327206420133d79f74bf48ef7524e21a8af1e2092a48278bf9ba36535e628421
-SHA512: 65bee1bfb79b0d0efc9c2d4cd41a4dfd5346a416ab2452e5a7de569c53d423e0cb6a8290e79a744b5cd9d224d02bf1c58043ba1ee6db7eb1d41d9ff4fb0ae734
+Filename: ./vlc-plugin-video-splitter_3.0.24-6_amd64.deb
+Size: 113964
+MD5sum: f6079288c51cc9f7d2ab683408c9e802
+SHA1: 865678131368deacc04881d5eaffee9b2c8e4e31
+SHA256: f12eee1ba9f09f07e310bae137a236e847f88063e6b00a8b5fad879a63b98cf5
+SHA512: 0eb61b064f690ab4a0a1e66f0e4cea0f90af457a757fc7841046ccd4e14af1fff9f65a5fd9f0db2c04051d629ce9ca88583517e0002eb14d4c1a72b127bd34b4
 Homepage: https://www.videolan.org/vlc/
 Description: multimedia player and streamer (video splitter plugins)
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -72250,21 +72249,21 @@ Description: multimedia player and streamer (video splitter plugins)
 
 Package: vlc-plugin-visualization
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Multi-Arch: same
 Priority: optional
 Section: video
-Source: vlc (3.0.24-4)
+Source: vlc
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 224
+Installed-Size: 223
 Depends: vlc-plugin-abi-3-0-0ft64, libc6 (>= 2.29), libgl1, libvlccore9 (>= 3.0.24)
 Enhances: vlc
-Filename: ./vlc-plugin-visualization_3.0.24-4+b1_amd64.deb
-Size: 116880
-MD5sum: 74b4b05508a8f12e9af95cfd32975878
-SHA1: a295db236bc5b6add4a19178b3907bdaba95ef42
-SHA256: 65f4e9d4762c9cca8cf272177c9ae89c0f039bf10d09d33506b50a03b1403699
-SHA512: 6dbc6a7f5876b942de86ace25f946073e4166fad04e540f5ed1db8fcd8a95867debca249bdc8361f923ff5b80260c7ae23431508c81ffe48cca540d9d3d1c422
+Filename: ./vlc-plugin-visualization_3.0.24-6_amd64.deb
+Size: 116592
+MD5sum: 872434544489002416ac869233f31116
+SHA1: 6ea675e17961e0a776eace7b7acb0782deeb6d12
+SHA256: bdb78f4c474940923a5561eb7beacaadcd939e0869c669fed1a2aaeb7d177849
+SHA512: 1d10e47bc01ece298f423c60ef4d774b4b3f50180fe72939c69917c9623ef6069b7f3d178e60597f429db19a117dc90fb9e333c603457436c6fe7df4921a9683
 Homepage: https://www.videolan.org/vlc/
 Description: multimedia player and streamer (visualization plugins)
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
@@ -72275,22 +72274,21 @@ Description: multimedia player and streamer (visualization plugins)
 
 Package: vlc
 Architecture: amd64
-Version: 3.0.24-4+b1
+Version: 3.0.24-6
 Priority: optional
 Section: video
-Source: vlc (3.0.24-4)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 200
+Installed-Size: 199
 Provides: mp3-decoder
-Depends: vlc-bin (= 3.0.24-4+b1), vlc-plugin-base (= 3.0.24-4+b1), vlc-plugin-qt (= 3.0.24-4+b1), vlc-plugin-video-output (= 3.0.24-4+b1)
-Recommends: vlc-l10n (= 3.0.24-4), vlc-plugin-access-extra (= 3.0.24-4+b1), vlc-plugin-notify (= 3.0.24-4+b1), vlc-plugin-samba (= 3.0.24-4+b1), vlc-plugin-skins2 (= 3.0.24-4+b1), vlc-plugin-video-splitter (= 3.0.24-4+b1), vlc-plugin-visualization (= 3.0.24-4+b1)
-Suggests: vlc-plugin-fluidsynth (= 3.0.24-4+b1), vlc-plugin-jack (= 3.0.24-4+b1), vlc-plugin-pipewire, vlc-plugin-svg (= 3.0.24-4+b1)
-Filename: ./vlc_3.0.24-4+b1_amd64.deb
-Size: 113440
-MD5sum: 989e906d91cba40bc89ebff9dd4008bd
-SHA1: dacd5a9c0fc0e99e93dfc16b722199eb1aaf5d22
-SHA256: 99cebc50309753e1a430fffcd63b374a841d2e21ef812981ec843188c1ada6c4
-SHA512: 78e000c2111febeff49aa985737039f8675ac19fe91f2e1131560b47df3153b52ffe02f918bd4a75769e7f741d900e51944a38c0a4bf4fb4cd35411c5ea69a1c
+Depends: vlc-bin (= 3.0.24-6), vlc-plugin-base (= 3.0.24-6), vlc-plugin-qt (= 3.0.24-6), vlc-plugin-video-output (= 3.0.24-6)
+Recommends: vlc-l10n (= 3.0.24-6), vlc-plugin-access-extra (= 3.0.24-6), vlc-plugin-notify (= 3.0.24-6), vlc-plugin-samba (= 3.0.24-6), vlc-plugin-skins2 (= 3.0.24-6), vlc-plugin-video-splitter (= 3.0.24-6), vlc-plugin-visualization (= 3.0.24-6)
+Suggests: vlc-plugin-fluidsynth (= 3.0.24-6), vlc-plugin-jack (= 3.0.24-6), vlc-plugin-pipewire, vlc-plugin-svg (= 3.0.24-6)
+Filename: ./vlc_3.0.24-6_amd64.deb
+Size: 113236
+MD5sum: 4f165ee4c07096644afd527baf8a5bc8
+SHA1: 24ec5addf35422b64bcea4b006ce0563e51991d3
+SHA256: b29ccdd63855f696344abb86cbb5fe57dc2c05f94c05e8326cc3c5f31b8a9b53
+SHA512: 2956b31856ebd35224ba5e05a00a23e1faf6b9993b4a028851d08b9af58e53b4dd24f8cee3a98a3a5bb0c5113178b32a63f6e32595f26395684a69871659acda
 Homepage: https://www.videolan.org/vlc/
 Description: multimedia player and streamer
  VLC is the VideoLAN project's media player. It plays MPEG, MPEG-2, MPEG-4,
