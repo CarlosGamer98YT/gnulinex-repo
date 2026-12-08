@@ -1254,20 +1254,20 @@ Description: highly efficient file backup system based on git
 
 Package: ca-certificates-java
 Architecture: all
-Version: 20260311
+Version: 20260312
 Multi-Arch: foreign
 Priority: optional
 Section: java
 Maintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>
-Installed-Size: 42
+Installed-Size: 47
 Depends: ca-certificates (>= 20210120)
 Breaks: openjdk-11-jre-headless (<< 11.0.19+7~1~), openjdk-17-jre-headless (<< 17.0.8~6-3~), openjdk-18-jre-headless (<< 18.0.2+9-2ubuntu1~), openjdk-19-jre-headless (<< 19.0.2+7-0ubuntu4~), openjdk-20-jre-headless (<< 20.0.1+9~1~), openjdk-21-jre-headless (<< 21~9ea-1~), openjdk-8-jre-headless (<< 8u382~b04-2~)
-Filename: ./ca-certificates-java_20260311_all.deb
-Size: 11248
-MD5sum: f4ae076856998e5d37b881dcd7b0b558
-SHA1: 7edea9c0af8183c916bbb03680c3ca233bd83c0e
-SHA256: de01abcce708367be1be32babfe0a97ad1d4d2f56b274c55848b20650b25695a
-SHA512: 3032c42dd1a517a6de2c6f0026063e1a1e4d906e61992b39ec33407ffff69616904513440ba9ff33a9c96d009903b83034075b278945fd655a15a4b05cdc495c
+Filename: ./ca-certificates-java_20260312_all.deb
+Size: 12920
+MD5sum: c1897aaa2baf1758b4b5c0dc55648afa
+SHA1: 12a64c01422912bd94b525e64ebed63695448e18
+SHA256: 052671bc58e49adcc6661a514144d1b772621dbe035632c551f95d5ad2e63587
+SHA512: 5e5af6bb5dacb87b19a9233dc4c290bcead014363dec482fbe40eed592f4e537845f582541242f70277713e419dcae0baf954080e79049340f78229043c2b7ce
 Description: Common CA certificates (JKS keystore)
  This package uses the hooks of the ca-certificates package to update the
  cacerts JKS keystore used for many java runtimes.
@@ -7959,20 +7959,20 @@ Description: Introspection data for GIRepository library
 
 Package: gir1.2-girepository-3.0
 Architecture: amd64
-Version: 2.90.1-2
+Version: 2.90.2-1
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: glib2.0
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 109
-Depends: gir1.2-glib-2.0 (= 2.90.1-2), libgirepository-2.0-0 (= 2.90.1-2)
-Filename: ./gir1.2-girepository-3.0_2.90.1-2_amd64.deb
-Size: 45004
-MD5sum: 4e34675b40bfe6219bed7fe8c27920cd
-SHA1: 2eb304a3627091fe177ebdb48c927d5488f0e0ba
-SHA256: 863ad8fbe11b0ee37770c17a98c00faf488ab2e8bad254b27439dd43257f9253
-SHA512: 5ebf480a9d35d895b42cb5a93fad091b554a611ffb1249645168dc7d79ae4d6379aef3041e5850f54cef5a9b0ec39bcc3cf026f506a8922dea9e3d9983cf60a7
+Depends: gir1.2-glib-2.0 (= 2.90.2-1), libgirepository-2.0-0 (= 2.90.2-1)
+Filename: ./gir1.2-girepository-3.0_2.90.2-1_amd64.deb
+Size: 45340
+MD5sum: c3c41afbc4213fa3db15d2efcf3cfd34
+SHA1: 5b4023b11e28d9f781a8d675202a43b3f17c97fb
+SHA256: 1efeb26d9cd155e3031eedeb08e781d58720733fcfea3f7f978d9b61d459c67f
+SHA512: a64c246f41209c6ee720ce098af08dcffe08d61eac494bd609f910c48d801ec2ee23387882595d0c2fecbc0ecfc630ac11ba99172e38d48d749f0f86cd4d1117
 Homepage: https://gitlab.gnome.org/GNOME/glib
 Description: Introspection data for GIRepository library, API version 3.0
  GObject Introspection is a project for providing machine readable
@@ -7987,23 +7987,23 @@ Description: Introspection data for GIRepository library, API version 3.0
 
 Package: gir1.2-glib-2.0-dev
 Architecture: amd64
-Version: 2.90.1-2
+Version: 2.90.2-1
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: glib2.0
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 11648
-Provides: gir1.2-gio-2.0-dev (= 2.90.1-2), gir1.2-giounix-2.0-dev (= 2.90.1-2), gir1.2-glibunix-2.0-dev (= 2.90.1-2), gir1.2-gmodule-2.0-dev (= 2.90.1-2), gir1.2-gobject-2.0-dev (= 2.90.1-2)
-Depends: gir1.2-glib-2.0 (= 2.90.1-2)
+Installed-Size: 11649
+Provides: gir1.2-gio-2.0-dev (= 2.90.2-1), gir1.2-giounix-2.0-dev (= 2.90.2-1), gir1.2-glibunix-2.0-dev (= 2.90.2-1), gir1.2-gmodule-2.0-dev (= 2.90.2-1), gir1.2-gobject-2.0-dev (= 2.90.2-1)
+Depends: gir1.2-glib-2.0 (= 2.90.2-1)
 Breaks: libgirepository-1.0-1 (<< 1.78.1-3~), libgirepository1.0-dev (<< 1.78.1-7~)
 Replaces: libgirepository1.0-dev (<< 1.78.1-7~)
-Filename: ./gir1.2-glib-2.0-dev_2.90.1-2_amd64.deb
-Size: 908196
-MD5sum: 6a939750232a1bd93740442dd1d4c73c
-SHA1: e6bed5fe44f9beae29fda53a314c772124e74bcb
-SHA256: 5536b0b34ec800d666f58cc2ea16ec25af9b2e8609e84d4fc8d5c131e90da12c
-SHA512: 9aa826e9352a2549a5183f3a0bb9a726e6539667a722f7eed264a4c4a9e558f6901bf56b8b4b430bd92c754027281f0d1d6ff6361d634911783b3d02d63b68cc
+Filename: ./gir1.2-glib-2.0-dev_2.90.2-1_amd64.deb
+Size: 908616
+MD5sum: 89d4f4537b5f95b498b92d5f7db22dbc
+SHA1: 1544a6264a6f3e46e85184e1e0628a3af50b8e62
+SHA256: 64ca465238c6dad2421ce9865c3d72ce6b63031a32088db5bbff16ced7501d4e
+SHA512: 390558056cfcf65c5cf160a952c17a24ed6195864f3a34fab8d641702b1687264bddf09eceef94182c9fb240a860141b25d40f6efd6b97efbb78120e69a78fc2
 Homepage: https://gitlab.gnome.org/GNOME/glib
 Description: GIR XML for GLib, GObject, Gio and GModule
  GObject Introspection is a project for providing machine readable
@@ -8018,22 +8018,22 @@ Description: GIR XML for GLib, GObject, Gio and GModule
 
 Package: gir1.2-glib-2.0
 Architecture: amd64
-Version: 2.90.1-2
+Version: 2.90.2-1
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: glib2.0
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 748
-Provides: gir1.2-gio-2.0 (= 2.90.1-2), gir1.2-giounix-2.0 (= 2.90.1-2), gir1.2-glibunix-2.0 (= 2.90.1-2), gir1.2-gmodule-2.0 (= 2.90.1-2), gir1.2-gobject-2.0 (= 2.90.1-2)
-Depends: libglib2.0-0t64 (= 2.90.1-2)
+Provides: gir1.2-gio-2.0 (= 2.90.2-1), gir1.2-giounix-2.0 (= 2.90.2-1), gir1.2-glibunix-2.0 (= 2.90.2-1), gir1.2-gmodule-2.0 (= 2.90.2-1), gir1.2-gobject-2.0 (= 2.90.2-1)
+Depends: libglib2.0-0t64 (= 2.90.2-1)
 Breaks: awesome (<< 4.3-8~), cinnamon (<< 6.4.12-1~), gnome-menus (<< 3.36.0-4~), gnome-shell (<< 48.5-3~), libgirepository-1.0-1 (<< 1.78.1-3~), libgjs0 (<< 1.87.2~), libgjs0g (<< 1.82.3-2~), python3-gi (<< 3.55.3~)
-Filename: ./gir1.2-glib-2.0_2.90.1-2_amd64.deb
-Size: 180904
-MD5sum: c33b11a27e14e4f97b9811d1d4a1f99a
-SHA1: 08d63fd7b3884706373960b9bdf6acabb27d8ea5
-SHA256: 47d4b8e63a2722ecf2a2ff375c34282f9a23babd7cd511427cee8f4f388bbd59
-SHA512: 217514e45172f63ecc573d38729b97147c189648b42f9db21186e3b4ff7f7c777ff11cee3fa21b4e226e524ea590da8756e84fe034ca4d1399b51cf704994785
+Filename: ./gir1.2-glib-2.0_2.90.2-1_amd64.deb
+Size: 181164
+MD5sum: 4ebffbc97ea626a95f3a0440a741a743
+SHA1: f75a52322ed37d6ce38b10bb928de9909f47d170
+SHA256: ad18cdd268b124de619de3296d7971d96da9b35d2490a1a6c16f0c5b50103e51
+SHA512: 0af0e6029ad4d6d066f6be822a26d0b8a8626add6380c62db10473a257ead1627b2956f13f81e408731a9e19538ae3072cae24ae4b3caa770678101df1bcc1af
 Homepage: https://gitlab.gnome.org/GNOME/glib
 Description: Introspection data for GLib, GObject, Gio and GModule
  GObject Introspection is a project for providing machine readable
@@ -9568,22 +9568,22 @@ Description: GObject introspection data for libxmlb
 
 Package: girepository-tools
 Architecture: amd64
-Version: 2.90.1-2
+Version: 2.90.2-1
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: glib2.0
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 373
-Depends: native-architecture | cross-exe-wrapper, libc6 (>= 2.38), libffi8 (>= 3.4), libgirepository-2.0-0 (= 2.90.1-2), libglib2.0-0t64 (= 2.90.1-2)
+Depends: native-architecture | cross-exe-wrapper, libc6 (>= 2.38), libffi8 (>= 3.4), libgirepository-2.0-0 (= 2.90.2-1), libglib2.0-0t64 (= 2.90.2-1)
 Breaks: libglib2.0-dev (<< 2.83), libglib2.0-dev-bin (<< 2.83)
 Replaces: libglib2.0-dev (<< 2.83), libglib2.0-dev-bin (<< 2.83)
-Filename: ./girepository-tools_2.90.1-2_amd64.deb
-Size: 138032
-MD5sum: e4d38d239cbfb5aeea7f30c89eecf725
-SHA1: c5a73f61c01a8b5fc579d46b9464e04789248d0f
-SHA256: 65aac854d2a63c9a8476a804cee9acef1bb7b8999cd7f7a301cec8bd13e89eb9
-SHA512: b9aeee673b2c7b81d7a0fe971b72f08e44cd1cd493cab5ae35c810aaead918406ea64e5c51bcc062436cde82cfd02e9db7400eacc5ad1661ddc54bda05b8b0be
+Filename: ./girepository-tools_2.90.2-1_amd64.deb
+Size: 138460
+MD5sum: 5603b5af3ba4c1f4862932e8a6322ddd
+SHA1: 438f0a7e498a858360682d94e1140f62e8bbbe0b
+SHA256: fa41727ecd4a4e4b879b0af6e809919c6bfd4a634dc7c50fe044b6cdde3e4323
+SHA512: f29d19f22b4385e0b5f3d591f01886d7d6ee16cb730ac46be1c0e80456c551354f124f3b8dff8489b984a309b5f1b3c02fcbab6d66c51de046e512ccddb54b12
 Homepage: https://gitlab.gnome.org/GNOME/glib
 Description: Tools for working with GObject-Introspection repositories
  GLib is a library containing many useful C routines for things such
@@ -10778,19 +10778,19 @@ Commands: gnome-panel
 
 Package: gnome-remote-desktop
 Architecture: amd64
-Version: 51.0-1
+Version: 51.1-1
 Priority: optional
 Section: gnome
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 2743
+Installed-Size: 2780
 Depends: fuse3, pipewire (>= 1.2.0), systemd | systemd-sysusers, systemd | systemd-tmpfiles, wireplumber, dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.66~), libc6 (>= 2.38), libcairo2 (>= 1.10.0), libdrm2 (>= 2.4.99), libei1 (>= 1.3.901), libepoxy0 (>= 1.4.3), libfreerdp-server3-3 (>= 3.0.0), libfreerdp3-3 (>= 3.22.0), libfuse3-4 (>= 3.17.2), libglib2.0-0t64 (>= 2.83.4), libkrb5-3 (>= 1.6.dfsg.2), libnotify4 (>= 0.7.0), libopus0 (>= 1.1), libpipewire-0.3-0t64 (>= 1.2.0), libpolkit-gobject-1-0 (>= 0.101), libsecret-1-0 (>= 0.7), libsystemd0 (>= 253), libtss2-esys-3.0.2-0t64 (>= 2.3.1), libtss2-mu-4.0.1-0t64 (>= 3.0.1), libtss2-rc0t64 (>= 3.0.1), libtss2-tctildr0t64 (>= 3.0.1), libva-drm2 (>= 1.1.0), libva2 (>= 2.2.0), libvulkan1 (>= 1.2.131.2), libwinpr3-3 (>= 3.0.0), libxkbcommon0 (>= 1.0.0)
 Breaks: gdm3 (<< 50~rc)
-Filename: ./gnome-remote-desktop_51.0-1_amd64.deb
-Size: 521836
-MD5sum: 5b96508995894b5ce193e31f899b46d0
-SHA1: 258694ee8fe1539a9a5d27ae2554e9b4e7189102
-SHA256: dd3dd3db1b8337273c6ae7362ec871bb4561736159d7c90cbcfe12405ef6f57d
-SHA512: cdd0e5368d9098e98206c0a667f29a6eb811687c6fe82d78a45165d89d90a2760feb89f89c7fe07e3fc661833fcc672e8b0a2a7ef9bb8ebfd36bf0ce00f0b3c0
+Filename: ./gnome-remote-desktop_51.1-1_amd64.deb
+Size: 528704
+MD5sum: f9ccdd57e4e92a19addd404f666ad16c
+SHA1: f37156e652c7f32dc8dbb5f7433a60b1774b5b79
+SHA256: b40aeac9527e3cd8b529a217f643ded5959d43ab09e15df558928bf292ec014d
+SHA512: 6ce76d6f0d7254d2d53ce626fc862ae39a09f1340f6b650c87a2a4386665ec1b160a5231636700463bf6ecb249701a4e13f5eaaf626eea5a6f7d86a44c0b2f9d
 Homepage: https://wiki.gnome.org/Projects/Mutter/RemoteDesktop
 Description: Remote desktop daemon for GNOME using PipeWire
  This daemon enables GNOME to offer remote desktop sharing and control
@@ -11089,19 +11089,19 @@ Commands: snapshot
 
 Package: gnome-software-common
 Architecture: all
-Version: 51.0-1
+Version: 51.1-1
 Multi-Arch: foreign
 Priority: optional
 Section: gnome
 Source: gnome-software
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 7945
-Filename: ./gnome-software-common_51.0-1_all.deb
-Size: 1003296
-MD5sum: cfe30c1e00e926010aa3aa84804e8e77
-SHA1: ef5db0c255e77e55f6fc7dc52f1dbb5a891723a5
-SHA256: db96fac98d87800e7cfb9b80d0cb5c3b6ac35717fade994d5255502a7ed37990
-SHA512: a2c91e03a2c8a21520421f8ed2beeedbe7d10793cc24822a80cce40b12d1cb83768d3abffa978a357efb9891bafeb87ef1397595cad23ce510ada6f96a7ee636
+Installed-Size: 7964
+Filename: ./gnome-software-common_51.1-1_all.deb
+Size: 999784
+MD5sum: f8668c9a40b331e2f14f0e015aee75a5
+SHA1: f1faa50441ef1a2c3484096464f79ca848f1b368
+SHA256: c673995539145a4a1d5feb4087904a93d68d4b78dfcd18e6e7e0465718843125
+SHA512: b6da70fcf0f0695b8cec25af1a8863303d446fb1ee0b919072ccd91f0712edd478b8ac2f19f7eaad94acdf8e37ad4db7426e8f1dd7f4d2733654d0614a5218ee
 Homepage: https://apps.gnome.org/Software/
 Description: Software Center for GNOME (common files)
  Software lets you install and update applications and system extensions.
@@ -11116,23 +11116,23 @@ Description: Software Center for GNOME (common files)
 
 Package: gnome-software-plugin-deb
 Architecture: amd64
-Version: 51.0-1
+Version: 51.1-1
 Priority: optional
 Section: gnome
 Source: gnome-software
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 297
-Provides: gnome-software-plugin (= 51.0-1)
-Depends: appstream, apt-config-icons, gnome-software (= 51.0-1), libgtk3-perl, packagekit, libappstream5 (>= 1.0.0), libc6 (>= 2.14), libglib2.0-0t64 (>= 2.80.0), libpackagekit-glib2-18 (>= 1.2.7), libxmlb2 (>= 0.3.2)
+Provides: gnome-software-plugin (= 51.1-1)
+Depends: appstream, apt-config-icons, gnome-software (= 51.1-1), libgtk3-perl, packagekit, libappstream5 (>= 1.0.0), libc6 (>= 2.14), libglib2.0-0t64 (>= 2.80.0), libpackagekit-glib2-18 (>= 1.2.7), libxmlb2 (>= 0.3.2)
 Suggests: apt-config-icons-hidpi
 Breaks: gnome-software (<< 46.0-2~)
 Replaces: gnome-software (<< 46.0-2~)
-Filename: ./gnome-software-plugin-deb_51.0-1_amd64.deb
-Size: 78932
-MD5sum: 3bb8ecaedf1d4cc5f72eafa1a80ef193
-SHA1: 10b13eacbaab6d57e0e85a095d6c02f10655d0d1
-SHA256: 9a8a593d61f8c8ec8fc229c76e7892a2fce8004030ab2cb4b46035b2181a3518
-SHA512: 7646973492f8bec578f2d1687855f44232cada36410de03a8546d0025a3340880ae3d77ea8cba0eee78653edf43f001a61453014d10de86332095794b1510589
+Filename: ./gnome-software-plugin-deb_51.1-1_amd64.deb
+Size: 78984
+MD5sum: 95dc0a766199904cdc72020a4bb33e67
+SHA1: beca2e7c0e0d804757d1f28440cec97800edb6c0
+SHA256: cbc88802e0bd7f80705b9e5b2b56a5fc461b4a5f41d8eb6847626703876a4ad0
+SHA512: 04d721e7cffd21576b7b5c890574f8ab96ade8db62ba0555f0121fd090ec0ee3b7b4ef18980c8d7f7de09b29313c866f21173086d207dcdc86c92049b4334b82
 Homepage: https://apps.gnome.org/Software/
 Description: .deb support for GNOME Software
  Software lets you install and update applications and system extensions.
@@ -11148,22 +11148,22 @@ Description: .deb support for GNOME Software
 
 Package: gnome-software-plugin-flatpak
 Architecture: amd64
-Version: 51.0-1
+Version: 51.1-1
 Priority: optional
 Section: gnome
 Source: gnome-software
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 291
-Provides: gnome-software-plugin (= 51.0-1)
-Depends: flatpak, gnome-software (= 51.0-1), libappstream5 (>= 1.0.0), libc6 (>= 2.38), libflatpak0 (>= 1.16), libglib2.0-0t64 (>= 2.80.0), libostree-1-1 (>= 2017.10), libxmlb2 (>= 0.3.27)
+Provides: gnome-software-plugin (= 51.1-1)
+Depends: flatpak, gnome-software (= 51.1-1), libappstream5 (>= 1.0.0), libc6 (>= 2.38), libflatpak0 (>= 1.16), libglib2.0-0t64 (>= 2.80.0), libostree-1-1 (>= 2017.10), libxmlb2 (>= 0.3.27)
 Breaks: gnome-software (<< 46.0-2~)
 Replaces: gnome-software (<< 46.0-2~)
-Filename: ./gnome-software-plugin-flatpak_51.0-1_amd64.deb
-Size: 89672
-MD5sum: 06a393e225a3055c6dd9e8274b5ebe9d
-SHA1: 70aad5b27ef271514cc4e72d59558cf81698e7aa
-SHA256: b266fabfbd357fe6c6a7d7b0f951765c22bb514569016a80eaad7ea145053d55
-SHA512: 1b4955c375461aceb65b953f879bff12ccc56865bd0a3bd5d6c721a3d70e406c2297d6f59366f284843912da0cec3eacf0501a3ec2a8b6f5a2f569de485e1b0e
+Filename: ./gnome-software-plugin-flatpak_51.1-1_amd64.deb
+Size: 89488
+MD5sum: 6d07e1172183dcecae87d44dbc9287d8
+SHA1: 60108a44b126651edd39e880a85a7b1f06bbb3ac
+SHA256: 3dc54b4bb1985211bf616915b515eadedfc2a4433de3b978fd3dd55a63c0b673
+SHA512: 2145be901d7b6292d9cbca2b386708ea861bf48accd48d71cc591c129d6ad48af4620f7c69cd1f7c21c5a02b5495564f0571d62d7d6322d71f919faff7673ee6
 Homepage: https://apps.gnome.org/Software/
 Description: Flatpak support for GNOME Software
  Software lets you install and update applications and system extensions.
@@ -11178,21 +11178,21 @@ Description: Flatpak support for GNOME Software
 
 Package: gnome-software-plugin-fwupd
 Architecture: amd64
-Version: 51.0-1
+Version: 51.1-1
 Priority: optional
 Section: gnome
 Source: gnome-software
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 135
-Depends: fwupd, gnome-software (= 51.0-1), libappstream5 (>= 1.0.0), libc6 (>= 2.14), libfwupd3 (>= 2.0.0), libglib2.0-0t64 (>= 2.80.0)
+Depends: fwupd, gnome-software (= 51.1-1), libappstream5 (>= 1.0.0), libc6 (>= 2.14), libfwupd3 (>= 2.0.0), libglib2.0-0t64 (>= 2.80.0)
 Breaks: gnome-software (<< 46.0-2~)
 Replaces: gnome-software (<< 46.0-2~)
-Filename: ./gnome-software-plugin-fwupd_51.0-1_amd64.deb
-Size: 36852
-MD5sum: 40bba95ae7f1b55916ad8de089e0efba
-SHA1: ff04eefa51493299336804353a8dbb0db41f5563
-SHA256: b30822585448c5f1e00598edad10a7128f6823b424f84470c9b1a3938cc6c41e
-SHA512: ad5192e912cc606e329cd93c0d016c2733fe66f54c232fb893c8f6eddf0cb90a4f4093d0015732302009b977d15081ad4b06052ee46652ac197fab988004c816
+Filename: ./gnome-software-plugin-fwupd_51.1-1_amd64.deb
+Size: 37052
+MD5sum: ba90a19f7cdefcb87a5eabe4c67798bb
+SHA1: e4c588e24547fb1f0cd06e6ace26541a439ebca3
+SHA256: 408707e726de922dc576c0587a175ea01a4919082a0e710ed4172418487287fb
+SHA512: 52f1f34da19bfbe64cc0e0b61ae74b1b81ce70f89aebc3c5429845636238a8c4dbcdbcd5b7e54cc77cb0ccc8846fd563fd7652ea42dae60adbb3a2668de8e52a
 Homepage: https://apps.gnome.org/Software/
 Description: Firmware updater support for GNOME Software
  Software lets you install and update applications and system extensions.
@@ -11207,21 +11207,21 @@ Description: Firmware updater support for GNOME Software
 
 Package: gnome-software
 Architecture: amd64
-Version: 51.0-1
+Version: 51.1-1
 Priority: optional
 Section: gnome
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 4732
-Depends: gnome-software-common (= 51.0-1), gnome-software-plugin-deb (= 51.0-1) | gnome-software-plugin (= 51.0-1), gsettings-desktop-schemas, dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.66~), libadwaita-1-0 (>= 1.8~alpha), libappstream5 (>= 1.0.0), libc6 (>= 2.38), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.83.0), libgtk-4-1 (>= 4.17.5), libgudev-1.0-0 (>= 146), libjson-glib-1.0-0 (>= 1.5.2), libmalcontent-0-0 (>= 0.6.0), libpackagekit-glib2-18 (>= 0.9.4), libpango-1.0-0 (>= 1.18.0), libpolkit-gobject-1-0 (>= 0.99), libsoup-3.0-0 (>= 3.0.3), libxmlb2 (>= 0.3.27)
+Installed-Size: 4968
+Depends: gnome-software-common (= 51.1-1), gnome-software-plugin-deb (= 51.1-1) | gnome-software-plugin (= 51.1-1), gsettings-desktop-schemas, dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.66~), libadwaita-1-0 (>= 1.8~alpha), libappstream5 (>= 1.0.0), libc6 (>= 2.38), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.83.0), libgtk-4-1 (>= 4.17.5), libgudev-1.0-0 (>= 146), libjson-glib-1.0-0 (>= 1.5.2), libmalcontent-0-0 (>= 0.6.0), libpackagekit-glib2-18 (>= 0.9.4), libpango-1.0-0 (>= 1.18.0), libpolkit-gobject-1-0 (>= 0.99), libsoup-3.0-0 (>= 3.0.3), libxmlb2 (>= 0.3.27)
 Recommends: gnome-software-plugin-fwupd, gnome-software-plugin-deb
 Suggests: gnome-software-plugin-flatpak, gnome-software-plugin-snap
 Conflicts: sessioninstaller
-Filename: ./gnome-software_51.0-1_amd64.deb
-Size: 1266320
-MD5sum: 4660476c205c99a8d3132866d8b52ea6
-SHA1: 3aaea7f5dc7c275df7abf0580d6e9b69f71255eb
-SHA256: 24ebec4ea7f68a4d57f043667ea2d82c668c6a73f3a7def89b376001d34613cf
-SHA512: a8463a06a86f57f428b06173f53618b0ba903d86656c17a84898ad4c9d227db788e5832719c4543791d4214ea7c62c0984b657d6ff6fb82f8bdb9cad67503e12
+Filename: ./gnome-software_51.1-1_amd64.deb
+Size: 1287724
+MD5sum: 7ad3e80b4d2fd14eac2b37b746beab30
+SHA1: 7573ba597a8325c9197ec46699f66f2a885062fa
+SHA256: be50096c8f1d28315a5e696ab7cf2c255692a6b1a24df088d14a434431158dfa
+SHA512: f6814e7ce16cbc4e1d4c9232e47e703994a9504a3469866745e827db84880f5256a3921088f3339844b568b6446140238115eda9d24ac04bfddb3eaf6ef76bdf
 Homepage: https://apps.gnome.org/Software/
 Description: Software Center for GNOME
  Software lets you install and update applications and system extensions.
@@ -21738,20 +21738,20 @@ Description: Library for parsing the FreeHand file format structure
 
 Package: libfreerdp-client3-3
 Architecture: amd64
-Version: 3.33.1+dfsg-3
+Version: 3.34.1+dfsg-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
-Installed-Size: 943
-Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.28), libcbor0.10 (>= 0.10.2), libcups2t64 (>= 1.7.0), libfido2-1 (>= 1.14.0), libfreerdp3-3 (= 3.33.1+dfsg-3), libfuse3-4 (>= 3.17.2), libglib2.0-0t64 (>= 2.28.0), libk5crypto3 (>= 1.8+dfsg), libkrb5-3 (>= 1.6.dfsg.2), libpulse0 (>= 0.99.1), libsso-mib0 (>= 0.5.0), libusb-1.0-0 (>= 2:1.0.19), libwinpr3-3 (>= 3.33.1)
-Filename: ./libfreerdp-client3-3_3.33.1+dfsg-3_amd64.deb
-Size: 325944
-MD5sum: 1bfe5c16ff20f9e32892d752df9b4181
-SHA1: 5f845d3dd5a296d8c0690b63af3dc0ddc6c48efb
-SHA256: 93987b13e2ef8bf9e274fe779d129844208fd203182be62345b8ae7f21693f20
-SHA512: 1c4c990026949b9d30329c0efa6b70e1ee86dfa6fd35fcb061e4cdab2c80f11f69d516d3d1660144cc2aa4881180c44bc80694b0f8842412d11e58428f5c4ae8
+Installed-Size: 956
+Depends: libasound2t64 (>= 1.0.18), libc6 (>= 2.28), libcbor0.10 (>= 0.10.2), libcups2t64 (>= 1.7.0), libfido2-1 (>= 1.14.0), libfreerdp3-3 (= 3.34.1+dfsg-2), libfuse3-4 (>= 3.17.2), libglib2.0-0t64 (>= 2.28.0), libk5crypto3 (>= 1.8+dfsg), libkrb5-3 (>= 1.6.dfsg.2), libpulse0 (>= 0.99.1), libsso-mib0 (>= 0.5.0), libusb-1.0-0 (>= 2:1.0.19), libwinpr3-3 (>= 3.34.0)
+Filename: ./libfreerdp-client3-3_3.34.1+dfsg-2_amd64.deb
+Size: 335624
+MD5sum: 04295e9d0ead72e904308c9d05aba9eb
+SHA1: 08d497d4a8a37870f4bc1bcfc738e34dd6941696
+SHA256: b7da1a1e573de35fb0e26fbc97425c8d9790368f2663aa9ca7f1197285744b85
+SHA512: 08f3492b570ccb16dc3e6aa406fe5e56575d42de9d98f55f775f2e72378d7f91c4f526d17075b2593f029fd14764444a2f0b9f358e004f72a1a886655c97f741
 Homepage: https://www.freerdp.com/
 Description: Free Remote Desktop Protocol library (client library)
  FreeRDP is a libre client/server implementation of the Remote
@@ -21761,20 +21761,20 @@ Description: Free Remote Desktop Protocol library (client library)
 
 Package: libfreerdp-server3-3
 Architecture: amd64
-Version: 3.33.1+dfsg-3
+Version: 3.34.1+dfsg-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
-Installed-Size: 336
-Depends: libc6 (>= 2.14), libfreerdp3-3 (= 3.33.1+dfsg-3), libwinpr3-3 (>= 3.33.0)
-Filename: ./libfreerdp-server3-3_3.33.1+dfsg-3_amd64.deb
-Size: 104624
-MD5sum: 4f2fb35df8bacc36191664d07b5c1216
-SHA1: f87b7930511478d59dda4f32af1cdcf083214c4a
-SHA256: 00d11628eaec9f040387c4adb4f43fdf5cb4babf2bb40503e9552339f6c67011
-SHA512: e9a8135ba044dd7ba8a93299c82819bdcf95efff269947434b3e6d7583211308f058b1e423fb669a8560f999d90c23dbbaff51b03b99d106af638c5054d46b49
+Installed-Size: 332
+Depends: libc6 (>= 2.14), libfreerdp3-3 (= 3.34.1+dfsg-2), libwinpr3-3 (>= 3.33.0)
+Filename: ./libfreerdp-server3-3_3.34.1+dfsg-2_amd64.deb
+Size: 107164
+MD5sum: 63bf41eee82659e87323d5e18d097e96
+SHA1: 4520e24eab79e19fe611a8dc3b703f27e7e529f6
+SHA256: 8a58473025a5fb88e444ecd47c0db954390a0bb30f31c0dd95eb94aab533354e
+SHA512: 632a1031b3e4dd592fa3f9ea99d52072f1ca1ffc8735d2b566bcf09ce824aa41caf73d5de1b29ed65b108583c9cacff8f35cd1e7d2a4e351d3439db4b4a3bcaf
 Homepage: https://www.freerdp.com/
 Description: Free Remote Desktop Protocol library (server library)
  FreeRDP is a libre client/server implementation of the Remote
@@ -21784,21 +21784,21 @@ Description: Free Remote Desktop Protocol library (server library)
 
 Package: libfreerdp3-3
 Architecture: amd64
-Version: 3.33.1+dfsg-3
+Version: 3.34.1+dfsg-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
-Installed-Size: 2399
-Depends: libavcodec63 (>= 7:9.0.2), libavutil61 (>= 7:9.0.2), libc6 (>= 2.32), libssl3t64 (>= 3.0.0), libswresample7 (>= 7:9.0.2), libswscale10 (>= 7:9.0.2), libwinpr3-3 (= 3.33.1+dfsg-3), libx11-6, libxkbfile1 (>= 1:1.1.0), zlib1g (>= 1:1.1.4)
+Installed-Size: 2544
+Depends: libavcodec63 (>= 7:9.1), libavutil61 (>= 7:9.1), libc6 (>= 2.32), libssl3t64 (>= 3.0.0), libswresample7 (>= 7:9.1), libswscale10 (>= 7:9.1), libwinpr3-3 (= 3.34.1+dfsg-2), libx11-6, libxkbfile1 (>= 1:1.1.0), zlib1g (>= 1:1.1.4)
 Suggests: freerdp-x11
-Filename: ./libfreerdp3-3_3.33.1+dfsg-3_amd64.deb
-Size: 819356
-MD5sum: 1fea1d4b39244b78021fb57b87379458
-SHA1: 8c61de3c62842c2463b119915ddc9c7838783193
-SHA256: 2d2d5a9977ba96e21eeda4b68b83a1b6611c0fd0df61bac20dddf6f13ab77a54
-SHA512: 8068ec275f1ced34ebe17b671844d6bcd6078d5228606480d7ef70525cdd49006964e36a99f637a7081f0f46f8df60a134d6ed7e21c83007f2668fda67862291
+Filename: ./libfreerdp3-3_3.34.1+dfsg-2_amd64.deb
+Size: 892768
+MD5sum: 2dc8b461dda5af81451689a6d62e675a
+SHA1: 8e272fd600244bc810b37cf7145a359f61430dc8
+SHA256: 016fa6a77bf68afdab17ce6b75ef49f6ee09d386ce278b187de50e4e3d710054
+SHA512: db83b0a970614e4c22467bea25c42fef18ae96bb0730cff0f3e22b86f1c719403e923e2204d04d0b519068f30a2a6491bd1f753cb5e0d478658c0b8dfe415756
 Homepage: https://www.freerdp.com/
 Description: Free Remote Desktop Protocol library (core library)
  FreeRDP is a libre client/server implementation of the Remote
@@ -22774,24 +22774,24 @@ Description: Libraries for the GNU Image Manipulation Program
 
 Package: libgio-2.0-dev-bin
 Architecture: amd64
-Version: 2.90.1-2
+Version: 2.90.2-1
 Multi-Arch: foreign
 Priority: optional
 Section: libdevel
 Source: glib2.0
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 694
-Depends: python3-packaging, python3:any, libc6 (>= 2.38), libglib2.0-0t64 (= 2.90.1-2)
-Recommends: libglib2.0-bin (= 2.90.1-2)
+Depends: python3-packaging, python3:any, libc6 (>= 2.34), libglib2.0-0t64 (= 2.90.2-1)
+Recommends: libglib2.0-bin (= 2.90.2-1)
 Suggests: libgdk-pixbuf2.0-bin, libxml2-utils
 Breaks: libglib2.0-dev (<< 2.83), libglib2.0-dev-bin (<< 2.83)
 Replaces: libglib2.0-dev (<< 2.83), libglib2.0-dev-bin (<< 2.83)
-Filename: ./libgio-2.0-dev-bin_2.90.1-2_amd64.deb
-Size: 152564
-MD5sum: a0725387781089c913bb5093a884f180
-SHA1: 2a6ced61c63dfaddbc7f24d83d43bd2eefd4ac99
-SHA256: 850f96e3c283c8b94700e424e559c4fee20c6bbd665ef6081ee30b018365fc24
-SHA512: 4e30c0496231c74b1ac3077178c0270d568426a0b4991f314448abab4fc235608a53e609cb374d284f515d3a036afc83930cdbc9d00647875c6ae33d30540250
+Filename: ./libgio-2.0-dev-bin_2.90.2-1_amd64.deb
+Size: 152848
+MD5sum: bd6904d3b5f7f18b8655c5b5c8e54c33
+SHA1: 44a0404b8572ccee1119c4e05a7510d03e8bb6f4
+SHA256: acd04d831e78f48de38b22774144752090e32b8b2d78fd1a57a349e3d6cda075
+SHA512: 5e7032a7a3836ed6a1d57d1bf0ee35684ca72d6f65dda397317c9068d10cf4a95730400bc449839ca8af8bcb06eeaf4a5294409beade7068c4eb82c2d60b9c2f
 Homepage: https://gitlab.gnome.org/GNOME/glib
 Description: Development utilities for GLib, GObject and GIO libraries
  GLib is a library containing many useful C routines for things such
@@ -22819,24 +22819,24 @@ Description: Development utilities for GLib, GObject and GIO libraries
 
 Package: libgio-2.0-dev
 Architecture: amd64
-Version: 2.90.1-2
+Version: 2.90.2-1
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: glib2.0
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 11083
-Depends: libffi-dev, libglib2.0-0t64 (= 2.90.1-2), libmount-dev, libpcre2-dev, libselinux-dev, libsysprof-capture-4-dev, pkgconf, zlib1g-dev
-Recommends: libgio-2.0-dev-bin (= 2.90.1-2), libglib2.0-bin (= 2.90.1-2)
+Installed-Size: 11086
+Depends: libffi-dev, libglib2.0-0t64 (= 2.90.2-1), libmount-dev, libpcre2-dev, libselinux-dev, libsysprof-capture-4-dev, pkgconf, zlib1g-dev
+Recommends: libgio-2.0-dev-bin (= 2.90.2-1), libglib2.0-bin (= 2.90.2-1)
 Suggests: gir1.2-glib-2.0-dev, libglib2.0-doc
 Breaks: libglib2.0-dev (<< 2.83), libglib2.0-dev-bin (<< 2.83)
 Replaces: libglib2.0-dev (<< 2.83), libglib2.0-dev-bin (<< 2.83)
-Filename: ./libgio-2.0-dev_2.90.1-2_amd64.deb
-Size: 1779204
-MD5sum: b865621709c93f1e232f5c4d383dfca9
-SHA1: ba3a0c72881eb4c5728d9c346eab5e43a46ca1eb
-SHA256: 58791f4e1c5a536d775a8862ffaabce94b60150df9ef700fe6acbd8cf6436e46
-SHA512: c9e9a24f6fef23b0905622aa0f48ec4b27eeeb7f141afdba7f84b4c379ea1ef50a885ce8b6f8b7477a847209b937e2167eb22f5249125dd5d3eb45b2596eeefc
+Filename: ./libgio-2.0-dev_2.90.2-1_amd64.deb
+Size: 1780432
+MD5sum: 59a40290c8b3249ad7c50c28c60f99ff
+SHA1: f2ec0eb79d7c7696761610b7ec91923a66688486
+SHA256: c3bbf73c4bedee1aaf01f4bb6068bcc81f2431573dfc099d9de0461663c47050
+SHA512: d5a55c996dff3dcce2068042aa1c98f76373e49aa495acd862b8da6c39c27eb78261683c4b7c11803782146649c959d2c2a3bacee74e36cf4cf3eb55b909255d
 Homepage: https://gitlab.gnome.org/GNOME/glib
 Description: Development files for the GLib, GObject and GIO libraries
  GLib is a library containing many useful C routines for things such
@@ -22888,21 +22888,21 @@ Description: Library for handling GObject introspection data (runtime library)
 
 Package: libgirepository-2.0-0
 Architecture: amd64
-Version: 2.90.1-2
+Version: 2.90.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: glib2.0
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 351
-Provides: libgirepository-2.0-0-with-libffi8 (= 2.90.1-2)
-Depends: libc6 (>= 2.38), libffi8 (>= 3.4), libglib2.0-0t64 (= 2.90.1-2)
-Filename: ./libgirepository-2.0-0_2.90.1-2_amd64.deb
-Size: 130704
-MD5sum: df7cf83fdc49f1a3e20b5ab6ec0e9061
-SHA1: 956cce6ece7697c1524cc1897f62ffc6e84cdaf2
-SHA256: f28ddac45ee15b2ce8484ddfe02b35c5db9d268ccaf5b4e61ebafad0368bb37f
-SHA512: 6d2085fd0de465b3586970db07c8f07358c6b3cd22de17dbab78b98a5509bb2c7c8afabf3736d5f05599bb3e18825af6f62c28d9a1f376601226906bc20ea014
+Provides: libgirepository-2.0-0-with-libffi8 (= 2.90.2-1)
+Depends: libc6 (>= 2.38), libffi8 (>= 3.4), libglib2.0-0t64 (= 2.90.2-1)
+Filename: ./libgirepository-2.0-0_2.90.2-1_amd64.deb
+Size: 131040
+MD5sum: c59a3ae4d6ba8b6c5cca24c0f0c1ac5e
+SHA1: 462df377e9f07f0b5820987c614dd36c1c3e173f
+SHA256: b34f6dba3b485dcc0e1ce077d5a14763ee2d12783b0f16d54e160d9d88608bc8
+SHA512: 25f499b2ea227fbd203f8de3a947cb97b3888e05e6ee21a45745cf5d9d7df1b77b498a6a9b768433bac879aae9ea3542aeaa722361d9271917cb272925a3871e
 Homepage: https://gitlab.gnome.org/GNOME/glib
 Description: GLib runtime library for handling GObject introspection data
  GLib is a library containing many useful C routines for things such
@@ -22995,25 +22995,25 @@ Description: interface to the GLib and GObject libraries
 
 Package: libglib2.0-0t64
 Architecture: amd64
-Version: 2.90.1-2
+Version: 2.90.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: glib2.0
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 4620
-Provides: libgio-2.0-0 (= 2.90.1-2), libglib-2.0-0 (= 2.90.1-2), libglib2.0-0 (= 2.90.1-2), libgmodule-2.0-0 (= 2.90.1-2), libgobject-2.0-0 (= 2.90.1-2), libgthread-2.0-0 (= 2.90.1-2)
+Installed-Size: 4621
+Provides: libgio-2.0-0 (= 2.90.2-1), libglib-2.0-0 (= 2.90.2-1), libglib2.0-0 (= 2.90.2-1), libgmodule-2.0-0 (= 2.90.2-1), libgobject-2.0-0 (= 2.90.2-1), libgthread-2.0-0 (= 2.90.2-1)
 Depends: libatomic1 (>= 4.8), libc6 (>= 2.43), libffi8 (>= 3.4), libmount1 (>= 2.40), libpcre2-8-0 (>= 10.47), libselinux1 (>= 3.1~), zlib1g (>= 1:1.2.2)
 Recommends: libglib2.0-data, shared-mime-info, xdg-user-dirs
 Suggests: low-memory-monitor
 Breaks: gnome-shell (<< 44.9-2~), libglib2.0-0 (<< 2.80.0-7~)
 Replaces: libglib2.0-0 (<< 2.80.0-7~)
-Filename: ./libglib2.0-0t64_2.90.1-2_amd64.deb
-Size: 1619548
-MD5sum: 56d1f6e47382600a66c29520262a6224
-SHA1: 32b4fbcce3ee24d36cf22e867df33b855357031c
-SHA256: 2758906db9a6d6e2f93641c10c122c30d40935a24e965ee6ce5383c700e7cd98
-SHA512: dcc11ff17c11a8bfb47b442106f52269344c6c2c4fc4bccd798e020c45bc9d9a924d7b18a7efa04f4b33c794d5f7d3be82d0b7b1e0800de3b2895e3de639d71b
+Filename: ./libglib2.0-0t64_2.90.2-1_amd64.deb
+Size: 1623132
+MD5sum: 9c24f96f48432743aab0fcbdbda6405e
+SHA1: f084d890ab90b4db10fc1b06eb715cbf65bdc93f
+SHA256: 565110f2e7db03e386305b36b4f9c27fdfe49004d0debdeb45d0142cd816b23d
+SHA512: 51dd5ddbbdd2e6d70564ea9ee0d9989edac144ecfa28dfa3ee5abff431eb1a4cdb98f02a61e45a48710dc01928b26746400843beec9e73a2126e40d10d57de62
 Homepage: https://gitlab.gnome.org/GNOME/glib
 Description: GLib library of C routines
  GLib is a library containing many useful C routines for things such
@@ -23024,20 +23024,20 @@ Description: GLib library of C routines
 
 Package: libglib2.0-bin
 Architecture: amd64
-Version: 2.90.1-2
+Version: 2.90.2-1
 Multi-Arch: foreign
 Priority: optional
 Section: misc
 Source: glib2.0
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 353
-Depends: libglib2.0-data, libc6 (>= 2.38), libelf1t64 (>= 0.142), libglib2.0-0t64 (= 2.90.1-2)
-Filename: ./libglib2.0-bin_2.90.1-2_amd64.deb
-Size: 117684
-MD5sum: 8e00c2d49ad14967b74eb3c4ca8151b8
-SHA1: fe5a9c56dfb0182ac047f5613ca84bb4833e10ad
-SHA256: d482c1bcb2fa98c6f59cf77fc03976f9ee666212d15807101acbd7337d95acd4
-SHA512: 4500f485bddca10878cf44a0613de7cf764839f46c02da8f01e660b4581105401a1a10a74fe6499846c8a0aea56f296236417c2bd18191226c03df7c8cabbb19
+Depends: libglib2.0-data, libc6 (>= 2.38), libelf1t64 (>= 0.142), libglib2.0-0t64 (= 2.90.2-1)
+Filename: ./libglib2.0-bin_2.90.2-1_amd64.deb
+Size: 118016
+MD5sum: bbcc71bf32f35bfbb90e36a0bd9d720f
+SHA1: f9d068016572df3fc7707164f658476e1511d309
+SHA256: 86c7180780c70a5cb60155bc7b96ab44f4bd26db83345cf207a42b4d8faf9fbf
+SHA512: 6dc3963fc6be5c9fd1184895014ed06d02fb6ed0390a35c7be638c774383f3b212a11d9b0a0713762bd87904fe947f0d06b1d0e4ef997d00b7fabb1da7a6bacb
 Homepage: https://gitlab.gnome.org/GNOME/glib
 Description: Programs for the GLib library
  GLib is a library containing many useful C routines for things such
@@ -23057,19 +23057,19 @@ Description: Programs for the GLib library
 
 Package: libglib2.0-data
 Architecture: all
-Version: 2.90.1-2
+Version: 2.90.2-1
 Multi-Arch: foreign
 Priority: optional
 Section: libs
 Source: glib2.0
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 10601
-Filename: ./libglib2.0-data_2.90.1-2_all.deb
-Size: 1329444
-MD5sum: 4364fb92761310596a1cfb506a8e8ea2
-SHA1: fc4661f97435293d841f4952b2fb15a37006b345
-SHA256: 2a761374b66c85248dc7da91fb7af697fd96fa5b990413e213bc33e2f6b44963
-SHA512: 58b131d1c141599276ba5c60c985031f19fa9229b79b0f95354afd00364d65cf9323be537e4e4df9a757f5558790ae2a55267ea96f7a8ff9c08a9b2c99a8cdcb
+Installed-Size: 10606
+Filename: ./libglib2.0-data_2.90.2-1_all.deb
+Size: 1326812
+MD5sum: 9e7a286227bef83c58a01b8cee59832e
+SHA1: c3b7f3dc7410cef51139bd8fafeb7b53f94240b4
+SHA256: c1d90ee807b9e00969edefdcbe69039bf33a4f63769e9080675c8b059f2c1b25
+SHA512: 4fcb99963355742f3aaa342a734936fa1013f1411e3f5a00b786406f03916feb7e835e4fc7981db82fb3dfc2cbc254f967ee0a0b66843ddc5f7b8a1c6bc2bb27
 Homepage: https://gitlab.gnome.org/GNOME/glib
 Description: Common files for GLib library
  GLib is a library containing many useful C routines for things such
@@ -23081,21 +23081,21 @@ Description: Common files for GLib library
 
 Package: libglib2.0-dev-bin
 Architecture: amd64
-Version: 2.90.1-2
+Version: 2.90.2-1
 Multi-Arch: foreign
 Priority: optional
 Section: libdevel
 Source: glib2.0
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 85
-Depends: girepository-tools (= 2.90.1-2), libgio-2.0-dev-bin (= 2.90.1-2)
+Depends: girepository-tools (= 2.90.2-1), libgio-2.0-dev-bin (= 2.90.2-1)
 Suggests: libgdk-pixbuf2.0-bin, libxml2-utils
-Filename: ./libglib2.0-dev-bin_2.90.1-2_amd64.deb
-Size: 38792
-MD5sum: 7f063ac9b2662673d056279f4d83ffb0
-SHA1: 8b63cfcbc6098b40c9e14fc836872f1c09659581
-SHA256: 69bab35a6f688ef716a1e9d8ab5ecacc69be758a0215824ee6bde0fbb173a4c6
-SHA512: 0fd7c66a7f0eea39b304aca5485990a738e7874b69d07b55400cbf972c09ab98dc945e1306b7c43f78bfe36e08550ca563311c78efb38d0c78c008b91ae83658
+Filename: ./libglib2.0-dev-bin_2.90.2-1_amd64.deb
+Size: 39132
+MD5sum: ff5739845793aa11a1d1440f5a18dd62
+SHA1: 0d0647e0e9351943d46d8a929660999f67082792
+SHA256: 3daf3d901c1f52c5b128588266635a5826061af640bc15a9bd02aaf703af60a8
+SHA512: e508dcdf342eafba96cb033e60d492dea9c2fdc36d76167b1178a9f1cf2b8cd076575f4bb264e041102365098faa0fed8366c76788b6801867db2c1f5cb9a182
 Homepage: https://gitlab.gnome.org/GNOME/glib
 Description: Development utilities for the GLib library
  GLib is a library containing many useful C routines for things such
@@ -23108,21 +23108,21 @@ Description: Development utilities for the GLib library
 
 Package: libglib2.0-dev
 Architecture: amd64
-Version: 2.90.1-2
+Version: 2.90.2-1
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: glib2.0
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 89
-Depends: girepository-tools (= 2.90.1-2), libgio-2.0-dev (= 2.90.1-2), libglib2.0-bin (= 2.90.1-2), libglib2.0-dev-bin (= 2.90.1-2)
+Depends: girepository-tools (= 2.90.2-1), libgio-2.0-dev (= 2.90.2-1), libglib2.0-bin (= 2.90.2-1), libglib2.0-dev-bin (= 2.90.2-1)
 Suggests: gir1.2-glib-2.0-dev, libglib2.0-doc
-Filename: ./libglib2.0-dev_2.90.1-2_amd64.deb
-Size: 39520
-MD5sum: cdaf33d9ceb950da2da50728511cea9c
-SHA1: 49a4be214eafa970959d1ea035dd62895e0bc6c1
-SHA256: 6aba0ca384e7a67dd116634b59e0c852b460fb3764ef34296b9bcd76c9b6301f
-SHA512: 9ef9c7ed83134321526701b5c1dcc868d58791ba27511c95805a06012de1f5558af6ea9727454c24e7c81d4a632d0de929881cbef73bd03d2733abc6ee7ea475
+Filename: ./libglib2.0-dev_2.90.2-1_amd64.deb
+Size: 39856
+MD5sum: 493b76aeea2257ad2b4b22ab9506ddcd
+SHA1: 6a44235b7119d0022ce3197a7a0bc10778d27fe5
+SHA256: 7b853d05c5529170c8d2aa2bebe5cc169e1138c5ffb8b9f9081abc5cfdb5d705
+SHA512: 19a77c11240c62ff1766d9170f4463fb1ee6e64418d5532c0f0f327643e968ed3ad951edea4c4442ee9b25edbd8379e0e8168ec16bf608c2ae67a586ef7ed11f
 Homepage: https://gitlab.gnome.org/GNOME/glib
 Description: Development metapackage for the GLib family of libraries
  GLib is a library containing many useful C routines for things such
@@ -33117,19 +33117,20 @@ Description: use the Wayland wl-layer-shell protocol - run-time library
 
 Package: liblayout-java
 Architecture: all
-Version: 0.2.10-5
+Version: 0.2.10-6
 Priority: optional
 Section: java
 Source: liblayout
 Maintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>
-Installed-Size: 822
+Installed-Size: 835
 Depends: ant, libbase-java, libcommons-logging-java, libflute-java, libfonts-java, libitext-java, libjcommon-java, libloader-java, librepository-java, libsac-java, libxml-java
-Filename: ./liblayout-java_0.2.10-5_all.deb
-Size: 653020
-MD5sum: 724bf424b26aa513c970b6049fc1f8c9
-SHA1: c48c32eec1a9a52eb77434557032f0a56b1d0286
-SHA256: fb4a8d17f66cda54c87928d0ece5ad3fa5bb392db4d64d58a762ddde8c64598f
-SHA512: ebc1306eb2b7a218cca221f219f8eda847c958b001d156c2eb8a0101a0f9a2fd9bdaceaa074d4ce0d41d43be12ea6e780657bbd9a83dca07494608757b992ec9
+Filename: ./liblayout-java_0.2.10-6_all.deb
+Size: 662608
+MD5sum: 5921df935deefac82ffb823bd72ed621
+SHA1: 68c5c45d3ca452e73b14fda9272b88eb13c7fa35
+SHA256: 20019b07312ae0dd7d3984e7cb6a6515f5c7d4129d7e9a8cc4397911ef510913
+SHA512: 38a495cf831a917a58dd57c443804f3a40158e74e2c9a9a5c863a66de815fff454048390898d3c1bc3879a513c30364d102844d73e23e434c10392bcb27df6e0
+Homepage: http://reporting.pentaho.org
 Description: Java layouting framework
  LibLayout is a layouting framework. It is based on the Cascading StyleSheets
  standard (in the upcoming version 3). The layouting expects to receive its
@@ -50574,22 +50575,22 @@ Description: Java WebSocket API
 
 Package: libwinpr3-3
 Architecture: amd64
-Version: 3.33.1+dfsg-3
+Version: 3.34.1+dfsg-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: freerdp3
 Maintainer: Debian Remote Maintainers <debian-remote@lists.debian.org>
-Installed-Size: 1648
+Installed-Size: 1556
 Depends: libc6 (>= 2.42), libgcc-s1 (>= 3.3), libicu78 (>= 78.1-1~), libjpeg62-turbo (>= 1.3.1), libjson-c5 (>= 0.15), libk5crypto3 (>= 1.8+dfsg), libkrb5-3 (>= 1.15~beta1), libpng16-16t64 (>= 1.6.46), libssl3t64 (>= 3.0.0), libsystemd0, liburiparser1 (>= 0.9.0), libwebp7 (>= 1.6.0)
 Suggests: freerdp-x11
 Replaces: libwinpr2-2, libwinpr2-2t64
-Filename: ./libwinpr3-3_3.33.1+dfsg-3_amd64.deb
-Size: 473560
-MD5sum: 47b577ec8d6a5476a7dc7d83e518475a
-SHA1: 6a80bacf1f6d7065976731eb3e37863f58d55719
-SHA256: 6101c9a72ab6d712aa04e84aa5d5fde1950cea25209516e0687091e2c8b4cbe6
-SHA512: 47a3dec10f43e99c5535a631d95c29be23281d02f9de2613f6f20aefdc58649ba7821b401e5c3ef936131c0d7365fa086aa857143235fa52715c6f3f2e2767bd
+Filename: ./libwinpr3-3_3.34.1+dfsg-2_amd64.deb
+Size: 478068
+MD5sum: 033e945c59197fa3582ce7f21c08acf0
+SHA1: 85dddc8f626ec26b429ee3d218fa1734271d84f2
+SHA256: 80b81aea80c5e53e7fec0a9befdd73676aea11cc7a66750f46363afb241b910d
+SHA512: 5d37b4f4bc839f0feb050c06f4887e2f5e5e5c0ec4b1b8bd35af179514a70cb41cfc0aea09ccede2f4b737fedac8cce57db846c23ea8d5240f099bc9a2db2d55
 Homepage: https://www.freerdp.com/
 Description: Windows Portable Runtime library
  WinPR is a spin-off project of FreeRDP which aims at providing a portable
