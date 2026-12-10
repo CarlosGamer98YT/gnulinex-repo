@@ -173,25 +173,26 @@ Description: Adobe Glyph List For New Fonts
 
 Package: aisleriot
 Architecture: amd64
-Version: 1:3.22.35-6
+Version: 1:3.22.35-7
 Priority: optional
 Section: games
 Maintainer: Debian GNOME Extras Maintainers <pkg-gnome-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 19349
+Installed-Size: 19337
 Depends: dconf-gsettings-backend | gsettings-backend, guile-3.0-libs, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.10.0), libcanberra-gtk3-0 (>= 0.25), libcanberra0 (>= 0.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.19.12), librsvg2-2 (>= 2.52.5)
 Recommends: yelp
 Suggests: gnome-cards-data
-Filename: ./aisleriot_1%3a3.22.35-6_amd64.deb
-Size: 1995724
-MD5sum: c1188fe2011f3ac417e3d37f76dd6d13
-SHA1: a0fd2d014098c48c446a5a95e12935ea3fe21462
-SHA256: 79831ec0f72adfe3667e36a78cd54398170bd5eb70370fc0f74f9d407ed71105
-SHA512: 2a827eb7cd608e4afe963245b3c0002fc3dfdaca6d7f73378fbba8fb86663c91175bdaae67afc69b9837ffe2b2fd38f8a7c6a0ee0c8d4b798033e98e1dfef9e4
+Filename: ./aisleriot_1%3a3.22.35-7_amd64.deb
+Size: 1994476
+MD5sum: 4d2fe635c4b0c6fcec56a848de6980da
+SHA1: 61b53a06b92d54ab81ce0a5b398728a8bdac0482
+SHA256: 0cfbf4abd8a96d2195454952bb7a5c4decd8fd71f1dc81591170d5e7865afd81
+SHA512: 374f8db244716a674b2bc934e9e21c86648fb423c38da2e3cc1001d5761bc36ab15a9c1345d46545e91fbe40461f4378d47835982395d7cf8be1e673315c83ba
 Homepage: https://wiki.gnome.org/Apps/Aisleriot
 Description: GNOME solitaire card game collection
  This is a collection of over eighty different solitaire card games, including
  popular variants such as spider, freecell, klondike, thirteen (pyramid),
  yukon, canfield and many more.
+Commands: sol
 
 Package: akonadi-backend-sqlite
 Architecture: all
@@ -13511,20 +13512,20 @@ Description: Development utilities for International Components for Unicode
 
 Package: id3
 Architecture: amd64
-Version: 1.1.3-1
-Built-Using: golang-1.27 (= 1.27.3-1), golang-github-jessevdk-go-flags (= 1.6.1-1), golang-golang-x-sys (= 0.49.0+dfsg-2), golang-logrus (= 1.9.3-2)
-Static-Built-Using: golang-1.27 (= 1.27.3-1), golang-github-jessevdk-go-flags (= 1.6.1-1), golang-golang-x-sys (= 0.49.0+dfsg-2), golang-logrus (= 1.9.3-2)
+Version: 1.1.4-1
+Built-Using: golang-1.27 (= 1.27.4-1), golang-github-jessevdk-go-flags (= 1.6.1-1), golang-golang-x-sys (= 0.50.0+dfsg-1), golang-logrus (= 1.10.2-1)
+Static-Built-Using: golang-1.27 (= 1.27.4-1), golang-github-jessevdk-go-flags (= 1.6.1-1), golang-golang-x-sys (= 0.50.0+dfsg-1), golang-logrus (= 1.10.2-1)
 Multi-Arch: foreign
 Priority: optional
 Section: sound
 Maintainer: Peter Pentchev <roam@debian.org>
-Installed-Size: 2142
-Filename: ./id3_1.1.3-1_amd64.deb
-Size: 801360
-MD5sum: d94abb55e78037956d8d3cfc0363ebe4
-SHA1: 09cb93a6ab1aa9a36c0d52e2d191806db3f7302d
-SHA256: dcb51cac54226ed6e5577cc25c3037a451bbb92ebefac83018c035c7df31ee58
-SHA512: a5f65338b6162d30d54808c23817508a0df28b394547c3f93ca0e6044d253e3602099995663b2e2fe965f4e81840b2a98fae553f35182f0c150fbb0d50967ae6
+Installed-Size: 2169
+Filename: ./id3_1.1.4-1_amd64.deb
+Size: 809760
+MD5sum: 99f1e5a1647e3f319075ae9728f37a18
+SHA1: 10534b8e28cc9af80c43da9f353253f408eb0d7c
+SHA256: 046627f0a3b9fe01074e1aeb583bbeb96b928016b0fd0b71f0d6817b7502043e
+SHA512: 2d4d1c99f858a421d80221b446e607e0d86e920f1e50119740d91c11414fdb24c99ccfa939132c74daa799bfc97941d8079afbe438465bd15b633f6f39b149e8
 Homepage: https://devel.ringlet.net/audio/id3/
 Description: Editor for ID3 tags
  A command-line based program that can list, modify, or delete ID3 tags
@@ -18514,19 +18515,19 @@ Description: Cinnamon pulseaudio abstraction library
 
 Package: libdate-manip-perl
 Architecture: all
-Version: 7.00-1
+Version: 7.01-1
 Multi-Arch: foreign
 Priority: optional
 Section: perl
 Maintainer: Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>
-Installed-Size: 11276
+Installed-Size: 11214
 Depends: perl:any
-Filename: ./libdate-manip-perl_7.00-1_all.deb
-Size: 906928
-MD5sum: aba544cd28efeab744dab84dac861314
-SHA1: 5a146aaef12732b31a175e88d8cd9afe19e0af33
-SHA256: 7225bd635f92eb34e89f1d9c2f670fe8503a0d9244a8943d4c63cf70a37fcccd
-SHA512: 78c7d99a7f4e89bd28790c689762a6a10ea53efba6913c29701427f4e5175042f80f38562ca78224994ee2f8554e55ccdb96827e9c819194c4225ba776bb7013
+Filename: ./libdate-manip-perl_7.01-1_all.deb
+Size: 907172
+MD5sum: a4f7d0e1154bdb413e10339a2c33c277
+SHA1: b4a0009b75e28e4169cbc3d07dff907d6537df5d
+SHA256: 5bec3602bfb601077f4b473f694ea24317271672224dc1fee74a453ff78914d2
+SHA512: 765ffe0e53232a768033e9cb23a4d087e97b714999461dd4887e5bca6194692033d5dec91b49b679cd58690ddf12829e9d4ff5999b16b6e24b10bcfec5f1e056
 Homepage: https://metacpan.org/release/Date-Manip
 Description: module for manipulating dates
  Date::Manip is a Perl module that contains a set of routines designed to make
@@ -21281,18 +21282,19 @@ Description: Application deployment framework for desktop apps (library)
 
 Package: libflute-java
 Architecture: all
-Version: 1:1.1.6-5
+Version: 1:1.1.6-6
+Multi-Arch: foreign
 Priority: optional
 Section: java
 Source: flute
 Maintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>
-Installed-Size: 111
-Filename: ./libflute-java_1%3a1.1.6-5_all.deb
-Size: 97816
-MD5sum: 72846d0936a21340b799a421d43e768d
-SHA1: 918b036eb613ca7cd0b2eaecf8ab95dad1ea8cba
-SHA256: f1ed2b002b5900b0643dd77a51d78c2cfe0cc06a050f53142aecbbf9f5c6cdd0
-SHA512: 66326621c7be9bd28094f94d7c7fa57b249a9d2752fb0b14c3139aad44768d9a1edc0d3397b4ffe37108ddfb56eeed86ca25ede4a1ef25e9db668b0aa056cd19
+Installed-Size: 117
+Filename: ./libflute-java_1%3a1.1.6-6_all.deb
+Size: 100008
+MD5sum: d88b6f2b1165dd20e1e406e0dab61c88
+SHA1: 23d47e8a3af3b03a9c3b15bfd711dfd8707c8791
+SHA256: 5bccc739ba83a6548c4c7d9bd2d9fe1a565823c5b6f8af5b3e4afa76bf6e6e6f
+SHA512: 7581f5d7ff5111a5461ecfad803991e4d3042de2be23f4c0bca6c24cc8e5e667b73cc82f3127de283bd52dae5dcd1c32d38779fb05b2f1dfa9be1e5f58591c65
 Homepage: https://sourceforge.net/projects/jfreereport/
 Description: Java CSS parser using SAC (JFree version)
  Flute is a CSS2 parser written in Java that implements SAC.
@@ -25963,19 +25965,19 @@ Description: input device management and event handling library - shared library
 
 Package: libitext-java
 Architecture: all
-Version: 2.1.7-16
+Version: 2.1.7-17
 Priority: optional
 Section: java
 Maintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>
-Installed-Size: 1226
+Installed-Size: 1238
 Depends: libbcprov-java (>= 1.48), libbcmail-java, libbcpkix-java
-Filename: ./libitext-java_2.1.7-16_all.deb
-Size: 1143680
-MD5sum: 2b0926c9e7d430074032dfcc59dec4d5
-SHA1: ab9c1da3da561176469aa349cff508117f92a528
-SHA256: 3a9045888615ebbd12c16baf85cd13aa95175786fceff42c1aeaaa166bb0b8a1
-SHA512: ee7dc21e3538f4091457fb367c243bf09a8c01289ba155a77f702fdefe81de7fe0ec9e636c78506bafaa32a35759bb488a1e278ed6881dfab2eee56d6f3a66e6
-Homepage: http://www.lowagie.com/iText/
+Filename: ./libitext-java_2.1.7-17_all.deb
+Size: 1146236
+MD5sum: dbee3397529ee14edd0fbab3fcce3381
+SHA1: 6009dfbc7d459cbec5a5fce8907fcfbfdbebdb6b
+SHA256: d316545b23fa870a449125e71e4029a2bf40deb792dfa991c4350eca2feeeae5
+SHA512: e201887531c30b0fb88b4f81014619548ae22bb2524b0d9952584d17194eb655b58b350d9433b21496334d9cb471810fed710a949f09efddfca1344201199b03
+Homepage: https://www.lowagie.com/iText/
 Description: Java Library to create and manipulate PDF on the fly
  iText is a library that allows you to generate PDF files on the fly.
  The iText classes are very useful for people who need to generate read-only,
@@ -38561,7 +38563,7 @@ Description: Qt 6 concurrent module
 
 Package: libqt6core5compat6
 Architecture: amd64
-Version: 6.11.2-6
+Version: 6.11.2-7
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -38569,12 +38571,12 @@ Source: qt6-5compat
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 426
 Depends: libc6 (>= 2.14), libicu78 (>= 78.1-1~), libqt6core6t64 (>= 6.11.2+dfsg~), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2)
-Filename: ./libqt6core5compat6_6.11.2-6_amd64.deb
-Size: 145252
-MD5sum: 7b82b417a4da9fbe28e34f0d83d3479f
-SHA1: 26eb26d9b7442e8a50f1206db62f6aa129124f10
-SHA256: db0bc4654821fef892056800742c6292fe53ae22cb642c9a0dff39473774c373
-SHA512: c0ccd4ac6cd3501d8c8e23e7c951a223c241f4fcbadd59f4bdc770c30f26afc2f2f617255a51040e835dd7aa53833a5b78fcc769c6da1f538f49da84dc7d5abe
+Filename: ./libqt6core5compat6_6.11.2-7_amd64.deb
+Size: 145788
+MD5sum: 4adf2f28534d919511f6b36dfe9df464
+SHA1: 834810c1b61a9c3797f38baee2a53c724e159557
+SHA256: 3b69ee9622999d14b293876a1d15a351abb27bda9025191c4962dc385accb305
+SHA512: 8a494e2f6750a2b75839ddc110d0b4a07ba71f09f7bd979e966fa14f53124a78f61da24e2ac14ee1c3258e778c01adb25cda2f53d87ca308e465be004f54732a
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Qt5Compat library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38692,7 +38694,7 @@ Description: Qt 6 Help library
 
 Package: libqt6labsplatform6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -38700,12 +38702,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 417
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quicktemplates2-6 (>= 6.6.0), libqt6widgets6 (>= 6.11.2+dfsg~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
-Filename: ./libqt6labsplatform6_6.11.2+dfsg-4_amd64.deb
-Size: 101796
-MD5sum: 92ac0489e0efa3a3b0dae7165232c10c
-SHA1: 295e716f57729a461e8ac5c1d3f53cffd7c772be
-SHA256: 3f678045602d3f01b81c77ecf513197a95a3749f3d7790b3efbb224c4462c879
-SHA512: be5722e8244e717dd5af4a6e393a58ef605dc5a444867a074b025418f3c96d21624bbb9ddbf671afa61f3ef9cac5d15e9fa2740c44492b901bbdfe5afea9c561
+Filename: ./libqt6labsplatform6_6.11.2+dfsg-5_amd64.deb
+Size: 101880
+MD5sum: 5fe4faf1ebd8daa3a5ef69176331ce78
+SHA1: a9a4df18c52ed76ea4a2230288f7f694e205a6bc
+SHA256: ea7a3f1ad60c85b58b55fbd3136d6f9362e1107ebf90d3afdedac2f19f8b53c9
+SHA512: 3c9ce8d8f6783a7e199a950f429f4214dc07b757701bf361ffbd17ec0046528c456877789dad74c15bfff27450aab73f7d5f9c597e51d732d029a66f5cf2b425
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Labs Platform library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38738,7 +38740,7 @@ Description: Qt 6 Location library
 
 Package: libqt6multimedia6
 Architecture: amd64
-Version: 6.11.2-3
+Version: 6.11.2-4
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -38746,13 +38748,13 @@ Source: qt6-multimedia
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 2605
 Provides: qt6-multimedia-private-abi (= 6.11.2)
-Depends: libpipewire-0.3-0t64, libavcodec63 (>= 7:9.0.2), libavformat63 (>= 7:9.0.2), libavutil61 (>= 7:9.0.2), libc6 (>= 2.43), libegl1, libgcc-s1 (>= 3.4), libopengl0, libpulse0 (>= 5.0), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6dbus6 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6network6 (>= 6.11.2+dfsg~), libqt6opengl6 (>= 6.11.2+dfsg~), libqt6quick6 (>= 6.11.2+dfsg~), libstdc++6 (>= 12), libswresample7 (>= 7:9.0.2), libswscale10 (>= 7:9.0.2), libva2 (>= 2.1.0), libx11-6, libxext6, libxrandr2 (>= 2:1.5.0), qt6-base-private-abi (= 6.11.2)
-Filename: ./libqt6multimedia6_6.11.2-3_amd64.deb
-Size: 811188
-MD5sum: 67f550d432bcc7fab8488c23612d727e
-SHA1: 569d9126a46c631619aa6dca2336e2eb4c58d5a5
-SHA256: 39a7901be2ba4d0728921f59e1c0eb7ad78b8fdac7438cc39a8c79871e63f84f
-SHA512: 023ebf53a3d91328c421d2701f5086a26bce38bdf3f6f9284cfba4b6e91a9f998420de2780435a835a21b574b237819d79fac786e23768afaaa9f9a7686dacd8
+Depends: libpipewire-0.3-0t64, libavcodec63 (>= 7:9.1), libavformat63 (>= 7:9.1), libavutil61 (>= 7:9.1), libc6 (>= 2.43), libegl1, libgcc-s1 (>= 3.4), libopengl0, libpulse0 (>= 5.0), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6dbus6 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6network6 (>= 6.11.2+dfsg~), libqt6opengl6 (>= 6.11.2+dfsg~), libqt6quick6 (>= 6.11.2+dfsg~), libstdc++6 (>= 12), libswresample7 (>= 7:9.1), libswscale10 (>= 7:9.1), libva2 (>= 2.1.0), libx11-6, libxext6, libxrandr2 (>= 2:1.5.0), qt6-base-private-abi (= 6.11.2)
+Filename: ./libqt6multimedia6_6.11.2-4_amd64.deb
+Size: 812488
+MD5sum: b830cd8448144935923b67c49d63056f
+SHA1: d74ca095875ff8dc0eb28eb31078f456a4011e8f
+SHA256: a1ef90ef71c1d36cd905118264592dc5e38cc308552f0f244ea51709c26b3e81
+SHA512: 2d90e6334d7206a38d8b4b07cf6c8457cabdadb958acc114e494627f02241a34b240dcc3c02701a1ce0ec3d10c4f2a83d92da5f5aea6aff2a5f12c028d800eac
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Multimedia library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38763,20 +38765,20 @@ Description: Qt 6 Multimedia library
 
 Package: libqt6multimediawidgets6
 Architecture: amd64
-Version: 6.11.2-3
+Version: 6.11.2-4
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qt6-multimedia
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 79
+Installed-Size: 80
 Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6multimedia6 (>= 6.8.2), libqt6widgets6 (>= 6.11.2+dfsg~), libstdc++6 (>= 5), qt6-multimedia-private-abi (= 6.11.2)
-Filename: ./libqt6multimediawidgets6_6.11.2-3_amd64.deb
-Size: 20048
-MD5sum: 4880b1ad3ba33fcdfdbd52d1bccc57df
-SHA1: 8bd718f67fbe504482e0d37473c431064671a85c
-SHA256: 7de960d1c3bf37d44dcd16783a54135abb241f03595c608bbd016fd1da85f415
-SHA512: 6527633557caeb064b9e67dc50834e5ee628b622f044e9a218252c02158695abb0f26eac274a69cc1f604ff1a7f226966d2de9398a08ffdf2444a92606bf5488
+Filename: ./libqt6multimediawidgets6_6.11.2-4_amd64.deb
+Size: 20124
+MD5sum: 3227e6aff6c5c7e282857ed38e8a34cd
+SHA1: 1b65f01b688cff82066a93225467495c57b0326d
+SHA256: b90da6c45a19646b030b7968ddf3ea4a7d635d17b87557f5d23b913c3a4730c7
+SHA512: 87289e1b08b46a10c9f9f1281ec68e36585da3835b0b3773bfaf141c581442fd49b3f4679ae8240ee4257328e99477cb0f984956a3cdda18e19b58337c34cef2
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Multimedia Widgets library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39048,23 +39050,23 @@ Description: Qt 6 print support module
 
 Package: libqt6qml6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 7074
+Installed-Size: 7078
 Provides: qt6-declarative-private-abi (= 6.11.2)
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.4), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6network6 (>= 6.11.2+dfsg~), libstdc++6 (>= 13.1), qt6-base-private-abi (= 6.11.2)
 Recommends: libgl1, libglx-mesa0
 Suggests: qt6-qmltooling-plugins
-Filename: ./libqt6qml6_6.11.2+dfsg-4_amd64.deb
-Size: 1899196
-MD5sum: 5b32a6161e4fc9ef851164cdae8b12b6
-SHA1: 7c58d66f14bc2a517d31e5945ae31f70979e6625
-SHA256: d28c0a0f0691e56c5aadbe3391ac02d5d487f1c1f5a22df2d8950865ca3a7488
-SHA512: f7ae80fe84d1a8f160daef5413832161ac75fe800ab41d38437d7b4e55e045fa87017f6c69c6ca22ea0dfe6720a979cca9f0d474ef4cbc78abc354089d2a94b7
+Filename: ./libqt6qml6_6.11.2+dfsg-5_amd64.deb
+Size: 1900668
+MD5sum: b351809bdb25f23b916e40efdef98374
+SHA1: db99c6ef00761a24c515f72994d185f0bb4a2567
+SHA256: d956bb28676c87e11b40286dff8192d2ad2637079654d622a0f8227b929bd2de
+SHA512: f6f5c8f19e191099ce37c21922e2d4c81ed7d1fea9bd8a593614651d813adb0d69854f04ff610f803a793384cf635d2037f7c40d86b77dda9be89f4a10553613
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 QML library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39078,7 +39080,7 @@ Description: Qt 6 QML library
 
 Package: libqt6qmlmeta6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39086,12 +39088,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 238
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.11.2), libqt6qmlmodels6 (>= 6.6.0), libqt6qmlworkerscript6 (>= 6.6.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
-Filename: ./libqt6qmlmeta6_6.11.2+dfsg-4_amd64.deb
-Size: 72120
-MD5sum: d0769033f9d83959e8799f1afd297692
-SHA1: c130d4144e3828a1429562960ebdda50e2b24457
-SHA256: d02e9caa216bde5b7b89328f9064a5cd3d4f72d78e1b54d1e20c4b49e3d60469
-SHA512: 6037c03a3fe8285c6dc42ee2a997452d80a50590dc76c8f816120b079a512226183c3da7d3b19fc27e27da6d41c8fcc7308556703728d64e08265d52bdc4e831
+Filename: ./libqt6qmlmeta6_6.11.2+dfsg-5_amd64.deb
+Size: 72052
+MD5sum: 6910880bf5f9dc6b34b5b05020844e9b
+SHA1: ddc68dfbe8844316d41727c34515f96be3d26251
+SHA256: bb70a125058aaa60a0fe02b3e91f4125a9952082737614d4146c9505aa99c73a
+SHA512: 76509bc4771dce16f04804b02aad3be832209c822bdb10f9f1ee6f06fbf104d93dfe087a4a7cb638ee7977f31a556d885c6c28f51757eb289d0b4b385eecf240
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 QML Meta library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39101,20 +39103,20 @@ Description: Qt 6 QML Meta library
 
 Package: libqt6qmlmodels6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 1359
+Installed-Size: 1363
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.7.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
-Filename: ./libqt6qmlmodels6_6.11.2+dfsg-4_amd64.deb
-Size: 390312
-MD5sum: bf56da1ec23da370db4cb26208443732
-SHA1: 16be659e99ec523ee1c12e394fd5b14a58d5a3f1
-SHA256: e17d65808cb20fc7a4ba0b4062dd95a9b5dc9c71cddfe3a02284f032327477d6
-SHA512: e116dd987fa84613d6b132d04dc4152ee30e6801e3e17dfe77b42886a35093fd027b5acdfe24d4f73839c1112a73f1384cd5964ef9a11b745e866f9376e8f9b3
+Filename: ./libqt6qmlmodels6_6.11.2+dfsg-5_amd64.deb
+Size: 390780
+MD5sum: fb4d95a76bbce5c8d94ae6a5a65bc6d4
+SHA1: 88c06b2265d3f1efe489a2b96c6293baded64943
+SHA256: 87d21a84d095f4e590af34d4f3cbdf5b0590faa39dafae77c6f39809ffb4a163
+SHA512: 4fc309b5b490d40c599b2767b33a1047938647f96720e8aaee2cdd39656dc5903394d99ca06ef1d20afb9d9bb245412b25f9f86b6d7ae8dc71338f5e1e0bf1fb
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 QML Models library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39124,7 +39126,7 @@ Description: Qt 6 QML Models library
 
 Package: libqt6qmlnetwork6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39132,12 +39134,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 205
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6network6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
-Filename: ./libqt6qmlnetwork6_6.11.2+dfsg-4_amd64.deb
-Size: 47092
-MD5sum: 5344f0736977495a0a7bb50a8a186cfa
-SHA1: d761a8b53bcd45fb4a6f2ac0ab9235353c3cab1c
-SHA256: 91c6314eac17bdfe08bb3cbeca58f0786cd3d7718768c335a94b8dd63107ed67
-SHA512: a0b331ec865385a62db52bf08a51755d9732b0a2ca3972230c9f928cf4c3d71f6d23afae042880752a28bad74995b08c3ea9191e3088464f0d8b1e7d1646588f
+Filename: ./libqt6qmlnetwork6_6.11.2+dfsg-5_amd64.deb
+Size: 47072
+MD5sum: bfa9a0e9b0d509ad5cbba301207a79fc
+SHA1: f0197bc67bdb6c8c2dff2fa27c7ae2c1dd56a469
+SHA256: 78cb19ee89be7acf6ebd68cc3791fc5c658699fa6f490107dd2da86d6277ec70
+SHA512: 2980c4e15ace52546606606794805e8d435820732f7d81416c22d09eac131f7a10c41856bf15abbb16fe6a20fc1e12ec1087bad20ec290ecc731efb49cc3ea9a
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 QML Network library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39147,7 +39149,7 @@ Description: Qt 6 QML Network library
 
 Package: libqt6qmlworkerscript6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39155,12 +39157,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 144
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.11.2)
-Filename: ./libqt6qmlworkerscript6_6.11.2+dfsg-4_amd64.deb
-Size: 41548
-MD5sum: eba964148ac0edca2eb5fdb8efaa7a03
-SHA1: 6e862dbb599677d0a625fead71e872587e859c44
-SHA256: 534f2885eec461e68af3c388bb4c52aa3a635a9e4721bda8184d90175c57026c
-SHA512: 17c127d97c3a6ef07a198a9328cc7c14f3ab9d002a3839c6873a44409d604436360519e834f422e82e11b173c48a342672a45e139957b584fa24913473b0b8c3
+Filename: ./libqt6qmlworkerscript6_6.11.2+dfsg-5_amd64.deb
+Size: 41612
+MD5sum: b7225528f7fc3be45df6710c0eb6f886
+SHA1: 6033494a404956804b665eb6d0c2fa869d26b242
+SHA256: b1ea78f8fb7c929925ce9383971abf2a343d457eba0b1c7182c4ac9e992e726c
+SHA512: b24539a2a8c69668d58e2be0cc15843dd473ab174df5cb52a44adb497f2e6d04c0550642b612eff51c34ebb2f18e11b41308d6ac8bd639457aede9706acbb3b0
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 QML WorkerScript library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39170,7 +39172,7 @@ Description: Qt 6 QML WorkerScript library
 
 Package: libqt6quick6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39178,12 +39180,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 9070
 Depends: libc6 (>= 2.43), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6network6 (>= 6.11.2+dfsg~), libqt6opengl6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.7.2), libqt6qmlmeta6 (>= 6.8.2), libqt6qmlmodels6 (>= 6.6.0), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
-Filename: ./libqt6quick6_6.11.2+dfsg-4_amd64.deb
-Size: 2489948
-MD5sum: 80f6892f980655235efb4a1f79828cac
-SHA1: 0886e25b508503fca465d13fd53e03ae50c465ac
-SHA256: e933fc26939f1b93933afb028550e36513542f8da20cbe39c10804ff39d39e27
-SHA512: 3e0911e3fc44d7ea1718685ff3177e9d7c19d92eeb8b472089da928c04a8ae4d7c54695ed7be4df3ba0063e01ba8f6dce3fa5c9130a22318fbb18d8360fc3c87
+Filename: ./libqt6quick6_6.11.2+dfsg-5_amd64.deb
+Size: 2489244
+MD5sum: 5c21fa8dfe71b5f94b7a07b16e9b10ee
+SHA1: 4372c6ef4084e77aa3be463db083f2356c41eb43
+SHA256: 1b5ab31a69349b8c7859f91daed9b8c5a7bdbe0c76d4bad3718c9cc6703ea95a
+SHA512: 07421eb007f8e25b35b49f9e75adb386b14ef81c2ed504a00a16003992bae8ed57902da6c4e5b9e414741f8e8db249bb4274a9a6b0b23748cafbfd4b8f44bcfe
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39196,7 +39198,7 @@ Description: Qt 6 Quick library
 
 Package: libqt6quickcontrols2-6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39206,12 +39208,12 @@ Installed-Size: 2734
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quicktemplates2-6 (>= 6.6.0), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Breaks: libqt6quickcontrols2impl6, qml6-module-qtquick-controls (<< 6.7.2~)
 Replaces: libqt6quickcontrols2impl6, qml6-module-qtquick-controls (<< 6.7.2~)
-Filename: ./libqt6quickcontrols2-6_6.11.2+dfsg-4_amd64.deb
-Size: 850728
-MD5sum: a22d4de879247af7801e3f6f5568f8bf
-SHA1: 85353dd1143c267a667065dcee64b8b72ac35e17
-SHA256: 24324b11ab2d25a67ef7893af333938dcf60936264c99436d27a0e562cf71645
-SHA512: 3c0889ff40eb0af212b94027e20da64de788aaf98a82a2efa00b381dc99668a4641209e094cd8c0e473b28ceae7ad426b3e03ac4b0b427f5aebc5ea35a231af2
+Filename: ./libqt6quickcontrols2-6_6.11.2+dfsg-5_amd64.deb
+Size: 849828
+MD5sum: 80400ff6d46c5eb74864f11abeaaf303
+SHA1: e0bb7ecc4c517fd12865cdf5fd47bd94abf69287
+SHA256: 62d3f3940e4827b1057a87dfa83810ad8f272d0d8c27bca605981c401af68e56
+SHA512: 1ac0cf9da256f69b7cf4dcf2dec2a107a98d83bf8ed5a0739a800a5bbb7f8816e4751e1140f1d9bc9c78e6f1aeef6ea04ceea7cfade0de55a2fd66af996ddead
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Controls 2 library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39221,7 +39223,7 @@ Description: Qt 6 Quick Controls 2 library
 
 Package: libqt6quickshapes6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39229,12 +39231,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 453
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.8.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
-Filename: ./libqt6quickshapes6_6.11.2+dfsg-4_amd64.deb
-Size: 143856
-MD5sum: 966004ed3ea9787cc84555875af1978d
-SHA1: 29886c44fb1f4b5a131fe514d2a14fcb0045aab9
-SHA256: d068ee64a15d49353f7cc74c182b3104d65951c48d8b9010f007e510ecaa18d3
-SHA512: bea57a5600f2ce6c80c5829f15e5a1afcda58e252100f99fbb9e7a0012dd110149d3c54d1b0fde7e42a16e3570c0df0865dfd0d5af4866824e5a3d94f60e3be2
+Filename: ./libqt6quickshapes6_6.11.2+dfsg-5_amd64.deb
+Size: 143924
+MD5sum: 8b7fbadd753b0e311d54401f505666d0
+SHA1: a03de8133e81e86aaca22d211e309f53c01bad93
+SHA256: 58c75a54fe3980e56bde2f3af6f5f3d20dbed75fc2360e594023625b75678fb1
+SHA512: 0eff60d80da2846c8362f08ec12bd97e75cfb58d77b832ad1b9c8e5c1d28cc0da8bb6be5b18f07b5955c7f85e93722874d7c43aa136d4cf735566af0eb74d17a
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Shapes library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39244,7 +39246,7 @@ Description: Qt 6 Quick Shapes library
 
 Package: libqt6quicktemplates2-6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39252,12 +39254,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 3320
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.7.2), libqt6qmlmodels6 (>= 6.6.0), libqt6quick6 (>= 6.7.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
-Filename: ./libqt6quicktemplates2-6_6.11.2+dfsg-4_amd64.deb
-Size: 687136
-MD5sum: eb953950c5462884153c03ebf13a031b
-SHA1: d7926f401d4083244e408004addd5deb6d6f8012
-SHA256: d607bc31c5aedc843ed32ea90ad2f2268709c8b9a1e51d6da4141d64d78c5e12
-SHA512: 8a2e4ad424bb14736c08ec129e8d96d949c24f0beb2eb1b1342f1cc133c14d140b256a23e9ddbcac24831be76298cc3ccd666e3352a86b991a60cea2660274bd
+Filename: ./libqt6quicktemplates2-6_6.11.2+dfsg-5_amd64.deb
+Size: 684160
+MD5sum: 2d346918e495eb73e0fd10e927d44c1c
+SHA1: 8489a5f856da00d05b3a3c0a413adf12370e213c
+SHA256: 557acdb9e0dceb78398a8673c7c467aee964696a8d09caec9743ba1e136130fe
+SHA512: bcc9b6e25598b8c5165fac4bf86cf127019c41b4766e5458a7078256e0f7485a3d85b5efa942bf35ddc5369f777e85b0d827c31a0fe0f540d66102a762068978
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Templates 2 library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39267,7 +39269,7 @@ Description: Qt 6 Quick Templates 2 library
 
 Package: libqt6quickwidgets6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39275,12 +39277,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 184
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.11.2+dfsg~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
-Filename: ./libqt6quickwidgets6_6.11.2+dfsg-4_amd64.deb
-Size: 50992
-MD5sum: b2f5b74795c1d23a13f1b922a5e43cba
-SHA1: 484ab6ecb00f25e82735511130d8360997aebf58
-SHA256: 8aa1160dab57f266a9c3bdc784132115b0dd279c3580fc88fafbbf76e2a4ed91
-SHA512: da0ad1e04070bf726955df8797c34b56a30bd32b18f40c09b7b5b342bf2babb1d05702442592e51da5ce1cbc43412be01d3d8599a705213436a98d51267158ad
+Filename: ./libqt6quickwidgets6_6.11.2+dfsg-5_amd64.deb
+Size: 50860
+MD5sum: e197cfdf6c38c43567363484863f3d05
+SHA1: 7693c3c0da91c914d2d4bf0e4cd494a1b1ca495c
+SHA256: 9ac84bd1d22687d72de204a589b6f7c87b1738a78eb4bf6b162c73c176e5b097
+SHA512: 92551c9660551dfb3bdaf241636c4cb1f3febbcd0c84e07050b99cd0b945a3b275a179dc83c473f2db903f5a1469548f9da95de29ab6a077e05f40413c195ab7
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Widgets library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -51716,19 +51718,19 @@ Description: library for simulating (generating) X11 keyboard/mouse input events
 
 Package: libxfce4panel-2.0-4
 Architecture: amd64
-Version: 4.20.8-1
+Version: 4.20.8-2
 Priority: optional
 Section: libs
 Source: xfce4-panel
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 238
+Installed-Size: 234
 Depends: libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.21.5), libgtk-layer-shell0 (>= 0.6.0), libwayland-client0 (>= 1.20.0), libxfce4ui-2-0 (>= 4.20.2-2), libxfce4util7 (>= 4.20.1-2), libxfce4windowing-0-0 (>= 4.20.1)
-Filename: ./libxfce4panel-2.0-4_4.20.8-1_amd64.deb
-Size: 85548
-MD5sum: 1d19f3113bf429ee4bed684f65ccdd6b
-SHA1: 076bcf280cbf9af267cd6521bcad4c832adba66f
-SHA256: 097287f9f3613ea2dab481614cb7ab1bab13eda91b9600c3a3d014f1e0fa21b2
-SHA512: 7768119f540f90cd42dfafea8ebd274be0d9667065b709489c5d58c50cac8200e79033afb40be111e6b231bc6c542c85319f2091f5fc725cc74864987cd544a7
+Filename: ./libxfce4panel-2.0-4_4.20.8-2_amd64.deb
+Size: 87012
+MD5sum: 642a1409fb6f005121b23c1289e345c6
+SHA1: 9543856889f81dd8dd8626c41a30409f77e4fb3c
+SHA256: 4bf7ddda7ff232c342e31e4f6af2d539b3c1214144120d193b181b9c9b44986d
+SHA512: bc31fe3809c28445a63c10ed71cb0bdd93fc0f40875d03c94edc8ed87e5d40a5bdc3251b31ce0edcd5f712159b03f906a793948232669fa23b13b0dfb0a23c13
 Homepage: https://docs.xfce.org/xfce/xfce4-panel/start
 Description: Xfce4 panel library (GTK3 variant)
  This package contains the GTK3 variant of the panel library, used by the
@@ -53092,19 +53094,19 @@ Description: LXDE GTK+ theme switcher
 
 Package: lxde-common
 Architecture: all
-Version: 0.99.3-2
+Version: 0.99.4-1
 Priority: optional
 Section: x11
 Maintainer: Debian LXDE Maintainers <team+lxde@tracker.debian.org>
-Installed-Size: 905
-Recommends: gnome-screenshot, lxde-core, lxde-session, lxlock, lxpanel, lxrandr, lxsession-logout, lxtask, pcmanfm, xdg-user-dirs-gtk
+Installed-Size: 906
+Recommends: lxde-core, lxde-session, lxlock, lxpanel, lxrandr, lxsession-logout, lxtask, pcmanfm, scrot, xdg-user-dirs-gtk
 Suggests: lxlauncher
-Filename: ./lxde-common_0.99.3-2_all.deb
-Size: 803460
-MD5sum: a1d849c20785871c8ccb3d18ebbcbaf9
-SHA1: 36ba9909855fccf08ed8e022040d9cc2dc8a6759
-SHA256: ac95239fd9d142b72941aefe3524d2667673cc04eec3a59f59efa2596d5630cb
-SHA512: 81b696156d006e576a3a92ec46d3db2b85adaa2462623c2c6006bc558a007cfc0b9c1bbe17ebb7058bd2577f6cac8cbbf2d5b94cb97d54933159304284002d1e
+Filename: ./lxde-common_0.99.4-1_all.deb
+Size: 803536
+MD5sum: 7f986ebcff6dd9d34848c756d182e1e2
+SHA1: b2d7495a82ead4b1ea497b92ce6e723e13c5a115
+SHA256: 7aaee1cfe14dd26e4ed197748eb2236d27f3980dbf597391c8caa11a2bd5dce7
+SHA512: 28386e361fe9cb2a0ed24e6e0b25e2df7d117de0961379fcab7c7d15bab662e7508ef993a878a76d77b7288ffa0971b41a5457557a7a41d9cc27e367df93ea0a
 Homepage: http://www.lxde.org/
 Description: LXDE common configuration files
  LXDE (the Lightweight X11 Desktop Environment) is a project aimed
@@ -53370,28 +53372,27 @@ Description: LXDE keyboard and mouse configuration
 
 Package: lxlock
 Architecture: all
-Version: 0.5.6-3
+Version: 0.5.7-1
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Source: lxsession
 Maintainer: Debian LXDE Maintainers <team+lxde@tracker.debian.org>
 Installed-Size: 19
-Depends: light-locker | xscreensaver | gnome-screensaver | suckless-tools | i3lock | slim | xtrlock
-Breaks: lxsession (<< 0.5.3-1)
-Replaces: lxsession (<< 0.5.3-1)
-Filename: ./lxlock_0.5.6-3_all.deb
-Size: 5708
-MD5sum: 74ab7658b6cc5b88e9feaaabb8a56d6b
-SHA1: d46648f7b1856a5e1350bd7f346d5a93c08bcd33
-SHA256: 5e5c45625feb9b17c9d28aa42990a34e782a7521f3f07d4e398e98d3dc95bdad
-SHA512: 110baf6de31905a66edd0529b2f4a0481c34c622d1230aeee9a65af37109ec03c54d2540d292964d5e387bfd432dcfd4a77a3ffebcc29e1963d3905209c02132
+Depends: light-locker | xscreensaver | xtrlock | i3lock | suckless-tools | xsecurelock | slim, procps
+Filename: ./lxlock_0.5.7-1_all.deb
+Size: 5776
+MD5sum: 75cfbc44672a391ef241cb4d7c02b0aa
+SHA1: 52c9ce045b8b1abc7ad9bdfebb4127d10da5b06d
+SHA256: 509b1d941785ab6e024e9b814e0773e0d4d39c357f9ee2f5a8e458beb99485ab
+SHA512: 2ea56e83cd964e2e1fd4cfed4bc731ebe380cd3a5ab83293e8cf91c024f2b2687e566e3fbcbd4e09edd5e2e33c3a6989b20e2d80c46ca90f4fbdae73d2969e30
 Homepage: https://github.com/lxde/lxsession
 Description: simple locking utility for LXDE
  LXLock is a GUI application for the Lightweight X11 Desktop Environment
  (LXDE).
  .
  It's a simple locking utility for LXDE.
+Commands: lxlock
 
 Package: lxmenu-data
 Architecture: all
@@ -53507,29 +53508,30 @@ Description: LXDE panel
 
 Package: lxpolkit
 Architecture: amd64
-Version: 0.5.6-3
+Version: 0.5.7-1
 Multi-Arch: allowed
 Priority: optional
 Section: x11
 Source: lxsession
 Maintainer: Debian LXDE Maintainers <team+lxde@tracker.debian.org>
-Installed-Size: 47
+Installed-Size: 59
 Provides: polkit-1-auth-agent
-Depends: libc6 (>= 2.34), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.0.0), libpolkit-agent-1-0 (>= 0.94), libpolkit-gobject-1-0 (>= 0.94), lxsession-data, polkitd
-Breaks: lxsession (<< 0.5.3-1)
-Replaces: lxsession (<< 0.5.3-1)
-Filename: ./lxpolkit_0.5.6-3_amd64.deb
-Size: 12148
-MD5sum: 8a64e8c47efa1e4b686a381846a852f6
-SHA1: 3e9d86d9b84594cb5bf4d0b43b32f2ca00cb101a
-SHA256: 1a0b372a250106d75518a7c1096873095aa1c3fa9d12e1f4fded3843cb53a3ba
-SHA512: 6bb2b775920bf78be8bd594eb3be45a02b772ce18b4454028e4fd08d86f4f5e07fa71c201359190353eccdfc2c32ecbe1f64af4d6069092efdbc60bb90619937
+Depends: lxsession-data, polkitd, libc6 (>= 2.34), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.0.0), libpolkit-agent-1-0 (>= 0.94), libpolkit-gobject-1-0 (>= 0.94)
+Breaks: lxsession-data (<< 0.5.7-1)
+Replaces: lxsession-data (<< 0.5.7-1)
+Filename: ./lxpolkit_0.5.7-1_amd64.deb
+Size: 13112
+MD5sum: 3bba70e18191ffefba872751ba65cb9b
+SHA1: 93101829cb25c1455103d1c2901f6df9400e2165
+SHA256: 9fd4b6599bff98ac18ea3b00536d29c489327d96df1035601d1746e0d5fded69
+SHA512: c92669e546cca9a340dcd1fb653b4c02956456d8190926323febb3217832cea0d306b163c35680d474459a1b37bbfc6bccb70330153f9ca0ec804112da3011f8
 Homepage: https://github.com/lxde/lxsession
 Description: LXDE PolicyKit authentication agent
  LXPolkit is a GUI application for the Lightweight X11 Desktop Environment
  (LXDE).
  .
  It's a simple PolicyKit authentication agent.
+Commands: lxpolkit
 
 Package: lxqt-about-l10n
 Architecture: all
@@ -54342,21 +54344,19 @@ Description: LXDE monitor configuration tool
 
 Package: lxsession-data
 Architecture: all
-Version: 0.5.6-3
+Version: 0.5.7-1
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Source: lxsession
 Maintainer: Debian LXDE Maintainers <team+lxde@tracker.debian.org>
-Installed-Size: 789
-Breaks: lxsession (<< 0.5.3-1)
-Replaces: lxsession (<< 0.5.3-1)
-Filename: ./lxsession-data_0.5.6-3_all.deb
-Size: 125956
-MD5sum: 4f4fcdf7ba0994c79c0414ec3dc23432
-SHA1: 7a73f129c2bc48aa086bc1e8da04e659aeb38dd7
-SHA256: 716593e4b00fec374c7c148978de9047e4b9e2f068e8c025c0189aef6956c049
-SHA512: 4b83f00f9c3c60044df2aa78c130d895f18b168525d90bd081597a5a0dfc1330a0bb65370def2cabddd4bf0a1c2379da354d2aae48f97339a716d6a6954cc1f2
+Installed-Size: 807
+Filename: ./lxsession-data_0.5.7-1_all.deb
+Size: 129300
+MD5sum: 01ea0bb38d3f1f781d49eb9f128d3d58
+SHA1: 4c541dc8ee8a3576b67af9324574494744f582cf
+SHA256: 400d66c00b3d0d77560b435587e52c8f6d4bf405a9eb1b098cd281f414b8fbe0
+SHA512: 97d0d88da67e5345ae7efa00eb84e0b3226ec029934da66a7fea64cf49ab30b5976059c208b05704c825c75e045b74728fff5a49997a70b1dd7d84a0ec3ca225
 Homepage: https://github.com/lxde/lxsession
 Description: Common files for lxsession
  LXSession is the default session manager for the Lightweight X11 Desktop
@@ -54366,48 +54366,45 @@ Description: Common files for lxsession
 
 Package: lxsession-edit
 Architecture: amd64
-Version: 0.5.6-3
+Version: 0.5.7-1
 Multi-Arch: allowed
 Priority: optional
 Section: x11
 Source: lxsession
 Maintainer: Debian LXDE Maintainers <team+lxde@tracker.debian.org>
-Installed-Size: 64
-Depends: libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.24.0), libgtk-3-0t64 (>= 3.0.0), lxsession-data
-Breaks: lxsession (<< 0.5.3-1)
-Replaces: lxsession (<< 0.5.3-1)
-Filename: ./lxsession-edit_0.5.6-3_amd64.deb
-Size: 15324
-MD5sum: ef29d427eea24cc93a45cc103eb6897d
-SHA1: a8cdd477674d590f0cc1633d579d2c52d1a0c5af
-SHA256: 6d4c997dd332604d29f6237b3400d8545c63132f6e9dd3095d09097c35d1f1b2
-SHA512: 87fc7d76e7c94f2bacb50600ea599801da4f261f865e11af7028c91e81ca8d349427865a4f5bfedfd90fe56acb1f1c7a2ffe92e627932b557bb0b134b49260c9
+Installed-Size: 65
+Depends: lxsession-data, libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.24.0), libgtk-3-0t64 (>= 3.0.0)
+Filename: ./lxsession-edit_0.5.7-1_amd64.deb
+Size: 15688
+MD5sum: c4b3696cc711c1b3459834eb1692c09f
+SHA1: 9178a0a57b51f2e7da1258599bc132da8c4427a2
+SHA256: 3c3fb9fd10478a2416a9146fd8897732398ed5d2a26aa1db93a6a3c274875e4d
+SHA512: 7974239c182d1e9057d345a5425fcd20fcf308e01c7f6201335b7d4e73676883c6ec2b9f47581b23ae6ef65b075e2901cb95f4e518fda430b53a953b195c94bd
 Homepage: https://github.com/lxde/lxsession
 Description: configure what application start up automatically in LXDE
  LXSession-Edit is a simple session editor GUI for autostarting applications
  which follows autostart specs from FreeDesktop.Org.
  .
  This package can be used without lxsession package as well.
+Commands: lxsession-edit
 
 Package: lxsession-logout
 Architecture: amd64
-Version: 0.5.6-3
+Version: 0.5.7-1
 Multi-Arch: allowed
 Priority: optional
 Section: x11
 Source: lxsession
 Maintainer: Debian LXDE Maintainers <team+lxde@tracker.debian.org>
 Installed-Size: 53
-Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.64.0), libgtk-3-0t64 (>= 3.0.0), libx11-6, lxsession-data, lxlock | xdg-utils
+Depends: lxsession-data, lxlock | xdg-utils, libc6 (>= 2.38), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.64.0), libgtk-3-0t64 (>= 3.0.0), libx11-6
 Recommends: consolekit | logind | default-logind, polkitd
-Breaks: lxsession (<< 0.5.3-1)
-Replaces: lxsession (<< 0.5.3-1)
-Filename: ./lxsession-logout_0.5.6-3_amd64.deb
-Size: 14432
-MD5sum: fd6df0cfa0f5770989649ba717a6b6b0
-SHA1: 74753ec32dc4a1be1188caf64fe77a2ee52aa924
-SHA256: e7efbd2e916dd5727930c414831992bf33356df6e28af5bc5a233731232b6ce2
-SHA512: e88974670b41966cb9fc18a0ff82d5a3f73832d8defce86d4240f8c52f460e6eb565a35cb6fd6b7883064aaa30df1d4d69669e6046088a749deda8859e2ccba0
+Filename: ./lxsession-logout_0.5.7-1_amd64.deb
+Size: 14368
+MD5sum: 49ca489267adf46b5ffe4736ba2dcab7
+SHA1: 1de14a0a42b7068792b01ac4bf0dc7f0b7c60a23
+SHA256: 2b58ac0b28d09b18d373982fff90c0ca9359f8e97e2d99014222c6bcd21d1a08
+SHA512: e0a66eebea974bfed9bb4ce47769fcc96dd18e5597264d5578a9c722273a649c83b2c798b6c0baf561205b0f41f8b8fd8f0a6e4e245cd87910ac47a4b9fb8d6f
 Homepage: https://github.com/lxde/lxsession
 Description: utility to logout from a LXDE or an Openbox session
  LXSession is the default session manager for the Lightweight X11 Desktop
@@ -54415,27 +54412,26 @@ Description: utility to logout from a LXDE or an Openbox session
  .
  LXSession-Logout is a simple utility for stopping or logging out from a LXDE or
  an Openbox session.
+Commands: lxsession-logout
 
 Package: lxsession
 Architecture: amd64
-Version: 0.5.6-3
+Version: 0.5.7-1
 Multi-Arch: allowed
 Priority: optional
 Section: x11
 Maintainer: Debian LXDE Maintainers <team+lxde@tracker.debian.org>
-Installed-Size: 426
+Installed-Size: 422
 Provides: lxde-settings-daemon, x-session-manager
-Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.0.0), libx11-6, laptop-detect, lxpolkit | polkit-1-auth-agent, lxsession-data, lxsession-logout
+Depends: dbus-bin, laptop-detect, lxpolkit | polkit-1-auth-agent, lxsession-data, lxsession-logout, libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.0.0), libx11-6
 Recommends: lxde-session, lxsession-default-apps | lxsession-edit, openssh-client | ssh-client
 Suggests: gpicview, lxpanel, pcmanfm, pkexec, consolekit | libpam-systemd
-Breaks: lxsession-data (<< 0.5.3-1)
-Replaces: lxsession-data (<< 0.5.3-1)
-Filename: ./lxsession_0.5.6-3_amd64.deb
-Size: 114400
-MD5sum: 5ba64963fd0f0a149ee73424f391ec54
-SHA1: ca652cfbb3f9eb901d49a20cf3eb3acd90353b86
-SHA256: 1047871b6ce2098d16a85af09b0a04ef1baaf9c8fe635e2147925bee08748f59
-SHA512: c516dcd9e321bb84629ab56ebdac96858f8641cad51847efafbcba23bf6e453a6f44ff650ee4ea76be30642c26025698cc33849175375c65a2c54bbeb2bfc3a2
+Filename: ./lxsession_0.5.7-1_amd64.deb
+Size: 114992
+MD5sum: 3aedd1fca348a5e0b65234347ff13762
+SHA1: bedacd5108649ecb2271bc37f31729d2db2ea591
+SHA256: bdd22b9efa1e97ec386388caed48b2d5b2124368e87cb9408811e40441b26d99
+SHA512: 017b8323715e5fdb073842c3e238f620f5b089e0feb22eedd531ee0a2a750788dc0a733fd78e6c1acf415750decf13e77dfe89da1dcbfc12c21d42efd6b1b6cb
 Homepage: https://github.com/lxde/lxsession
 Description: LXDE default session manager
  LXSession is the default session manager for the Lightweight X11 Desktop
@@ -54443,6 +54439,7 @@ Description: LXDE default session manager
  .
  It is derived from XSM, has fewer dependencies and more features. It is
  desktop-independent and can be used with any window manager.
+Commands: lxclipboard, lxsession, lxsession-db, lxsession-default, lxsession-default-terminal, lxsession-xdg-autostart
 
 Package: lxtask
 Architecture: amd64
@@ -56975,20 +56972,20 @@ Description: Open VMware Tools for virtual machines hosted on VMware (CLI)
 
 Package: openbox-lxde-session
 Architecture: all
-Version: 0.99.3-2
+Version: 0.99.4-1
 Priority: optional
 Section: x11
 Source: lxde-common
 Maintainer: Debian LXDE Maintainers <team+lxde@tracker.debian.org>
-Installed-Size: 69
+Installed-Size: 68
 Provides: lxde-session, x-session-manager
 Depends: lxde-common, lxsession, openbox
-Filename: ./openbox-lxde-session_0.99.3-2_all.deb
+Filename: ./openbox-lxde-session_0.99.4-1_all.deb
 Size: 14500
-MD5sum: ef5b894fbbf89ded28183e0c934a8878
-SHA1: 1b82053dc1d679cf046094884a39cb5693d290e8
-SHA256: f29543b4a9b401c451ae328109870e285d04c33ad5d0bd0b5f4003607787f409
-SHA512: 3dcf0bd7c98bbd0807f60752cf35237b350e5d5886c8b14cfe5e358c75b90b28f27b11ba25780a4bf18b8a82ce33fa772a9301d2b29f8f6c2125ca4e331dc392
+MD5sum: 2b23569ca3f5ecccd2e717e824f20e5f
+SHA1: be215b8be85a6e15bf205c1d1e51f2782319203c
+SHA256: a1676de984e003ca05eba7a9a564f31a65c228ae804a952f7816e6274c2abce3
+SHA512: 6267f8948424c6bcde4260348a02050cc6b7e227904b75c20328f02dbfe9c530f28dd68ae272a1ec63a84c1620f6dff957cb9f44200946eca85c19685409e657
 Homepage: http://www.lxde.org/
 Description: LXDE session manager and configuration files
  LXDE (the Lightweight X11 Desktop Environment) is a project aimed
@@ -57013,6 +57010,7 @@ Description: LXDE session manager and configuration files
  and lxde-screenlock.desktop file), and contains all the session-specific
  configuration files required to start a LXDE desktop session from a
  display manager such as GDM.
+Commands: lxde-logout, openbox-lxde, startlxde
 
 Package: openbox
 Architecture: amd64
@@ -62164,7 +62162,7 @@ Description: user feedback for applications - QML module
 
 Package: qml6-module-qt-labs-animation
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62174,12 +62172,12 @@ Installed-Size: 138
 Depends: qml6-module-qtqml, qml6-module-qtquick, libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Breaks: libqt6labsanimation6
 Replaces: libqt6labsanimation6
-Filename: ./qml6-module-qt-labs-animation_6.11.2+dfsg-4_amd64.deb
-Size: 29248
-MD5sum: ca6faf5fdc3829bdd807ad4940b4c6a2
-SHA1: 5c70e03cfd456739116238d3d544976b274af7c1
-SHA256: 1a6f2c4328a9a6025d9e2a441cc7657f02169cf03f3db68049b64aa4ff31355d
-SHA512: 1e041a81fa01a3d9f556a3ba8f8686c7064b814a1672c148ff2fef263d32f6c76e339f4f382ce7c4794ea8adb2184e3a91aa30d98a297c88a857f7c74aa5c9ed
+Filename: ./qml6-module-qt-labs-animation_6.11.2+dfsg-5_amd64.deb
+Size: 29404
+MD5sum: e3386b16f896fea3a4dda65d90529a31
+SHA1: 6153be0044fcfaf7aea772d6706dcfbb9fd2e723
+SHA256: 899987fed21889d0de30a8f7f0528c572133ff366d4fd675bcd57205b6f1845a
+SHA512: 5014869d43b9f4f3fa82bd06aeed39b49db6e78cfc39a24b9e3a97b8c57dfd0c2ad83d9e75cf53891fe93038cffd7f8f4a9752170add1bebcf4d7ab7eac41ea8
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Animation QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62189,7 +62187,7 @@ Description: Qt 6 Animation QML module
 
 Package: qml6-module-qt-labs-folderlistmodel
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62199,12 +62197,12 @@ Installed-Size: 219
 Depends: qml6-module-qtqml-models, libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
 Breaks: libqt6labsfolderlistmodel6
 Replaces: libqt6labsfolderlistmodel6
-Filename: ./qml6-module-qt-labs-folderlistmodel_6.11.2+dfsg-4_amd64.deb
-Size: 53904
-MD5sum: 7c1ade28f07ad9d67897cc5472900b49
-SHA1: b7a2369f08487aa776225816cbf3da5155e1cfdb
-SHA256: e3224962ba4ed16d2ff395c68685a8f5ec08f5d78ca19f27e7cec3bde5d44e57
-SHA512: 69e78bba9c36b13f9f4b2af34f8185cc092ee4f36f5978fbf57e2ede8bfaa4545c248818afb804f6b0eb511d53ccef4469447d3747a2cca52d1713467f069971
+Filename: ./qml6-module-qt-labs-folderlistmodel_6.11.2+dfsg-5_amd64.deb
+Size: 54008
+MD5sum: ab34750c86727e2609e7f7b4ef0ea83e
+SHA1: 0b94f9e8bb220d45ec804fcf4c6d26f6bd5df2ab
+SHA256: 95024c0d1efb5898ad8107ebe41792ff844de45fc94d364fd7609616e475da41
+SHA512: 1ec4672bc936dfb7b82886b98bcb69e486c1492d8388c18279f0e664a9338303d861dcca9122b7d128620af8822d6e8c5f8a11544c5f2f46105601ec28788e04
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 FolderListModel QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62214,7 +62212,7 @@ Description: Qt 6 FolderListModel QML module
 
 Package: qml6-module-qt-labs-platform
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62222,12 +62220,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 117
 Depends: qml6-module-qtquick, qml6-module-qtquick-templates, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6labsplatform6 (>= 6.8.2), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
-Filename: ./qml6-module-qt-labs-platform_6.11.2+dfsg-4_amd64.deb
-Size: 20092
-MD5sum: e05ce49e38cfcdae643a9603e2b8b6c1
-SHA1: 012728a1f7d0e3c0331256ebf91f35b26aca6985
-SHA256: f7053cf7495ab92853fe92363e85854f01ab367ecda2cbcb19c3d27b371967ad
-SHA512: 89605ceee7400f72ceb3ecd8269cc59aa021591831c2a23a44b982f07725d414bab64437b0c8c06b689a931ee85f2ba4b9c54265c17d263c54e3fc1c0ec8257b
+Filename: ./qml6-module-qt-labs-platform_6.11.2+dfsg-5_amd64.deb
+Size: 20184
+MD5sum: 6df41eb8e8b8ab2f4429a10f92c03077
+SHA1: 69580ed9e4e895cacef31dee864cba50ed4ac206
+SHA256: 549e7de0915966e0a070cba59d7bf39ee27ee3befa30de2e24a5088283c5233f
+SHA512: 7052648b13ac8eb41fa6cf5181357b3ec45082452b1c3f1f3ff484efd521f660516d43430ca1a49385c95de8553ba7fa67d1c9a50dd7e167b023f1a6773578e7
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Platform QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62238,7 +62236,7 @@ Description: Qt 6 Platform QML module
 
 Package: qml6-module-qt-labs-qmlmodels
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62248,12 +62246,12 @@ Installed-Size: 316
 Depends: qml6-module-qtqml-models, libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlmodels6 (>= 6.6.0), libstdc++6 (>= 12), qt6-declarative-private-abi (= 6.11.2)
 Breaks: libqt6labsqmlmodels6
 Replaces: libqt6labsqmlmodels6
-Filename: ./qml6-module-qt-labs-qmlmodels_6.11.2+dfsg-4_amd64.deb
-Size: 84132
-MD5sum: 0c563d41c05a68f6d04b858f4ab4b222
-SHA1: 220c7ef4d38fcf801ec1e873c104f6a88c561918
-SHA256: f22f733c8086d97afc55de8d3c1df54e73a8ffe0ae776c3e509ae71b3fa68415
-SHA512: 4c3c4656e7fa542bf75ebd878012315c6680c5e83b88174c0641ecb28031850ef0dec8f74454d57fe95df48f7c38ce62acb4c0cc4876580a767562a09a9ae7a6
+Filename: ./qml6-module-qt-labs-qmlmodels_6.11.2+dfsg-5_amd64.deb
+Size: 84216
+MD5sum: bac579545ebb1ba4e5dc1b86c3e1e4d9
+SHA1: b50606e5f138f96c3b76fb2e57b0b4178e896ac3
+SHA256: 58ed54192d80ca276cc82e229caf6da81d8a7e0c42756ae252501cefce67bbd4
+SHA512: 58220e56a05636fb4566eb8f19bae21168970252447db7e20a5a7f9e230db34ef7150997ae0ed582536a9c1f50c8bd1cff4a4e13c9ad73f899612aba02fde6ff
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 QML Models QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62263,7 +62261,7 @@ Description: Qt 6 QML Models QML module
 
 Package: qml6-module-qt5compat-graphicaleffects
 Architecture: amd64
-Version: 6.11.2-6
+Version: 6.11.2-7
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62271,12 +62269,12 @@ Source: qt6-5compat
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1755
 Depends: qml6-module-qtquick, qml6-module-qtquick-window, libc6 (>= 2.29), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.11.2+dfsg~), libqt6quick6 (>= 6.11.2+dfsg~), libqt6shadertools6 (>= 6.11.2~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-shadertools-private-abi (= 6.11.2)
-Filename: ./qml6-module-qt5compat-graphicaleffects_6.11.2-6_amd64.deb
-Size: 344356
-MD5sum: 2c327d7071c6ecac06aafd645a6901c8
-SHA1: 0c2dcf611f613c40c411aff3912739d67742d4bb
-SHA256: 61f4a9553fc9220eb67d608a6723afb09d7c4b50903f7f58b96a48145cb01ca5
-SHA512: 32a98d4fc92da0c87aec2b59747d1e4aa9563567597a9e211a15ee0406ba522791ad0cca4ee94b01ecf07910dacd62409e28ec4969e14187a36dc0235ed33b56
+Filename: ./qml6-module-qt5compat-graphicaleffects_6.11.2-7_amd64.deb
+Size: 344196
+MD5sum: a784426281c91b1842e272eb0b5d9dd1
+SHA1: c3b7b2fa4380ef54b9b0de4e2d31eb3a7a476ca2
+SHA256: 1faaf10fe2c3c7460964a822ca4f50f17eccebe338f439bb101955d64c8be2e3
+SHA512: b38b1870baf2d73daa5205c86827886bb1fb2a94c629af89db78c25ebbeb6f45ee0487e139bc0bbc09760eb7f8d6036fd65879a39af1b92604f1fe79f0c4ace0
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Qt5Compat QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62286,7 +62284,7 @@ Description: Qt 6 Qt5Compat QML module
 
 Package: qml6-module-qtcore
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62296,12 +62294,12 @@ Installed-Size: 250
 Depends: qml6-module-qtqml, libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
 Breaks: libqt6qmlcore6
 Replaces: libqt6qmlcore6
-Filename: ./qml6-module-qtcore_6.11.2+dfsg-4_amd64.deb
-Size: 54864
-MD5sum: b3075db7cfe99c8f75fda5d5e5a222f3
-SHA1: ddbffbb87356434e74c89a7001417726a8161b30
-SHA256: d9ea3d14de604b550e8dc493b23b90b0b787cc2bb25aae488118511c36c0df97
-SHA512: 2de56b507083655d5ab23283e04f059e0bff0a5a5020608352b069e67cc40b4aef851847bc1b067843dcc4d6f7d80d2c26abff3da983b9840732af981c6ee690
+Filename: ./qml6-module-qtcore_6.11.2+dfsg-5_amd64.deb
+Size: 55048
+MD5sum: a242a0477334935069f9b84892702aa2
+SHA1: 9fe4cba873605083c2a761f468eda87f1eb9d7d2
+SHA256: 5685e14a5497774275f963d0bfb441e47724a9bf6d4f9334eff4649bf9253b57
+SHA512: 13d5f305c58a0a40e3800b4a5cc6707efdd1d28768a50f684ac20aa6838385a6640472f06f686a542d3c60511d9858abcab91ae6b82f5e99a806c3750a5c0ae9
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 QML Core QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62334,22 +62332,22 @@ Description: Qt 6 Location QML module
 
 Package: qml6-module-qtmultimedia
 Architecture: amd64
-Version: 6.11.2-3
+Version: 6.11.2-4
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qt6-multimedia
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 491
+Installed-Size: 492
 Depends: qml6-module-qtquick, libc6 (>= 2.32), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6multimedia6 (>= 6.11.2), libqt6qml6 (>= 6.11.2+dfsg~), libqt6quick6 (>= 6.11.2+dfsg~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), qt6-multimedia-private-abi (= 6.11.2)
 Breaks: libqt6multimediaquick6
 Replaces: libqt6multimediaquick6
-Filename: ./qml6-module-qtmultimedia_6.11.2-3_amd64.deb
-Size: 95696
-MD5sum: 06a8913220ea18124c58e5cfdb19a2ec
-SHA1: 4a51828fcb34776b9b5d25f4172a8745f0733591
-SHA256: 8b86976af918d3a9c17e8a79923e6f536e0b2aca2e4f85676a9ade6f88187c3a
-SHA512: b7cffa97ab26539ce7c0a4d951f5cadb02a37d9e71aeb7dc69097c96a27f34992b58469dea6487dd5afbdd5d3372eb6124bac47e1e5b7ca581d4562ceb055b25
+Filename: ./qml6-module-qtmultimedia_6.11.2-4_amd64.deb
+Size: 95700
+MD5sum: 7b808f6be81c78076539698769995b57
+SHA1: a25e8b550cff402a7e77a8a3fa4d3933fe604673
+SHA256: 7e10f74de741c1411902df7b90021fbad832c6272992e3e1eec41a4018280573
+SHA512: c86011795584554658073b3b3d4b1ccc2308d94d8fa228db58bcd5b350578f756c4e46d1c7a945855853a945cf22fe7a2d3970e4cd9571e005f83a43120b4e54
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Multimedia QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62359,7 +62357,7 @@ Description: Qt 6 Multimedia QML module
 
 Package: qml6-module-qtnetwork
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62367,12 +62365,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 90
 Depends: qml6-module-qtqml, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlnetwork6 (>= 6.7.2), libstdc++6 (>= 5)
-Filename: ./qml6-module-qtnetwork_6.11.2+dfsg-4_amd64.deb
-Size: 18960
-MD5sum: 2145061f55a9155718d1367ba9b57bfc
-SHA1: e16fbdf4834f3d437b2950a9f69fcbe287302e2c
-SHA256: 2e6481b00c3cd5d2961128e65e5164cc342a71ace8a5f6abf14777319cdce1ca
-SHA512: f25836e683e2b4e0b638072b80655a3742909856ac25026052446f7add5f0987e2ce0a246b422269988cc17190469af81e7eb4449bbfef445bf672b43ec1861e
+Filename: ./qml6-module-qtnetwork_6.11.2+dfsg-5_amd64.deb
+Size: 19048
+MD5sum: f80ad943b56e1f9fe62f9ab80d86b84e
+SHA1: d32e8d65f103bc4f7f9f884352b0c87ea6e62efc
+SHA256: 9b3dab15ca23c1bdb52c8f1769da462ca50b0fadd304a07e95081a1ed0efcf34
+SHA512: f457950d3577ca862b9a461ef1794a8f19b691554b65b23bc5e6c8a046255ecd0aa4f9d356c4ec8ae9cdc03db6f288734a5bbe391ca05c4193157c973b297c4e
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 QML Network QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62405,7 +62403,7 @@ Description: Qt 6 Positioning QML module
 
 Package: qml6-module-qtqml-models
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62413,12 +62411,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 150
 Depends: libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlmodels6 (>= 6.6.0), libstdc++6 (>= 5)
-Filename: ./qml6-module-qtqml-models_6.11.2+dfsg-4_amd64.deb
-Size: 21900
-MD5sum: e2dabb26a4458d65e0184fcc1d6ebb06
-SHA1: 6f7e4c73c81a731cba36b491b857b79b17bf630b
-SHA256: efc288523b3ba33f07084fce5f907f16ff99fabd9787158a72286dedfc8c6051
-SHA512: 10cf267c875a1923c306843fb5b62186959c08dbad59a72b6e3507aa8bed0eb231a8671aba00becb5bb43a527d406bb7b1ed013fdf0162ed164ff21234b9376a
+Filename: ./qml6-module-qtqml-models_6.11.2+dfsg-5_amd64.deb
+Size: 21980
+MD5sum: 306f27d29de6142a783686d121c3c2d3
+SHA1: 4a665556b17558d6b7effe9d23ee8db4b5084768
+SHA256: 75a9a6328384355f5cc73d796513655d9b76a458a23e5edb380376696b641f47
+SHA512: 49c41b93baa9a501567c64f7f6f1445cc739b1e2ee80f436a62150fab4cf8c2689c209fe7ff1e31df0332e824a564a860816ed1c7f14f286d00b6c9510584f16
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 QtQml Models QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62428,7 +62426,7 @@ Description: Qt 6 QtQml Models QML module
 
 Package: qml6-module-qtqml-workerscript
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62436,12 +62434,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 73
 Depends: libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlworkerscript6 (>= 6.6.2), libstdc++6 (>= 5)
-Filename: ./qml6-module-qtqml-workerscript_6.11.2+dfsg-4_amd64.deb
-Size: 16380
-MD5sum: 52e020faf48b8d44a84f324ec9464edd
-SHA1: 36853041d9af7b219809763784d20a1f016fc27b
-SHA256: 53ab6566d84ccc43b9c7e0171b7dc3169943aab285b06163c05f891d9d92caac
-SHA512: 63488fd69d1fe3c78fd11f261befd1393ac99fc61407655836f783bd2078743d0aeb85ea095a710c8af12f46b83a74da42a060f6e3b6822713ef66e33314201d
+Filename: ./qml6-module-qtqml-workerscript_6.11.2+dfsg-5_amd64.deb
+Size: 16456
+MD5sum: 6686eba1d3f20be92ca0748d3bead947
+SHA1: f1e7664b0cdb0ca98e39e840e31c576a2435348b
+SHA256: 9c7a300ad5b3b6d47adc39fad3f7f2ac4d2d9007773683a625ea566603489b88
+SHA512: 44f3952d595f9d24cf14aa64078bdfe4d7e7d9fdcfafd0042792e2de76f07638de522d9d66accdcaad9737e04e079b80ca7c9629ca7c70e0aa77097d5ab2c4f7
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 QtQml Workerscript QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62451,7 +62449,7 @@ Description: Qt 6 QtQml Workerscript QML module
 
 Package: qml6-module-qtqml
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62459,12 +62457,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 78
 Depends: qml6-module-qtqml-models, qml6-module-qtqml-workerscript, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6qmlmeta6 (>= 6.8.2), libstdc++6 (>= 5)
-Filename: ./qml6-module-qtqml_6.11.2+dfsg-4_amd64.deb
-Size: 17180
-MD5sum: 2ac2e95ac9a221ca3757bc5adffe07f8
-SHA1: 231e6f0a4f1812f08d8b898dbe177175f756014a
-SHA256: 4355f48e8d96ee44c0fe88caf5744c3527813cf22fa19acf0c2f3dec5828cab9
-SHA512: c9c60eaec1eda3ad7bbf046d9515de9a5b49b3024d79158ba3e9a410afa3f595ebba8c2523dcff647c49199ad9eb0b7aa3712632a0d8ad8d7b41489417f23b26
+Filename: ./qml6-module-qtqml_6.11.2+dfsg-5_amd64.deb
+Size: 17244
+MD5sum: 95240a5b94b0e1e2c487a22c3670ebd2
+SHA1: 7912ce9ca21e1e792d0037cf948e0e3dda4a4629
+SHA256: 0b457d6ae8bfd33a87c5e488e693fa906f15e76800e4756c8482235a6d7c1f86
+SHA512: 67a92fadf0ff3cb27f8819eff97373cd0d0a9cff064c49e06942643fca376b6c8f2d70668f5e111ad5da9a44a7be5a8f9a2d15160f5ca4b01ed0c89b469a4f00
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 QtQml QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62474,22 +62472,22 @@ Description: Qt 6 QtQml QML module
 
 Package: qml6-module-qtquick-controls
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1464
-Depends: qml6-module-qtquick (= 6.11.2+dfsg-4), qml6-module-qtquick-templates (= 6.11.2+dfsg-4), qml6-module-qtquick-shapes, qml6-module-qtquick-window, libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
+Depends: qml6-module-qtquick (= 6.11.2+dfsg-5), qml6-module-qtquick-templates (= 6.11.2+dfsg-5), qml6-module-qtquick-shapes, qml6-module-qtquick-window, libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Breaks: libqt6quickcontrols2impl6
 Replaces: libqt6quickcontrols2impl6
-Filename: ./qml6-module-qtquick-controls_6.11.2+dfsg-4_amd64.deb
-Size: 109152
-MD5sum: b637a68950412b750f79f26a655f9fa7
-SHA1: 6db159b78e66c08fa1c75693c55f4330c8ee162c
-SHA256: 7fe7347a9dd3a4c0ddcfd07174abfba8d7024bbc0acdc7af3aa96e5eef072740
-SHA512: c2d77cd4ea3fd902d4265e7049cd0f708ff92efa4f4120d54d3a455a7aae22da548674b6be98c764888c21986746316452578dc2d051ab3507841f4f94026f7b
+Filename: ./qml6-module-qtquick-controls_6.11.2+dfsg-5_amd64.deb
+Size: 109208
+MD5sum: 3113fcabc96f95e717c90ca28b0fdf9d
+SHA1: 0426b2b7c8dca0500bd0d2facf82a9e612163c1a
+SHA256: 10e44701549f4ba7e7e214782bc8470ef74403565d4b33f065747058807a85ec
+SHA512: 762733bfef76dad07e6a8b9bd53828919c8e047d25be795e48e54011510521f2db2748897cec5f33c8e264b816a7f509f436edf07c57d899a9cf5a0717f17c26
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Controls QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62499,7 +62497,7 @@ Description: Qt 6 Quick Controls QML module
 
 Package: qml6-module-qtquick-dialogs
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62509,12 +62507,12 @@ Installed-Size: 1564
 Depends: qml6-module-qt-labs-folderlistmodel, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, libc6 (>= 2.29), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.7.2), libqt6quicktemplates2-6 (>= 6.6.0), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Breaks: libqt6quickdialogs2-6, libqt6quickdialogs2quickimpl6, libqt6quickdialogs2utils6
 Replaces: libqt6quickdialogs2-6, libqt6quickdialogs2quickimpl6, libqt6quickdialogs2utils6
-Filename: ./qml6-module-qtquick-dialogs_6.11.2+dfsg-4_amd64.deb
-Size: 315108
-MD5sum: 6fa58b14f9a9de18ad3734bb41dc3bad
-SHA1: 93992d8e42c01ea724262e013b596db1460cde63
-SHA256: 847b7f5082f731b958aa5fef231240c7da3087f2ef1769da3ae25b2b7a32f6be
-SHA512: 9c7c8cce061c79cd1b77ed58556f602e6d2714637bd180c2d1f3297e9c4743b815614297bcd46a3c49255756aa3d5f4258a38f3684c28123e6e452aaf3472a1d
+Filename: ./qml6-module-qtquick-dialogs_6.11.2+dfsg-5_amd64.deb
+Size: 315268
+MD5sum: 63ae94e9c9702cd92ba5c5a9afd5a454
+SHA1: 3c9387f5d65d87f5bd90adf0ae1a54933aaa78e9
+SHA256: 9066282de11e246f89abf9494d348b6e60c7912cf15eb6ba1db82b34a586ade3
+SHA512: 4e74f4d492fc3abb5a261a4efd4c2d0e81a37bae8b2f39afc3190191e1f359cbadcf91161e2c4aa8ef90e68bca88df5ad5124e6cf5cbeb132bfe9e2fa8b223c2
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Dialogs QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62524,7 +62522,7 @@ Description: Qt 6 Quick Dialogs QML module
 
 Package: qml6-module-qtquick-effects
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62534,12 +62532,12 @@ Installed-Size: 432
 Depends: qml6-module-qtquick, libc6 (>= 2.43), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Breaks: libqt6quickeffects6
 Replaces: libqt6quickeffects6
-Filename: ./qml6-module-qtquick-effects_6.11.2+dfsg-4_amd64.deb
-Size: 240532
-MD5sum: 38d523df56686d8743821c28457a0f09
-SHA1: f97d9f1f148b68d51c2fde35decc4729c74fd63e
-SHA256: 7e0a258422c36deb79da9625934096552efddd43af5b15f99da0ab331c3eefd5
-SHA512: f9b01072f7036dc6426775a2851ea2bf0b1983c282ec7023c78277650269ac7729b0d519bf05e9d4ca7f751654c62b17f81403fe6b966f0787d51b5b28d8e688
+Filename: ./qml6-module-qtquick-effects_6.11.2+dfsg-5_amd64.deb
+Size: 240344
+MD5sum: 9629c9a179d7f4af223aa1e3e5be1ef6
+SHA1: 7316e1a625f2b12684f9be8fe3de6ea95fec62a0
+SHA256: ef2bf82d2e6f9fd9ce63f81ecf9cf35e0b2c16b5a1d53d7f69e68ac3f7b43d1e
+SHA512: c3136edb71838659f44cf50fae5649435608eef5c6826ab1ad5f1ec0a4feb35499a7623ceea5701cec268756ce9952ec4b3fe0e36212444949c234be7bebbf5e
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Effects QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62549,7 +62547,7 @@ Description: Qt 6 Quick Effects QML module
 
 Package: qml6-module-qtquick-layouts
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62559,12 +62557,12 @@ Installed-Size: 498
 Depends: qml6-module-qtquick, libc6 (>= 2.38), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 13.1), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Breaks: libqt6quicklayouts6
 Replaces: libqt6quicklayouts6
-Filename: ./qml6-module-qtquick-layouts_6.11.2+dfsg-4_amd64.deb
-Size: 122112
-MD5sum: 8369c55ed59845e13532101d3cdbd745
-SHA1: 86c7f919dbbc8a60b672374eabed453f12147c56
-SHA256: 670319163b6e20c9c1aaa782e83d1fbcf1416802f3ad3c1909b22f7b90ff2c8c
-SHA512: 01c5751feb7b0eaca27b1ad7db8ab1c2675d72d0a638f6db16d59dff3de13b5b23101dbcc856cfda410adbda9f1eaf71bcc42bad2dcad023da5214d710e01d94
+Filename: ./qml6-module-qtquick-layouts_6.11.2+dfsg-5_amd64.deb
+Size: 122016
+MD5sum: 2890594272237e2d6fb1e86eb5f1623f
+SHA1: 3bbc8469b842f52ac6b9ae348b74fdd3c66cff18
+SHA256: bfe4219d7b8ab2b719987bb18e638c4b37415cbd07954a6858a05f2fe8ddded9
+SHA512: 082e7c2c9f34f281f421fa2312a71d52a1b2fd669ec76cb2a232446c7f3dc4057fddb4d3215b6c4286ba73634ffb7f72217351d5b6142525f81906f193c84036
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Layouts QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62575,7 +62573,7 @@ Description: Qt 6 Quick Layouts QML module
 
 Package: qml6-module-qtquick-particles
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62585,12 +62583,12 @@ Installed-Size: 898
 Depends: qml6-module-qtquick, libc6 (>= 2.35), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.8.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Breaks: libqt6quickparticles6
 Replaces: libqt6quickparticles6
-Filename: ./qml6-module-qtquick-particles_6.11.2+dfsg-4_amd64.deb
-Size: 260388
-MD5sum: ce180701a7d0ee53ed774b10d0e631b4
-SHA1: 9baf3b4d4a39d4384ff131c05f8082c2050be034
-SHA256: ea07c378b844a8f4ba75319ef1ee455f8b56b7418c04db5ec2b029d1b1087b4c
-SHA512: 2880439f7b6c9819a16be882043bb7bd94cacb0cda4f5a8736eadf594dac9fc7b02f6ad3c619dc0cc0dbfb5cd2e4729c2afe8ff6e799a7ecebf84d3eff799489
+Filename: ./qml6-module-qtquick-particles_6.11.2+dfsg-5_amd64.deb
+Size: 260848
+MD5sum: 4c5215cefa507ce0678c49a4d1d6ea29
+SHA1: 2509baed59f5f20348fa6b3d8673fae3ae32e962
+SHA256: 661af16c574d823973cad8ab299e75c4fa6476e73ab6a6ee72a2ba80917652ee
+SHA512: 4bba480a248d472043bf19df0c8a0e420d28ff6b4f82381bf8eed6c63ba87fe8eedc82eabf129f3f259459bd40ac1fd07e04e73c0054108a0c7fbf6194b5cd27
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Particle QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62600,7 +62598,7 @@ Description: Qt 6 Quick Particle QML module
 
 Package: qml6-module-qtquick-shapes
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62608,12 +62606,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 92
 Depends: qml6-module-qtquick, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quickshapes6 (>= 6.6.0), libstdc++6 (>= 5)
-Filename: ./qml6-module-qtquick-shapes_6.11.2+dfsg-4_amd64.deb
-Size: 18424
-MD5sum: 828429d723eac6899ece31bb397ffaa9
-SHA1: 174bcb1e96d553a3e1a53ce635263de94e8a5be3
-SHA256: d300f818e10c4f4efb1b7cd29b22640e08b87cb9ca2525b262f399aa42c47ed7
-SHA512: 2e2f0fafc8902f5dd9948e7314af56c3fe650360028d31f2a8d91978665a7f1032f7c1aed5a58b000a80b909ceb449697547b79ce8c666e718079a907636ff0a
+Filename: ./qml6-module-qtquick-shapes_6.11.2+dfsg-5_amd64.deb
+Size: 18504
+MD5sum: a8fe31ba2ab94c454e3997500a537545
+SHA1: 0398503312b36c9a9e5701a6c0c5e54895d0a7cc
+SHA256: 0b4bc3d7083411929790793307f86d32f2cabfc97e2ddfd2b76e5f584aaa3413
+SHA512: 5b42f387638c59f3f8d6c0ac9059d9e119e11cb59600e55ae71e57e6771219a9b47cf11aed2680be04bc8807f54b796146cd377054c882e8daaaf04677254145
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Shapes QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62624,7 +62622,7 @@ Description: Qt 6 Quick Shapes QML module
 
 Package: qml6-module-qtquick-templates
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62632,12 +62630,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 369
 Depends: qml6-module-qtquick, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quicktemplates2-6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.11.2)
-Filename: ./qml6-module-qtquick-templates_6.11.2+dfsg-4_amd64.deb
-Size: 35128
-MD5sum: 7c5fe716feb32da0e0ce9eee564be2bf
-SHA1: 3133d4268bfe30cdf8ac56a4c1bb0b141b72edb8
-SHA256: 9a283d5665977f7b68677c777f13d0e6d3818aa4ea766ceed9f4d3824d23e55a
-SHA512: e58c875e00e59eca4bb537e120286510b77d512c5f2ba5de66872af33f142e482112f061527ce371bb6b52d79872d58ffc138e60d993d138e6ee9d594c5f528e
+Filename: ./qml6-module-qtquick-templates_6.11.2+dfsg-5_amd64.deb
+Size: 35240
+MD5sum: 9b9161bbfecab189ebd90ba763030fe6
+SHA1: 352e390db7150d586f89b9c6f1f82c1d7c5f160d
+SHA256: 29df872c62aa111ad1ddb542123f2e28d60e00abd994563447becf39e4a8eab5
+SHA512: badbb306280148c656a0f22ba5b3c642155241e64213c505f31f1ab4052cb4479c58629429fe67299ad5196a5f42a6e34901d90152017aa97eb20d2e1bed4a7f
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Templates QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62647,7 +62645,7 @@ Description: Qt 6 Quick Templates QML module
 
 Package: qml6-module-qtquick-tooling
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62655,12 +62653,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 85
 Depends: libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
-Filename: ./qml6-module-qtquick-tooling_6.11.2+dfsg-4_amd64.deb
-Size: 17864
-MD5sum: c82a74a7844cca84fa85405d18a9ab2e
-SHA1: 5069ce2251ce94a8e8d1ecb4f2fdd3764a91666b
-SHA256: 7a9fc22f636a9b48eaf527078bf748feed5b09145d53964c57b5d5157942def4
-SHA512: 97b5125fbeb7bcd18cd59b71e68b86906b25e1110a927a5b50a0566e5101e321ce4c7eec2497ca07ff91c81e22e2a9574e1ef7d8c3b84cda2ddc6211f0b2fee5
+Filename: ./qml6-module-qtquick-tooling_6.11.2+dfsg-5_amd64.deb
+Size: 17940
+MD5sum: 56846027843884d1867ea98959d0e6b2
+SHA1: a87d1b9f877aa66e3087eaa81f8689780a0bce04
+SHA256: c06bfedafeac8696ec22aef765932c1cad12de65df762954302aa87ba1e04847
+SHA512: 23c339e631beac0613caaef54c59636a616e821304d753bd436e8f864f4760419ad50a8bbbf2d61cd9d6d8aec3d5583acfce5de2dd9c74864dcc9bc9f161815a
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Tooling QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62699,7 +62697,7 @@ Description: Qt 6 Virtual Keyboard QML module
 
 Package: qml6-module-qtquick-window
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62707,12 +62705,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 72
 Depends: qml6-module-qtquick, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
-Filename: ./qml6-module-qtquick-window_6.11.2+dfsg-4_amd64.deb
-Size: 16444
-MD5sum: 511afc4561a1e01560a97f02dcb06bb4
-SHA1: 61537700b421aba8f9a2790a4d566b36078ac45e
-SHA256: 163adc03636d55f4c81450049150995130136b51069fed1dfea6be59d61cb8e3
-SHA512: b709d8707eec4ee680f84fa5c3b4e69d9fc767ed4103528aaa088d76adf934c2d7896405f74fa59e5e8edb16f67c88104546390e8284f394db74df151b8f51ee
+Filename: ./qml6-module-qtquick-window_6.11.2+dfsg-5_amd64.deb
+Size: 16516
+MD5sum: e1abc44fd7dad9b6350d58d6e845a244
+SHA1: 73701f94288d4de0fed016103c490b247ab68b84
+SHA256: fc99d73daafce8bd1414d3b93ed155f2299deaf3627db76ef772ecbb6bcd73ca
+SHA512: d6e0d6f9b8d34037b0ee969979d824e636081c16c522fd973ffdad9f39aa8bf3c8487ce43a445146fffc5f14502313997a3647756e47cec418faf68329f773bc
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick Window QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62723,7 +62721,7 @@ Description: Qt 6 Quick Window QML module
 
 Package: qml6-module-qtquick
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.11.2+dfsg-5
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -62731,12 +62729,12 @@ Source: qt6-declarative
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 719
 Depends: qml6-module-qtqml, libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5)
-Filename: ./qml6-module-qtquick_6.11.2+dfsg-4_amd64.deb
-Size: 65628
-MD5sum: 8fd5a546da5625a9595223fd1b28ba26
-SHA1: 2a25148661efc5faeb34ebfab6e6d71ae478bb4e
-SHA256: a126c580c0708ccf85aa3e141cf3bb26f39270b3a9a42d947e2ef34d0642e9ff
-SHA512: ad5e85d38e290a8e26af767c0759995980f8feecfcc669c3d47cd76165b2202097793c6aeb048d73a7f1dc436120aadfe6e1d7d9a8b3253cc2297063b5b458df
+Filename: ./qml6-module-qtquick_6.11.2+dfsg-5_amd64.deb
+Size: 65700
+MD5sum: fde3f230f15a529f5db7df2429a481ec
+SHA1: 62dc86fd595dd460136da188197edb0b66432095
+SHA256: 7d18bb49c46553681dc402e993c7ec79154de1065267e6b179badf11e16ef6d6
+SHA512: b5fe12dd81a5dad2792437fca4bfa3e3b6faf1577eee09bdbd9371b8a383326003ad21bf172e7a5fe33337a18421e42335bff05222f6f81f8b928a64327e9e63
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Quick QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -63248,20 +63246,20 @@ Description: Qt5 Configuration Utility
 
 Package: qt6-5compat-dev
 Architecture: amd64
-Version: 6.11.2-6
+Version: 6.11.2-7
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: qt6-5compat
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 290
-Depends: libqt6core5compat6 (= 6.11.2-6), qml6-module-qt5compat-graphicaleffects (= 6.11.2-6), qt6-base-dev
-Filename: ./qt6-5compat-dev_6.11.2-6_amd64.deb
-Size: 31528
-MD5sum: 21879027cc2085d945ac85a8fd5e9924
-SHA1: a729b5c28b2a03d92795d75a666b05a1c8be8b54
-SHA256: c2cb6438b40847234980cea225e762d70f72f890657142b170d2ca4cc2faeb71
-SHA512: 4ae54f03dea58e16a56459f93f928afcd9d559ca8641d7830a97eb9786f8b6ef3d1b680a248e689c34f4a368f63b364360027000d6da7bf407a053dbcb7b57d2
+Depends: libqt6core5compat6 (= 6.11.2-7), qml6-module-qt5compat-graphicaleffects (= 6.11.2-7), qt6-base-dev
+Filename: ./qt6-5compat-dev_6.11.2-7_amd64.deb
+Size: 31552
+MD5sum: 3217394092298798204d2985d8e61a1b
+SHA1: 959dffca555d295beaa3a7d3c99746be30551619
+SHA256: 632734f0a40caeca9c5d8212e3213bb8c6261ec61d6ef91db5e46ce7f134f0e1
+SHA512: af50a9709b84c5efd053c780aa27f7d1bfaecc5b82389b33238be2bb8d8868f5d8234f499e9b61ca72bf04a78c1e0d7a55482eb095d1c464bb69d10c630e3aec
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Qt5Compat - development files
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -73544,18 +73542,18 @@ Description: simple, visually-appealing notification daemon for Xfce
 
 Package: xfce4-panel
 Architecture: amd64
-Version: 4.20.8-1
+Version: 4.20.8-2
 Priority: optional
 Section: xfce
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 8243
+Installed-Size: 8275
 Depends: exo-utils, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libdbusmenu-gtk3-4 (>= 0.4.2), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 4.17.0), libgarcon-gtk3-1-0 (>= 4.17.0), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.70.0), libgtk-3-0t64 (>= 3.22.29), libgtk-layer-shell0 (>= 0.6.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libwnck-3-0 (>= 43.0), libx11-6, libxext6, libxfce4panel-2.0-4 (>= 4.20.3), libxfce4ui-2-0 (>= 4.20.2-2), libxfce4util7 (>= 4.20.1-2), libxfce4windowing-0-0 (>= 4.20.6), libxfconf-0-3 (>= 4.12.1)
-Filename: ./xfce4-panel_4.20.8-1_amd64.deb
-Size: 876500
-MD5sum: f2986c3f874009b17534203080d4c1f6
-SHA1: 64300a980bedccfd65f5960b25730d9852512698
-SHA256: 85dc6ff9858ade2271228be5b6507a575be3f242b35f9d86b591cee21dd887eb
-SHA512: 88bd491ea82dd5a7c7de01455b72d86623dc626f3ccb83452db8737e6a4dbc91687d3b8c5f0ca04eb4a7938a0e043554418ef671dc98257edd7ff41a86de146a
+Filename: ./xfce4-panel_4.20.8-2_amd64.deb
+Size: 893868
+MD5sum: 667130760a5cabbd8bb89f485e171f39
+SHA1: 4e69ab80906f0d4790232d6c7d5dfbb8d6e3ad2c
+SHA256: d62c3f0fac63d39638be2f4157c6d4ac3dc7421578f8b194de8404762d688219
+SHA512: b72a4ea36bf62d3a082114477d56179a045fd123a89882782691fece3e7bbfbec179f73a483661a71f08cbe9234e9e21d769427e215fed72a65c6a0356fb8f0e
 Homepage: https://docs.xfce.org/xfce/xfce4-panel/start
 Description: panel for Xfce4 desktop environment
  This is the panel provided by the Xfce4 desktop project.  If you want a
