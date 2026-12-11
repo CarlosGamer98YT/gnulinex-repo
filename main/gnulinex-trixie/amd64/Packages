@@ -3090,21 +3090,21 @@ Description: evolution database backend server
 
 Package: evolution-ews-core
 Architecture: amd64
-Version: 3.62.1-2
+Version: 3.62.2-1
 Priority: optional
 Section: gnome
 Source: evolution-ews
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 4054
-Depends: evolution-data-server (<< 3.63), evolution-data-server (>= 3.62), libc6 (>= 2.38), libcamel-1.2-68 (>= 3.62.0), libebackend-1.2-11t64 (>= 3.62.0), libebook-contacts-1.2-5 (>= 3.25.90), libecal-2.0-3 (>= 3.62.0), libedata-book-1.2-27t64 (>= 3.62.0), libedata-cal-2.0-2t64 (>= 3.62.0), libedataserver-1.2-28 (>= 3.62.0), libglib2.0-0t64 (>= 2.68.0), libical3t64 (>= 3.0.0), libjson-glib-1.0-0 (>= 1.5.2), libmspack0t64 (>= 0.4), libsoup-3.0-0 (>= 3.0.3), libxml2-16 (>= 2.14.1)
+Installed-Size: 4085
+Depends: evolution-data-server (<< 3.63), evolution-data-server (>= 3.62), libc6 (>= 2.38), libcamel-1.2-68 (>= 3.62.2), libebackend-1.2-11t64 (>= 3.62.2), libebook-contacts-1.2-5 (>= 3.25.90), libecal-2.0-3 (>= 3.62.2), libedata-book-1.2-27t64 (>= 3.62.2), libedata-cal-2.0-2t64 (>= 3.62.2), libedataserver-1.2-28 (>= 3.62.2), libglib2.0-0t64 (>= 2.68.0), libical3t64 (>= 3.0.0), libjson-glib-1.0-0 (>= 1.5.2), libmspack0t64 (>= 0.4), libsoup-3.0-0 (>= 3.0.3), libxml2-16 (>= 2.14.1)
 Breaks: evolution-ews (<< 3.55.2)
 Replaces: evolution-ews (<< 3.55.2)
-Filename: ./evolution-ews-core_3.62.1-2_amd64.deb
-Size: 767664
-MD5sum: 3758df861fdd8de5e696a460f5388881
-SHA1: a2feca293365cb226a6aa931ba3e86e9654ca329
-SHA256: ff6e8a5642f7147932d698ce5ddd123a9844c413188229c369a99ca1b029167b
-SHA512: fda8c89003e53f312ae4c8e8875e2dee5642e1e6907baa30623e9369f2caa4d1abce1474f4de800fcd24e24d88ad611fe640841bf7d30d1ca0e530bdfb834291
+Filename: ./evolution-ews-core_3.62.2-1_amd64.deb
+Size: 771088
+MD5sum: 006ec1ff9de616797c92c59f4cc1471b
+SHA1: fc0aa673624d67e83dd05b67f6163aee743977e6
+SHA256: 61f70626752faa32c1e1967f9b041ef0a71e432d28643cd98005817a4983d042
+SHA512: d057d6de75711779a3a247e82b40a7e0a83f21c64a3d730778a9802e9988d9106fc05af8989222a81d38c1e6c9c2b9c83b76c4580dd311676dd110ec67b3172a
 Homepage: https://gitlab.gnome.org/GNOME/evolution/-/wikis/home
 Description: Exchange Web Services integration for GNOME
  This package allows GNOME apps other than Evolution to connect
@@ -3327,20 +3327,20 @@ Commands: ffmpegthumbnailer
 
 Package: file-roller
 Architecture: amd64
-Version: 44.7-1
+Version: 44.8-1
 Priority: optional
 Section: gnome
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 5018
+Installed-Size: 5072
 Depends: bzip2, 7zip, dconf-gsettings-backend | gsettings-backend, libadwaita-1-0 (>= 1.2~alpha), libarchive13t64 (>= 3.3.3), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgtk-4-1 (>= 4.12.0), libjson-glib-1.0-0 (>= 1.5.2), libnautilus-extension4 (>= 43~beta.1), libpango-1.0-0 (>= 1.14.0)
 Recommends: gvfs, yelp
 Suggests: arj, lha, lzip, lzma, lzop, ncompress, rpm2cpio, rzip, sharutils, squashfs-tools, unace, unalz, unar, xz-utils, unzip, zip
-Filename: ./file-roller_44.7-1_amd64.deb
-Size: 740124
-MD5sum: f4ecb6ecdf63af10eaefce851db18eeb
-SHA1: ac241c76e4fb89470a3a166cc2e69c1264d9f1de
-SHA256: e8925a5eeedf53c65be2861decc3172812e9407de7203c30cd50a93a603652fc
-SHA512: d66a660ea4bb1161385a4eeddda764f207e2e9a15d6a2edc82ba7e29b366ab56f12692c4a8114ac86d4cd1bdd761b86b6ddc1fae5c226cab732a64f0d871e7e7
+Filename: ./file-roller_44.8-1_amd64.deb
+Size: 751236
+MD5sum: 1cf9482fe802c8608fd7166c32a0d77f
+SHA1: 3edbae3bf01a778bd9c10d10e9cf36410748719e
+SHA256: b91f834b1a1e502c38368795454acca61aca1951e61139045c96fd623a4e5db0
+SHA512: d7a13956e4bbcc923f3d83129902a12e97436014b8df2477b3ca1960d494425cbb04a43e8d3d42c907a5f127d4c52803e784b9fd070f27ba63be2ac859c62683
 Homepage: https://gitlab.gnome.org/GNOME/file-roller
 Description: archive manager for GNOME
  File-roller is an archive manager for the GNOME environment. It allows you to:
@@ -3372,6 +3372,7 @@ Description: archive manager for GNOME
  .
  File-roller doesn't perform archive operations by itself, but relies on
  standard tools for this.
+Commands: file-roller
 
 Package: firebird-utils
 Architecture: all
@@ -6729,7 +6730,7 @@ Description: Adjust display hue to outside lighting conditions
 
 Package: gcc-16-base
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -6737,12 +6738,12 @@ Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 107
 Breaks: gnat (<< 7)
-Filename: ./gcc-16-base_16.2.0-5_amd64.deb
-Size: 39904
-MD5sum: 93ddb361dacceca6438d68c08cfa5aba
-SHA1: 1c2f7c1793eab70382d3008926ad0c12dd387875
-SHA256: 9455cc2c5f94d980f9b0fd4a0c45c9ae65159bb02d06d30a1436cc9a44ca920a
-SHA512: 689c7abac1852d482f4014253bd498ba161e01a4b0df215e4d2389e9db8b5b278647350294c940f142124cdf99b8dee2c0b3c897394383d867be1e42302226aa
+Filename: ./gcc-16-base_16.2.0-8_amd64.deb
+Size: 40276
+MD5sum: 9b84d849ccf21a610e353e5db3173ed8
+SHA1: 70a4dcd6c5036e442a02c5f888e8bd280783311b
+SHA256: f97295bb891df8d2c7fe544a6dd862aa62766f84a1076edd06b459aee0902253
+SHA512: 216cc6d5461f1329b6b7b92133e39d74ef466a207c579c361e2bd0834f09810193804f161c9c68cdb408911cecf5f5a06c8aea1e96fd03a4c31b0651e8f75f86
 Homepage: https://gcc.gnu.org/
 Description: GCC, the GNU Compiler Collection (base package)
  This package contains files common to all languages and libraries
@@ -13616,20 +13617,19 @@ Description: Input method configuration framework
 
 Package: imagemagick
 Architecture: amd64
-Version: 8:7.1.2.35+dfsg1-2+b1
+Version: 8:7.1.2.36+dfsg1-2
 Multi-Arch: foreign
 Priority: optional
 Section: oldlibs
-Source: imagemagick (8:7.1.2.35+dfsg1-2)
 Maintainer: ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>
-Installed-Size: 83
+Installed-Size: 82
 Depends: imagemagick-7.q16 (>= 8:6.9.2.10+dfsg-2~)
-Filename: ./imagemagick_8%3a7.1.2.35+dfsg1-2+b1_amd64.deb
-Size: 28184
-MD5sum: b6e66a154e50b63c11a3c58b63a9004f
-SHA1: 693d88c35f3861790ba57a89c7ec96ef693cb459
-SHA256: a3a4e3e838f073b9b46f19066022dfa69ef846f3035807000325a157b9112fe3
-SHA512: e9ab8bd4a88e0aff0a447fde98a542d376ebd220de6e3731cb5e6f1dd9e1a89f564c0c79868bc888c381eaa6453e201bde17f3b5ee074864dbabe06dbda57f65
+Filename: ./imagemagick_8%3a7.1.2.36+dfsg1-2_amd64.deb
+Size: 28332
+MD5sum: 8a069b98d0e485adfd9810effa99105b
+SHA1: 7bdb900ae4bf62e5300f5d08a1319bdbed420633
+SHA256: 97813430b82cd2cf3cec182c5eff46780f0b889c6820e062c616b43fb64388bc
+SHA512: 105bd036942082a1939b356327124a7c1dc26ed6ddb499648965bbc68bcf459b991d5de47f61393f871feefb71f7d01c1d527cd22826fa51972bc9de2ac63aa9
 Homepage: https://www.imagemagick.org/
 Description: image manipulation programs -- binaries
  ImageMagick is a software suite to create, edit, and compose bitmap images.
@@ -14546,19 +14546,19 @@ Commands: ktelnetservice6, ktrash6
 
 Package: kirigami-addons-data
 Architecture: all
-Version: 1.16.1-2
+Version: 1.16.2-1
 Multi-Arch: foreign
 Priority: optional
 Section: libs
 Source: kirigami-addons
 Maintainer: Debian KDE Extras Team <pkg-kde-extras@alioth-lists.debian.net>
-Installed-Size: 1031
-Filename: ./kirigami-addons-data_1.16.1-2_all.deb
-Size: 346436
-MD5sum: 4186322e1a425c64c3e6fa92c4b9edf8
-SHA1: 8e6706f5c1e73fa5bd6c614bfd8cbd4fef9db894
-SHA256: abb2e7b4eeb66553e65a46c09ea359cb5b1a0b02922ad7d6098a5aef9b96a61f
-SHA512: b8a913b2626b954cbb2d56af464ae924ce3d3cc66fc2d9886d0c7a299fd4c1d7429df3a22812e69c9769cc458fd2af9cf058ffe3b72c9c7ee869d3bc347d432c
+Installed-Size: 1116
+Filename: ./kirigami-addons-data_1.16.2-1_all.deb
+Size: 351636
+MD5sum: 1ff05522fa3d8eba2652d7db789c2db8
+SHA1: ac52ebed71fcf55ec3ce0b36aba11a98e5b01d15
+SHA256: ad4a0f57083125fc23d9fd61723def1cff459fbf0b81a7503c9749dee0724e59
+SHA512: e8d937e550b495f744bba99191629b38b770d987926cd8a3a556bd2ad3900cd001ce406f74d1d580fd031b892671a82072354e5115cb75f0da115e9d8a325b73
 Homepage: https://invent.kde.org/libraries/kirigami-addons/
 Description: data files for kirigami-addons
  This package contains the data files shared by all the QML modules of
@@ -15816,20 +15816,20 @@ Description: Apache Arrow data processing library
 
 Package: libasan8
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 11299
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
-Filename: ./libasan8_16.2.0-5_amd64.deb
-Size: 2889044
-MD5sum: afa5fe2f831106f01897f4881f5f18ac
-SHA1: 48ebe8324c71bd049c28089e183c8b45ea3e60b1
-SHA256: 3125b9b484ccf6caf23a2dbd2795132d3d935f9bcce020e947e2bccaee4d3191
-SHA512: 6baa5afc53fd41ba5d66b5b4bf408250cc4526956833266984881ada3d83fff318132d60925a81ff74167ff4dfbb040608e3d22009a2eb1a0dfbf54d17c8af4a
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
+Filename: ./libasan8_16.2.0-8_amd64.deb
+Size: 2888948
+MD5sum: e225590b2bd7c6ec95028c02563d91ce
+SHA1: 22673f6981d0db8957b6cf8ec863447e629b8381
+SHA256: 880588f23707c36b7cc51cb518cac5c861f716da211868732c3cdcfe00125ce2
+SHA512: 6d559fc0e4bfba136ae6965585d41f09fb1888b51f7ed406b21d77341f7dd500414224f97e22f3f094ff66941ed5e755b37ccf1d1b4a61ba7efe893082fae18a
 Homepage: https://gcc.gnu.org/
 Description: AddressSanitizer -- a fast memory error detector
  AddressSanitizer (ASan) is a fast memory error detector.  It finds
@@ -16112,20 +16112,20 @@ Description: Development files for the ATK accessibility toolkit
 
 Package: libatomic1
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 49
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.14)
-Filename: ./libatomic1_16.2.0-5_amd64.deb
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.14)
+Filename: ./libatomic1_16.2.0-8_amd64.deb
 Size: 10404
-MD5sum: 5c01cddd220aa937ff80928977f8c2e6
-SHA1: 925278e8fc66b99c91b0ffc2a572917231d3750b
-SHA256: ce749f136b37a569178a071081f57dd774eed87c2f8d7adbca3b148e62aa22a0
-SHA512: 7c76a73f5fee3368350107e2e2800e13bbd2e4ece322b0731f16fbd3627a00a55c9d4dcfdc0669bbebf73d22ee63d64bbaa03756a4cf31710c07ae0f1a298ae7
+MD5sum: 9d076392a75cb0e0cb41d93f78f09a3c
+SHA1: 59d4b923761f75e49a1e1e505513f4ecfaa0727b
+SHA256: 5139e17be9694984ca6732cdf189948ceddaeac7fc9d39178dfbf2da08cc9f90
+SHA512: 7eaf5919d4b8899d4f71aefda25a6f3624bf238cef19b794056b349d654fbe702f988c723573dcf7cf23f8afb27ef49dfab34210b4a10405123f0f3efdecc49d
 Homepage: https://gcc.gnu.org/
 Description: support library providing __atomic built-in functions
  library providing __atomic built-in functions. When an atomic call cannot
@@ -17805,20 +17805,20 @@ Description: Configurable on screen keyboard with scanning mode - library
 
 Package: libcc1-0
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 148
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
-Filename: ./libcc1-0_16.2.0-5_amd64.deb
-Size: 46156
-MD5sum: 37aec87195f2564b2dd93a101f13835c
-SHA1: a2779f311d37d07ec17d781b761f4838c7e7d0a6
-SHA256: f86bdc0375389d695fc7d2dcc6afbe00a3e8838242a05b6da2890fe6d1bfa05a
-SHA512: 88172f1a02d890d11a5c9835cdbb288372652abdd319e9db0c88b7417791fea54a58bfe6352bd6dcf2c777f23286c6fca6747ee356494dfe811721b75922ce70
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Filename: ./libcc1-0_16.2.0-8_amd64.deb
+Size: 46088
+MD5sum: 6501ae66e7f1121b0b88fc389341dc2f
+SHA1: 1b1c6d9981e57990902a33d2d42704460d660c2c
+SHA256: 0d63365494e30ed28370dcd869145cc083dc27092461abfe044ff4b29e86118d
+SHA512: cc099993a0ce19051ab872bac059943d506593d78a2a682ab66d471efce7775635b8bce22ebc704922863e60e1f7bdc37043416bea4225a294233424780ca2f3
 Homepage: https://gcc.gnu.org/
 Description: GCC cc1 plugin for GDB
  libcc1 is a plugin for GDB.
@@ -18678,20 +18678,20 @@ Description: deprecated library for D-Bus IPC
 
 Package: libdbusmenu-lxqt0
 Architecture: amd64
-Version: 0.4.0-1
+Version: 0.5.0-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libdbusmenu-lxqt
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 308
-Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.7.2), libqt6gui6 (>= 6.7.2), libqt6widgets6 (>= 6.7.2), libstdc++6 (>= 5)
-Filename: ./libdbusmenu-lxqt0_0.4.0-1_amd64.deb
-Size: 94544
-MD5sum: 30e1d0bb5fa19eb1595f5d1949f4a5d6
-SHA1: 919dc80cbe3820e48b456f3d22e0f314bb692a28
-SHA256: 4175121924470ed12e1135404040481ebd5daa2acc146d7d6eb707b3c6538d83
-SHA512: f2aa1e91bc1f41ba12a9347880a582ea8b104b9bdff8708ab8060ce7beac86c107e6f5f1696567477a2511db8fb4723e1541c5f8f9f503785e34ec0ebeab9084
+Installed-Size: 286
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.7.2), libqt6gui6 (>= 6.7.2), libqt6widgets6 (>= 6.7.2), libstdc++6 (>= 5)
+Filename: ./libdbusmenu-lxqt0_0.5.0-1_amd64.deb
+Size: 87492
+MD5sum: 112901d41343f35d4ed8fbc670a11a1e
+SHA1: 1991dce79dbfe4b9a5908be983187f9a1e076e61
+SHA256: c081f650c4adf136e6d435bb37753dc31309b2925feb8e809c5daf6a08e7dd23
+SHA512: 9ef0bd07f2ffb5ab679d16fa01e1973a3c3fd0777aa1400dc86a858fa583bd6d364fc93f41622b071707b7f98820151549c394576cfb7334d62dd0c1756621a3
 Homepage: https://github.com/lxqt/libdbusmenu-lxqt
 Description: DBusMenu protocol implementation for lxqt
  This library provides DBusMenu protocol implementation for lxqt.
@@ -21662,20 +21662,21 @@ Description: Java fonts layouting library
 
 Package: libformula-java
 Architecture: all
-Version: 1.1.7.dfsg-5
+Version: 1.1.7.dfsg-6
 Multi-Arch: foreign
 Priority: optional
 Section: java
 Source: libformula
 Maintainer: Debian Java Maintainers <pkg-java-maintainers@lists.alioth.debian.org>
-Installed-Size: 415
+Installed-Size: 417
 Suggests: libformula-java-doc
-Filename: ./libformula-java_1.1.7.dfsg-5_all.deb
-Size: 328864
-MD5sum: c422bd2df8da9c14be73ea44e8dd3b43
-SHA1: 460aaac468e1edf06786eadb4a1605ddfd0906cf
-SHA256: 2bd60b8b1ac57fbc818829b385c74cbd54e08ecf7624bec5f0504f3b2ce9e16f
-SHA512: 805f6ff599d44d78d885c1387ffb24099d2838c13e3621c8b124d33b74e7a25b08696bbb14c45184b83fc073703d7e37d7724368c71f13a34e18c28aac96f57f
+Filename: ./libformula-java_1.1.7.dfsg-6_all.deb
+Size: 329648
+MD5sum: b60b7a9e586cdf8e0aaf145088e328a9
+SHA1: 229b5bcce0ee5c2034942e0ea5411864f4e13759
+SHA256: b5d7f28afe1c4eba0366d8c9b3391199e17c03368a2903377d3ba2d2d40d87e2
+SHA512: 5d427c5370a8a48c4a4d036d224196cf6972b70e0261a6f770b2199e2998c832510108a62f1660805945eddcdffa7067e067609cd78e0b490f22d633b24159d6
+Homepage: https://reporting.pentaho.org
 Description: Excel(tm) style formula expressions library
  LibFormula provides Excel-Style-Expressions. The implementation provided
  here is very generic and can be used in any application that needs to
@@ -21995,7 +21996,7 @@ Description: AV1 decoder developed by Google -- runtime library
 
 Package: libgcc-s1
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Protected: yes
@@ -22004,15 +22005,15 @@ Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 197
-Provides: libgcc1 (= 1:16.2.0-5)
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.35)
+Provides: libgcc1 (= 1:16.2.0-8)
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.35)
 Replaces: libgcc1 (<< 1:10)
-Filename: ./libgcc-s1_16.2.0-5_amd64.deb
-Size: 74100
-MD5sum: 06658066f662cbdcaa9c89dc52e31f2e
-SHA1: 2e73459312cb45fd7f0033403616ed7bd25850c5
-SHA256: 0d20350ed0684d35411ff8d921952b2ca561b6e99a2e8bae0fc303ed6edd3839
-SHA512: bfb8e4c12c0d113d6b7d18bb095bc2b075d07c7ddcaaedf025291d4a0ef07eaafa7b508dbd3805d6825d09621f0d7b9aca4d60a7c414fa392373779fb7eebfa2
+Filename: ./libgcc-s1_16.2.0-8_amd64.deb
+Size: 74104
+MD5sum: 4c8003dd8eae3cf6f0f5bbe34a597a73
+SHA1: 87105a025b57c84ceb7718abe0c1c43d635b52f1
+SHA256: 6f1092ce35ce5a7d770e48e359c457f660941112a5ed49efede74751a76084b8
+SHA512: b2cfbc2806579ef211f2bf3d6004ab343e269a38e8545a22dfb7b6bdc0366ad968d0cb556f0856fc2345b60eb4d244ddaa63c506bb8b8ba16e9c59a16cdd7696
 Homepage: https://gcc.gnu.org/
 Description: GCC support library
  Shared version of the support library, a library of internal subroutines
@@ -22709,21 +22710,21 @@ Description: GObject-based wrapper around the Exiv2 library
 
 Package: libgfortran5
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 3530
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.43), libgcc-s1 (>= 4.3)
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.43), libgcc-s1 (>= 4.3)
 Breaks: gcc-4.3 (<< 4.3.6-1), gcc-4.4 (<< 4.4.6-4), gcc-4.5 (<< 4.5.3-2)
-Filename: ./libgfortran5_16.2.0-5_amd64.deb
-Size: 877408
-MD5sum: cfee224b2afa5ee263344f46a711dbd1
-SHA1: 6d322260634b07b3a9b4125a0ac095e32bc9a982
-SHA256: 38bb31404e019fb25814d24795b8d745f24e70723b6f081012c414577c6a419b
-SHA512: b63debf8ba02b7d622ae62fbeda0879292e2f18abc01bd12b1945a5aa2688444d99cf3a7e3f55ca7cb4d55819ea066a57ebd33dd5cdd55c603a46b0c596eed2e
+Filename: ./libgfortran5_16.2.0-8_amd64.deb
+Size: 877256
+MD5sum: 29a2a23078cbe0c1f8ef175f784a301b
+SHA1: e9ae2209e441707bfa89ae0b0c80bd5016b45654
+SHA256: c308aa06740a59a8fdeac8fdd0b10a4ad8b0738bbd3f282411f4d6968f9d10d9
+SHA512: 67cd5e64661e0172e8e3195a8581aae4f2c88962f4640c84edd274746c6f6a2796b6a5b482b1bb9e1fc5b22500a8b8ba4399e91516a330be9e270e9b06f99338
 Homepage: https://gcc.gnu.org/
 Description: Runtime library for GNU Fortran applications
  Library needed for GNU Fortran applications linked against the
@@ -23690,21 +23691,21 @@ Description: Object mapper from GObjects to SQLite
 
 Package: libgomp1
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 402
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.38)
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.38)
 Breaks: gcc-4.3 (<< 4.3.6-1), gcc-4.4 (<< 4.4.6-4), gcc-4.5 (<< 4.5.3-2)
-Filename: ./libgomp1_16.2.0-5_amd64.deb
-Size: 151072
-MD5sum: 44310209fde16c1f597a6d513a46adcc
-SHA1: 61b27b6e5456b7dee612bea262080872509afbea
-SHA256: 7777032f6d8e4c8157ad0417cbf70a81c6b54261d36dcb9fba67c0e7c995cce6
-SHA512: fe409d142f01b772761f2488c13982c9474ccbbc2c2c29c7dd76f56f0b38b1c10b8ab2d95a8f0ec0e7967482b30cc6a9471f57a29cc2e7f2e22a4b9f8018bce9
+Filename: ./libgomp1_16.2.0-8_amd64.deb
+Size: 151100
+MD5sum: fc1a3480daad0eb441c4b5e132836c46
+SHA1: 9933b6472637a2376c9e650362c83f80e7b007ab
+SHA256: 37914eb73314873f60193b3138a96cda953a542eb1633a5ee8155d64ddb43c1b
+SHA512: 70ef7a7f42ee2965c85517ea7d2f37d37e3fe8046fcf1ab00201c29c8f323ceca87a7e730665b587172200863f6266f0e397138b5180c6216ab0c35be00a5623
 Homepage: https://gcc.gnu.org/
 Description: GCC OpenMP (GOMP) support library
  GOMP is an implementation of OpenMP for the C, C++, and Fortran compilers
@@ -25509,20 +25510,20 @@ Description: spell checker and morphological analyzer (shared library)
 
 Package: libhwasan0
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 5089
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
-Filename: ./libhwasan0_16.2.0-5_amd64.deb
-Size: 1580032
-MD5sum: cc93ba691bd1556b7912b22ec0b7cdc9
-SHA1: ca52cc7213ef037548e0a82e8def582e4f1f1d3d
-SHA256: 054e1cc65c7515280faa92eef78ee30ce7abec363343d3bf0950440a24b47f81
-SHA512: 535bcc141b706303e102b5e27b198378f7dcd26265c3cea20dc2fc23df894278583b930f6d5fe18a64208ef486191b08e2378061989e469e96433ba300b8ab3a
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
+Filename: ./libhwasan0_16.2.0-8_amd64.deb
+Size: 1580172
+MD5sum: 34f9156761533f3cf0cea4fdf42f3ad5
+SHA1: dbff16b08db11872c7cfb9f8f3b98f35cd13fb87
+SHA256: 2b9a164ac86bb8c1c2c4e3241ca32aac62f4daae53099ab0cd302903b913dd1a
+SHA512: 30cf0678211e5e462a76cde0d49a8805801d8f1518880dabb770dbb580219523186595269566642b147491fa11ee2373070ce1c8b1e790888bed365875ad1d8b
 Homepage: https://gcc.gnu.org/
 Description: AddressSanitizer -- a fast memory error detector
  AddressSanitizer (HWASan) is a fast memory error detector.  It finds
@@ -25988,20 +25989,20 @@ Description: Java Library to create and manipulate PDF on the fly
 
 Package: libitm1
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 115
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.34)
-Filename: ./libitm1_16.2.0-5_amd64.deb
-Size: 26904
-MD5sum: e92c375f6815de03bbe3d019cf65daba
-SHA1: 75bb00cc1286731c119ad58f698383f398b89bd2
-SHA256: 7b13092ff37d87f36e7760b67612578dd7d5cf4f0cff9136b444a2862c9db6dd
-SHA512: 94b4c1a9d9036abed9cb9a4fbaf671fe2d5d14bba26391a8937ea02fd20e9865dd2288792c875ed1bd7bb27c7e80b7aebf0594c68efdd48d46a36de21465e504
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.34)
+Filename: ./libitm1_16.2.0-8_amd64.deb
+Size: 26940
+MD5sum: dbe39e2ecbe91f36b0f32bb273524e67
+SHA1: 6020803aa1cda7e062336c26b4c48cb87bca200c
+SHA256: bf438d62697caa4bfe482b4a2c07fa6516e8a7de92bf69c5df86b9952b59a636
+SHA512: 39997dea2c491b3f083966aa9b3a7fe73041a193bc4fe95893bd3297b6b48a3aff6126102cf6a583331320cf9afd1de44f8aed0b5d4341b3c2ede9d683b5d0a1
 Homepage: https://gcc.gnu.org/
 Description: GNU Transactional Memory Library
  GNU Transactional Memory Library (libitm) provides transaction support for
@@ -30467,40 +30468,40 @@ Description: set of QtQuick components targeted for mobile use - core
 
 Package: libkirigamiaddonscomponents6
 Architecture: amd64
-Version: 1.16.1-2
+Version: 1.16.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: kirigami-addons
 Maintainer: Debian KDE Extras Team <pkg-kde-extras@alioth-lists.debian.net>
 Installed-Size: 84
-Depends: kirigami-addons-data (>= 1.16.1-2), libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.10.0~), libqt6quickcontrols2-6 (>= 6.10.0~), libstdc++6 (>= 5)
-Filename: ./libkirigamiaddonscomponents6_1.16.1-2_amd64.deb
-Size: 21952
-MD5sum: 5a09aa33fc9861eea152dd1d9b06582c
-SHA1: 3ff75fbcd72841b7ae0bcb9aaf31ecb9ce61c27e
-SHA256: a57c965275bfe0bce3da6b9dc27c13408430f2b3eb4a70e7f3045597e72071cb
-SHA512: c1a105fea8aeff5d26617780a5cffca6e37f3b3ef44e5c3002b338a7f7d71aa7f11fb0b32de181ebebb51d755ed5246ba8911089774354d0527a1f398bc339a3
+Depends: kirigami-addons-data (>= 1.16.2-1), libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.10.0~), libqt6quickcontrols2-6 (>= 6.10.0~), libstdc++6 (>= 5)
+Filename: ./libkirigamiaddonscomponents6_1.16.2-1_amd64.deb
+Size: 21972
+MD5sum: 10c6bb49d802ea1a428d909fa1b5cd62
+SHA1: a07687b490093355e3df04f279e692e4ca2c18c8
+SHA256: beb41bfb7e3e8ff5eb384b5c39359d8bd5b3dcce17de6d13de98ad0740719955
+SHA512: c094b20f11c0d4ed935045a101c8019a47b76c429a0797fad8ed6350a6d15559f6b79646703f3714498cc39c28efa5b62e0bd8365ef572801a786e7184c9ee7f
 Homepage: https://invent.kde.org/libraries/kirigami-addons/
 Description: Kirigami addons components library
  This package contains the kirigami-addons components library.
 
 Package: libkirigamiapp6
 Architecture: amd64
-Version: 1.16.1-2
+Version: 1.16.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: kirigami-addons
 Maintainer: Debian KDE Extras Team <pkg-kde-extras@alioth-lists.debian.net>
 Installed-Size: 85
-Depends: kirigami-addons-data (>= 1.16.1-2), libc6 (>= 2.4), libkf6colorscheme6 (>= 6.27.0~), libkf6configcore6 (>= 6.27.0~), libkf6coreaddons6 (>= 6.27.0~), libkf6crash6 (>= 6.27.0~), libkf6i18n6 (>= 6.27.0~), libkf6iconthemes6 (>= 6.27.0~), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.10.0~), libqt6qml6 (>= 6.10.0~), libqt6quickcontrols2-6 (>= 6.10.0~), libqt6widgets6 (>= 6.10.0~), libstdc++6 (>= 5)
-Filename: ./libkirigamiapp6_1.16.1-2_amd64.deb
-Size: 21556
-MD5sum: cce1f077105f78a98854eb6e6da5af5b
-SHA1: 26e837fb9d1a606f8517f7cdb6801b3fbe2e7fba
-SHA256: 1617bd18d1aefe7b642a7c9a6ecf452b472c4abbadc4a5b9c7349c6eb8ae0e93
-SHA512: 611962b213ff78489ecc4760f3556b31335d353044c8e25e7ff8ba3755c74c30054a068ec4519a404fc4a6457baad6eeb9d72b114929451c45fad91c5a57c22f
+Depends: kirigami-addons-data (>= 1.16.2-1), libc6 (>= 2.4), libkf6colorscheme6 (>= 6.27.0~), libkf6configcore6 (>= 6.27.0~), libkf6coreaddons6 (>= 6.27.0~), libkf6crash6 (>= 6.27.0~), libkf6i18n6 (>= 6.27.0~), libkf6iconthemes6 (>= 6.27.0~), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.10.0~), libqt6qml6 (>= 6.10.0~), libqt6quickcontrols2-6 (>= 6.10.0~), libqt6widgets6 (>= 6.10.0~), libstdc++6 (>= 5)
+Filename: ./libkirigamiapp6_1.16.2-1_amd64.deb
+Size: 21564
+MD5sum: ddbc857c3d9e1dad5f039625bcb83419
+SHA1: 4776f597b0e57f1ad53099fc1e08d3065e72234b
+SHA256: d62cff463e39652960a9d9fcb2aad48eab70465da82e4f60ba5de0b669131f87
+SHA512: b2c89afe706f27f5b28ade4ec72ee53c0885bb5c618b993899732deef158a4544d88e7205fd48f50fbc4ed22d540d96e5af5183f2d10cad1951feed2319e61e3
 Homepage: https://invent.kde.org/libraries/kirigami-addons/
 Description: app library
  This package contains the kirigami-addons app library.
@@ -31201,7 +31202,7 @@ Description: Kontact interface library - data files
 
 Package: libkpathsea6
 Architecture: amd64
-Version: 2026.20260303.78225+ds-5
+Version: 2026.20260303.78225+ds-6
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -31209,12 +31210,12 @@ Source: texlive-bin
 Maintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>
 Installed-Size: 245
 Depends: libc6 (>= 2.38)
-Filename: ./libkpathsea6_2026.20260303.78225+ds-5_amd64.deb
-Size: 159524
-MD5sum: 1ea14a531496258de0cc43843ae28617
-SHA1: 870d4c78f3e1f53023bc20fac21d13ea67de9a50
-SHA256: ce79fbcebe326a3b373c972508c0d6c8076e74bbae5b56be235d3ff1a6bc2438
-SHA512: 9e054ed492e340cda6e8e83128822880c8358e2240133378686796da655e5f96f9c76eb7786366fbfae16263382fa68b05c6be6d5ce39135cacc46d4fe5b30b5
+Filename: ./libkpathsea6_2026.20260303.78225+ds-6_amd64.deb
+Size: 159744
+MD5sum: 79a3cbd38d6d5091bf3aae4241d27a90
+SHA1: 5bc20e6806220effe0543fbe397866d97a67e7ce
+SHA256: 17c07dbb291da083998f18babb638c0a9aa6b5d8db13cf21302bf3eb18c998b9
+SHA512: c8a32e96f7b562cd65f289cd3e42f6693beeb55b651460a8bc846e745d2c4066f22e606f3a01cc88e1a972cde673acadff46bda66b20e4f33e528fb8d3ecb532
 Homepage: https://www.tug.org/texlive/
 Description: TeX Live: path search library for TeX (runtime part)
  This package contains the runtime part of the Kpathsea[rch] library,
@@ -33373,20 +33374,20 @@ Description: module using libc functions for internationalization in Perl
 
 Package: liblsan0
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 3977
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
-Filename: ./liblsan0_16.2.0-5_amd64.deb
-Size: 1280736
-MD5sum: c8741cd3f06becfe507f540a16d639ef
-SHA1: 2f5521af90bfb122a74fd5b554286cde01b4fc3f
-SHA256: 38ea67dfd5882d50e6891c5723cdcdebab0b1277e3b36acc5793aecc60ddc0b3
-SHA512: c97d6cd4ab0131539b11f562c2cfa94d7592735785291c5ffc67cc087fd3eba86d8e5ec257ef33d5e84315a01ee8b3ed238fb3067e3a3d8f1f07644360cd940d
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
+Filename: ./liblsan0_16.2.0-8_amd64.deb
+Size: 1280488
+MD5sum: d642edfd1b1e7d422093362b3642e9b8
+SHA1: 708166d411bc0cb37bb63d4ce3e14ef01e4c9613
+SHA256: 8a80a5f286f4ac2fdc6972f822a2ed83daca57f4cd2127fe65737e42ffb8fd4e
+SHA512: 213d5b3e77e17bb7ba1b194e7642e64eb57ccf647bb394bf6613aa222a8a730e4d3810cb2c26893c4be24b6a6c3a65ac75078d7b6dfe51b63b690c3926c46cd0
 Homepage: https://gcc.gnu.org/
 Description: LeakSanitizer -- a memory leak detector (runtime)
  LeakSanitizer (Lsan) is a memory leak detector which is integrated
@@ -33673,24 +33674,24 @@ Description: Shared libraries for LXQt desktop environment (libs)
 
 Package: libmagickcore-7.q16-10-extra
 Architecture: amd64
-Version: 8:7.1.2.35+dfsg1-2+b1
+Version: 8:7.1.2.36+dfsg1-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: imagemagick (8:7.1.2.35+dfsg1-2)
+Source: imagemagick
 Maintainer: ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>
-Installed-Size: 296
-Provides: libmagickcore-extra
-Depends: libc6 (>= 2.38), libcairo2 (>= 1.6.0), libdjvulibre21 (>= 3.5.30.1), libglib2.0-0t64 (>= 2.12.0), libmagickcore-7.q16-10 (>= 8:7.1.2.35+dfsg1-2+b1), libmagickwand-7.q16-10 (>= 8:7.1.1.21), libopenexr-3-4-33-imath-3-2, libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libwmflite-0.2-7 (>= 0.2.12), libxml2-16 (>= 2.14.1)
+Installed-Size: 295
+Provides: libmagickcore-extra (= 8:7.1.2.36+dfsg1-2)
+Depends: libc6 (>= 2.38), libcairo2 (>= 1.6.0), libdjvulibre21 (>= 3.5.30.1), libglib2.0-0t64 (>= 2.12.0), libmagickcore-7.q16-10 (>= 8:7.1.2.36+dfsg1-2), libmagickwand-7.q16-10 (>= 8:7.1.1.21), libopenexr-3-4-33-imath-3-2, libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libwmflite-0.2-7 (>= 0.2.12), libxml2-16 (>= 2.14.1)
 Recommends: libjxr-tools
 Suggests: inkscape
 Enhances: libmagickcore-7.q16-10
-Filename: ./libmagickcore-7.q16-10-extra_8%3a7.1.2.35+dfsg1-2+b1_amd64.deb
-Size: 82780
-MD5sum: d3f2bccd31e1531c46bac53924719e51
-SHA1: 9a095d5c7922653aa585be557002e1c5b2f5ebf6
-SHA256: 4fbc19cc1512d6852084b3cbd9c83a49ad62e2e24a527f5e9881486febba0562
-SHA512: 4b25a3d80f28a755efeef3ec291ca6afdc947e083213885a26feeca8d8937b6a128ef1b13e6a446b2e3ad842f01321afb507473fa573f225db203b026f6ef732
+Filename: ./libmagickcore-7.q16-10-extra_8%3a7.1.2.36+dfsg1-2_amd64.deb
+Size: 82920
+MD5sum: ba0de2d51fbe1ffa27c09a6e39da31c3
+SHA1: 839b5bbface9c215c26aabce0c1c8e08e9ef575a
+SHA256: c684581a3600aed1acb7d5e6bab708b5e0192388ee350187cc139d63f7bc2dfc
+SHA512: 295aa5d4aa51a140343964f3e911afbb8891010278245a0183714d4d6f4b10e69b9805ec3b49a92d9d666d1c9fb56b178d64a98688aa4a4c2fbd1064ee744d9e
 Homepage: https://www.imagemagick.org/
 Description: low-level image manipulation library - extra codecs (Q16)
  This package adds support for SVG, WMF, OpenEXR, DjVu and Graphviz to
@@ -35682,20 +35683,20 @@ Description: C library implementing OAuth Core 1.0a API (runtime)
 
 Package: libobjc4
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 209
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.38), libgc1 (>= 1:7.2d), libgcc-s1 (>= 3.0)
-Filename: ./libobjc4_16.2.0-5_amd64.deb
-Size: 44892
-MD5sum: 30f7943e0274af14f71478c7f6c5700a
-SHA1: 86e089c8edf00a205de961476e260f9eb642d4fa
-SHA256: 5936aaebe7ec2edd2a6f1dc240ca5429727cfebebfce8b5f66d3ac97a8aee977
-SHA512: 86843f40924c0cda0abb80e69896b823830a162111b52c3c3465d9806986cd7413a64fd25dd9e15e540129d8b4ff077200d5c21b8c2e44d0f4d79f3d930663c0
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.38), libgc1 (>= 1:7.2d), libgcc-s1 (>= 3.0)
+Filename: ./libobjc4_16.2.0-8_amd64.deb
+Size: 44924
+MD5sum: a6e154f0b754afb1c82292bcb201cb6e
+SHA1: 1ab784e3bba5357b095e652be09cf029261acaf8
+SHA256: ecbed073345f4628750a608ef670e4f54243a4242dfb8aec61c3c5482b680531
+SHA512: e066f8add42af42d87586cd4be9b5fe9d0dcd11a572e8cf71a23fcac3dc405b1b5f998d2d42987814d70e1013de7e0a05a4870d8b0bd31be9733f20407d44b03
 Homepage: https://gcc.gnu.org/
 Description: Runtime library for GNU Objective-C applications
  Library needed for GNU ObjC applications linked against the shared library.
@@ -37734,22 +37735,22 @@ Description: Document (Comic Books, DjVu, PDF) rendering library - GTK widgets
 
 Package: libpq5
 Architecture: amd64
-Version: 19.0-2
+Version: 19.0-2+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: postgresql-19
+Source: postgresql-19 (19.0-2)
 Maintainer: Debian PostgreSQL Maintainers <team+postgresql@tracker.debian.org>
-Installed-Size: 1323
+Installed-Size: 1324
 Depends: libc6 (>= 2.38), libgssapi-krb5-2 (>= 1.17), libldap2 (>= 2.6.2), libssl3t64 (>= 3.0.0)
 Recommends: ca-certificates
 Suggests: libpq-oauth
-Filename: ./libpq5_19.0-2_amd64.deb
-Size: 268792
-MD5sum: 642b88598c1580d249d254976ef00525
-SHA1: c63029714c6cdf84e2d577221f6dd60cd62d44f6
-SHA256: 4dd465481ae93a589e6eb6ae30fd3737a359192c0aea9e6c661512b35e8a294f
-SHA512: 0f256f708873e52e52a9de979a3c8ff38b226876116e4658bcbd7505e72512c8982da9b3e74fb0e011b5e4992b1e02ae4cfd64a74d5c19e0fb65ba7fb634d806
+Filename: ./libpq5_19.0-2+b1_amd64.deb
+Size: 269116
+MD5sum: 7e1e11fa8ed11e794e1f1def5e1e80c0
+SHA1: 359cc766c13af783e7c738b306432d8271dcf23d
+SHA256: 98238c0bfb499624f28d097620d4cecfd5133ad2c1e8c037bc3eb16c60ab4294
+SHA512: 47d808bc20692ef1b10ae4b27207842bd0cc61d8721dca23a2d1a0797a487b8d5cbb03f5abde6564a624ef892cf515579d924c58158ee4ae7112df09cbff3ac4
 Homepage: http://www.postgresql.org/
 Description: PostgreSQL C client library
  libpq is a C library that enables user programs to communicate with
@@ -37820,7 +37821,7 @@ Description: OATH Toolkit Libpskc library
 
 Package: libptexenc1
 Architecture: amd64
-Version: 2026.20260303.78225+ds-5
+Version: 2026.20260303.78225+ds-6
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -37828,12 +37829,12 @@ Source: texlive-bin
 Maintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>
 Installed-Size: 117
 Depends: libc6 (>= 2.33), libkpathsea6 (>= 2026.20260303.78225+ds)
-Filename: ./libptexenc1_2026.20260303.78225+ds-5_amd64.deb
-Size: 51852
-MD5sum: f31586c8aa8b8f3b07e8a4e9e4496099
-SHA1: 4949c820f0194710eabbb6909c3408e2872a713f
-SHA256: 2c0304bb23deb42c0447ebeb57c09e63d2980671cfbabe2ab4f7e29f334d7d5f
-SHA512: 229622e7f04f6c118450e03f79670e848a2f3335c109e818b9ab4ee62cdfdde58bfb07cbdcc9ce641e1a0d8984af0b375f728e05503e2e1f8be37cd579dde76e
+Filename: ./libptexenc1_2026.20260303.78225+ds-6_amd64.deb
+Size: 51924
+MD5sum: dfd8dae1383d9691ec163c3f6a1d5a3a
+SHA1: 46b2d7392408b259dbb9a6475f02b7ba3cb247a5
+SHA256: 600ecf14f67bdb4660c24d4943fcc8814e6ffed7f95c0696a2f7c0a89128e060
+SHA512: c865aea8fb422aa40d7f44d7c2bdb7f95c54f078e3823b685db46a0b2dae70d3dfe5bf1390c6ba9f12bf55fe5ea57b85c17893249805e33b45ce43859d2c2c11
 Homepage: https://www.tug.org/texlive/
 Description: TeX Live: pTeX encoding library
  library for encoding support in pTeX, a Japanese TeX engine.
@@ -40019,20 +40020,20 @@ Description: Terminal emulator widget for Qt 6 (shared libraries)
 
 Package: libquadmath0
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 300
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.38)
-Filename: ./libquadmath0_16.2.0-5_amd64.deb
-Size: 147436
-MD5sum: a5ab0c7d319dfd26ab5ab0db873562d5
-SHA1: de597a6b470a43e0713f106f48e69d72c662d7b5
-SHA256: b8fe46e2b6e08dbe7384d04b482088e3314393b87311a21640b1643771c43128
-SHA512: 7dec4720a7cc6cd890e59a0477300087ff0abbb3b13e914a41050240fb46bade88722adaaca1eb8a2a9f483c5fd86de4a70485fd1546aa3b824d2de8d6f5bfa8
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.38)
+Filename: ./libquadmath0_16.2.0-8_amd64.deb
+Size: 147384
+MD5sum: c8aca4b134d5bec0800b6561361877ff
+SHA1: b66274c6f1ee3b2104208734b4642e5380d45926
+SHA256: 7525386a16ba6feb2b27e1d32c14374e0dfb571f545a22739ed4bc5cb976b178
+SHA512: 18ecb9481a5ac500f404518c77be6059d4d9c61e40d3e95b3949478928f7e7607f7650fce761f3156116b3373647a6e27fde218b9176f0cf84ad3319561e00cc
 Homepage: https://gcc.gnu.org/
 Description: GCC Quad-Precision Math Library
  A library, which provides quad-precision mathematical functions on targets
@@ -48158,23 +48159,23 @@ Description: library being useful interface to system statistics
 
 Package: libstdc++6
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
-Installed-Size: 3320
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.38), libgcc-s1 (>= 4.3)
+Installed-Size: 3321
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.38), libgcc-s1 (>= 4.3)
 Conflicts: scim (<< 1.4.2-1)
 Breaks: gcc-4.3 (<< 4.3.6-1), gcc-4.4 (<< 4.4.6-4), gcc-4.5 (<< 4.5.3-2)
 Replaces: libstdc++6-16-dbg (<< 4.9.0-3)
-Filename: ./libstdc++6_16.2.0-5_amd64.deb
-Size: 823540
-MD5sum: 4ac5f66a082abaa485ae46bd2817cc20
-SHA1: ad47dc0b3ea660abbebdeb768cebe59dd06433a0
-SHA256: 5df23243121f18a1ee994c35667696b003975c6ed3e49bd960681e4a82d15281
-SHA512: ea57fcd57772f96f52e40bb776cbbf25d15bea660ebfd70cbc383d264a4f90e5ef1b6ce7f6dfda709cb74974ae28c4f892cecf1c3c53da864c3f206b596e2ffb
+Filename: ./libstdc++6_16.2.0-8_amd64.deb
+Size: 823532
+MD5sum: b07e610b3d2bd73f318250c66f847434
+SHA1: d28e352d0cba62de5b891845916c9b22309e556f
+SHA256: ac2b36b83a4b2aa812048c541969ef049caedb017754cd51ac9a1dcbc0daa364
+SHA512: 241fff36bb2bd4a8383ed5d8e3077155fe32183dabbca18cab20f1aa949d4fb86b51c4bba05748c03fd0708d2659e23f150f7c304f0b91e1849ad0dc33949a64
 Homepage: https://gcc.gnu.org/
 Description: GNU Standard C++ Library v3
  This package contains an additional runtime library for C++ programs
@@ -48376,7 +48377,7 @@ Description: FFmpeg library for image scaling and various conversions - runtime 
 
 Package: libsynctex2
 Architecture: amd64
-Version: 2026.20260303.78225+ds-5
+Version: 2026.20260303.78225+ds-6
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -48384,12 +48385,12 @@ Source: texlive-bin
 Maintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>
 Installed-Size: 179
 Depends: libc6 (>= 2.38), zlib1g (>= 1:1.1.4)
-Filename: ./libsynctex2_2026.20260303.78225+ds-5_amd64.deb
-Size: 65352
-MD5sum: e3a5efc516fe6e4f14971e21431536b0
-SHA1: 4d020b3f09a658ec2ac1dd7bc75f93dcb60b8aa1
-SHA256: 04849389e81ec75a8fcf104e4754649d8c44a8a1563825a5882aa8c938037061
-SHA512: 5d20df7e5ebad984c0f4f41d7b048d9b1ffab6036740ae7d5b8b7df4d7a0beaefab629d8c590d3b44e73092912521652a925676dd9184ff1bab23d27320be350
+Filename: ./libsynctex2_2026.20260303.78225+ds-6_amd64.deb
+Size: 65448
+MD5sum: dae4936a9939dd1652ba5f887a77aec4
+SHA1: 46aa3203376d9fb6e04ad188d718dcc99ed93f77
+SHA256: fbef5a27f1349c498a8774aecd8b1c0ab17bcc8abe1c11c81368b4e0d0e9e0c3
+SHA512: de2c611b3a6e6565fbf01449b010e5b39d1dd00251aeefe4849c6b6e440d2db894ff8b7c2d4b5fa00a7b4ab13cf0eb6966ccb57b6395ce01d9533020506d3afc
 Homepage: https://www.tug.org/texlive/
 Description: TeX Live: SyncTeX parser library
  Library for SyncTeX parsing support.
@@ -48669,7 +48670,7 @@ Description: Tesseract OCR library
 
 Package: libtexlua53-5
 Architecture: amd64
-Version: 2026.20260303.78225+ds-5
+Version: 2026.20260303.78225+ds-6
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -48679,12 +48680,12 @@ Installed-Size: 301
 Depends: libc6 (>= 2.38)
 Breaks: libtexlua53 (<< 2022.20220321.62855-2~)
 Replaces: libtexlua53 (<< 2022.20220321.62855-2~)
-Filename: ./libtexlua53-5_2026.20260303.78225+ds-5_amd64.deb
-Size: 116484
-MD5sum: 121b86a60f352a0269eafb2124b764df
-SHA1: 583a3cb1c8ca4cac9588203e99e215171631ae2e
-SHA256: c598013689bcee95fa86a8d74d00ccab386c7982633d4ea82d0311de8caa35ac
-SHA512: 5d2e750dc8ff151a9fa3fd5038cbba069f1f369dcab763bc79fca4609e01a64cf7755c1632ca880e2807253cde6e49033b7539e0678d6dc9b8e14a6c014782ca
+Filename: ./libtexlua53-5_2026.20260303.78225+ds-6_amd64.deb
+Size: 116396
+MD5sum: 0d04b4a78b6d1db1ceccbca2d1a1ec10
+SHA1: dcf02fc130a3bf22eaca7496bc1094aa894d5e24
+SHA256: 6713cd2fce36f80310b9c51f91baeabfba308de62f924358f3fcee4af8a93956
+SHA512: a352e60d88dfb56235d98a8864ace249eb4f9dfe05f2c3517a3385e2a5f1da320d55a8d31b7007d172ca2ad1e86e84fe2dcbc6c0084d24fa202ca2a370000dc2
 Homepage: https://www.tug.org/texlive/
 Description: TeX Live: Lua 5.3, modified for use with LuaTeX
  The Lua 5.3 library as used within LuaTeX.
@@ -49140,20 +49141,20 @@ Description: Main library for the Totem media player
 
 Package: libtsan2
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 9181
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.34), libgcc-s1 (>= 3.4)
-Filename: ./libtsan2_16.2.0-5_amd64.deb
-Size: 2571704
-MD5sum: 993d733f61a4be6574fa81046eed6557
-SHA1: 48090d1bb967ed851733b04237224edc9734238b
-SHA256: f9bf7ac1035cd0686c5d1d0d07781558b440067f62ac7c48ff7abcc8686b04eb
-SHA512: 84e38690cf4a6e4636fa638e77f669037a761f8397067aa553ecdff6339362e93d85362a3ff71345c0baaa5a9f6ba1122b812953d8c3369e7043e4a6c06806f3
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.34), libgcc-s1 (>= 3.4)
+Filename: ./libtsan2_16.2.0-8_amd64.deb
+Size: 2572680
+MD5sum: 7622925cc35964a907343ee776b80c03
+SHA1: 11122cc6b05fb0ccd9fa8ea110f2d88e0a28cb5c
+SHA256: d7667f4e9ee3e4ff64d56eb796dc41c607f8a9a2254b753f66da8cfdfecf72cb
+SHA512: 31728c34e2e47013d0fe2d78a2bf901f0ecafc50a217d578d4241cfcb09382aa2d07aca66de88d945c089dcad5eeada65b7ed4f9bb1fa8beadecf11a1516a433
 Homepage: https://gcc.gnu.org/
 Description: ThreadSanitizer -- a Valgrind-based detector of data races (runtime)
  ThreadSanitizer (Tsan) is a data race detector for C/C++ programs.
@@ -49616,20 +49617,20 @@ Description: TurboJPEG runtime library - SIMD optimized
 
 Package: libubsan1
 Architecture: amd64
-Version: 16.2.0-5
+Version: 16.2.0-8
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 3483
-Depends: gcc-16-base (= 16.2.0-5), libc6 (>= 2.34), libgcc-s1 (>= 3.3), libstdc++6 (>= 4.1.1)
-Filename: ./libubsan1_16.2.0-5_amd64.deb
-Size: 1136296
-MD5sum: eb93743ab550b06bcef6e6f787e317d8
-SHA1: ab30e2c04ac68330296439f7f93d4a1659ff9e8f
-SHA256: ef21eae6db9ad201c63798637ebfb29ef653abf32f57a6ec34db98c5cb0c0dda
-SHA512: 6fc7242bd36fa329eeee3161b1262169c648532b442c592067e1be255fbaf9a611640a843fa8037e5640337e1fd72c572f261c9058eb891df37973b1a01f6118
+Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.34), libgcc-s1 (>= 3.3), libstdc++6 (>= 4.1.1)
+Filename: ./libubsan1_16.2.0-8_amd64.deb
+Size: 1136420
+MD5sum: 0e432997fc7968af563518e64b43add5
+SHA1: 6c7d0fb6da0f19ccaf978475090af9278e90297e
+SHA256: e117e3b0de629f3144f130c1584ead4e3bcd0cebac2dd61b2e996bac403329e1
+SHA512: 03b29ec8a00c336eb2d47ed71398091ccdf0101a00962b035b5c6262b568e1eca6fe8015d4171a50d2e427014c8ca9c67d1856e6aed26309e0b3342eb629b7ab
 Homepage: https://gcc.gnu.org/
 Description: UBSan -- undefined behaviour sanitizer (runtime)
  UndefinedBehaviorSanitizer can be enabled via -fsanitize=undefined.
@@ -53623,20 +53624,21 @@ Description: Admin tools for LXQt
 
 Package: lxqt-branding-debian
 Architecture: all
-Version: 0.14.0.8
+Version: 0.14.0.9
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 66
+Installed-Size: 68
 Provides: lxqt-branding
-Depends: lxqt-theme-debian, xsettingsd
-Filename: ./lxqt-branding-debian_0.14.0.8_all.deb
-Size: 16728
-MD5sum: 6c183ad03aa4c08b761b7419d555e567
-SHA1: 3df80ddb48e130bdadf485bf063130215557982a
-SHA256: c95fe7c902550a8419f4505c4dcb64607e8b18bb95238a035baf2ef7e9ab56dd
-SHA512: 9bd2a06b1863e4de207542e3923dc9ae6fa81df0a7bb374a2206e75d0b2ada647141e0f1274084c62af4c3a2b3bb18e5575a459f4c448782c5dde38df512b534
+Depends: lxqt-theme-debian
+Recommends: xsettingsd
+Filename: ./lxqt-branding-debian_0.14.0.9_all.deb
+Size: 17152
+MD5sum: 4070c6700bdcfc394927e8bd9a12e3cf
+SHA1: c3bcbd6d670097ce4548eb13b75b98751891cf7a
+SHA256: 8f2913fd2a8f50668e38df1ed7929fb110ed312a9a619e8bfd62fefb97653d4e
+SHA512: ca1d2f657e6cfb92e749f245e44fc5dd59f6bc526d5ac4350d1ceb2b4e34dbae45f3f3f77d47fd611223788bcf81d9a307644fd5e4d290b05d3d278ef9fdb6ea
 Homepage: https://salsa.debian.org/lxqt-team/lxqt-branding-debian
 Description: Debian branding for LXQt
  LXQt is an advanced, easy-to-use, and fast desktop environment based on Qt
@@ -53694,22 +53696,22 @@ Description: LXQt system settings center
 
 Package: lxqt-core
 Architecture: all
-Version: 33.2
+Version: 33.3
 Multi-Arch: foreign
 Priority: optional
 Section: metapackages
 Source: lxqt-metapackages
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
 Installed-Size: 10
-Depends: desktop-file-utils, lxqt-themes | lxqt-theme, lxqt-system-theme, lxqt-config, lxqt-notificationd, lxqt-globalkeys, lxqt-panel, lxqt-policykit, lxqt-qtplugin, lxqt-runner, lxqt-session, pcmanfm-qt, qterminal, qtxdg-tools
+Depends: desktop-file-utils, lxqt-themes | lxqt-theme, lxqt-system-theme, lxqt-config, lxqt-notificationd, lxqt-globalkeys, lxqt-panel, lxqt-policykit, lxqt-qtplugin, lxqt-runner, lxqt-session, pcmanfm-qt, qterminal, qtxdg-tools, xdg-desktop-portal-lxqt
 Recommends: featherpad, lximage-qt, lxqt-about, lxqt-branding-debian | lxqt-branding, lxqt-powermanagement, lxqt-sudo, pavucontrol-qt | pavucontrol, qlipper | clipit | xfce4-clipman, qps, qt6-translations-l10n, lxqt-archiver | xarchiver | engrampa
 Suggests: feathernotes, firefox-esr | www-browser, lxqt, lxqt-openssh-askpass, preload
-Filename: ./lxqt-core_33.2_all.deb
-Size: 3592
-MD5sum: 01781ca018a815300d24bebea02daa02
-SHA1: ef36e79541b6d408cd4e22ab3d58fb72f4122abe
-SHA256: 1bbe9b84d443097d896255720d6a7c6cb4704eb26f9001258bf78f489e4f998b
-SHA512: 02f3b8a8c2d5d1180f009da71a5b01857ca9212bf1418f42df851bae266422636bf79a67cbf5299a4ca22e09470c60df54633f8534efb5b4caca244725afb314
+Filename: ./lxqt-core_33.3_all.deb
+Size: 3568
+MD5sum: 93ab401eaf9fb60d025f9cf71f4e3bbd
+SHA1: 032ff82efcf1fbe728b2b5c9f5246b9870db1581
+SHA256: bc4b97bed0e5af16c06a3004e34b367468c8224ecdea8ad2d310913bc32bc860
+SHA512: f501b00916b9889d5853cb418fcacdb44fa4336ffd00b3e5557126b65884149a9c38ee57485b2ba450b5f265f092a39af2bbe0f764e42217735d3cd6143d2dd6
 Homepage: http://www.lxqt.org/
 Description: Metapackage for the LXQt core
  LXQt is an advanced, easy-to-use, and fast desktop environment based on Qt
@@ -53771,7 +53773,7 @@ Description: daemon used to register global keyboard shortcuts (appl.)
 
 Package: lxqt-menu-data
 Architecture: all
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: libs
@@ -53779,12 +53781,12 @@ Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
 Installed-Size: 208
 Breaks: lxqt-config (<< 1.4), lxqt-panel (<< 1.4)
 Replaces: lxqt-config (<< 1.4), lxqt-panel (<< 1.4)
-Filename: ./lxqt-menu-data_2.4.0-1_all.deb
-Size: 47344
-MD5sum: cf385640f9e246cb3de97d5de314510d
-SHA1: 1268e73227fc84db8e125079747cbc7e2095e1a0
-SHA256: 83883d07e6bb1ae21f9fad027c561725449fe5171a30e59b933b41c3ebfeac31
-SHA512: dce9e0e8f7d4601576951423ea3f34339a381edf4b57dae129565c354e58e2c41077f9951814bd7ec116a889a2bde899c12f6bdce0240773143d6ca734c871e0
+Filename: ./lxqt-menu-data_2.5.0-1_all.deb
+Size: 47436
+MD5sum: ba8b739649f23775e7319ea2b2f9999c
+SHA1: 02c0d326d67f61ec81514a841f691bba9d81d910
+SHA256: 48697123f986942a16a2d9b6660ca49f0c1da5df0fa107b2bd98a21f39c4eb3a
+SHA512: 04fe275fcfdefcf6685af92126f29b62c56d44b7dbc4c769b86170f5a2558610887300317a9b3e922106d9cd5c9bac9cee6adfc0b72ce5cd03147fce2d3be77c
 Homepage: https://github.com/lxqt/lxqt-menu-data
 Description: menu files for LXQt Panel, Configuration Center and PCManFM-Qt/libfm-qt
  Freedesktop.org compliant menu files for LXQt Panel, Configuration
@@ -54223,22 +54225,22 @@ Description: System theme for LXQt
 
 Package: lxqt-theme-debian
 Architecture: all
-Version: 0.14.0.8
+Version: 0.14.0.9
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Source: lxqt-branding-debian
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 96
+Installed-Size: 97
 Provides: lxqt-theme
 Depends: desktop-base, lxqt-system-theme
-Recommends: gnome-themes-extra, oxygen-icon-theme, papirus-icon-theme, xfwm4-theme-breeze
-Filename: ./lxqt-theme-debian_0.14.0.8_all.deb
-Size: 20088
-MD5sum: 7fafb8bcccaaf8d9c2baeabf8a4705e9
-SHA1: 8bba05f3e86cc71484db6d8a38318833453988c1
-SHA256: d8eb54e82cfb9279e60c00d33987dad35477302d307b38ae2e568858b3f9fe99
-SHA512: e7bdf8586568e7db800b1eadba301be2384cf297c9e2be860764321e01cd9e3bfae15d8853f51550ea82941d4fa8988bf7a3e96ee75dc966c00730699637cb55
+Recommends: oxygen-icon-theme, papirus-icon-theme, xfwm4-theme-breeze
+Filename: ./lxqt-theme-debian_0.14.0.9_all.deb
+Size: 20188
+MD5sum: d9abc47a65a1ce386126c2fa4ffb600b
+SHA1: 975d8d32a41cbf500c241a621f8780c6c6cd561a
+SHA256: 43db8c6ec18cacb222637e1698a4e1bdfdac1b14ae72ed9a8510478c9d65b01a
+SHA512: 731b7a05043af8f923dff2aa652ea9c546446daa688c2e9cfd3c079148c53736b251884c6317053a8333d5d31c79c1d774db2eef188442d13a7e81d1cffe04a1
 Homepage: https://salsa.debian.org/lxqt-team/lxqt-branding-debian
 Description: Debian theme for LXQt
  LXQt is an advanced, easy-to-use, and fast desktop environment based on Qt
@@ -54282,22 +54284,22 @@ Description: Themes for LXQt
 
 Package: lxqt
 Architecture: amd64
-Version: 33.2+b1
+Version: 33.3
 Multi-Arch: same
 Priority: optional
 Section: metapackages
-Source: lxqt-metapackages (33.2)
+Source: lxqt-metapackages
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 11
-Depends: featherpad, lximage-qt, lxqt-about, lxqt-admin, lxqt-branding-debian | lxqt-branding, lxqt-core (= 33.2), lxqt-openssh-askpass, lxqt-powermanagement, lxqt-sudo, pavucontrol-qt | pavucontrol, qlipper | clipit | xfce4-clipman, qps, qterminal, qt6-translations-l10n, sddm-theme-debian-elarun | sddm-theme | x-display-manager, lxqt-archiver | xarchiver | engrampa, xfwm4 | x-window-manager
-Recommends: qmmp | audacious | clementine, nm-tray | cmst | plasma-nm | network-manager-applet, feathernotes, gucharmap, firefox-esr | www-browser, meteo-qt, qpdfview, hexchat | irssi | weechat, screengrab, smplayer, thunderbird | mail-reader, xscreensaver
+Installed-Size: 10
+Depends: featherpad, lximage-qt, lxqt-about, lxqt-admin, lxqt-branding-debian | lxqt-branding, lxqt-core (= 33.3), lxqt-openssh-askpass, lxqt-powermanagement, lxqt-sudo, pavucontrol-qt | pavucontrol, qlipper | clipit | xfce4-clipman, qps, qterminal, qt6-translations-l10n, sddm-theme-debian-elarun | sddm-theme | x-display-manager, lxqt-archiver | xarchiver | engrampa, xfwm4 | x-window-manager
+Recommends: qmmp | audacious | clementine, nm-tray | cmst | plasma-nm | network-manager-applet, feathernotes, gucharmap, firefox-esr | www-browser, meteo-qt, qpdfview, zoitechat | irssi | weechat, screengrab, smplayer, thunderbird | mail-reader, xscreensaver
 Suggests: calibre, juffed, nomacs, preload, obconf-qt, qtpass, qt6-style-kvantum, shutter, strawberry, vokoscreen
-Filename: ./lxqt_33.2+b1_amd64.deb
-Size: 3692
-MD5sum: 31bd17ce4689b18e6000810805d2657f
-SHA1: 7b77f6719b195a3b548a3cfe5e4a6194035e1091
-SHA256: a4d72e18174c9bdd7eef7c368ccaae0a4ccd67151915346a41a818c4826b111e
-SHA512: 334ee834bc3a36411c229b2f8f814b7c7bdad6cfd2de95de68f5666b30caa3db01df9e88d271c101941110bfe3ee6d15310c38016134d16e77f4d502c5fb6e0a
+Filename: ./lxqt_33.3_amd64.deb
+Size: 3624
+MD5sum: 6570a075281f6a4d60c598ca3e2c7203
+SHA1: 2344cb33f3f29485980f14c26f07536ce9710d25
+SHA256: b94db3e76b685e007a75c15e250147796429ac741db87cb6c5606dbeedfdb9e2
+SHA512: c12e4a3142f15c7dbfd9436e61e8ddad66b853d6161ce9008ae0cfeb91067bc5f01bf2175d1ae10c9287a13ea045193d511295224a6392a2fdd692cd34c3634a
 Homepage: http://www.lxqt.org/
 Description: Metapackage for LXQt
  LXQt is an advanced, easy-to-use, and fast desktop environment based on Qt
@@ -61516,20 +61518,20 @@ Description: set of QtQuick components targeted for mobile use - QML module
 
 Package: qml6-module-org-kde-kirigamiaddons-components
 Architecture: amd64
-Version: 1.16.1-2
+Version: 1.16.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: kirigami-addons
 Maintainer: Debian KDE Extras Team <pkg-kde-extras@alioth-lists.debian.net>
 Installed-Size: 362
-Depends: kirigami-addons-data (>= 1.16.1-2), libc6 (>= 2.4), libkf6configcore6 (>= 6.27.0~), libkirigamiaddonscomponents6 (= 1.16.1-2), libkirigamiplatform6 (>= 6.27.0~), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.10.0~), libqt6qml6 (>= 6.10.0~), libstdc++6 (>= 5), qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-delegates, qml6-module-org-kde-kirigamiaddons-formcard, qml6-module-org-kde-kirigamiaddons-private, qml6-module-qt-labs-qmlmodels, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window
-Filename: ./qml6-module-org-kde-kirigamiaddons-components_1.16.1-2_amd64.deb
-Size: 75576
-MD5sum: f82c957b14f12df96d1ba6261d0e7159
-SHA1: 522ee94fb29a44af5fb92abfd8d3c5d9e6f9ac99
-SHA256: 54d0fa198e21bf167cdb3bdb4a3fe38e36263d001229910fc18c07484bc53b7d
-SHA512: 9fafe56034b0959ec0b12c7fb99f14fc698c0cff25c5a62165df02deb8234c8b7c7a140bfc2837691caf95b1332a0ace659f1f0435f3e7967b3cdf5bc652d2df
+Depends: kirigami-addons-data (>= 1.16.2-1), libc6 (>= 2.4), libkf6configcore6 (>= 6.27.0~), libkirigamiaddonscomponents6 (= 1.16.2-1), libkirigamiplatform6 (>= 6.27.0~), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.10.0~), libqt6qml6 (>= 6.10.0~), libstdc++6 (>= 5), qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-delegates, qml6-module-org-kde-kirigamiaddons-formcard, qml6-module-org-kde-kirigamiaddons-private, qml6-module-qt-labs-qmlmodels, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window
+Filename: ./qml6-module-org-kde-kirigamiaddons-components_1.16.2-1_amd64.deb
+Size: 75636
+MD5sum: cd2eafd98b48505644f29c888aefc8f2
+SHA1: fb65dbd2bded80f93877c91b5077cf0032bf7712
+SHA256: d8a1c2a1fc8d4e38c1c6c0dc82a5fa00434ff6d8217916725cefd6974075a792
+SHA512: ee146041afeadd5639f12a8dcb660b665bc00284ffc78383cf755f29c0e8fdf37f35033226aacf969b623854b18bc09041d488042a80e99c2c9fd50b9b599836
 Homepage: https://invent.kde.org/libraries/kirigami-addons/
 Description: components module for QML
  This package contains the treeview QML module.
@@ -61537,20 +61539,20 @@ Description: components module for QML
 
 Package: qml6-module-org-kde-kirigamiaddons-datetime
 Architecture: amd64
-Version: 1.16.1-2
+Version: 1.16.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: kirigami-addons
 Maintainer: Debian KDE Extras Team <pkg-kde-extras@alioth-lists.debian.net>
 Installed-Size: 247
-Depends: kirigami-addons-data (>= 1.16.1-2), libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.10.0~), libstdc++6 (>= 5), qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-components, qml6-module-org-kde-kirigamiaddons-delegates, qml6-module-org-kde-kirigamiaddons-private, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window
-Filename: ./qml6-module-org-kde-kirigamiaddons-datetime_1.16.1-2_amd64.deb
-Size: 55192
-MD5sum: e9a99a050b4dd8ce5db40d82dbbd793d
-SHA1: 9dd9c7c2d2d52950f09e1b1190826cde5f7620b0
-SHA256: 7416812caf76c3fa1dc37f57fb6e6aa2e67c29c93cd1cb46040943be1bfbe7a7
-SHA512: 9a07241d3f3f5b83db265756932adc5b4a3780a5d0980a002e564c0891ca08fb1465b34b3dcbcdb9a3000f61ed5c5e092ce6ad95f39031b9076e83171f42cefb
+Depends: kirigami-addons-data (>= 1.16.2-1), libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.10.0~), libstdc++6 (>= 5), qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-components, qml6-module-org-kde-kirigamiaddons-delegates, qml6-module-org-kde-kirigamiaddons-private, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window
+Filename: ./qml6-module-org-kde-kirigamiaddons-datetime_1.16.2-1_amd64.deb
+Size: 55288
+MD5sum: 9ff338284ccbf8c90fc1a95678ee03a6
+SHA1: 4d18b806fac2ad88c7ec1638f64b2f6b36ecd359
+SHA256: de724e748858d0b1cea14b604764ebb35abec77cfbf0058a42374973a3278239
+SHA512: 99251444c4de6189fef391d73d8e0572cb4e100a520ba7b020f8a9447235344bfc0357b4dbc11a0a3cb6a23a0d523f9d043742f1df0084008ba26195f0544537
 Homepage: https://invent.kde.org/libraries/kirigami-addons/
 Description: datetime module for QML
  This package contains the datetime QML module.
@@ -61558,20 +61560,20 @@ Description: datetime module for QML
 
 Package: qml6-module-org-kde-kirigamiaddons-delegates
 Architecture: amd64
-Version: 1.16.1-2
+Version: 1.16.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: kirigami-addons
 Maintainer: Debian KDE Extras Team <pkg-kde-extras@alioth-lists.debian.net>
-Installed-Size: 143
-Depends: kirigami-addons-data (>= 1.16.1-2), libc6 (>= 2.4), libkirigamiplatform6 (>= 6.27.0~), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.10.0~), libstdc++6 (>= 5), qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-treeview, qml6-module-org-kde-kitemmodels, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates
-Filename: ./qml6-module-org-kde-kirigamiaddons-delegates_1.16.1-2_amd64.deb
-Size: 30068
-MD5sum: fbe8733190f21a8a7398445875986e24
-SHA1: 0b736b4beb19ec2cd8eed66c3711fb7dfabfd683
-SHA256: 9f09cc9af585628806e7b219c6c195961b020cb6b9591c12089dd3efa40a7a71
-SHA512: 21680de3eaade683ccffc1076a2021a78e80e7f51dd4e93ec9865f5c6a396a511341d74708f48418ad43b63d67b383368cf3002f0e897c9077ef7b526cc71ebc
+Installed-Size: 144
+Depends: kirigami-addons-data (>= 1.16.2-1), libc6 (>= 2.4), libkirigamiplatform6 (>= 6.27.0~), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.10.0~), libstdc++6 (>= 5), qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-treeview, qml6-module-org-kde-kitemmodels, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates
+Filename: ./qml6-module-org-kde-kirigamiaddons-delegates_1.16.2-1_amd64.deb
+Size: 30340
+MD5sum: 1d367168699505dcae5344ce0f8f7539
+SHA1: 46b77f3de4703203d80a49e825f9b90d9ff9c068
+SHA256: 198ae25f57f4d1dc0401e3e33b39da5379c5aa88d82833102620223db0772d47
+SHA512: 0a8f2c68532c9de0b46f55994a0a28f80a01d17e83bda7f76de780867c27c45588521480a8cce90ebe83d23a752ff134f7e80a7753d60f6ea3a83196e6a76566
 Homepage: https://invent.kde.org/libraries/kirigami-addons/
 Description: delegates module for QML
  This package contains the treeview QML module.
@@ -61579,20 +61581,20 @@ Description: delegates module for QML
 
 Package: qml6-module-org-kde-kirigamiaddons-formcard
 Architecture: amd64
-Version: 1.16.1-2
+Version: 1.16.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: kirigami-addons
 Maintainer: Debian KDE Extras Team <pkg-kde-extras@alioth-lists.debian.net>
 Installed-Size: 2243
-Depends: kirigami-addons-data (>= 1.16.1-2), libc6 (>= 2.29), libkf6configcore6 (>= 6.27.0~), libkf6coreaddons6 (>= 6.27.0~), libkf6i18n6 (>= 6.27.0~), libkirigamiplatform6 (>= 6.27.0~), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.10.0~), libqt6qml6 (>= 6.10.0~), libstdc++6 (>= 5), qml6-module-org-kde-coreaddons, qml6-module-org-kde-iconthemes, qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-components, qml6-module-org-kde-kirigamiaddons-datetime, qml6-module-org-kde-kirigamiaddons-delegates, qml6-module-org-kde-kirigamiaddons-private, qml6-module-qt-labs-folderlistmodel, qml6-module-qt-labs-platform, qml6-module-qtqml, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window
-Filename: ./qml6-module-org-kde-kirigamiaddons-formcard_1.16.1-2_amd64.deb
-Size: 1097616
-MD5sum: 585bef99c6851ab5f29304a11d7da498
-SHA1: d70c251c9b229553fbccff729c2053e85bbd7b14
-SHA256: 15f695c069f1c0e4389a9c33c26b0e316723035448c4cb9f31c2def23df98cbd
-SHA512: 08b0a5016e4343aa286fd0944f653af6c6f8358b4606bc2733d0776965a141516bc85ae0e45dd43db7503cacd83b5ad9b7b04ac27749d70d62fd6e5dea9b5f47
+Depends: kirigami-addons-data (>= 1.16.2-1), libc6 (>= 2.29), libkf6configcore6 (>= 6.27.0~), libkf6coreaddons6 (>= 6.27.0~), libkf6i18n6 (>= 6.27.0~), libkirigamiplatform6 (>= 6.27.0~), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.10.0~), libqt6qml6 (>= 6.10.0~), libstdc++6 (>= 5), qml6-module-org-kde-coreaddons, qml6-module-org-kde-iconthemes, qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-components, qml6-module-org-kde-kirigamiaddons-datetime, qml6-module-org-kde-kirigamiaddons-delegates, qml6-module-org-kde-kirigamiaddons-private, qml6-module-qt-labs-folderlistmodel, qml6-module-qt-labs-platform, qml6-module-qtqml, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window
+Filename: ./qml6-module-org-kde-kirigamiaddons-formcard_1.16.2-1_amd64.deb
+Size: 1100868
+MD5sum: 3671fdaa3354bb3a2fc3231312e0e791
+SHA1: 46e145b8d3ec7935b1523e2fe75f53d3faa0c48e
+SHA256: 4f606afe980f7333f8c3750731f10af68d3202c37ebed18e1d206f460c863e77
+SHA512: 38dcc75800b8ea0f563ca1899fa976a267e6624d90a2cc79cb26b489dffe05904f16828b70f34d2170cba7cae11341b172bd59cd24f864200bb2de5839f5fdff
 Homepage: https://invent.kde.org/libraries/kirigami-addons/
 Description: formcard module for QML
  This package contains the treeview QML module.
@@ -61600,20 +61602,20 @@ Description: formcard module for QML
 
 Package: qml6-module-org-kde-kirigamiaddons-tableview
 Architecture: amd64
-Version: 1.16.1-2
+Version: 1.16.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: kirigami-addons
 Maintainer: Debian KDE Extras Team <pkg-kde-extras@alioth-lists.debian.net>
 Installed-Size: 128
-Depends: kirigami-addons-data (>= 1.16.1-2), libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.10.0~), libstdc++6 (>= 5), qml6-module-org-kde-kirigami, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts
-Filename: ./qml6-module-org-kde-kirigamiaddons-tableview_1.16.1-2_amd64.deb
-Size: 28796
-MD5sum: 7e8bc3d2ed79d47eb33870dfa1165768
-SHA1: 569e7f12bb7d66ab33b6fe0aa84e08e46b9e5f15
-SHA256: e69d20d7ba345e039b5a970657785e2aa770954da07e84196e9579e2f34c0d74
-SHA512: ddff1dcb24a3282c68bb696ead8de2692d2cdeabb08775f74af75fdf3ee337be28baf587eb7a23fb5b816479ea9903adc49a6ec4ea3b053837f660ebe199e4fd
+Depends: kirigami-addons-data (>= 1.16.2-1), libc6 (>= 2.2.5), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.10.0~), libstdc++6 (>= 5), qml6-module-org-kde-kirigami, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts
+Filename: ./qml6-module-org-kde-kirigamiaddons-tableview_1.16.2-1_amd64.deb
+Size: 28812
+MD5sum: c50103913f780f768d3d2e5d8f651e87
+SHA1: 5b02fb82a0d4fe8cedfaee8ddbabb3ba708ea545
+SHA256: 34e9362cd0eb5932d1f9828f33b54c945741870cb1fb61bafc294080bb2de332
+SHA512: 7334a42745784573766094dc062a246a56a200acd46810e4b2340b2cad2aea408ca82db012714f7e19bfd55ada0ffe54753bfadedf716b14dbe2a625b10900a7
 Homepage: https://invent.kde.org/libraries/kirigami-addons/
 Description: tableview module for QML
  This package contains the tableview QML module.
@@ -61621,20 +61623,20 @@ Description: tableview module for QML
 
 Package: qml6-module-org-kde-kirigamiaddons-treeview
 Architecture: amd64
-Version: 1.16.1-2
+Version: 1.16.2-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: kirigami-addons
 Maintainer: Debian KDE Extras Team <pkg-kde-extras@alioth-lists.debian.net>
 Installed-Size: 107
-Depends: kirigami-addons-data (>= 1.16.1-2), libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.10.0~), libqt6quickcontrols2-6 (>= 6.10.0~), libstdc++6 (>= 5), qml6-module-org-kde-desktop, qml6-module-org-kde-kirigami, qml6-module-org-kde-kitemmodels, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates
-Filename: ./qml6-module-org-kde-kirigamiaddons-treeview_1.16.1-2_amd64.deb
-Size: 25924
-MD5sum: 9043ded638636e7d29cdf5cca75c8a07
-SHA1: 552223b0e45ff1cfddec41a1c948fba723488a2b
-SHA256: 383696fe4edd907bfd2a73a86163f664ba716f9632f257e4796a633f115e89ae
-SHA512: c96b694d5dffa9f1063b484e5fa1d24a416bb3afbc8102d10bda961df1f126c313540f4a28316f53cb7aab6e4e1bcb342042a43ec464f98f49b80b4d347164dc
+Depends: kirigami-addons-data (>= 1.16.2-1), libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.10.0~), libqt6quickcontrols2-6 (>= 6.10.0~), libstdc++6 (>= 5), qml6-module-org-kde-desktop, qml6-module-org-kde-kirigami, qml6-module-org-kde-kitemmodels, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates
+Filename: ./qml6-module-org-kde-kirigamiaddons-treeview_1.16.2-1_amd64.deb
+Size: 25956
+MD5sum: 40464fb6d71550e06b075a7206513f63
+SHA1: a30bbbe5111f89ca3bfa1908ebb39f510ec08a3f
+SHA256: 7bee57e2e56c568551a43dc5b405961ca2535cf6cb8deac610d248aaa07934e3
+SHA512: 52d03c054fd31a7583d6fd873f5560a8cd517e5d8d4a56809060fb0945c82d64070d3302ca95e23269e1e0b54772af532533425bbc64bf131dc0169a8fc0c79b
 Homepage: https://invent.kde.org/libraries/kirigami-addons/
 Description: treeview module for QML
  This package contains the treeview QML module.
@@ -66102,7 +66104,7 @@ Description: TeX Live: Essential programs and files
 
 Package: texlive-binaries
 Architecture: amd64
-Version: 2026.20260303.78225+ds-5
+Version: 2026.20260303.78225+ds-6
 Multi-Arch: foreign
 Priority: optional
 Section: tex
@@ -66110,18 +66112,18 @@ Source: texlive-bin
 Maintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>
 Installed-Size: 37560
 Provides: dvidvi, jmpost, luatex, makejvf, mendexk, texlive-base-bin
-Depends: libptexenc1 (>= 2026.20260303.78225+ds-5), libptexenc1 (<< 2026.20260303.78225+ds-5.1~), libkpathsea6 (>= 2026.20260303.78225+ds-5), libkpathsea6 (<< 2026.20260303.78225+ds-5.1~), libsynctex2 (>= 2026.20260303.78225+ds-5), libsynctex2 (<< 2026.20260303.78225+ds-5.1~), libtexlua53-5 (>= 2026.20260303.78225+ds-5), libtexlua53-5 (<< 2026.20260303.78225+ds-5.1~), t1utils, tex-common, perl:any, libc6 (>= 2.43), libcairo2 (>= 1.2.4), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.3.9), libgcc-s1 (>= 4.0), libgraphite2-3 (>= 1.2.2), libharfbuzz-subset0 (>= 7.3.0), libharfbuzz0b (>= 5.1.0), libicu78 (>= 78.1-1~), libjpeg62-turbo (>= 1:2.0.2), libmpfi0 (>= 1.5.4), libmpfr6 (>= 3.1.3), libpaper2 (>= 2.2.5), libpixman-1-0 (>= 0.10.0), libpng16-16t64 (>= 1.6.46), libpotrace0, libstdc++6 (>= 13.1), libteckit0 (>= 2.5.10+ds1-1), libtiff6 (>= 4.0.3), libx11-6 (>= 2:1.2.99.901), libxaw7 (>= 2:1.0.16), libxi6 (>= 2:1.2.99.4), libxmu6 (>= 2:1.1.3), libxpm4, libxt6t64, libzzip-0-13t64 (>= 0.13.56), zlib1g (>= 1:1.2.3.4)
+Depends: libptexenc1 (>= 2026.20260303.78225+ds-6), libptexenc1 (<< 2026.20260303.78225+ds-6.1~), libkpathsea6 (>= 2026.20260303.78225+ds-6), libkpathsea6 (<< 2026.20260303.78225+ds-6.1~), libsynctex2 (>= 2026.20260303.78225+ds-6), libsynctex2 (<< 2026.20260303.78225+ds-6.1~), libtexlua53-5 (>= 2026.20260303.78225+ds-6), libtexlua53-5 (<< 2026.20260303.78225+ds-6.1~), t1utils, tex-common, perl:any, libc6 (>= 2.43), libcairo2 (>= 1.2.4), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.3.9), libgcc-s1 (>= 4.0), libgraphite2-3 (>= 1.2.2), libharfbuzz-subset0 (>= 7.3.0), libharfbuzz0b (>= 5.1.0), libicu78 (>= 78.1-1~), libjpeg62-turbo (>= 1:2.0.2), libmpfi0 (>= 1.5.4), libmpfr6 (>= 3.1.3), libpaper2 (>= 2.3.0), libpixman-1-0 (>= 0.10.0), libpng16-16t64 (>= 1.6.46), libpotrace0, libstdc++6 (>= 13.1), libteckit0 (>= 2.5.10+ds1-1), libtiff6 (>= 4.0.3), libx11-6 (>= 2:1.2.99.901), libxaw7 (>= 2:1.0.16), libxi6 (>= 2:1.2.99.4), libxmu6 (>= 2:1.1.3), libxpm4, libxt6t64, libzzip-0-13t64 (>= 0.13.56), zlib1g (>= 1:1.2.3.4)
 Recommends: texlive-base, dvisvgm
 Suggests: texlive-binaries-sse2, hintview
 Conflicts: dvidvi, jmpost, makejvf, mendexk
-Breaks: context (<= 2021.03.05.20230120+dfsg-1), gregorio (<= 2.3-1), luatex (<< 2014), texlive-base (<< 2021), texlive-extra-utils (<< 2020.20200329), texlive-formats-extra (<< 2023.20230613), texlive-luatex (<< 2020.20200329)
+Breaks: context (<= 2021.03.05.20230120+dfsg-1), gregorio (<= 2.3-1), luatex (<< 2014), texlive-base (<< 2026), texlive-extra-utils (<< 2020.20200329), texlive-formats-extra (<< 2023.20230613), texlive-luatex (<< 2020.20200329)
 Replaces: dvidvi, gregorio (<= 2.3-1), jmpost, luatex (<< 2014), mendexk, ptex-bin, texlive-extra-utils (<< 2020.20200329), texlive-luatex (<< 2020.20200329)
-Filename: ./texlive-binaries_2026.20260303.78225+ds-5_amd64.deb
-Size: 9308612
-MD5sum: af4788f5c98d8d96c18363bd515bf7ea
-SHA1: 93feac2fa4b605e12dad9bd2faf3f88e757ef1e3
-SHA256: 955606ef3a051bb6c1c80ff22326367cd994db576e91ab31b7c3ec4c82452c18
-SHA512: a59b6cf4f1390e7dd7f366b68a177ef18c757cbefd068916ec4c4a86da74a2d5ec64231d6648cce9740e8ace78786947d61bd7100f367bec797afc6e8116bbc3
+Filename: ./texlive-binaries_2026.20260303.78225+ds-6_amd64.deb
+Size: 9290204
+MD5sum: 2ad964d9ecde822cb846caa3bb871c54
+SHA1: 6af41361cf45825596fba619b16bec8c824df071
+SHA256: 21bbf596ba3a304f1fd9d6ca23ed51bce171480d4cd178a94cc67aba9dd8858e
+SHA512: 75a6439ea7f203f19a9f3aab57ede4ca11789fa558fd331fd26687254841f60cfbe87370578fc4a35f1f9d01a5872c30da688471b8cd4a62684ceb9658659511
 Homepage: https://www.tug.org/texlive/
 Description: Binaries for TeX Live
  This package contains all the binaries of TeX Live packages.
@@ -66129,6 +66131,7 @@ Description: Binaries for TeX Live
  Note that this package alone has hardly any functionality.  Rather,
  choose the texlive-* packages you want to use, e.g.
  texlive-latex-recommended or context
+Commands: afm2pl, afm2tfm, aleph, autosp, axohelp, bibtex.original, bibtex8, bibtexu, chkdvifont, ctangle, ctie, ctwill, ctwill-proofsort, ctwill-refsort, ctwill-twinx, cweave, detex, devnag, disdvi, dt2dv, dv2dt, dvi2tty, dvibook, dviconcat, dvicopy, dvidvi, dvihp, dvilj, dvilj2p, dvilj4, dvilj4l, dvilj6, dvipdfm, dvipdfmx, dvipdft, dvipos, dvips, dviselect, dvispc, dvitodvi, dvitomp, dvitype, eptex, etex, euptex, gftodvi, gftopk, gftype, gregorio, gsftopk, hishrink, histretch, hitex, inimf, initex, kpseaccess, kpsereadlink, kpsestat, kpsewhich, luahbtex, luatex, mag, makeindex, makejvf, mendex, mf, mf-nowin, mflua, mflua-nowin, mfplain, mft, mkindex, mkocp, mkofm, mpost, msxlint, odvicopy, odvitype, ofm2opl, omfonts, opl2ofm, otangle, otp2ocp, outocp, ovf2ovp, ovp2ovf, patgen, pbibtex, pdfclose, pdfetex, pdfopen, pdftex, pdftosrc, pdvitomp, pdvitype, pfb2pfa, pk2bm, pktogf, pktype, pltotf, pmpost, pmxab, pooltype, ppltotf, prepmx, ps2pk, ptekf, ptftopl, r-mpost, r-pmpost, r-upmpost, scor2prt, synctex, t4ht, tangle, tex, tex2aspc, tex4ht, texlua, texluac, texprof, texprofile, tftopl, tie, tpic2pdftex, ttf2afm, ttf2pk, ttf2tfm, ttfdump, twill, twill-refsort, upbibtex, updvitomp, updvitype, upmendex, upmpost, uppltotf, uptex, uptftopl, vftovp, vlna, vptovf, weave, wofm2opl, wopl2ofm, wovf2ovp, wovp2ovf, xdvi, xdvi-xaw, xdvipdfmx, xdvipsk, xetex, xml2pmx
 
 Package: texlive-fonts-recommended
 Architecture: all
@@ -74130,18 +74133,18 @@ Description: Xfce desktop background, icons and root menu manager
 
 Package: xfwm4-theme-breeze
 Architecture: all
-Version: 0.1.0-6
+Version: 0.1.0-7
 Priority: optional
 Section: x11
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
 Installed-Size: 98
 Depends: xfwm4
-Filename: ./xfwm4-theme-breeze_0.1.0-6_all.deb
-Size: 14980
-MD5sum: c5a7ca3a025e586fde00b5a42a20a825
-SHA1: 9c1d547148899ad70775b58636a4edc9e9744695
-SHA256: f52f124f2022f3fd8fdc2ce13724b125ce3e3a5fd1caf9f5360a1c7b59136f1a
-SHA512: 340364431fe1d434820eb8826f46a96ed7ac55723e50f5763f5275482032e885fb6f534d6bc6ea1dada59c7d0eb489d072f2627ca48a62efa04863e315a29330
+Filename: ./xfwm4-theme-breeze_0.1.0-7_all.deb
+Size: 15132
+MD5sum: b09766f92c90b2b220cdc0eb23811c19
+SHA1: c73818c505c9994050e99d64d9ea3316cc3dc804
+SHA256: 5edc8c8781c61b3babe96459246d21ac2307d6ba7efa588088852433007df87c
+SHA512: 720e0a12bb5c0062cc72579e33d31e1d75685e2b8ec9a3b3a699a6d83030ae2c9182c16b2c92d02180e3fb0ede42c46e87b1dcf30d17784d0fd40639197468a2
 Homepage: https://github.com/psy-q/xfwm-theme-breeze
 Description: Breeze theme files for xfwm4
  This package contains the Breeze theme files for xfwm4,
