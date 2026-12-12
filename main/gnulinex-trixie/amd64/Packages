@@ -39919,23 +39919,23 @@ Description: Qt 6 Wayland ShellIntegration library
 
 Package: libqt6xdg4
 Architecture: amd64
-Version: 4.4.0-1+b1
+Version: 4.5.0-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: libqtxdg (4.4.0-1)
+Source: libqtxdg
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 364
+Installed-Size: 363
 Provides: libqt6xdg
 Depends: file, libfile-mimeinfo-perl, libglib2.0-bin, shared-mime-info, libc6 (>= 2.14), libglib2.0-0t64 (>= 2.40.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libqt6xdgiconloader4 (>= 4.4.0~), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2)
 Recommends: qt6-translations-l10n
 Conflicts: libqt5xdg3
-Filename: ./libqt6xdg4_4.4.0-1+b1_amd64.deb
-Size: 121924
-MD5sum: 30fbbbb4794986c0ae0494faca81f81b
-SHA1: 300e7cfcf897301e280257b8bcbbdb6600783bb7
-SHA256: b2106996489536f2189b188e2f7cdbf01b0765f36f607f4beeca4f6c7dae0611
-SHA512: 4a2d70b061086aac54825e61d73c7a606db5e46f9d78fda61d0b38c39845a3e1e201f78eda1028c31d2cbe905f027d15b09fef7940d5db28f92506dba781c8a2
+Filename: ./libqt6xdg4_4.5.0-1_amd64.deb
+Size: 122456
+MD5sum: a0c252c39467178ac90b4881af3df47b
+SHA1: 30e0231d557b3e8f333853edbf99328a50436694
+SHA256: 2620858bed87cc53e6a14cc128a25dccdeecf573c682848646917345c33946d8
+SHA512: d6774bf41d966682da764170468350ec6f5ad99a75ae004d8b487639d7e1e527a58c271f8e7e06f4b6ad9aa49cc10aff52167ad3d475f69977bc749b807a74e5
 Homepage: https://github.com/lxqt/libqtxdg
 Description: Implementation of the XDG Specifications for Qt (shared lib)
  This library implements functions of the XDG Specifications in Qt.  It is part
@@ -39945,22 +39945,22 @@ Description: Implementation of the XDG Specifications for Qt (shared lib)
 
 Package: libqt6xdgiconloader4
 Architecture: amd64
-Version: 4.4.0-1+b1
+Version: 4.5.0-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: libqtxdg (4.4.0-1)
+Source: libqtxdg
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 122
+Installed-Size: 121
 Provides: libqt6xdgiconloader
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.8.2), libqt6svg6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-svg-private-abi (= 6.11.2)
 Recommends: gtk-update-icon-cache
-Filename: ./libqt6xdgiconloader4_4.4.0-1+b1_amd64.deb
-Size: 46688
-MD5sum: 4ff1aa41b1752339e3014757e21546b4
-SHA1: 5bcc04bd8c738adb08dab2cbaff3c71e52d006e3
-SHA256: ee856a2f7505e2162822465107a9cb4c113bcfce2d7417303fcba4da640f2807
-SHA512: 289e436fa5027f8c9733135cafffbbe98613d5cd9b6ff5b6d86f080d6858c293ca6c600c167fdf05a0f9df0c2f4eab3339a594372853e38028bd4e58ccf7f1b8
+Filename: ./libqt6xdgiconloader4_4.5.0-1_amd64.deb
+Size: 46496
+MD5sum: 488d7599add673a9bb5a41ae14742acf
+SHA1: 374dcc0cae77fbb0670f3a38646a1996717113ce
+SHA256: 405bfd9350d2454e99c32c016b95157833ff0f3b50292cc3aeb1c763e9f2e01d
+SHA512: ecd311418e3b4cb296a8e10ed152fff9f22f85855281f173505fbca528d551601ca665f3e49d84b1801ae315c68bb8fe3e66ae649045d5967972c1812aa228d6
 Homepage: https://github.com/lxqt/libqtxdg
 Description: Implementation of the XDG Iconloader for Qt (shared lib)
  This library implements the backend to load icons which are handled according
