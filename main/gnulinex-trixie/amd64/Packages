@@ -2691,26 +2691,27 @@ Description: create DVD-Video file system
 
 Package: dvisvgm
 Architecture: amd64
-Version: 3.6.1+ds-1
+Version: 3.7+ds-1
 Priority: optional
 Section: tex
 Maintainer: Debian TeX Task Force <debian-tex-maint@lists.debian.org>
-Installed-Size: 3026
+Installed-Size: 3027
 Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libfreetype6 (>= 2.3.9), libgcc-s1 (>= 3.4), libgs10 (>= 8.61.dfsg.1), libkpathsea6 (>= 2026.20260303.78225+ds), libpotrace0, libstdc++6 (>= 14), libwoff1 (>= 1.0.0), libxxhash0 (>= 0.8.0), zlib1g (>= 1:1.2.0)
 Recommends: mupdf-tools
 Breaks: texlive-binaries (<= 2019.20190605.51237-2)
 Replaces: texlive-binaries (<= 2019.20190605.51237-2)
 Enhances: texlive-binaries
-Filename: ./dvisvgm_3.6.1+ds-1_amd64.deb
-Size: 1280764
-MD5sum: 07fbe12fa74c228cce0472445f105732
-SHA1: ded62fd15afd4be99fed9b1d5b986b930667ea80
-SHA256: d8ada06ebd304a150428b0b6230aa6a0a54f7ba3670119d9ffb2799ba2b95272
-SHA512: f9dabafd85e60bf2834a00b0c26ba5ae7b299fbb73e575de511435f8d80a763b41240e1f560694278fa450f84a13bc1790139c4f837077776424228b6bec8c1a
+Filename: ./dvisvgm_3.7+ds-1_amd64.deb
+Size: 1281180
+MD5sum: ac6553dc4300c2dc7812ec3211b342ad
+SHA1: 878163aab8e495f2a99a76df57d1f9740adeba64
+SHA256: 690b9fe67ff4b0a46e37452e30c3ab7e11458339bfda0d4470a3a460d96b7744
+SHA512: fac5c191719c0b2de0a41abb75cf768b500e5e07ff9c72f327233491fd8d7f5a78d8987b3912cd2e28062bab3aaaa586bf42d5528855e7dd7aa8ca37a5d31b10
 Homepage: https://dvisvgm.de/
 Description: DVI to SVG converter
  dvisvgm is a utility for TeX/LaTeX users. It converts DVI, EPS, and
  PDF files to the XML-based scalable vector graphics format SVG.
+Commands: dvisvgm
 
 Package: efibootmgr
 Architecture: amd64
@@ -56342,20 +56343,20 @@ Description: window and compositing manager
 
 Package: mupdf-tools
 Architecture: amd64
-Version: 1.28.2+ds1-3
+Version: 1.28.2+ds1-4
 Priority: optional
 Section: text
 Source: mupdf
 Maintainer: Kan-Ru Chen (陳侃如) <koster@debian.org>
 Installed-Size: 701
-Depends: libjbig2dec0 (>= 0.19), libmupdf28.2 (= 1.28.2+ds1-3), libc6 (>= 2.38), libmujs3 (>= 1.3.8), libssl3t64 (>= 3.0.0)
+Depends: libjbig2dec0 (>= 0.19), libmupdf28.2 (= 1.28.2+ds1-4), libc6 (>= 2.38), libmujs3 (>= 1.3.8), libssl3t64 (>= 3.0.0)
 Suggests: mupdf
-Filename: ./mupdf-tools_1.28.2+ds1-3_amd64.deb
-Size: 218212
-MD5sum: 87c1c2cad44b64df8d13012715a16d56
-SHA1: 2c3ff777d419806e6a8985a950092cebe1101b3d
-SHA256: 0d54a94ea6d9dd159ef5fa46fdf0d1f448985b88ac41204741062f0bef4ecee9
-SHA512: c33fb38b6f6fc7e6d54f754e874a2762a6817e351c6fe38c7466e2bd031d402332ad6466cb9ac664b6a5f74eecf1bd9e6b4c40094a5a23a2cb4904f6b9d5242b
+Filename: ./mupdf-tools_1.28.2+ds1-4_amd64.deb
+Size: 218348
+MD5sum: cab0ac94a6466566041285033d31c439
+SHA1: 7685097523ac6c5fe78639571a24fc1c441b0566
+SHA256: 5914af4cb3737c8e8220d89ded0538ccbba419e9cfc0a5bbc65678c8a6c46da1
+SHA512: 397645cc34dbd5b89c5fba6fc8a77ccef4551cf81ed0f9aad4e2db0e9a51620bec2e2d83879c577074f56f3021a1785b50e2a52f84fbb9eb626daa6a6bfe72a6
 Homepage: https://mupdf.com/
 Description: command line tools for the MuPDF viewer
  MuPDF is a lightweight PDF viewer and toolkit written in portable C.
@@ -58915,19 +58916,19 @@ Description: Python binding for Caja components (common files)
 
 Package: python-tinycss2-common
 Architecture: all
-Version: 1.5.1-5
+Version: 1.5.1-6
 Multi-Arch: foreign
 Priority: optional
 Section: python
 Source: python-tinycss2
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
 Installed-Size: 479
-Filename: ./python-tinycss2-common_1.5.1-5_all.deb
+Filename: ./python-tinycss2-common_1.5.1-6_all.deb
 Size: 44576
-MD5sum: ae6d48bce93e1cd35e34ab187e7bc0db
-SHA1: ae6117931daa0552ae781a21086c58df104bce65
-SHA256: 1db5a930d19892d769bf866f8d91f6461811c32589e05a54ad484050390659fe
-SHA512: ed67fbfc27074d463e8bd1df49f56a5cceec279b961d1f51ba60f76beb241d0f69dfcf64ab5ba7e513fcfb3406ec49befa5ea44cea1d6be7e22fb174c8cb1878
+MD5sum: 9a4d344d9dbd5c43aa077c99c6c94878
+SHA1: e7c6b02222a418d3e861cda39c680cf93b77a491
+SHA256: c45878bfc96283dba87ed1089860a9bcecde962b86a30da5aaf9fcd7f73979b1
+SHA512: d7a4c2a2749b978e7b316a49b93973331df5b3e5c97cfc08992a927194fe8ea54a9320f33f17a4deb469e8eddb765da88b60097ea40f2706b9d81a685c412bcf
 Homepage: https://github.com/Kozea/tinycss2/
 Description: Low-level CSS parser (test data)
  tinycss2 is a rewrite of tinycss with a simpler API, based on the more recent
@@ -60404,7 +60405,7 @@ Description: Python3 bindings for TDB
 
 Package: python3-tinycss2
 Architecture: all
-Version: 1.5.1-5
+Version: 1.5.1-6
 Priority: optional
 Section: python
 Source: python-tinycss2
@@ -60412,12 +60413,12 @@ Maintainer: Debian Python Team <team+python@tracker.debian.org>
 Installed-Size: 132
 Depends: python-tinycss2-common, python3-webencodings, python3:any
 Suggests: python-tinycss2-doc
-Filename: ./python3-tinycss2_1.5.1-5_all.deb
-Size: 25180
-MD5sum: 987f9c5e8bc08b40662d550448495795
-SHA1: a23eac5404e6b835a5ab50383d2cd8af97ba5949
-SHA256: bd849075f79ecab8613fb21f3f575d7b2c6b6394c4d48a2f6b33fe0ad72cbca1
-SHA512: 79e4bceba2d2959383ff52c1b955fa11ec4f6001495ff580eb8703023cd97e8c62c898cf75c489d0ec62508e57ddde323dd210cd195e314f2cc18df26f5af48a
+Filename: ./python3-tinycss2_1.5.1-6_all.deb
+Size: 25228
+MD5sum: 8487586354ebf0db0020246028c947f8
+SHA1: d8e325fbcf42b27881a4f48a08cbccb21de8a06a
+SHA256: a9f78fe5ea52e698e8ef3ad3fd76fe1ed8e36ef052515efd3154428c2fee128a
+SHA512: 25bfdde7597eede4fb55fce10089dfaf8f8e9dccfdc34e7c8b46284fc5c1c7563164ef8f33850c598068cfdf9d6c7382760264067597fb6bcbc268de8fa3f86b
 Homepage: https://github.com/Kozea/tinycss2/
 Description: Low-level CSS parser (Python3 version)
  tinycss2 is a rewrite of tinycss with a simpler API, based on the more recent
