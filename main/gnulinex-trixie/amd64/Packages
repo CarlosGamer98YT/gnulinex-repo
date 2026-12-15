@@ -403,22 +403,22 @@ Description: Java based build tool like make
 
 Package: apache2-bin
 Architecture: amd64
-Version: 2.4.71-1
+Version: 2.4.72-1
 Priority: optional
 Section: httpd
 Source: apache2
 Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
-Installed-Size: 5269
+Installed-Size: 5303
 Provides: apache2-api-20120211, apache2-api-20120211-openssl1.1
-Depends: perl:any, libapr1t64 (>= 1.7.0), libaprutil1-dbd-sqlite3 | libaprutil1-dbd-mysql | libaprutil1-dbd-odbc | libaprutil1-dbd-pgsql | libaprutil1-dbd-freetds, libaprutil1-ldap, libaprutil1t64 (>= 1.6.0), libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libcurl4t64 (>= 7.28.0), libjansson4 (>= 2.14), libldap2 (>= 2.6.2), liblua5.4-0 (>= 5.4.6), libnghttp2-14 (>= 1.50.0), libpcre2-8-0 (>= 10.47), libssl3t64 (>= 3.0.0), libsystemd0, libxml2-16 (>= 2.14.1), zlib1g (>= 1:1.1.4)
+Depends: perl:any, libapr1t64 (>= 1.7.0), libaprutil1-dbd-sqlite3 | libaprutil1-dbd-mysql | libaprutil1-dbd-odbc | libaprutil1-dbd-pgsql | libaprutil1-dbd-freetds, libaprutil1-ldap, libaprutil1t64 (>= 1.6.0), libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libcurl4t64 (>= 7.28.0), libjansson4 (>= 2.14), libldap2 (>= 2.6.2), liblua5.4-0 (>= 5.4.6), libnghttp2-14 (>= 1.50.0), libpcre2-8-0 (>= 10.47), libssl3t64 (>= 3.3.0), libsystemd0, libxml2-16 (>= 2.14.1), zlib1g (>= 1:1.1.4)
 Suggests: apache2-doc, apache2-suexec-pristine | apache2-suexec-custom, www-browser
 Breaks: fossil (<< 1:2.24-5~)
-Filename: ./apache2-bin_2.4.71-1_amd64.deb
-Size: 1478332
-MD5sum: 83ce8acc65a495103c3fa7f6d435809a
-SHA1: a3aa3c77e43ea9cae0813e07672a07aef4913850
-SHA256: a66310495f8ff6033ef7ee5365a0c3424740bbdbe5e8985c615fd989151f4b14
-SHA512: 478717ed3dae1a8e3b9140c409fa62c27af254880f26a88887f40f0042b64cc955549d710177cb6ecc2e71813e108daae9e657be4848586a051cea8bc456a443
+Filename: ./apache2-bin_2.4.72-1_amd64.deb
+Size: 1495500
+MD5sum: 47ee5ef4ce0468b3860b4cbc142731e5
+SHA1: 661dd80b241a507321aa5bba1b5514662ed629c7
+SHA256: 790b3935b2d771eefbbc40b64f13e861f2707a0c37d28d8cdeaa3d8de12c301e
+SHA512: 1814e952ce225aaaa026db684150c99eb221525ab5a9a696ef871dbf9ef217ca07e174f02f8ba2da552b623162547e7d42c85380ea86e534e46d3661890d4bf2
 Homepage: https://httpd.apache.org/
 Description: Apache HTTP Server (modules and other binary files)
  The Apache HTTP Server Project's goal is to build a secure, efficient and
@@ -1952,19 +1952,19 @@ Description: Innovative and comfortable desktop
 
 Package: cjs
 Architecture: amd64
-Version: 140.2-1
+Version: 140.3-1
 Priority: optional
 Section: interpreters
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
-Installed-Size: 194
-Depends: libcjs0 (= 140.2-1), libc6 (>= 2.34), libglib2.0-0t64 (>= 2.86.0-7~), libmozjs-140-0 (>= 140.17.0)
+Installed-Size: 197
+Depends: libcjs0 (= 140.3-1), libc6 (>= 2.34), libglib2.0-0t64 (>= 2.86.0-7~), libmozjs-140-0 (>= 140.17.0)
 Breaks: cinnamon (<< 6.6.8)
-Filename: ./cjs_140.2-1_amd64.deb
-Size: 121308
-MD5sum: d153beaa642178f55caa76f5befcf8b9
-SHA1: f45e654abe40c5f0eb7de95cfc7d15d3e152f6ee
-SHA256: a2b5aeb291a0870118206e0ccfe4e406283402ecdcffe7dc296e6c8178a8ae6c
-SHA512: 5d9be4384a8105d406f4da59145dce613cb5093b49213ea2b725cbfd148b9b5be0f0ce65e71dd93c9507b087f3b98cbde8498ebafdc6174921677015eeb71559
+Filename: ./cjs_140.3-1_amd64.deb
+Size: 121536
+MD5sum: f476072009407a4e868f7bdd14801758
+SHA1: 81a9c6ea64cc93eb66e12e4943307ad0a850c5ba
+SHA256: 8a6904a488ef30d982561d77a11fea60f85c16ded2732bafd7cba4629831680a
+SHA512: 5e49e11b1e7fbf5085cab9bd57d606cdbe829fa0992feec87a767a1200788e700b8627516ba4713284bcbce3872c80cf8d2e44343bcc4a525ae231dbf894809f
 Homepage: https://github.com/linuxmint/cjs
 Description: Mozilla-based javascript bindings for the Cinnamon platform
  Makes it possible for applications to use all of Cinnamon's platform
@@ -8051,20 +8051,20 @@ Description: Introspection data for GLib, GObject, Gio and GModule
 
 Package: gir1.2-gly-2
 Architecture: amd64
-Version: 2.2.3+ds-1+b1
+Version: 2.2.6+ds-3
 Multi-Arch: same
 Priority: optional
 Section: introspection
-Source: glycin (2.2.3+ds-1)
+Source: glycin
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 52
-Depends: libglycin-2-0 (= 2.2.3+ds-1+b1), gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gobject-2.0
-Filename: ./gir1.2-gly-2_2.2.3+ds-1+b1_amd64.deb
-Size: 16372
-MD5sum: 43be731533e4b7655c7e3ae1a59b7e0f
-SHA1: ebd494b9129d0f04822181f9b0fdd208e9eab578
-SHA256: d947a85c13f2d2b73de4a3efcbc96075fea15222c312f4c1e04836581aba2868
-SHA512: a16dd0b7b8a1e7997d1025e0dba86c6c909813774740a5e7a6faf8512035b87424d2ed06257c03de98e70a1242d3f959d71fc1f564ababf12d969f708c64b746
+Installed-Size: 33
+Depends: libglycin-2-0 (= 2.2.6+ds-3), gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gobject-2.0
+Filename: ./gir1.2-gly-2_2.2.6+ds-3_amd64.deb
+Size: 10832
+MD5sum: 655298ef010fb3a33ea0894e95a00999
+SHA1: df5ba5966ad819606be8d7da39aa14c79f5e1b1f
+SHA256: 6643154692b89c7efa38dea7834365af88b4389dae0379ff2e91c320cfb57d4d
+SHA512: 1ead31e405a4d3e078e4c11810fb1f284de18010c0d36888d4694aadb406f6779acc8b8d4a91f38f13f309df415859810a8cbd56d9a3efecec2e617eec433d84
 Homepage: https://gitlab.gnome.org/GNOME/glycin
 Description: sandboxed image loaders for GNOME
  Glycin provides sandboxed modular image loaders for decoding
@@ -9654,22 +9654,22 @@ Description: GNOME control center tools for libgnomekbd
 
 Package: glycin-loaders
 Architecture: amd64
-Version: 2.2.3+ds-1+b1
+Version: 2.2.6+ds-3
 Multi-Arch: foreign
 Priority: optional
 Section: misc
-Source: glycin (2.2.3+ds-1)
+Source: glycin
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 14853
-Depends: bubblewrap, libc6 (>= 2.39), libcairo2 (>= 1.4.10), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.34.0), libheif1 (>= 1.20.0), libjxl0.13 (>= 0.11.2), librsvg2-2 (>= 2.52.5)
+Installed-Size: 12690
+Depends: bubblewrap, libc6 (>= 2.34), libcairo2 (>= 1.4.10), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.34.0), libheif1 (>= 1.20.0), libjxl0.13 (>= 0.11.2), librsvg2-2 (>= 2.52.5)
 Recommends: libheif-plugin-aomdec | libheif-plugin-dav1d, libheif-plugin-aomenc | libheif-plugin-rav1e | libheif-plugin-svtenc
 Suggests: libheif-plugin-libde265 | libheif-plugin-ffmpegdec, libheif-plugin-x265 | libheif-plugin-kvazaar
-Filename: ./glycin-loaders_2.2.3+ds-1+b1_amd64.deb
-Size: 2948880
-MD5sum: 08e8128fe8222fc8c50253f5bb9e5665
-SHA1: 1f9b2b0b1548ff75e77d7211e4321a5617855555
-SHA256: 4adfa8f64d6f3a1dbabae94ef6750fd2f3653b180e4873b2dc6cd3973fc2ca6f
-SHA512: 5ad1a50b3b619abe58f233c31251169487b345c8260027123ae04c2e26d3767405765959b77aebba30bac4fe246b9e28677264860de675865f590dcd550188ea
+Filename: ./glycin-loaders_2.2.6+ds-3_amd64.deb
+Size: 2653788
+MD5sum: f3c2900f83fd9a274bf2908f803b725a
+SHA1: 7022aa57a7916978907b44a83bed8fed4aac2d60
+SHA256: 43d07a2b5ab9b803cf88a0062170bd38ff0e7a0df52470fd4d784fb52cad9c41
+SHA512: c3fa46950695c6e533cbc582e9a7acf06fdcc4f1f42ba4688e6a2b1f03c395871af8bf19b404a5d7aa14bbd795ab914b03ae8bee03d2783d084d97327444e2ee
 Homepage: https://gitlab.gnome.org/GNOME/glycin
 Description: sandboxed image loaders for GNOME
  Glycin provides sandboxed modular image loaders for decoding
@@ -9681,20 +9681,20 @@ Description: sandboxed image loaders for GNOME
 
 Package: glycin-thumbnailers
 Architecture: amd64
-Version: 2.2.3+ds-1+b1
+Version: 2.2.6+ds-3
 Multi-Arch: foreign
 Priority: optional
 Section: misc
-Source: glycin (2.2.3+ds-1)
+Source: glycin
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 478
+Installed-Size: 451
 Depends: glycin-loaders (>= 2~), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.42.0), libglycin-2-0 (>= 2.0~beta)
-Filename: ./glycin-thumbnailers_2.2.3+ds-1+b1_amd64.deb
-Size: 207292
-MD5sum: c5b6650245cd4313b157016342a9dba7
-SHA1: f57173548ad5fc30930de0d04d2e0f102218e539
-SHA256: b294cf9c004c7a876c2b690b5f61d0081f449c000e81709c8229abe10e5e91ec
-SHA512: 633e27406b2eacf8a1131a188726ea2a47a580967de45c3c0c7a94025488bc455d94eb52853b81880b0f990178d82a118a8ca683fe8ae1c457d35ba44a12a9a5
+Filename: ./glycin-thumbnailers_2.2.6+ds-3_amd64.deb
+Size: 197380
+MD5sum: 4a0b023f994126a13edc8387327ddc5c
+SHA1: cd3e647eb25a3865c27c789919a56d3d744a28eb
+SHA256: bdfccd89377a303128689f150c490f83a7756a0e9d11aa1a66d1c46e5e541744
+SHA512: b2c4b947cc832925c39dc6913296c70368acfa64abd9ac71898567b49607c17d0b61f34ee5801052d8c3cf980529bc9c2fb1233c044d77ca0ebce09ccd5486e3
 Homepage: https://gitlab.gnome.org/GNOME/glycin
 Description: sandboxed image loaders for GNOME
  Glycin provides sandboxed modular image loaders for decoding
@@ -9703,6 +9703,7 @@ Description: sandboxed image loaders for GNOME
  compared to gdk-pixbuf.
  .
  This package contains the image file thumbnailers
+Commands: glycin-thumbnailer
 
 Package: gnome-2048
 Architecture: amd64
@@ -15042,22 +15043,22 @@ Description: Qt library wrapper for Wayland libraries - data files
 
 Package: kwin-common
 Architecture: amd64
-Version: 4:6.7.4-2+b1
+Version: 4:6.7.4-3
 Priority: optional
 Section: kde
-Source: kwin (4:6.7.4-2)
+Source: kwin
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 6926
-Depends: kglobalacceld, kwin-data (= 4:6.7.4-2), plasma-desktoptheme, pnp.ids, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-qt5compat-graphicaleffects, qml6-module-qtquick, qml6-module-qtquick-window, plasma-version-base-6.7, libc6 (>= 2.35), libeis1 (>= 1.5.0), libepoxy0 (>= 1.0), libevdev2 (>= 0.9.1), libgcc-s1 (>= 13), libkdecorations3-6 (>= 4:6.7.0~), libkdecorations3private2 (>= 4:6.7.0~), libkf6authcore6 (>= 6.26.0~), libkf6colorscheme6 (>= 6.26.0~), libkf6configcore6 (>= 6.26.0~), libkf6configgui6 (>= 6.26.0~), libkf6coreaddons6 (>= 6.26.0~), libkf6globalaccel6 (>= 6.26.0~), libkf6guiaddons6 (>= 6.26.0~), libkf6i18n6 (>= 6.26.0~), libkf6i18nqml6 (>= 6.26.0~), libkf6kcmutils6 (>= 6.26.0~), libkf6kcmutilscore6 (>= 6.26.0~), libkf6kcmutilsquick6 (>= 6.26.0~), libkf6newstuffcore6 (>= 6.26.0~), libkf6newstuffwidgets6 (>= 6.26.0~), libkf6notifications6 (>= 6.26.0~), libkf6package6 (>= 6.26.0~), libkf6service-bin, libkf6service6 (>= 6.26.0~), libkf6svg6 (>= 6.26.0~), libkf6widgetsaddons6 (>= 6.26.0~), libkf6windowsystem6 (>= 6.26.0~), libkf6xmlgui6 (>= 6.26.0~), libknighttime0 (>= 6.7.0~), libkwin6 (>= 4:6.7.4), libpipewire-0.3-0t64 (>= 0.3.39), libplasmaactivities7 (>= 6.7.0~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.10.0~), libqt6uitools6 (>= 6.10.0~), libqt6widgets6 (>= 6.10.0~), libstdc++6 (>= 16.2.0-3), libudev1 (>= 183), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
+Installed-Size: 6929
+Depends: kglobalacceld, kwin-data (= 4:6.7.4-3), plasma-desktoptheme, pnp.ids, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-qt5compat-graphicaleffects, qml6-module-qtquick, qml6-module-qtquick-window, plasma-version-base-6.7, libc6 (>= 2.35), libeis1 (>= 1.5.0), libepoxy0 (>= 1.0), libevdev2 (>= 0.9.1), libgcc-s1 (>= 13), libkdecorations3-6 (>= 4:6.7.0~), libkdecorations3private2 (>= 4:6.7.0~), libkf6authcore6 (>= 6.26.0~), libkf6colorscheme6 (>= 6.26.0~), libkf6configcore6 (>= 6.26.0~), libkf6configgui6 (>= 6.26.0~), libkf6coreaddons6 (>= 6.26.0~), libkf6globalaccel6 (>= 6.26.0~), libkf6guiaddons6 (>= 6.26.0~), libkf6i18n6 (>= 6.26.0~), libkf6i18nqml6 (>= 6.26.0~), libkf6kcmutils6 (>= 6.26.0~), libkf6kcmutilscore6 (>= 6.26.0~), libkf6kcmutilsquick6 (>= 6.26.0~), libkf6newstuffcore6 (>= 6.26.0~), libkf6newstuffwidgets6 (>= 6.26.0~), libkf6notifications6 (>= 6.26.0~), libkf6package6 (>= 6.26.0~), libkf6service-bin, libkf6service6 (>= 6.26.0~), libkf6svg6 (>= 6.26.0~), libkf6widgetsaddons6 (>= 6.26.0~), libkf6windowsystem6 (>= 6.26.0~), libkf6xmlgui6 (>= 6.26.0~), libknighttime0 (>= 6.7.0~), libkwin6 (>= 4:6.7.4), libpipewire-0.3-0t64 (>= 0.3.39), libplasmaactivities7 (>= 6.7.0~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.10.0~), libqt6uitools6 (>= 6.10.0~), libqt6widgets6 (>= 6.10.0~), libstdc++6 (>= 16.2), libudev1 (>= 183), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Suggests: kwin-addons (>= 4:6.2.90~)
 Breaks: kwin-data (<< 4:6.1.4-1)
 Replaces: kwin-data (<< 4:6.1.4-1)
-Filename: ./kwin-common_4%3a6.7.4-2+b1_amd64.deb
-Size: 2204348
-MD5sum: dfa482a48b0a607feab24270037e1dea
-SHA1: eb7d301885f7067d71cdbad69ebb7e4acddbf625
-SHA256: 8375919309764b22ff980e3497f6aba872a15b9fefdbe94ff9c3a287b1a94f9c
-SHA512: 97c3de6afbe1fcb85c2094e98b53219c7f50438a6900466a9a90c9013761a0948aedbcc2ccf58f91ff71ae3d43b5dca9a773d13cacc277921dae95e15a509936
+Filename: ./kwin-common_4%3a6.7.4-3_amd64.deb
+Size: 2204672
+MD5sum: 8b9484970f7b4167885dfbd7b704abfd
+SHA1: 2cf82f224a2989fb8a2067b2e05e9a437e4240a4
+SHA256: efce84f06966e2e71c4ce2a26708ab36d66bfa3989252596fc2148de255c60c0
+SHA512: 84c831a2fc985b12dbb45cc65eda8ac56e37119f41cb3da9f06f26bc9b5033f2fdc7ce6aa3a57dd04e7ee2b9f0069ff10e9279bd68f90304e1722f9dad17bf8b
 Homepage: https://projects.kde.org/projects/kde/workspace/kwin
 Description: KDE window manager, common files
  KWin (pronounced as one syllable "kwin") is the window
@@ -15072,7 +15073,7 @@ Description: KDE window manager, common files
 
 Package: kwin-data
 Architecture: all
-Version: 4:6.7.4-2
+Version: 4:6.7.4-3
 Multi-Arch: foreign
 Priority: optional
 Section: kde
@@ -15083,12 +15084,12 @@ Depends: plasma-version-base-6.7
 Recommends: plasma-desktoptheme, qml6-module-org-kde-kirigami, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-kquickcontrolsaddons, qml6-module-org-kde-ksvg, qml6-module-org-kde-quickcharts, qml6-module-qt5compat-graphicaleffects, qml6-module-qtmultimedia, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-window, systemsettings
 Breaks: kwin-addons (<< 4:6.0.0~)
 Replaces: kwin-addons (<< 4:6.0.0~)
-Filename: ./kwin-data_4%3a6.7.4-2_all.deb
-Size: 5597496
-MD5sum: f5e74ada6ca4e3656baa26710d724640
-SHA1: 1ed11553ac9b4f9e8f955cf44c265d226e5dba1b
-SHA256: 1b4a5a54aa018c1944768554ddeab966bf069d140fad74610b5ad2522f7e7c4a
-SHA512: 2d31fa043d5e914f5105b81a1e79c5def32fc02f422700ea404ce1a25f1404e1773c20bb6b751ef55e80865325f4cfab9b2767d9a3fe195addf09c5daf617d94
+Filename: ./kwin-data_4%3a6.7.4-3_all.deb
+Size: 5598372
+MD5sum: 726dd9ecb845ccb5578827660b2d5d0a
+SHA1: 68726d3896d0136c9540aa4652c36a3786fe8bb0
+SHA256: 70067ea3db818e779d4f05315d3b4e90b692ef424f11ce67efada2c339ac4179
+SHA512: 250178e2c4c3c16d3bcdb3d0c8113b0fd94e4abcfdaf684d5d675f6ee1c611ff6ad4c3c379e8b99b3ffcf2eae7410b30792e31e66f6e33f9e1cdef291dbe855f
 Homepage: https://projects.kde.org/projects/kde/workspace/kwin
 Description: KDE window manager data files
  KWin (pronounced as one syllable "kwin") is the window
@@ -15126,22 +15127,22 @@ Description: KWin Aurorae decoration style engine
 
 Package: kwin-wayland
 Architecture: amd64
-Version: 4:6.7.4-2+b1
+Version: 4:6.7.4-3
 Priority: optional
 Section: kde
-Source: kwin (4:6.7.4-2)
+Source: kwin
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 1787
+Installed-Size: 1782
 Provides: kwin
-Depends: hwdata, kwin-common (= 4:6.7.4-2+b1), libcap2-bin, xwayland (>= 2:23.1.0~), plasma-version-base-6.7, libc6 (>= 2.38), libcanberra0 (>= 0.2), libepoxy0 (>= 1.0), libkdecorations3-6 (>= 4:6.7.0~), libkf6configcore6 (>= 6.26.0~), libkf6configgui6 (>= 6.26.0~), libkf6coreaddons6 (>= 6.26.0~), libkf6crash6 (>= 6.26.0~), libkf6dbusaddons6 (>= 6.26.0~), libkf6globalaccel6 (>= 6.26.0~), libkf6i18n6 (>= 6.26.0~), libkf6idletime6 (>= 6.26.0~), libkf6notifications6 (>= 6.26.0~), libkf6svg6 (>= 6.26.0~), libkf6windowsystem6 (>= 6.26.0~), libkglobalacceld0 (>= 6.6~), libkwin6 (>= 4:6.7.4), libqaccessibilityclient-qt6-0 (>= 0.6.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.0~), libqt6quick6 (>= 6.10.0~), libqt6widgets6 (>= 6.10.0~), libstdc++6 (>= 13.1), libsystemd0 (>= 214), libxcb-composite0, libxcb-randr0 (>= 1.3), libxcb-xfixes0, libxcb1 (>= 1.8), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
+Depends: hwdata, kwin-common (= 4:6.7.4-3), libcap2-bin, xwayland (>= 2:23.1.0~), plasma-version-base-6.7, libc6 (>= 2.38), libcanberra0 (>= 0.2), libepoxy0 (>= 1.0), libkdecorations3-6 (>= 4:6.7.0~), libkf6configcore6 (>= 6.26.0~), libkf6configgui6 (>= 6.26.0~), libkf6coreaddons6 (>= 6.26.0~), libkf6crash6 (>= 6.26.0~), libkf6dbusaddons6 (>= 6.26.0~), libkf6globalaccel6 (>= 6.26.0~), libkf6i18n6 (>= 6.26.0~), libkf6idletime6 (>= 6.26.0~), libkf6notifications6 (>= 6.26.0~), libkf6svg6 (>= 6.26.0~), libkf6windowsystem6 (>= 6.26.0~), libkglobalacceld0 (>= 6.6~), libkwin6 (>= 4:6.7.4), libqaccessibilityclient-qt6-0 (>= 0.6.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.11.2), libqt6qml6 (>= 6.10.0~), libqt6quick6 (>= 6.10.0~), libqt6widgets6 (>= 6.10.0~), libstdc++6 (>= 13.1), libsystemd0 (>= 214), libxcb-composite0, libxcb-randr0 (>= 1.3), libxcb-xfixes0, libxcb1 (>= 1.8), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
 Recommends: kde-style-breeze, kwin-style-aurorae
 Breaks: xwaylandvideobridge
-Filename: ./kwin-wayland_4%3a6.7.4-2+b1_amd64.deb
-Size: 478528
-MD5sum: 25df327d4c22ea8d78c6eab2345c1762
-SHA1: 760b2852ec2a0c129d4fc0146088473af5e458b3
-SHA256: 009b284358e85560811fd42a94d40dd75deb985ab5dcd801c47ebf4efabf1bec
-SHA512: f9d098855063be1ce4537f749867e8f5ac5c5510a67b61f493b8fbe4a67be66d69e5f73ef7ff618128a4b6ea1de431ac98d5a1b841c78cc60721e536b9fd005c
+Filename: ./kwin-wayland_4%3a6.7.4-3_amd64.deb
+Size: 478764
+MD5sum: 85400c0e3f46973155c485db2a84a3b4
+SHA1: 88d3816e976a9fbc5bd1a048a6253709f0f1ec9c
+SHA256: 7c8a882e26293b844872bccdebff9877fce83bf24bf7f0ce826e2a04c26443e3
+SHA512: 12f4197c6ba6679536d928521651ff7985f4395e1b75a06ec435e56fd405308d78462fc3e91ddea91c9c0eeba4cde0528857ba669059e573e241f586998c264a
 Homepage: https://projects.kde.org/projects/kde/workspace/kwin
 Description: KDE window manager, Wayland version
  KWin (pronounced as one syllable "kwin") is the window
@@ -17176,7 +17177,7 @@ Description: Theme library for budgie-desktop
 
 Package: libc-bin
 Architecture: amd64
-Version: 2.43-8
+Version: 2.43-9
 Multi-Arch: foreign
 Priority: required
 Essential: yes
@@ -17186,12 +17187,12 @@ Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
 Installed-Size: 2119
 Depends: libc6 (>> 2.43), libc6 (<< 2.44)
 Recommends: manpages
-Filename: ./libc-bin_2.43-8_amd64.deb
-Size: 621756
-MD5sum: de124761e430d9c4718051983a6ac5d3
-SHA1: 3cb32872f2a610aef61ef3d8b97604780b17accc
-SHA256: e44f228c607f186041d59e0c024d1362ea4668675498fd56a0005fa47c058640
-SHA512: eacf65ca547de04f097f6482c8dfebb5840615fb3300de391594b56f7fd4e407afd814dd2553e62599d1cb4f6e0f64ce1e4064c25e519f7f720caa2f5043872c
+Filename: ./libc-bin_2.43-9_amd64.deb
+Size: 621640
+MD5sum: 58bc04efb8d8cb1d2792ad4bc5e418d3
+SHA1: e06487882349d303fa03021720cf22be62f6b8c6
+SHA256: 1e80414b91c7afb5271613ad478cbc679ec9d25c06656897a62da0da08695d21
+SHA512: 3d19fbe7080327f34de841c2c4c9900f2c24af89605d41da5faf472558d005e24aebecd08d48a82b56d7ca137d1feffdc06364409bd8d044dc20ea24268194dc
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: Binaries
  This package contains utility programs related to the GNU C Library.
@@ -17205,7 +17206,7 @@ Description: GNU C Library: Binaries
 
 Package: libc-dev-bin
 Architecture: amd64
-Version: 2.43-8
+Version: 2.43-9
 Multi-Arch: foreign
 Priority: optional
 Section: libdevel
@@ -17215,12 +17216,12 @@ Installed-Size: 109
 Depends: libc6 (>> 2.43), libc6 (<< 2.44)
 Recommends: manpages, manpages-dev
 Suggests: libc-devtools (>> 2.43)
-Filename: ./libc-dev-bin_2.43-8_amd64.deb
-Size: 40456
-MD5sum: ca816761cea9a45027e45f57978b4d1f
-SHA1: 56213d90f0c2321416386d8636d50c7051dfd4ec
-SHA256: 3e000b77c23a0dff2dd4a665c23a97be4dd149f0dff3f4f5ca8b82048fa78add
-SHA512: 6595f5e00cdd62201741c24abd14a539783c871c7bf014a42262bd6bc6198633d6ab85e8fd963074d339406f7dc44b89069e9b3f418cac5dffd7e1c17a94b973
+Filename: ./libc-dev-bin_2.43-9_amd64.deb
+Size: 40616
+MD5sum: 44e69ac4c3d99d2c33bfb89a271c8b81
+SHA1: 16c0e9faa5f960cb8958920388f03c2e93c636fc
+SHA256: 5c836776e1cf58a09880d16404e52658c1ebcb46eea3ff183df4463e44da1fdf
+SHA512: fa438ffaac90fce7838a6dca5516afe918cbaa482c82e53bf0452e863fff9d816bc8784f1a630dc7b3750493ca048e02a02c11de802e72d2f959895a3437ab9e
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: Development binaries
  This package contains utility programs related to the GNU C Library
@@ -17230,7 +17231,7 @@ Description: GNU C Library: Development binaries
 
 Package: libc-gconv-modules-extra
 Architecture: amd64
-Version: 2.43-8
+Version: 2.43-9
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -17239,12 +17240,12 @@ Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
 Installed-Size: 7990
 Breaks: libc6 (<< 2.42-1)
 Replaces: libc6 (<< 2.42-1)
-Filename: ./libc-gconv-modules-extra_2.43-8_amd64.deb
-Size: 1100052
-MD5sum: a4d39b61d198c655a645b27e3f7c69cb
-SHA1: a4af001d88e21aa867df4f1f47e9059141709c90
-SHA256: e6cdcc2c9e6ab66c8202be082e851c97f63e7492f817d3074143255f391160af
-SHA512: bccb9e83ec2524728f46a64eae17439e7d3b5ab7c8741a3769e22069751b5a2c600034c262d38bf8c46edd8410e92d97a8b41ef9f502ef65b0ef58716911c0b4
+Filename: ./libc-gconv-modules-extra_2.43-9_amd64.deb
+Size: 1102244
+MD5sum: 3bf015df1a603addeff65d873e869218
+SHA1: 61e5510f51aed250505e335453c45196d49465b7
+SHA256: 9d51cf98624cc91b39f4d34e95fe1f35ad89aca45dcad193ea05c7ba9ed793fb
+SHA512: cb1760a5457bb44764c45a405773bdd8b79ef8e3e6c5efb43894b98e7aca7f2bd90648b9db7d41b4eae69267d03fc8b3768963dc07687389d07c0b5259032820
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: Non-essential gconv modules
  This package provides additional character set conversion modules for the GNU
@@ -17253,19 +17254,19 @@ Description: GNU C Library: Non-essential gconv modules
 
 Package: libc-l10n
 Architecture: all
-Version: 2.43-8
+Version: 2.43-9
 Multi-Arch: foreign
 Priority: standard
 Section: localization
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
 Installed-Size: 4945
-Filename: ./libc-l10n_2.43-8_all.deb
-Size: 751212
-MD5sum: e7619de376367dfe14aac3389f8a619e
-SHA1: b0166bef6a71ab4babede5201210e969e42bc23c
-SHA256: 79d779280c5eaeebbd894b553573e1c1756c494a769d4da9625a986d11f37b12
-SHA512: d5e1a77a053ba71ea828aa2baa41c755437baac670ee0451ed1ed5614e7534d09d403fa03460b488c72e3eb9852422fa98052827a7f48af0be7ed2cce64d6c43
+Filename: ./libc-l10n_2.43-9_all.deb
+Size: 751084
+MD5sum: ba439b1d8e9e3e1eed65568087f798f2
+SHA1: 2cefe17fb3c8c4476d6a482234f3c1770bdd05cd
+SHA256: 53d2edee9a17263a1e6f5924641edc04a6ebff5289301b409649bddf3db06ff6
+SHA512: dc63efec1c359d8fe1c725d563f62f9714beb149a295f180201e10d050953de23d17ba185e825b7c2e55f31be4c1aebebb91000a70fd50ac62b40c6ec726cae8
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: localization files
  This package contains the translation files for the GNU C library and
@@ -17273,24 +17274,24 @@ Description: GNU C Library: localization files
 
 Package: libc6-dev
 Architecture: amd64
-Version: 2.43-8
+Version: 2.43-9
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
 Installed-Size: 12865
-Provides: libc-dev (= 2.43-8)
-Depends: libc6 (= 2.43-8), libc-dev-bin (= 2.43-8), linux-libc-dev
+Provides: libc-dev (= 2.43-9)
+Depends: libc6 (= 2.43-9), libc-dev-bin (= 2.43-9), linux-libc-dev
 Suggests: glibc-doc, manpages-dev
 Conflicts: libc0.3-dev, libc6.1-dev
 Breaks: catch (<< 1.12.2-0.1), libc6-dev-amd64-cross (<< 2.43~), libdpkg-perl (<< 1.22.22), libmysqlclient-dev (<= 8.0.29-1)
-Filename: ./libc6-dev_2.43-8_amd64.deb
-Size: 2070208
-MD5sum: de006d5140fbcd04b5e4f5ac87609108
-SHA1: 2c1b04688a7edd36cf6ec27a7dd030817a15b4a3
-SHA256: cf3551412732212a1ef05880060e91849ecc81ffa8d33f1ee14c9e3de01983af
-SHA512: 4c479f558cdf207cc5ba987d94c1331afaa810a199ab24933f89d98eeadda4a2aec4f626615c6121f28764cda9e283cb45bb1aafdb2b09ec4090cd6f81ec0a35
+Filename: ./libc6-dev_2.43-9_amd64.deb
+Size: 2070212
+MD5sum: 24e07db627e50b7e34bf0ed946da9e76
+SHA1: 8425bfc632b9a0d5bd539151d62e6637a853d90e
+SHA256: fcd218bf240f5ee9a63255bce201e5510685705ad099231140b91fb4c9193b1d
+SHA512: 5a8ecc9faeaa9c4df535ce979201298e6b9cb552cf142fc72e91b35e12bbd1543bf4ce071a39bda45674b664a257bec405f8ffc137ab4703cef58765e850bd8c
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: Development Libraries and Header Files
  Contains the symlinks, headers, and object files needed to compile
@@ -17298,21 +17299,21 @@ Description: GNU C Library: Development Libraries and Header Files
 
 Package: libc6-i386
 Architecture: amd64
-Version: 2.43-8
+Version: 2.43-9
 Priority: optional
 Section: libs
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
 Installed-Size: 12294
-Depends: libc6 (= 2.43-8)
+Depends: libc6 (= 2.43-9)
 Conflicts: libc6-amd64, libc6-i386:x32, libc6-mips32, libc6-mips64, libc6-mipsn32, libc6-powerpc, libc6-ppc64, libc6-sparc, libc6-sparc64, libc6-x32:i386
 Replaces: libc6-dev-i386
-Filename: ./libc6-i386_2.43-8_amd64.deb
-Size: 2614264
-MD5sum: ba44a1a1d8f97bb68cc6879767c7dcd3
-SHA1: 636480e453ba1f1ea4203615a4b68cb8ffb2f324
-SHA256: 08f7a565ae90023f022a132abb82575bd4a84b3b47de7f79395a55190721e1a4
-SHA512: a3e4f4407547850b94fb746603430598559ab2b4363350fa96e6aee45d0ec0bfa05a4cf952945298e123a4137a1e8834f219023713dfdfebd60d9a55b272bf94
+Filename: ./libc6-i386_2.43-9_amd64.deb
+Size: 2608812
+MD5sum: 70d4b861be6062363ed68a683076d2df
+SHA1: 247eed2303f2370f3e6c51a0945a8977ad7cce16
+SHA256: a78a71e5af66f839fdab49cc4261e3ea60f01cdd24236d5f73f8d83dcb853385
+SHA512: f26ff01dcd33e96aa4b01dc94ca3c419adecdb44e0a5c4b0cab289b2027bfe54091ca5aef8c249e1d0414a4e6be4c7bc00de72586d88ccbb2d11478dc6eaba7e
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: 32-bit shared libraries for AMD64
  This package includes shared versions of the standard C
@@ -17321,24 +17322,24 @@ Description: GNU C Library: 32-bit shared libraries for AMD64
 
 Package: libc6
 Architecture: amd64
-Version: 2.43-8
+Version: 2.43-9
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
 Installed-Size: 5485
-Depends: libgcc-s1, libc-gconv-modules-extra (= 2.43-8)
+Depends: libgcc-s1, libc-gconv-modules-extra (= 2.43-9)
 Recommends: libidn2-0 (>= 2.0.5~)
 Suggests: glibc-doc, debconf | debconf-2.0, libc-l10n, locales, libnss-nis
 Breaks: base-files (<< 13.3~), dhcpcd (<< 1:10.1.0-7~), libamdhip64-5 (<< 5.7.1-5+b1), libhiprtc-builtins5 (<< 5.7.1-5+b1), librccl1 (<< 5.4.3-3+b1), libswupdate0.1 (<< 2024.12.1+dfsg-1+b3), locales (<< 2.43), locales-all (<< 2.43), lua-swupdate (<< 2024.12.1+dfsg-1+b3), nscd (<< 2.43), pd-scaf (<< 1:0.14.1+darcs20180201-6+b4), postgresql-15-pllua (<< 1:2.0.12-4), postgresql-17-pllua (<< 1:2.0.12-3+b2), python3-mrgingham (<< 1.25-1), python3-onnxruntime (<< 1.20.1+dfsg-2~), sysvinit (<< 3.09-2~), sysvinit-core (<< 3.09-2~), uwsgi-plugin-pypy3 (<< 0.0.2+b1)
 Replaces: libc6-amd64
-Filename: ./libc6_2.43-8_amd64.deb
-Size: 1869672
-MD5sum: 1aed55a9ac7e4707c35495eb40cedb0d
-SHA1: 595c57816cf9d2ba9547b246bbfae1973cbd4def
-SHA256: 3abd0af4580e24e53c2134fd981ea0b5dd36df5da8f5d1a4b6274a79f995a0eb
-SHA512: b0f70c4df0bcda635b0f3283fed1430a9bb11c30aa1d0caa81c40641cca2c86286f07f4845415442f3da330c53f8c99b62cc40b4e16ea3ce148728a1a3bf4798
+Filename: ./libc6_2.43-9_amd64.deb
+Size: 1870044
+MD5sum: 5aaf251ac13c57f8228716b26615c982
+SHA1: 6bbef867cbabf76fcb6ea9a395071a1cd3345f95
+SHA256: 3fc8ff537fff1ef5f01e2d4a8d1002f912c06f3e53ef959996422da554eb70b9
+SHA512: 0826b9f814556a186941c83af18106e8a5ff51dfdb63915f64eb5fe6e9d8279f46ddd6318490606a87feddb34c83cc62dab1f1c9f853b1bd3fde70acb6629125
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: Shared libraries
  Contains the standard libraries that are used by nearly all programs on
@@ -17980,7 +17981,7 @@ Description: Cinnamon implementation of the freedesktop menu specification
 
 Package: libcjs0
 Architecture: amd64
-Version: 140.2-1
+Version: 140.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -17989,12 +17990,12 @@ Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
 Installed-Size: 1908
 Depends: gir1.2-gio-2.0, gir1.2-girepository-3.0 (>= 2.86.0-7~), gir1.2-glib-2.0, gir1.2-gobject-2.0, libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libffi8 (>= 3.4), libgirepository-2.0-0 (>= 2.86.0-7~), libgirepository-2.0-0-with-libffi8 (>= 2.86.0-7~), libglib2.0-0t64 (>= 2.86.0-7~), libmozjs-140-0 (>= 140.17.0), libreadline8t64 (>= 6.0), libstdc++6 (>= 12), libx11-6
 Breaks: cinnamon (<< 6.6.8)
-Filename: ./libcjs0_140.2-1_amd64.deb
-Size: 510212
-MD5sum: 45ac9f6c4671fdca999103fafe4b4584
-SHA1: 6c17e5d7f6422aa446cd807c928895c088c10865
-SHA256: a8bd026e2851d35db9de2e908cf0b81e96c4d6f1f4f0224779568b0e8c4b911e
-SHA512: f5673327ec1c3251c7c7f32ece3f7e072f1b008582e22869febd766ef2d8f12db850fdd030f59f9037e33c40bb8af23b9e926c8d2a7f42549ddafe0d327ac545
+Filename: ./libcjs0_140.3-1_amd64.deb
+Size: 511308
+MD5sum: a807497e9487cff918261434b363b6f0
+SHA1: 6517d9d57a602e91eaa5211779a47e4041761655
+SHA256: 7a80b169e5ca238626d11e1d2d928c4c0f7278a3825f679635b217c8857a88b2
+SHA512: 5e7caf3c967b202c92124de4f16954d5c377cf66ceee0cf2e11c7857f3c67733c280aaac4b07f614551e356776c0461060e2d198b6d4441843f35a6cbc3fe7d7
 Homepage: https://github.com/linuxmint/cjs
 Description: Library of the javascript bindings for the Cinnamon
  Makes it possible for applications to use all of Cinnamon's platform
@@ -19904,7 +19905,7 @@ Description: EFL freedesktop.org spec implementations
 
 Package: libegl1-mesa-dev
 Architecture: amd64
-Version: 26.2.8-2
+Version: 26.3.2-2
 Multi-Arch: same
 Priority: optional
 Section: libdevel
@@ -19912,12 +19913,12 @@ Source: mesa
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 61
 Depends: libegl-dev, libglvnd-dev
-Filename: ./libegl1-mesa-dev_26.2.8-2_amd64.deb
-Size: 20260
-MD5sum: bf95278cae953ec4009472a4dd8d6bb1
-SHA1: 3152adfbacf2378a8103c0c14541f00ecd6d027b
-SHA256: 8f9c5023e923a6d86793014e1b3c4af6e0ef2eeaf20485c8ab66fc522d30f01d
-SHA512: fb3e014dadfa0907406ef71ebc7f8dfe291c71df759b0187711e3f217b9c4e94b36d79a13ec204f8a657fc37ba58c158115a9769cfde44e8c6709449f7fd33aa
+Filename: ./libegl1-mesa-dev_26.3.2-2_amd64.deb
+Size: 20404
+MD5sum: a785ed074c0370e83e94bee759b1b1c4
+SHA1: d5f77edcb36ce5a876f077286d2f30aabfe223e8
+SHA256: 31edd5193580794d0c5155107cab6b868cca21edb81dff0f01caef22556270b8
+SHA512: a1ec2c17ff918e88f57e5268efc8be51ff9b0f05dcdcfa6046463d32ab0b6f5cd2d69b11e24045ca289903cd727d5cc6d526bf7dda6e0cbc394f02e00431e707
 Homepage: https://mesa3d.org/
 Description: free implementation of the EGL API -- development files
  This package contains the development environment required for compiling
@@ -23172,21 +23173,21 @@ Description: C++ wrapper for the GLib toolkit (shared libraries)
 
 Package: libglycin-2-0
 Architecture: amd64
-Version: 2.2.3+ds-1+b1
+Version: 2.2.6+ds-3
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: glycin (2.2.3+ds-1)
+Source: glycin
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 4770
+Installed-Size: 4229
 Depends: glycin-loaders (>= 2~), libc6 (>= 2.39), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.68.0), libseccomp2 (>= 2.1.0)
 Breaks: viking (<< 1.11+git20260816.2a242096-2~)
-Filename: ./libglycin-2-0_2.2.3+ds-1+b1_amd64.deb
-Size: 1608992
-MD5sum: 5ad36c178dac0a8ccff3c8434980d52f
-SHA1: 4498506064b4b210955c30621253a1b1aa14f5f7
-SHA256: 4b0b5e139358334821d5764d40f45b6a21fe201b23d4f5fadd185e68a1ad119c
-SHA512: 89de87c1aaa2ca4bafe4df18a896a17ae712472a16fa51fe221ec94a16b36618c719735e8043e2e73c657173e53b6987f720f7bcae09afdc80e6b5a5e0edd054
+Filename: ./libglycin-2-0_2.2.6+ds-3_amd64.deb
+Size: 1469012
+MD5sum: 1f58b972b152fc10fd484874f99dfff5
+SHA1: 1dc70c0b814e839343ab1554f21cc0a5b8b2026f
+SHA256: eccafd763086b936a0faca355777eea8a8cef1098661fd4bc7d71c68555f8e41
+SHA512: 8154c0b058123587a525180e4942b05e51217cc47d540ce0b176211e3b664825ea448c541af0fbd4d9ebaf2df4836263db378b97907ebe5739e67ced36a56d9f
 Homepage: https://gitlab.gnome.org/GNOME/glycin
 Description: sandboxed image loaders for GNOME
  Glycin provides sandboxed modular image loaders for decoding
@@ -23198,21 +23199,21 @@ Description: sandboxed image loaders for GNOME
 
 Package: libglycin-2-dev
 Architecture: amd64
-Version: 2.2.3+ds-1+b1
+Version: 2.2.6+ds-3
 Multi-Arch: same
 Priority: optional
 Section: libdevel
-Source: glycin (2.2.3+ds-1)
+Source: glycin
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 199
-Provides: gir1.2-gly-2-dev (= 2.2.3+ds-1+b1)
-Depends: libfontconfig-dev, libgio-2.0-dev, libglycin-2-0 (= 2.2.3+ds-1+b1), liblcms2-dev, libseccomp-dev, gir1.2-gio-2.0-dev, gir1.2-glib-2.0-dev, gir1.2-gly-2 (= 2.2.3+ds-1+b1), gir1.2-gobject-2.0-dev
-Filename: ./libglycin-2-dev_2.2.3+ds-1+b1_amd64.deb
-Size: 27608
-MD5sum: 6fc6eebe42f2aef960a783742960a360
-SHA1: b4d19b54b219ab5927313105f096de5d31590356
-SHA256: 3ec24336faa49d147f23e89dbc67275196b638fdf26eea9f899dd49dc17e67a8
-SHA512: a27a8886004daea4c0c6b51d293311dc1b7dfe4630bb615b32ea4d925c90ce5e5d2326197374a8cfe8882f5dc64fb66d54dbc0fb0aa140bd2a37d786f06b2136
+Installed-Size: 180
+Provides: gir1.2-gly-2-dev (= 2.2.6+ds-3)
+Depends: libfontconfig-dev, libgio-2.0-dev, libglycin-2-0 (= 2.2.6+ds-3), liblcms2-dev, libseccomp-dev, gir1.2-gio-2.0-dev, gir1.2-glib-2.0-dev, gir1.2-gly-2 (= 2.2.6+ds-3), gir1.2-gobject-2.0-dev
+Filename: ./libglycin-2-dev_2.2.6+ds-3_amd64.deb
+Size: 22176
+MD5sum: 4c202dd4d3ee885d250d25563d0941b5
+SHA1: 8a2e15f63a3a0235886fa471197dc9bb01e641cf
+SHA256: 2ecebe46acd938cc3eb80456e42c97eb9883fe47a799f0e2ab85b8788ce73b0e
+SHA512: d715c1027f4ac5ed34260742b8881d1432a3702c7e4bdf4aac1f50bd4f3560255247776df9b50fa11056223bb2add6a83c1dad266473ce2f271c169c74f8fb37
 Homepage: https://gitlab.gnome.org/GNOME/glycin
 Description: sandboxed image loaders for GNOME
  Glycin provides sandboxed modular image loaders for decoding
@@ -23224,20 +23225,20 @@ Description: sandboxed image loaders for GNOME
 
 Package: libglycin-gtk4-2-0
 Architecture: amd64
-Version: 2.2.3+ds-1+b1
+Version: 2.2.6+ds-3
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: glycin (2.2.3+ds-1)
+Source: glycin
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 317
+Installed-Size: 302
 Depends: libc6 (>= 2.33), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.12.0), libglycin-2-0 (>= 2.0~beta), libgtk-4-1 (>= 4.15.4)
-Filename: ./libglycin-gtk4-2-0_2.2.3+ds-1+b1_amd64.deb
-Size: 133412
-MD5sum: 5266f7d3b595b6c72c6e22a29fec83f4
-SHA1: 693ab9fef2b2c200ade27a8af50cde4a15884315
-SHA256: 9b5b55711769ad02c11abdc9368786a46d79e3d4444af59d60944578df3b9320
-SHA512: 6e74ccae7422bd69027050362638c541ac8679b31dc68420af9b48f036e72c3c4d29ffea695f267163605094da2b9492dd0c5aade0749379fe5f862b3352dbd9
+Filename: ./libglycin-gtk4-2-0_2.2.6+ds-3_amd64.deb
+Size: 125860
+MD5sum: d211cc4c881a0cc1dbe467d2b86953ab
+SHA1: f7ae7442d67531ad41d9d5c92a040d2c55bbebe2
+SHA256: 302675a15554248c1147c6cff03f569a095c5a36fbe6daccd8f33a4cef9f6747
+SHA512: 8bca1ea0b82bf152b7dd918dd859665899af5aa5377b6a62294d96d39674e0cc6d21f2e6a1a588a4f9f492a750c6599c04a71eaca0391b1353f332a70c45c357
 Homepage: https://gitlab.gnome.org/GNOME/glycin
 Description: sandboxed image loaders for GNOME
  Glycin provides sandboxed modular image loaders for decoding
@@ -30364,20 +30365,20 @@ Description: daemon for global keyboard shortcuts on the Plasma desktop - shared
 
 Package: libkglobalaccelmodel6
 Architecture: amd64
-Version: 4:6.7.4-1+b1
+Version: 4:6.7.4-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: plasma-desktop (4:6.7.4-1)
+Source: plasma-desktop
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 477
+Installed-Size: 484
 Depends: plasma-version-base-6.7, libc6 (>= 2.14), libkf6configcore6 (>= 6.26.0~), libkf6configgui6 (>= 6.26.0~), libkf6globalaccel6 (>= 6.26.0~), libkf6i18n6 (>= 6.26.0~), libkf6service-bin, libkf6service6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.10.0~), libstdc++6 (>= 5)
-Filename: ./libkglobalaccelmodel6_4%3a6.7.4-1+b1_amd64.deb
-Size: 139020
-MD5sum: 802cf5edfd9cb42377e40e3af623466d
-SHA1: dea3f1a6568943c0be59636ea868de39c6d24156
-SHA256: 50855078c38b8f95f2c9be6770a328961e119b7ef0cb19e393346bc95c46a575
-SHA512: 471658d4f022b6f2594875acb305d26ebf99e7db27145c054f97352e0c652807a2c4bdd013ba941b131fbd4ede8d333fe9420c0fa7bff890484e575b7ebeb49a
+Filename: ./libkglobalaccelmodel6_4%3a6.7.4-2_amd64.deb
+Size: 139100
+MD5sum: 0f652eefaf364dfc9d91cc467f5a8082
+SHA1: 0ab54989af2115aefb659471946562d5929debcd
+SHA256: 0b57d8c4767f343701d28a1d6ce791f9055048f3bb954b7357f298f6f7b8600b
+SHA512: 3c430e86158c91ad7f11acba50d281bd5294a2ae3f74b61c7ea6b1205e5393b8cf3e3e997e48fa572230de3dda7cf9421d9c7d48e539bcce0d4cc468eb2cc776
 Homepage: https://invent.kde.org/plasma/plasma-desktop
 Description: Plasma global shortcut runner
  A runner to perform actions from the global shortcuts, useful when an action
@@ -33046,19 +33047,19 @@ Description: KDE window manager X11 library
 
 Package: libkwin6
 Architecture: amd64
-Version: 4:6.7.4-2+b1
+Version: 4:6.7.4-3
 Priority: optional
 Section: libs
-Source: kwin (4:6.7.4-2)
+Source: kwin
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 11350
-Depends: plasma-version-base-6.7, libc6 (>= 2.38), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.119), libepoxy0 (>= 1.5.2), libgbm1 (>= 21.1.0), libgcc-s1 (>= 13), libinput10 (>= 1.30.0), libkdecorations3-6 (>= 4:6.7.0~), libkdecorations3private2 (>= 4:6.7.0~), libkf6colorscheme6 (>= 6.26.0~), libkf6configcore6 (>= 6.26.0~), libkf6configgui6 (>= 6.26.0~), libkf6configqml6 (>= 6.26.0~), libkf6coreaddons6 (>= 6.26.0~), libkf6crash6 (>= 6.26.0~), libkf6globalaccel6 (>= 6.26.0~), libkf6i18n6 (>= 6.26.0~), libkf6i18nqml6 (>= 6.26.0~), libkf6notifications6 (>= 6.26.0~), libkf6package6 (>= 6.26.0~), libkf6service-bin, libkf6service6 (>= 6.26.0~), libkf6windowsystem6 (>= 6.26.0~), libkglobalacceld0 (>= 6.6~), libkscreenlocker6 (>= 6.7.2), libkwaylandclient6 (>= 4:6.7.0~), liblcms2-2 (>= 2.4), libplasmaactivities7 (>= 6.7.0~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.11.2), libqt6opengl6 (>= 6.10.0~), libqt6qml6 (>= 6.10.0~), libqt6quick6 (>= 6.10.0~), libqt6svg6 (>= 6.10.0~), libqt6widgets6 (>= 6.10.0~), libstdc++6 (>= 16.2.0-3), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.24~), libwayland-server0 (>= 1.26.0), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-icccm4 (>= 0.4.2), libxcb-keysyms1 (>= 0.4.1), libxcb-present0, libxcb-randr0 (>= 1.12), libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-sync1, libxcb-xfixes0, libxcb-xinput0 (>= 1.17.0), libxcb1 (>= 1.6), libxcvt0 (>= 0.1.0), libxkbcommon0 (>= 1.0.0), qt6-base-private-abi (= 6.11.2), qt6-svg-private-abi (= 6.11.2)
-Filename: ./libkwin6_4%3a6.7.4-2+b1_amd64.deb
-Size: 2638836
-MD5sum: d5c45822ec5585ba9f48df953c99e5e5
-SHA1: 93885e8fb46702199b87cf9aa9da57b703815add
-SHA256: 281a0169a76743c76748f56b96ee60f6bacd9299fb53e426f3e91ab08ccc82ac
-SHA512: 844c1e72e58ccc4feb9c79949a7a63a5c8054bf6355d4d040277bed127b7decf1990e56a15974360f8e42d0e2f8192ab590720579fdbb5c9abdd66463a670694
+Installed-Size: 11357
+Depends: plasma-version-base-6.7, libc6 (>= 2.38), libdisplay-info3 (>= 0.3.0), libdrm2 (>= 2.4.119), libepoxy0 (>= 1.5.2), libgbm1 (>= 21.1.0), libgcc-s1 (>= 13), libinput10 (>= 1.30.0), libkdecorations3-6 (>= 4:6.7.0~), libkdecorations3private2 (>= 4:6.7.0~), libkf6colorscheme6 (>= 6.26.0~), libkf6configcore6 (>= 6.26.0~), libkf6configgui6 (>= 6.26.0~), libkf6configqml6 (>= 6.26.0~), libkf6coreaddons6 (>= 6.26.0~), libkf6crash6 (>= 6.26.0~), libkf6globalaccel6 (>= 6.26.0~), libkf6i18n6 (>= 6.26.0~), libkf6i18nqml6 (>= 6.26.0~), libkf6notifications6 (>= 6.26.0~), libkf6package6 (>= 6.26.0~), libkf6service-bin, libkf6service6 (>= 6.26.0~), libkf6windowsystem6 (>= 6.26.0~), libkglobalacceld0 (>= 6.6~), libkscreenlocker6 (>= 6.7.2), libkwaylandclient6 (>= 4:6.7.0~), liblcms2-2 (>= 2.4), libplasmaactivities7 (>= 6.7.0~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.11.2), libqt6opengl6 (>= 6.10.0~), libqt6qml6 (>= 6.10.0~), libqt6quick6 (>= 6.10.0~), libqt6svg6 (>= 6.10.0~), libqt6widgets6 (>= 6.10.0~), libstdc++6 (>= 16.2), libudev1 (>= 183), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.24~), libwayland-server0 (>= 1.26.0), libxcb-composite0, libxcb-dri3-0 (>= 1.13), libxcb-icccm4 (>= 0.4.2), libxcb-keysyms1 (>= 0.4.1), libxcb-present0, libxcb-randr0 (>= 1.12), libxcb-render0, libxcb-res0 (>= 1.10), libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-sync1, libxcb-xfixes0, libxcb-xinput0 (>= 1.17.0), libxcb1 (>= 1.6), libxcvt0 (>= 0.1.0), libxkbcommon0 (>= 1.0.0), qt6-base-private-abi (= 6.11.2), qt6-svg-private-abi (= 6.11.2)
+Filename: ./libkwin6_4%3a6.7.4-3_amd64.deb
+Size: 2640620
+MD5sum: a7da5350873b078ee940125598cd901e
+SHA1: cd89f8f056054eec3a5208d1cce1ead50c42ee67
+SHA256: 5c1f5989cde65cdde18a11297b8bdf8629fad83f5ac417e16c76d325e7fc52ba
+SHA512: 7fd3abeb779e760dfb238a98bd9af58539304269487779e3be1ec8d52e9ab58fa94bd7a0a394a141935fcd225fd9f1cd363359eb60dd03d88180f4bc8ea26e9b
 Homepage: https://projects.kde.org/projects/kde/workspace/kwin
 Description: KDE window manager library
  KWin (pronounced as one syllable "kwin") is the window
@@ -34439,21 +34440,21 @@ Description: compact general purpose allocator with excellent performance
 
 Package: libminiupnpc21
 Architecture: amd64
-Version: 2.3.3-2+b2
+Version: 2.3.5-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: miniupnpc (2.3.3-2)
+Source: miniupnpc
 Maintainer: Thomas Goirand <zigo@debian.org>
-Installed-Size: 87
+Installed-Size: 90
 Depends: libc6 (>= 2.38)
 Suggests: minissdpd
-Filename: ./libminiupnpc21_2.3.3-2+b2_amd64.deb
-Size: 34596
-MD5sum: fd57a7949a315140450c9dc937bf1ab6
-SHA1: 25dceb970d5a77a76bd93a78948b0d07ce70f175
-SHA256: ecc3ce09d54497b284fd2968b92edcfdcce445e3218972c144e482eb79b58fcc
-SHA512: 1b208c014f23a8d80b64a727d7fc7d14efbb8cd88356a985714d4638250cd3500e65b5b5e861c1e2f274093ea17df0ee2bc3564b1dbee05949b985412db99f7e
+Filename: ./libminiupnpc21_2.3.5-1_amd64.deb
+Size: 36596
+MD5sum: a5bdf8e0f327008566afdd6323eb8535
+SHA1: 8edbfa35f2aa639439da90ed03a7650d42e8b391
+SHA256: a97c84d165f9d3dce09e7ea8f0e9a6e343871e9e3e7c4827619a13c3a4313329
+SHA512: cc0d1b44169eb69035daf4841c472f5dcc14fc111c1b8813eb85210ae8bb5e6910b0c943a05e8ff4eeefbfcb3fdc620dcfca43a27d2d07f230d228a3588b93d0
 Homepage: https://miniupnp.tuxfamily.org/
 Description: UPnP IGD client lightweight library
  The UPnP protocol is supported by most home adsl/cable routers and Microsoft
@@ -46873,20 +46874,20 @@ Description: REST service access library
 
 Package: librevenge-0.0-0
 Architecture: amd64
-Version: 0.0.6-1
+Version: 0.0.7-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: librevenge
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 826
-Depends: libc6 (>= 2.33), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4)
-Filename: ./librevenge-0.0-0_0.0.6-1_amd64.deb
-Size: 284728
-MD5sum: f0c87342af313b778512c032ef83654c
-SHA1: 62174ddce2f1b1074025f84f81ee17c2c1c5264b
-SHA256: 0af8cfc91de81056b1f51e398dc6a00b35493aad6cbe562e1e699e11889e37f2
-SHA512: 69192417f9cee2c1769083093e9bfd9cc8b4d8420a6751f93c4ad224d6bf0fa1e7cd9fb3d9275bfb89d6c50f06df13371abe5d1a32e4e8690d8694e1778aaac7
+Installed-Size: 877
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4)
+Filename: ./librevenge-0.0-0_0.0.7-2_amd64.deb
+Size: 290172
+MD5sum: 9551d1c583269eb5bcab7b6569f28f06
+SHA1: 9dfe36340b8321028c78f60d2f513e44838a9cbc
+SHA256: ce6cf3594ec53c59d2eadf22e81a1f8f23ec9acfa0f6632b0269d20601ee9ab5
+SHA512: bd9a36efd9709948386bfdd9b8d429cf7ff24ac4c11f89408cfb5496324dbd849e2f4f415a0c936885242c0db4534b8c21842e0f40617e643e1fd1cd8db9a858
 Homepage: https://sourceforge.net/p/libwpd/wiki/librevenge/
 Description: Base Library for writing document interface filters
  librevenge is a base library for writing document import filters. It has
@@ -46943,20 +46944,20 @@ Description: support library for the rhythmbox music player
 
 Package: librist4
 Architecture: amd64
-Version: 0.2.20+dfsg-1
+Version: 0.2.21+dfsg-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: librist
 Maintainer: Florian Ernst <florian@debian.org>
-Installed-Size: 300
-Depends: libc6 (>= 2.38), libcjson1 (>= 1.7.5), libgmp10 (>= 2:6.3.0+dfsg), libgnutls30t64 (>= 3.7.0), libhogweed6t64, liblz4-1 (>= 0.0~r130), libnettle8t64
-Filename: ./librist4_0.2.20+dfsg-1_amd64.deb
-Size: 142248
-MD5sum: d6155300d701b1b2f1dcb5199690b863
-SHA1: e33b9d8ae727fd3587e1e44454e6e561d092e227
-SHA256: b4803c44053fb5bb75825e5e65f2e55c36321b6b3ba2c63a6d1b64bcfa5ae5d9
-SHA512: 59dd7c702e40e55039df45ad87f2641e68f600014b84e8701e717d7323b27dcf9d6dca658827bfd20261e47e35e5828c16a8a668f910af29d1877df928f25b5b
+Installed-Size: 340
+Depends: libc6 (>= 2.38), libcjson1 (>= 1.7.13), libgmp10 (>= 2:6.3.0+dfsg), libgnutls30t64 (>= 3.7.0), libhogweed6t64, liblz4-1 (>= 0.0~r130), libnettle8t64
+Filename: ./librist4_0.2.21+dfsg-1_amd64.deb
+Size: 163388
+MD5sum: 6cc75420f4e8e5ab05ca7ffcc2db25e5
+SHA1: 4312446e4cb1b34db56b5922f27ab448b5542a53
+SHA256: 126f32f4fc612957aac05a6f0b0066aec437a9a2005528457e1a549997734b62
+SHA512: a14c4ee7d1bdc7a03bcf2812555b7383872227303ae3b18e492ebfa37f87cd6b0be10a6d466ac38ec299b6fd7def5ac84253f4e7cd8143c5ccf6b1a13497f026
 Homepage: https://code.videolan.org/rist/librist
 Description: Reliable Internet Stream Transport -- shared library
  Reliable Internet Stream Transport (RIST) is a transport protocol
@@ -52361,7 +52362,7 @@ Description: XMMS2 - client library
 
 Package: libxmp4
 Architecture: amd64
-Version: 4.7.4-1
+Version: 4.7.4-2
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -52369,12 +52370,12 @@ Source: libxmp
 Maintainer: Stephen Kitt <skitt@debian.org>
 Installed-Size: 744
 Depends: libc6 (>= 2.33)
-Filename: ./libxmp4_4.7.4-1_amd64.deb
-Size: 349912
-MD5sum: 4a8e8080592311c6e42d3ffcddd18318
-SHA1: 6d72cf0dc3b634f1194ffc653cdbe1a4cd17d74e
-SHA256: 5e5c025bd542c61980b9bbd36ed51efdd34013460d1031ab0c46f8402c6f0dd1
-SHA512: ee081c7d86f98a2a869fe93d92580186d1479c9ea702c5ad12b9dde6d4c1ff3b3525a97e17dc0a8939cacff15c330abafab31e6bfc0b95975aa76598655ceed8
+Filename: ./libxmp4_4.7.4-2_amd64.deb
+Size: 350052
+MD5sum: 91052f7ae9221026749adc4936add78e
+SHA1: 370b988c34fef36e529993fae629fcf8169dffa9
+SHA256: 4356b0b90fafc9c16c394af89ef98988c4ca4f62b410c07078997aff3a04d409
+SHA512: ace9ea6fc3d61b2cbb5dfe0ca4c5ff298b6b93ade30358ff4abf7df33f96e18ed52aca8ef49953ebcbdb4bfabac4c7276776ae150dd033558f0fbe4d9433626d
 Homepage: http://xmp.sourceforge.net/
 Description: module file rendering library
  libxmp is a library designed to interpret module files and produce
@@ -52841,7 +52842,7 @@ Description: scalable PostScript and OpenType fonts based on Computer Modern
 
 Package: locales-all
 Architecture: amd64
-Version: 2.43-8
+Version: 2.43-9
 Multi-Arch: foreign
 Priority: optional
 Section: localization
@@ -52849,12 +52850,12 @@ Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
 Installed-Size: 236588
 Depends: libc-l10n (>> 2.43)
-Filename: ./locales-all_2.43-8_amd64.deb
-Size: 11143632
-MD5sum: 7f09e5b2adefa110fdb632517e90be04
-SHA1: 16c0c978abdf827cd7d0c4855be4677f631a91d3
-SHA256: 2ae342677179ff1afa4fe0baeab5db931abb8755a661d0d5147328cd8488bed8
-SHA512: 2d3ee9beb1a82d45109025b1a53c263f5c3a556e3e458c73038d9e92b31702ae358f262c67b088acb7bfe5dfafb8d6e8aa85e4174b63d6a5db20a9db8ac4ebc9
+Filename: ./locales-all_2.43-9_amd64.deb
+Size: 11172352
+MD5sum: d1ffc26d343c26f5512b29fd1b955a20
+SHA1: 7ca9eed881c0c343d0ec1413a9a3dffc258d67a1
+SHA256: 123c9e8ba2ee6607e53f77fd7907ae2e34aa270890d19ed26305c5b30fa44f37
+SHA512: f75338f988c1bb787219b30e5bfb02c583c00264b8eb110c244007e160cef89ed2074c25375c8467c2d6857b358e21d5afefbbeea86d24715afd36880db1b194
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: Precompiled locale data
  This package contains the precompiled locale data for all supported locales.
@@ -52864,19 +52865,19 @@ Description: GNU C Library: Precompiled locale data
 
 Package: locales
 Architecture: all
-Version: 2.43-8
+Version: 2.43-9
 Priority: standard
 Section: localization
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
 Installed-Size: 15772
 Depends: libc-bin (>> 2.43), libc-l10n (>> 2.43), debconf (>= 0.5) | debconf-2.0
-Filename: ./locales_2.43-8_all.deb
-Size: 3910544
-MD5sum: d431a668d7004b2f7d35e9404c4a4b74
-SHA1: dc4f619b137a9edf6e430df37ae8adc9486455d5
-SHA256: c27e118538319c92bfa78234edbb22ceb8c76735d21db057ce168d4668209cd3
-SHA512: 2da65591f900757350e3b0d0300a11bb14d7944e07e67c7887120ec72920c81f29257701f33eafb4d508a83e63378b36ec72bef3d05bcbf253fae4899dc5de98
+Filename: ./locales_2.43-9_all.deb
+Size: 3913200
+MD5sum: b5978b445b593b398ed25c049f22ca73
+SHA1: 2071e39c443ddf12e4125eda0048edf20ea544c6
+SHA256: e24287eafe4dd838943726c678ace03f9bb7e2d771baf7704be7756da5db38cc
+SHA512: 5804cf4e81aa87693456196ba480d2903706d6109451ea216ebd4f5ec6bf2d7ff481b2850d81ed96775c775d79ab4270011f60e4b6577d77487e88114a43ca9f
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: National Language (locale) data [support]
  Machine-readable data files, shared objects and programs used by the
@@ -58100,7 +58101,7 @@ Description: additional data engines for Plasma
 
 Package: plasma-desktop-data
 Architecture: all
-Version: 4:6.7.4-1
+Version: 4:6.7.4-2
 Multi-Arch: foreign
 Priority: optional
 Section: kde
@@ -58110,12 +58111,12 @@ Installed-Size: 22776
 Depends: python3:any, plasma-version-base-6.7, libkscreenlocker6, plasma-desktoptheme, qml6-module-org-kde-breeze-components, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, qml6-module-org-kde-ksvg, qml6-module-org-kde-plasma-workspace, qml6-module-qt5compat-graphicaleffects, qml6-module-qtqml, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts
 Breaks: plasma-widgets-addons (<< 4:5.25.70~)
 Replaces: plasma-widgets-addons (<< 4:5.25.70~)
-Filename: ./plasma-desktop-data_4%3a6.7.4-1_all.deb
-Size: 10681016
-MD5sum: 8baddb6d25b1da6940ce5cc9d30231de
-SHA1: e32c985a5352c812493b866dd03d75ea3d741f8e
-SHA256: 211156f015c9fb09f92b009e8d6c29c8924f0bf438d03c798abd98ce3e77dc90
-SHA512: 2dcf0e75519a39fe1661af86b9ea5f24b9f87890099afae74f056ea2e998063ea438ea00a90cbe5320b60b27cd6ac5d3551fcb2a94de19aea52c9b36116fe40e
+Filename: ./plasma-desktop-data_4%3a6.7.4-2_all.deb
+Size: 10680224
+MD5sum: 8745d1ff4347d24c60a55d4edd271363
+SHA1: 795adc6adaa0a7251f1b4a410336813cc597a752
+SHA256: 672d4e4b5428baa18a264636f9b866a6ad5f78f9f7cb07516389d8dd7c33d5a5
+SHA512: 602561c2e8c6158758f80f044f56af3b099e24a4ba957aa558e6f94773335905f4e18d4a2750b6ce37aef6450b330e55738f6d89d5c3c347475a1b43022a408a
 Homepage: https://invent.kde.org/plasma/plasma-desktop
 Description: Tools and widgets for the desktop data files
  Plasma Desktop offers a beautiful looking desktop
@@ -58132,7 +58133,7 @@ Description: Tools and widgets for the desktop data files
 
 Package: plasma-desktop-doc
 Architecture: all
-Version: 4:6.7.4-1
+Version: 4:6.7.4-2
 Multi-Arch: foreign
 Priority: optional
 Section: doc
@@ -58142,12 +58143,12 @@ Installed-Size: 7250
 Depends: plasma-version-base-6.7
 Breaks: plasma-desktop-data (<< 4:6.1.90~)
 Replaces: plasma-desktop-data (<< 4:6.1.90~)
-Filename: ./plasma-desktop-doc_4%3a6.7.4-1_all.deb
-Size: 4790492
-MD5sum: d4781e6bc7e09186761a001fa34f4e79
-SHA1: 3e82c84d6299612868dcc450fd7719dcc24c1cce
-SHA256: 4d6cc4f375782d8ba3785a020cc51ae435a18658ca8228f10db007bad16cacce
-SHA512: 8d439adcad13e39f856c0fb9501901d7cd4fbb65acade312936856ce3602cc539c70ca5558391c3075acb3fcb6ac263903e4f08a3e08987b6c977b1b90b0397a
+Filename: ./plasma-desktop-doc_4%3a6.7.4-2_all.deb
+Size: 4791996
+MD5sum: 43393f997b5e169fdaad63f581867246
+SHA1: 0988862d64aa748a8d2ccdba244ea3d01b2515f2
+SHA256: 0d96533821e6e34a488645b917ee844086b00a05387215ce3698c239308a9443
+SHA512: c315e6a1fee0374d2deb3a63a08a5b677199abe8e4d455d0b1511822417a285302f7f57e34da85417ffebd4650ef8cc27c0214b8e7dc93c9de25bb0d435bfa04
 Homepage: https://invent.kde.org/plasma/plasma-desktop
 Description: Plasma desktop documentation
  Plasma Desktop offers a beautiful looking desktop
@@ -58164,23 +58165,22 @@ Description: Plasma desktop documentation
 
 Package: plasma-desktop
 Architecture: amd64
-Version: 4:6.7.4-1+b1
+Version: 4:6.7.4-2
 Priority: optional
 Section: kde
-Source: plasma-desktop (4:6.7.4-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 14506
-Depends: accountsservice, breeze (>= 4:6.2.90~), kactivitymanagerd (>= 6.2.90~), kde-cli-tools (>= 4:6.2.90~), kded6, kio6 (>= 6.13.0-4~), layer-shell-qt (>= 6.2.90~), ocean-sound-theme (>= 6.2.90~), oxygen-sounds (>= 4:6.2.90~), plasma-desktop-data (= 4:6.7.4-1), plasma-desktoptheme, plasma-integration (>= 6.2.90~), plasma-workspace (>= 4:6.2.90~), polkit-kde-agent-1 (>= 4:6.2.90~), qt6-svg-plugins, plasma-version-base-6.7, libkscreenlocker6, qml6-module-org-kde-activities, qml6-module-org-kde-baloo, qml6-module-org-kde-breeze-components, qml6-module-org-kde-config, qml6-module-org-kde-coreaddons, qml6-module-org-kde-draganddrop, qml6-module-org-kde-graphicaleffects, qml6-module-org-kde-iconthemes, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-components, qml6-module-org-kde-kirigamiaddons-formcard, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-kquickcontrols, qml6-module-org-kde-kquickcontrolsaddons, qml6-module-org-kde-ksvg, qml6-module-org-kde-kwindowsystem, qml6-module-org-kde-newstuff, qml6-module-org-kde-pipewire, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-plasma-workspace, qml6-module-org-kde-taskmanager, qml6-module-qt-labs-qmlmodels, qml6-module-qt5compat-graphicaleffects, qml6-module-qtcore, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, libaccounts-qt6-1 (>= 1.17), libc6 (>= 2.38), libcanberra0 (>= 0.2), libglib2.0-0t64 (>= 2.80.0), libibus-1.0-5 (>= 1.5.1), libkaccounts6-2 (>= 24.02.2), libkf6attica6 (>= 6.26.0~), libkf6baloo6 (>= 6.26.0~), libkf6bookmarks6 (>= 6.0.0), libkf6codecs6 (>= 6.26.0~), libkf6completion6 (>= 6.0.0), libkf6configcore6 (>= 6.26.0~), libkf6configgui6 (>= 6.26.0~), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.26.0~), libkf6crash6 (>= 6.26.0~), libkf6dbusaddons6 (>= 6.26.0~), libkf6globalaccel6 (>= 6.26.0~), libkf6guiaddons6 (>= 6.26.0~), libkf6i18n6 (>= 6.26.0~), libkf6iconwidgets6 (>= 6.26.0~), libkf6jobwidgets6 (>= 6.0.0), libkf6kcmutils6 (>= 6.26.0~), libkf6kcmutilscore6 (>= 6.26.0~), libkf6kcmutilsquick6 (>= 6.26.0~), libkf6kiocore6 (>= 6.26.0~), libkf6kiofilewidgets6 (>= 6.26.0~), libkf6kiogui6 (>= 6.26.0~), libkf6kiowidgets6 (>= 6.26.0~), libkf6newstuffcore6 (>= 6.26.0~), libkf6notifications6 (>= 6.26.0~), libkf6notifyconfig6 (>= 6.26.0~), libkf6package6 (>= 6.26.0~), libkf6runner6 (>= 6.26.0~), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.26.0~), libkf6sonnetui6 (>= 6.26.0~), libkf6svg6 (>= 6.26.0~), libkf6widgetsaddons6 (>= 6.26.0~), libkf6windowsystem6 (>= 6.0.0), libkf6xmlgui6 (>= 6.26.0~), libkglobalaccelmodel6 (>= 4:6.7.2), libklookandfeel6 (>= 4:6.7.0~), libkworkspace6-6 (>= 4:6.7.0~), libnotificationmanager1 (>= 4:6.7.0~), libpackagekitqt6-2 (>= 1.1.1), libplasma7 (>= 6.7.0~), libplasmaactivities7 (>= 6.7.0~), libplasmaactivitiesstats1 (>= 6.7.0~), libplasmaquick7 (>= 6.7.0~), libprocesscore11 (>= 4:6.6~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.10.0~), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.10.0~), libqt6quickwidgets6 (>= 6.10.0~), libqt6sql6 (>= 6.10.0~), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.10.0~), libqt6xml6 (>= 6.10.0~), libsdl2-2.0-0 (>= 2.24.0), libstdc++6 (>= 13.1), libtaskmanager6 (>= 4:6.7.2), libudev1 (>= 183), libwacom9 (>= 2.0.0), libwayland-client0 (>= 1.22~), libx11-6 (>= 2:1.2.99.901), libx11-xcb1, libxcb-keysyms1 (>= 0.4.1), libxcb-xkb1, libxcb1, libxcursor1 (>> 1.1.2), libxi6 (>= 2:1.2.99.4), libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxkbregistry0 (>= 1.0.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
-Recommends: bluedevil (>= 4:6.2.90~), breeze-gtk-theme (>= 6.2.90~), fonts-hack, fonts-noto, fonts-noto-color-emoji, ibus-data, kde-config-gtk-style (>= 4:6.2.90~), kde-config-screenlocker (>= 6.2.90~), kde-config-sddm (>= 4:6.2.90~), kde-spectacle, kgamma (>= 6.2.90~), khelpcenter, kinfocenter (>= 4:6.2.90~), kio-extras, kmenuedit (>= 4:6.2.90~), kscreen (>= 4:6.2.90~), ksshaskpass (>= 4:6.2.90~), kwin-wayland (>= 4:6.2.90~) | kwin-x11 (>= 4:6.2.90~), kwrited (>= 4:6.2.90~), libkf6kcmutils-bin, libpam-kwallet5 (>= 6.2.90~), plasma-browser-integration (>= 6.2.90~), plasma-desktop-doc (>= 4:6.7.4-1), plasma-discover (>= 6.2.90~), plasma-disks (>= 6.2.90~), plasma-firewall (>= 6.2.90~), plasma-nm (>= 4:6.2.90~), plasma-pa (>= 4:6.2.90~), plasma-systemmonitor (>= 6.2.90~), plasma-thunderbolt (>= 6.2.90~), plasma-vault (>= 6.2.90~), plasma-welcome (>= 6.2.90~), powerdevil (>= 4:6.2.90~), systemsettings (>= 4:6.2.90~), xdg-desktop-portal-gtk, xdg-desktop-portal-kde (>= 6.2.90~)
+Installed-Size: 14449
+Depends: accountsservice, breeze (>= 4:6.2.90~), kactivitymanagerd (>= 6.2.90~), kde-cli-tools (>= 4:6.2.90~), kded6, kio6 (>= 6.13.0-4~), layer-shell-qt (>= 6.2.90~), ocean-sound-theme (>= 6.2.90~), oxygen-sounds (>= 4:6.2.90~), plasma-desktop-data (= 4:6.7.4-2), plasma-desktoptheme, plasma-integration (>= 6.2.90~), plasma-workspace (>= 4:6.2.90~), polkit-kde-agent-1 (>= 4:6.2.90~), qt6-svg-plugins, plasma-version-base-6.7, libkscreenlocker6, qml6-module-org-kde-activities, qml6-module-org-kde-baloo, qml6-module-org-kde-breeze-components, qml6-module-org-kde-config, qml6-module-org-kde-coreaddons, qml6-module-org-kde-draganddrop, qml6-module-org-kde-graphicaleffects, qml6-module-org-kde-iconthemes, qml6-module-org-kde-kcmutils, qml6-module-org-kde-kirigami, qml6-module-org-kde-kirigamiaddons-components, qml6-module-org-kde-kirigamiaddons-formcard, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-kquickcontrols, qml6-module-org-kde-kquickcontrolsaddons, qml6-module-org-kde-ksvg, qml6-module-org-kde-kwindowsystem, qml6-module-org-kde-newstuff, qml6-module-org-kde-pipewire, qml6-module-org-kde-plasma-plasma5support, qml6-module-org-kde-plasma-workspace, qml6-module-org-kde-taskmanager, qml6-module-qt-labs-qmlmodels, qml6-module-qt5compat-graphicaleffects, qml6-module-qtcore, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-effects, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, qml6-module-qtquick-window, libaccounts-qt6-1 (>= 1.17), libc6 (>= 2.38), libcanberra0 (>= 0.2), libglib2.0-0t64 (>= 2.80.0), libibus-1.0-5 (>= 1.5.1), libkaccounts6-2 (>= 24.02.2), libkf6attica6 (>= 6.26.0~), libkf6baloo6 (>= 6.26.0~), libkf6bookmarks6 (>= 6.0.0), libkf6codecs6 (>= 6.26.0~), libkf6completion6 (>= 6.0.0), libkf6configcore6 (>= 6.26.0~), libkf6configgui6 (>= 6.26.0~), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.26.0~), libkf6crash6 (>= 6.26.0~), libkf6dbusaddons6 (>= 6.26.0~), libkf6globalaccel6 (>= 6.26.0~), libkf6guiaddons6 (>= 6.26.0~), libkf6i18n6 (>= 6.26.0~), libkf6iconwidgets6 (>= 6.26.0~), libkf6jobwidgets6 (>= 6.0.0), libkf6kcmutils6 (>= 6.26.0~), libkf6kcmutilscore6 (>= 6.26.0~), libkf6kcmutilsquick6 (>= 6.26.0~), libkf6kiocore6 (>= 6.26.0~), libkf6kiofilewidgets6 (>= 6.26.0~), libkf6kiogui6 (>= 6.26.0~), libkf6kiowidgets6 (>= 6.26.0~), libkf6newstuffcore6 (>= 6.26.0~), libkf6notifications6 (>= 6.26.0~), libkf6notifyconfig6 (>= 6.26.0~), libkf6package6 (>= 6.26.0~), libkf6runner6 (>= 6.26.0~), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.26.0~), libkf6sonnetui6 (>= 6.26.0~), libkf6svg6 (>= 6.26.0~), libkf6widgetsaddons6 (>= 6.26.0~), libkf6windowsystem6 (>= 6.0.0), libkf6xmlgui6 (>= 6.26.0~), libkglobalaccelmodel6 (>= 4:6.7.2), libklookandfeel6 (>= 4:6.7.0~), libkworkspace6-6 (>= 4:6.7.0~), libnotificationmanager1 (>= 4:6.7.0~), libpackagekitqt6-2 (>= 1.1.1), libplasma7 (>= 6.7.0~), libplasmaactivities7 (>= 6.7.0~), libplasmaactivitiesstats1 (>= 6.7.0~), libplasmaquick7 (>= 6.7.0~), libprocesscore11 (>= 4:6.6~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.10.0~), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.10.0~), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.10.0~), libqt6quickwidgets6 (>= 6.10.0~), libqt6sql6 (>= 6.10.0~), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.10.0~), libqt6xml6 (>= 6.10.0~), libsdl2-2.0-0 (>= 2.24.0), libstdc++6 (>= 13.1), libtaskmanager6 (>= 4:6.7.2), libudev1 (>= 183), libwacom9 (>= 2.0.0), libwayland-client0 (>= 1.22~), libx11-6 (>= 2:1.2.99.901), libx11-xcb1, libxcb-keysyms1 (>= 0.4.1), libxcb-xkb1, libxcb1, libxcursor1 (>> 1.1.2), libxi6 (>= 2:1.2.99.4), libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxkbregistry0 (>= 1.0.0), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2)
+Recommends: bluedevil (>= 4:6.2.90~), breeze-gtk-theme (>= 6.2.90~), fonts-hack, fonts-noto, fonts-noto-color-emoji, ibus-data, kde-config-gtk-style (>= 4:6.2.90~), kde-config-screenlocker (>= 6.2.90~), kde-config-sddm (>= 4:6.2.90~), kde-spectacle, kgamma (>= 6.2.90~), khelpcenter, kinfocenter (>= 4:6.2.90~), kio-extras, kmenuedit (>= 4:6.2.90~), kscreen (>= 4:6.2.90~), ksshaskpass (>= 4:6.2.90~), kwin-wayland (>= 4:6.2.90~) | kwin-x11 (>= 4:6.2.90~), kwrited (>= 4:6.2.90~), libkf6kcmutils-bin, libpam-kwallet5 (>= 6.2.90~), plasma-browser-integration (>= 6.2.90~), plasma-desktop-doc (>= 4:6.7.4-2), plasma-discover (>= 6.2.90~), plasma-disks (>= 6.2.90~), plasma-firewall (>= 6.2.90~), plasma-nm (>= 4:6.2.90~), plasma-pa (>= 4:6.2.90~), plasma-systemmonitor (>= 6.2.90~), plasma-thunderbolt (>= 6.2.90~), plasma-vault (>= 6.2.90~), plasma-welcome (>= 6.2.90~), powerdevil (>= 4:6.2.90~), systemsettings (>= 4:6.2.90~), xdg-desktop-portal-gtk, xdg-desktop-portal-kde (>= 6.2.90~)
 Suggests: kde-config-flatpak (>= 6.2.90~), plasma-theme-oxygen
 Breaks: plasma-desktop-data (<< 4:6.3.2-3~), plasma-workspace (<< 4:6.1.0~), user-manager (<< 4:5.20)
 Replaces: plasma-desktop-data (<< 4:6.3.2-3~), plasma-workspace (<< 4:6.1.0~)
-Filename: ./plasma-desktop_4%3a6.7.4-1+b1_amd64.deb
-Size: 2799032
-MD5sum: 9340e71f5a9a46f8dfd383ed6bac27de
-SHA1: 491c6a8eeeba18c1c4d904c9d22b729fa09a033a
-SHA256: 6dcd6a69b78f9066ba2aad954b73cd364ee0acb0a2cdb5ae733125ad559a0564
-SHA512: 5813189fea5d11a38df2f96e71115c5f84d1939311a729809424eede043fc0c98b51fa7ec6d9d3f93f7daf03c1f0e31eac3565765d995b74aa21bab4be20f3e6
+Filename: ./plasma-desktop_4%3a6.7.4-2_amd64.deb
+Size: 2788872
+MD5sum: a7c018453f2bbac0e0895360bb1ce3f9
+SHA1: f96d45293c0f96226de60f08f7a4669cb1d71ca8
+SHA256: c10047d6e59e01942aa2362e803033399391b9fd6dc881552e987e18bb88a62f
+SHA512: c64f3652b76681719c1fb1bbe78fe19c54132cd05848182b4d011e68ba1f9ea4463cc0a1e08bf70e8735db8b46166dcd80d73bd72bcbf76fbfaaf1e69d47a0df
 Homepage: https://invent.kde.org/plasma/plasma-desktop
 Description: Tools and widgets for the desktop
  Plasma Desktop offers a beautiful looking desktop
@@ -64669,22 +64669,22 @@ Description: command line screen capture utility
 
 Package: sddm-theme-breeze
 Architecture: amd64
-Version: 4:6.7.4-1+b1
+Version: 4:6.7.4-2
 Priority: optional
 Section: kde
-Source: plasma-desktop (4:6.7.4-1)
+Source: plasma-desktop
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 640
+Installed-Size: 639
 Provides: sddm-theme
 Depends: sddm (>= 0.21.0-2), plasma-version-base-6.7, plasma-desktoptheme, qml6-module-org-kde-breeze-components, qml6-module-org-kde-kirigami, qml6-module-org-kde-plasma-workspace, qml6-module-qt5compat-graphicaleffects, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts
 Recommends: qt6-virtualkeyboard-plugin
 Enhances: sddm
-Filename: ./sddm-theme-breeze_4%3a6.7.4-1+b1_amd64.deb
-Size: 575856
-MD5sum: c561021cf03591ad65120b1fdc58f9d6
-SHA1: 3d57256bd6bd9ff732fa75e1af3a167032660800
-SHA256: 52c58a9c7ec6623c84dfd2de4f250bffcb9e0273922e5885d91d118a05be8a51
-SHA512: 46e126fc6036de4ac484638567da3ee48f92e2ebca039b8f875a0be6a90a0845529b9c5af8ba940557b0270c0d04d03744dbb1d4ad19cecef7ccb8da52322265
+Filename: ./sddm-theme-breeze_4%3a6.7.4-2_amd64.deb
+Size: 575612
+MD5sum: a2acd9df26af5b1b5b55c5e67a6cdf5f
+SHA1: 4296ea362a58dc57ceb48478956918425cd8cc6f
+SHA256: 899fc35e879cf2caa2e1515f999a91ea2b6d4d4a61704bec7321e1935dc4c495
+SHA512: b64b8a675f5388f181a975549845d39b6aaa0377bf47c612782a98ae96f020d754b685ca4f07fcefa04e580c9f3e6e8016ef4cfb63c1ef3b29aa614b8b4f2dcc
 Homepage: https://invent.kde.org/plasma/plasma-desktop
 Description: Breeze SDDM theme
  Plasma Workspace for KF6. Workspaces provide
@@ -64696,22 +64696,22 @@ Description: Breeze SDDM theme
 
 Package: sddm-theme-debian-breeze
 Architecture: amd64
-Version: 4:6.7.4-1+b1
+Version: 4:6.7.4-2
 Priority: optional
 Section: kde
-Source: plasma-desktop (4:6.7.4-1)
+Source: plasma-desktop
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 212
+Installed-Size: 211
 Provides: sddm-theme
 Depends: qt6-svg-plugins, sddm-theme-breeze, plasma-version-base-6.7, plasma-desktoptheme, qml6-module-org-kde-breeze-components, qml6-module-org-kde-kirigami, qml6-module-org-kde-plasma-workspace, qml6-module-qt5compat-graphicaleffects, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts
 Recommends: desktop-base, qt6-virtualkeyboard-plugin
 Enhances: sddm
-Filename: ./sddm-theme-debian-breeze_4%3a6.7.4-1+b1_amd64.deb
-Size: 147604
-MD5sum: 95ce8f587509d2da4456cc999495ca68
-SHA1: e73e320bce23b1ffbc811418fb8f4359f69c8cef
-SHA256: 25187396e5ece7acc097d5e24445e9b3bf509bf1612106e859c27a2563e3078d
-SHA512: 31b68c2488fbac7ced2c61395628ed1d5214aac051b17f626e74472aa29e7b09ab70496a634e401226852a886078ad0ff4a5bee56878df6802bd752d6c4820d5
+Filename: ./sddm-theme-debian-breeze_4%3a6.7.4-2_amd64.deb
+Size: 147336
+MD5sum: 21589fd9cf2382c2827eab7066a8f506
+SHA1: 93055c9cb5f5dcf1c7eb3591a2e2299ff382d60c
+SHA256: d94166f4afb303e7169c69fbfdc4cb5fa35d6342a1d9c291bda646a67e9dcfe8
+SHA512: 30bed629c58994421fe68dbfc909521e68bacd486e63929207e60e43d2faa473aafe6268f735fbce5c7107747dbdf74809cbea2186a138ee8db8f62bca047678
 Homepage: https://invent.kde.org/plasma/plasma-desktop
 Description: Debian Breeze SDDM theme
  Plasma Workspace for KF6. Workspaces provide
@@ -71497,18 +71497,18 @@ Description: TPM2 Software stack library - udev rules for TPM modules
 
 Package: transmission-common
 Architecture: amd64
-Version: 4.1.4+dfsg-1
+Version: 4.1.5+dfsg-1
 Priority: optional
 Section: net
 Source: transmission
 Maintainer: Leo Antunes <costela@debian.org>
-Installed-Size: 841
-Filename: ./transmission-common_4.1.4+dfsg-1_amd64.deb
-Size: 256776
-MD5sum: 56a57d8413f1ef33c3d5b8453318d7f8
-SHA1: 70786fa21a3a04bea37cd8b3319eeae98728af6c
-SHA256: 8873148fba3aeb923c6069b95156e8ac6b3854182ebb718d5d16093d72af7ea8
-SHA512: 025eeeb2aaf6b82980ee440d5e94cb5c45647b35423f68a3fe5dcd33c9ab4ab161a07e8d578155dd5844e37e6136100913d58f91a5b866436b50ee28734e5308
+Installed-Size: 845
+Filename: ./transmission-common_4.1.5+dfsg-1_amd64.deb
+Size: 259592
+MD5sum: c2dcdf9fd9d0a40b60da696f64206d00
+SHA1: 4f8e0a3e088fca2bc3731d3378b47401ed2e8442
+SHA256: 0fa2ff465a8d04fb04b13e483acde4db8a60d00a33914d9bd6d85a570579855a
+SHA512: 4c53bd61805be1420dda89d0eec6b8014d810cd91b3ce482e575f866191cb8ea674cb1a9dc2dbf224392ee6fd956adae6b194256fdd201f4b4ae32f9d1fbd1f8
 Homepage: https://transmissionbt.com/
 Description: lightweight BitTorrent client (common files)
  Transmission is a set of lightweight BitTorrent clients (in GUI, CLI
@@ -71520,20 +71520,20 @@ Description: lightweight BitTorrent client (common files)
 
 Package: transmission-gtk
 Architecture: amd64
-Version: 4.1.4+dfsg-1
+Version: 4.1.5+dfsg-1
 Priority: optional
 Section: net
 Source: transmission
 Maintainer: Leo Antunes <costela@debian.org>
-Installed-Size: 6639
-Depends: transmission-common (= 4.1.4+dfsg-1), libb64-0d (>= 1.2), libc6 (>= 2.38), libcurl4t64 (>= 7.28.0), libdeflate0 (>= 1.0), libevent-core-2.1-7t64 (>= 2.1.8-stable), libevent-extra-2.1-7t64 (>= 2.1.8-stable), libgcc-s1 (>= 3.4), libglib2.0-0t64 (>= 2.70.0), libglibmm-2.68-1t64 (>= 2.77.0), libgtk-4-1 (>= 4.0.0), libgtkmm-4.0-0 (>= 4.11), libminiupnpc21 (>= 2.3.3), libnatpmp1t64 (>= 20150609), libpangomm-2.48-1t64 (>= 2.50), libpsl5t64 (>= 0.19.1), libsigc++-3.0-0 (>= 3.2.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
+Installed-Size: 6715
+Depends: transmission-common (= 4.1.5+dfsg-1), libb64-0d (>= 1.2), libc6 (>= 2.38), libcurl4t64 (>= 7.28.0), libdeflate0 (>= 1.0), libevent-core-2.1-7t64 (>= 2.1.8-stable), libevent-extra-2.1-7t64 (>= 2.1.8-stable), libgcc-s1 (>= 3.4), libglib2.0-0t64 (>= 2.70.0), libglibmm-2.68-1t64 (>= 2.77.0), libgtk-4-1 (>= 4.0.0), libgtkmm-4.0-0 (>= 4.11), libminiupnpc21 (>= 2.3.3), libnatpmp1t64 (>= 20150609), libpangomm-2.48-1t64 (>= 2.50), libpsl5t64 (>= 0.19.1), libsigc++-3.0-0 (>= 3.2.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14)
 Recommends: xdg-utils
-Filename: ./transmission-gtk_4.1.4+dfsg-1_amd64.deb
-Size: 1558968
-MD5sum: 7e5ff93d7df202c8373ca4b66aa5125c
-SHA1: ef5eef23fd25407d2b964fdec25dc4f236bac202
-SHA256: 8cfa5f15e294ebad9404141a9664b6bc893844057f61b92f936dd0b5e80fd0ed
-SHA512: 2648816c1748b1e5953a0f2e979348503fd6f29165d18a7f0bc574edfc7582b236a83cc650f75dfa45d6784db4a9dda11e3349c0d2bfefcf6487f94e38937419
+Filename: ./transmission-gtk_4.1.5+dfsg-1_amd64.deb
+Size: 1580172
+MD5sum: ce7c6a868c97ee457e9a8e59a2b9db21
+SHA1: d0599617e0f6e205069239bf3f67861d62a9c4c7
+SHA256: 091fbb28561d9eb168073706305171f6c69c0c84b1083096a6906fc9295d101a
+SHA512: c63f9744dea806490e332c8643d5d9955c9bbed7cb0b32fe9ec8916c3fa638c1866af2a93f7dea9a4777916d531666bf1fd31f27e7153d9efb68921de0a67db8
 Homepage: https://transmissionbt.com/
 Description: lightweight BitTorrent client (GTK+ interface)
  Transmission is a set of lightweight BitTorrent clients (in GUI, CLI
@@ -71541,6 +71541,7 @@ Description: lightweight BitTorrent client (GTK+ interface)
  interface on top on an efficient, cross-platform back-end.
  .
  This package contains the GTK+ stand-alone client.
+Commands: transmission-gtk
 
 Package: tumbler-common
 Architecture: all
