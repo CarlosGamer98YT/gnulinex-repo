@@ -11647,7 +11647,7 @@ Commands: gnote
 
 Package: gnuplot-data
 Architecture: all
-Version: 6.0.6+dfsg2-1
+Version: 6.0.6+dfsg2-2
 Multi-Arch: foreign
 Priority: optional
 Section: doc
@@ -11655,12 +11655,12 @@ Source: gnuplot
 Maintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>
 Installed-Size: 368
 Depends: aglfn
-Filename: ./gnuplot-data_6.0.6+dfsg2-1_all.deb
-Size: 70572
-MD5sum: 315c5532576f9db7450abd8a508bb412
-SHA1: be30e24bf61ee4da5dc1425d65d1d84b5c82a98d
-SHA256: 17abcebf3031cb24926416cb338623fdcdd3f706becc8e2dffff377616231290
-SHA512: 1b1490e3f6fe432522d1426ed4fb9fa174cb14644e521650c30d91c73c17f7ebf30ebad08b9f9817c27502c941a3fb29509d9699f04bb27e757ea43f8b271b6a
+Filename: ./gnuplot-data_6.0.6+dfsg2-2_all.deb
+Size: 70616
+MD5sum: d5397f1d1e9c2af0185088b6554e6929
+SHA1: 78e992ed86225448d5837b4bb22d40cfb29bed75
+SHA256: 8f13ed60d240716cd7d129e7de5fe2fe7baf5ef58bf42f8edf722cb6bd957622
+SHA512: a3bc02f514684edafd523ef829cfe8f04a5e8061be6e00297d9a2bdc03939224ccc39448e0357d438da473b024f2a6e4429f05e68e7c92711bb75a7c9fd5a4b2
 Homepage: https://gnuplot.sourceforge.net/
 Description: Command-line driven interactive plotting program. Data-files
  Gnuplot is a portable command-line driven interactive data and function
@@ -11676,23 +11676,23 @@ Description: Command-line driven interactive plotting program. Data-files
 
 Package: gnuplot-x11
 Architecture: amd64
-Version: 6.0.6+dfsg2-1
+Version: 6.0.6+dfsg2-2
 Priority: optional
 Section: math
 Source: gnuplot
 Maintainer: Debian Science Maintainers <debian-science-maintainers@lists.alioth.debian.org>
 Installed-Size: 3147
 Provides: gnuplot, gnuplot-nox
-Depends: gnuplot-data (= 6.0.6+dfsg2-1), libc6 (>= 2.38), libcairo2 (>= 1.15.8), libedit2 (>= 3.1-20140620-0), libgcc-s1 (>= 4.0), libgd3 (>= 2.1.0~alpha~), libglib2.0-0t64 (>= 2.12.0), liblua5.4-0 (>= 5.4.6), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.22.0), libstdc++6 (>= 13.1), libwebp7 (>= 1.6.0), libwebpmux3 (>= 1.6.0), libwxbase3.2-1t64 (>= 3.2.12+dfsg), libwxgtk3.2-1t64 (>= 3.2.12+dfsg), libx11-6
+Depends: gnuplot-data (= 6.0.6+dfsg2-2), libc6 (>= 2.38), libcairo2 (>= 1.15.8), libedit2 (>= 3.1-20140620-0), libgcc-s1 (>= 4.0), libgd3 (>= 2.1.0~alpha~), libglib2.0-0t64 (>= 2.12.0), liblua5.4-0 (>= 5.4.6), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.22.0), libstdc++6 (>= 13.1), libwebp7 (>= 1.6.0), libwebpmux3 (>= 1.6.0), libwxbase3.2-1t64 (>= 3.2.12+dfsg), libwxgtk3.2-1t64 (>= 3.2.12+dfsg), libx11-6
 Suggests: gnuplot-doc
 Conflicts: gnuplot-nox, gnuplot-qt
 Replaces: gnuplot-nox, gnuplot-qt
-Filename: ./gnuplot-x11_6.0.6+dfsg2-1_amd64.deb
-Size: 1112732
-MD5sum: 5447fac1cb3d2feb37796fadb371ebf7
-SHA1: cd906025987ff4b7c767793533cb701aef4645a0
-SHA256: 0a15f2e5b626aed5c14252d92b51e2541f3c7ca3d8964d3053ffd116ac9abc52
-SHA512: 960dd9c80f1e773f7c0f8e68e133aba7a74a271f4609b1f0c58874d02403b8ab30bf1ab10d0f56555f7ffacbd14acef4f85d065794881921765733ecbe5c2f6f
+Filename: ./gnuplot-x11_6.0.6+dfsg2-2_amd64.deb
+Size: 1112456
+MD5sum: 63bc3c08db66ad8c6877598607ba2d47
+SHA1: cb73fc8cf9b4faab6b5906d7fe335ba1c2925d0d
+SHA256: 07058afcd786965863b73f1dd1e47a25f4a088d972f51fa5685fbae53dc80ef5
+SHA512: 6765cac501a445e610840e19815c628fcad6b9c3bd58a3fdaf39cb79c5e89d3599708b6ec2a75a783f708e5d3be94b32cf572eac9d75b110caa10c1745b7797f
 Homepage: https://gnuplot.sourceforge.net/
 Description: Command-line driven interactive plotting program. X-package
  Gnuplot is a portable command-line driven interactive data and function
@@ -23716,7 +23716,7 @@ Description: GCC OpenMP (GOMP) support library
 
 Package: libgpg-error-l10n
 Architecture: all
-Version: 1.61-5
+Version: 1.62-2
 Multi-Arch: foreign
 Priority: optional
 Section: localization
@@ -23726,12 +23726,12 @@ Installed-Size: 672
 Breaks: libgpg-error0 (<< 1.32-1.1~)
 Replaces: libgpg-error0 (<< 1.32-1.1~)
 Enhances: libgpg-error0
-Filename: ./libgpg-error-l10n_1.61-5_all.deb
-Size: 118916
-MD5sum: 8a1110f6cc915b2d2f793e415f5d3c86
-SHA1: 25cfeb45a6aba54efbd4dd05f03f919cf97b55cf
-SHA256: cfc7f96a83f85f5e319316fc9782f72205006a296c47aab0d7c72f1bca2ad22f
-SHA512: 610289350986ad34e424abb73baef258fcfabdaf3133c058c1a5c1db041d3211ba7d9a8bb288204f3081e05db837415c527778f0283baad10a6641598642f9c3
+Filename: ./libgpg-error-l10n_1.62-2_all.deb
+Size: 119312
+MD5sum: 6c28456448fce27278b7361d6db1e590
+SHA1: ad8e8be4695af770a9f317d646cdf4903484a856
+SHA256: 01e5e27ee25beae3c2dfa4f715edbc22627e829963e951ff03e945b58d706913
+SHA512: 577c50b3d18ce14628a6ed636e1dc91e6b81033541ff0afada9f6544283ab6bfbe78c48f1074747dc79d77d97ac9a53728ddc94995b56d18d535050aa549b301
 Homepage: https://www.gnupg.org/related_software/libgpg-error/
 Description: library of error values and messages in GnuPG (localization files)
  Library that defines common error values, messages, and common
@@ -23745,7 +23745,7 @@ Description: library of error values and messages in GnuPG (localization files)
 
 Package: libgpg-error0
 Architecture: amd64
-Version: 1.61-5
+Version: 1.62-2
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -23754,12 +23754,12 @@ Maintainer: Debian GnuPG Maintainers <pkg-gnupg-maint@lists.alioth.debian.org>
 Installed-Size: 223
 Depends: libc6 (>= 2.38)
 Recommends: libgpg-error-l10n
-Filename: ./libgpg-error0_1.61-5_amd64.deb
-Size: 93060
-MD5sum: 140c331defcdef13939da0d7ef0c8436
-SHA1: 1b30bbcd25892b5cbcc03458a96f2ec15fd3966a
-SHA256: ef307016953fca2d257786cb323ad7c3b8b84fe9e17a64c9adeaae5d5a434d30
-SHA512: f55afed7d685de4d25299984d2626ee382f5a27ba71d08efd151ecc9112a92173798ef36311e688e8648205ebd74f5cf8c272ce9f077dd2f34747eea9a6aaf66
+Filename: ./libgpg-error0_1.62-2_amd64.deb
+Size: 93520
+MD5sum: 5a70b230cb0f23f00243ddadccfb1245
+SHA1: 09b895a89bd864e75bc2c813412f7630708270ef
+SHA256: 138f10e58e2e81b5177d96f1e6cd410093322e40124864529776e2fe14047ec7
+SHA512: 46ed9c7df38c16c3b4ce151f215a01c23c015e70b5376e2a0e62c6aabe6d81409b9a30d51306e7b2d72fc099d9d22ae17f1a324c29e56d93c24ff2c773656b60
 Homepage: https://www.gnupg.org/related_software/libgpg-error/
 Description: GnuPG development runtime library
  Library that defines common error values, messages, and common
@@ -24708,20 +24708,20 @@ Description: common files for the GTK+ syntax highlighting widget
 
 Package: libgtksourceview-5-0
 Architecture: amd64
-Version: 5.22.0-2
+Version: 5.22.1-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gtksourceview5
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 3158
-Depends: libgtksourceview-5-common (>= 5.22.0), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libfontconfig1 (>= 2.12.6), libfribidi0 (>= 0.19.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.17.1), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.18.0), libpangoft2-1.0-0 (>= 1.37.2), libpcre2-8-0 (>= 10.47), libxml2-16 (>= 2.14.1)
-Filename: ./libgtksourceview-5-0_5.22.0-2_amd64.deb
-Size: 604080
-MD5sum: 3f81e2fe05c9305459aaa2bf9dbe1943
-SHA1: efa654720ee5b59a59cbbb35e1bed66d67c43e63
-SHA256: 6008215059906806d8945a1906775c89a989d146ebeaabf66187999dff68182b
-SHA512: 78321098eac19030bd077d975c2f0fefdadf8f5e02a670d463b18c2852d3168bc250618a6e2a2ae8cc341b5ac88482d7859741b6d1610cdef62e1e6988d2f594
+Installed-Size: 3162
+Depends: libgtksourceview-5-common (>= 5.22.1), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libfontconfig1 (>= 2.12.6), libfribidi0 (>= 0.19.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.17.1), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.18.0), libpangoft2-1.0-0 (>= 1.37.2), libpcre2-8-0 (>= 10.47), libxml2-16 (>= 2.14.1)
+Filename: ./libgtksourceview-5-0_5.22.1-1_amd64.deb
+Size: 606128
+MD5sum: 998011fe314fb041340b78cb9470c8d5
+SHA1: 9f332c41bfc1022b0e5e5f83fab0b459e7d8dc12
+SHA256: e367f8b6a974f65e9c58078fc3eefc5d6cf793afee793751dcb77c33331c85d2
+SHA512: c2561e607894e91b09b3a8ec33f7c675237895a257b53734771b42d9ece59e25620cc721b79f8d4b9a3487491b795025b4049c5895fd1e7fef19229434da4444
 Homepage: https://gitlab.gnome.org/GNOME/gtksourceview
 Description: shared libraries for the GTK 4 syntax highlighting widget
  GtkSourceView is a text widget that extends the standard GTK 4 text widget
@@ -24733,19 +24733,19 @@ Description: shared libraries for the GTK 4 syntax highlighting widget
 
 Package: libgtksourceview-5-common
 Architecture: all
-Version: 5.22.0-2
+Version: 5.22.1-1
 Multi-Arch: foreign
 Priority: optional
 Section: libs
 Source: gtksourceview5
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 1807
-Filename: ./libgtksourceview-5-common_5.22.0-2_all.deb
-Size: 277408
-MD5sum: 60e14d2054facf987ecf399960b22e19
-SHA1: 1d68a8fa75ad050460112f51a11e42434abd38ec
-SHA256: 813caabcef407eead5754db636e7e97c77375edbcf1879408a34c9c7b0e5b2bc
-SHA512: 726e6b8b7252f9519cbbc2a47a90cff0813b43f538e4aa84891ed2bd05c5374d33afc5ee25a6b00b36563290581b7cf31ef0bc80eaaf1a594c81fc650d82a81d
+Installed-Size: 1788
+Filename: ./libgtksourceview-5-common_5.22.1-1_all.deb
+Size: 272376
+MD5sum: 3049efe1cdfedfa61ed29078baa43bc6
+SHA1: e78ea44336286a70856635ff62a23f1ae3e76b2e
+SHA256: 29b6d3fd88aa6a0500ba8b530447f07215df122699f43785811102ddfde62f63
+SHA512: 38162c87a66419e4d08ba837a390307642615c5fa7be79421d089b3eeaf443f79b2c596ef22f6764ab22b685496215a3eb101e71aa9722dab5f27ce799518173
 Homepage: https://gitlab.gnome.org/GNOME/gtksourceview
 Description: common files for the GTK 4 syntax highlighting widget
  GtkSourceView is a text widget that extends the standard GTK 4 text widget
