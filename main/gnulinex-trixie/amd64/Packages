@@ -2068,20 +2068,20 @@ Description: transitional dummy package for fonts-culmus
 
 Package: dbus-bin
 Architecture: amd64
-Version: 1.16.4-1
+Version: 1.16.6-2
 Multi-Arch: foreign
 Priority: optional
 Section: admin
 Source: dbus
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
 Installed-Size: 190
-Depends: libc6 (>= 2.38), libdbus-1-3 (= 1.16.4-1)
-Filename: ./dbus-bin_1.16.4-1_amd64.deb
-Size: 78624
-MD5sum: 05ebb5bb7ece5b2c3ae8bb47f3c88ae5
-SHA1: ffc6c5e58f5ca38fd036e8f398dfc3379f0e6af7
-SHA256: f0c4bc5bde8e42449c1eb0fe0803db09c3da51b9495190f7650aa627473509c4
-SHA512: 236d9119cce91cba5daf8a44f8c853379479f49ebc2419d87f5fa9bb4b41791d1391e510805550b5a2210792e868e9f1c9e71ceb3bd3ed9ac451107a7c9108b5
+Depends: libc6 (>= 2.38), libdbus-1-3 (= 1.16.6-2)
+Filename: ./dbus-bin_1.16.6-2_amd64.deb
+Size: 79856
+MD5sum: dbfda65b44acbf27f4feb776f679e712
+SHA1: e79652e4997b332080af46ec6cd2586e860035f1
+SHA256: 163fd27864b94ce90b442608334742fc8e7604eeccabe4e9752509e68865e653
+SHA512: 5fbd1d40243fe83ed58d9550b3ba510b16f7cf8a127dc85be8d57a3725db871c2df5ec7c1eec5db0241a7a4abc93d5c4883e5d207bb2cf368569c03c2ec43361
 Homepage: https://dbus.freedesktop.org/
 Description: simple interprocess messaging system (command line utilities)
  D-Bus is a message bus, used for sending messages between applications.
@@ -2120,20 +2120,20 @@ Description: Linux D-Bus Message Broker
 
 Package: dbus-daemon
 Architecture: amd64
-Version: 1.16.4-1
+Version: 1.16.6-2
 Multi-Arch: foreign
 Priority: optional
 Section: admin
 Source: dbus
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
 Installed-Size: 365
-Depends: dbus-bin (= 1.16.4-1), dbus-session-bus-common (>= 1.16.4-1), libapparmor1 (>= 2.8.94), libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libdbus-1-3 (= 1.16.4-1), libexpat1 (>= 2.9.0), libselinux1 (>= 3.1~), libsystemd0
-Filename: ./dbus-daemon_1.16.4-1_amd64.deb
-Size: 164716
-MD5sum: 2c27a93a7d93b85b49c4564281b95d8e
-SHA1: 49c75c81838e5166e9546c985ec8ca75c467ad66
-SHA256: 7355f298c608ad714a8355fa920da075c56f4eaf04ca6da2e02d95133693af93
-SHA512: 89f3ed3a38f97283914523ba731a8b3a634db3bf59c5b0299bb38500ceb234fe4b7992d78a88cd84dc960db09bf3350f5b9c4bf2117f5ee70070b1001abeeb7f
+Depends: dbus-bin (= 1.16.6-2), dbus-session-bus-common (>= 1.16.6-2), libapparmor1 (>= 2.8.94), libaudit1 (>= 1:2.2.1), libc6 (>= 2.34), libcap-ng0 (>= 0.7.9), libdbus-1-3 (= 1.16.6-2), libexpat1 (>= 2.9.0), libselinux1 (>= 3.1~), libsystemd0
+Filename: ./dbus-daemon_1.16.6-2_amd64.deb
+Size: 166048
+MD5sum: 1384d9233e14066ead994d7dc14942e9
+SHA1: ddd31f6cdab8ed76baf342d7b446e00806f2a0c1
+SHA256: 7b58eecc130dd2584b4c3df37c54ce8b689fd4b74e5c60cd0104ed1d36b684a4
+SHA512: ce8e45d8dbe3ca81d5a0960c43b1124d0a9c7bf6ab717f11817ae72b6e923f833ccc99cbba88b1cf5f5df6e9c8c9bae12b073a2dbfa68e6a16bcb28a672f9a19
 Homepage: https://dbus.freedesktop.org/
 Description: simple interprocess messaging system (reference message bus)
  D-Bus is a message bus, used for sending messages between applications.
@@ -2152,19 +2152,19 @@ Commands: dbus-daemon, dbus-run-session
 
 Package: dbus-session-bus-common
 Architecture: all
-Version: 1.16.4-1
+Version: 1.16.6-2
 Multi-Arch: foreign
 Priority: optional
 Section: admin
 Source: dbus
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
 Installed-Size: 80
-Filename: ./dbus-session-bus-common_1.16.4-1_all.deb
-Size: 51012
-MD5sum: fa2906ce088e8ac76067422a7f9d7bd2
-SHA1: 3397a7b7cf02c332ec669cc1f24f0932a74e6c3c
-SHA256: 64db7fff305f062bf33b535126f2441c8336634c393007d1abd85e7228ec8c1e
-SHA512: 7c16c64797abe90ac8d2a87b3ba64e67170d7f667d68ab52b80d985af61485c453950e69720bf2ba59602b52cde6b94874840e933db953388c587b95c4752834
+Filename: ./dbus-session-bus-common_1.16.6-2_all.deb
+Size: 52228
+MD5sum: af38387b213b7d6b9ecc11b3faf7a5b9
+SHA1: a88063751b6f797042dcc778d0e58e6cac4f420e
+SHA256: b05312eb3458808f9f1383c0ea1e18290c2edcb4f7042bea586718722584aab6
+SHA512: 937c10ada23917737cfbc7af3f1cd6e4015fe95a53330b08ea5c4edfe9e4673cb9869fdf32c5a61239aed15bd21874d693cf1cb5db6d2f0664439b687ee13608
 Homepage: https://dbus.freedesktop.org/
 Description: simple interprocess messaging system (session bus configuration)
  D-Bus is a message bus, used for sending messages between applications.
@@ -2183,7 +2183,7 @@ Description: simple interprocess messaging system (session bus configuration)
 
 Package: dbus-system-bus-common
 Architecture: all
-Version: 1.16.4-1
+Version: 1.16.6-2
 Multi-Arch: foreign
 Priority: optional
 Section: admin
@@ -2191,12 +2191,12 @@ Source: dbus
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
 Installed-Size: 91
 Depends: systemd | systemd-standalone-sysusers | systemd-sysusers
-Filename: ./dbus-system-bus-common_1.16.4-1_all.deb
-Size: 52024
-MD5sum: 9086e65f79de356b29b5e5f17e12335e
-SHA1: eed0020b25347daea626e1ff40dc124ddff0061e
-SHA256: b2c774621c94593920e878a2d7ad8d29516724e87a8ff2594b704d201390bffe
-SHA512: d72b9c443c6b7273530777af7b28adda60419787c7d17da85763ff639b177e68eea843e49609c8e13c4669c87f90d7aadadad625ee47581ac9c916da84c04ecc
+Filename: ./dbus-system-bus-common_1.16.6-2_all.deb
+Size: 53240
+MD5sum: 97625aa6c4157ff63813887be0756e96
+SHA1: cb4c12d874f26eb97f64cb7033d4fe26ea969762
+SHA256: 5113214903eb1977ff5b27409effd51e742f052317f9c78274d98c2e3c2cf25d
+SHA512: 612e336b806a9fdd34bb54b63256ef42e457e63c5b269abd36bc26dbf67b46ec6bc6ba1cbedfe3d5fb308738e738033f7198be3a3477e243147ab2da6e56834f
 Homepage: https://dbus.freedesktop.org/
 Description: simple interprocess messaging system (system bus configuration)
  D-Bus is a message bus, used for sending messages between applications.
@@ -2217,7 +2217,7 @@ Description: simple interprocess messaging system (system bus configuration)
 
 Package: dbus-x11
 Architecture: amd64
-Version: 1.16.4-1
+Version: 1.16.6-2
 Multi-Arch: foreign
 Priority: optional
 Section: x11
@@ -2225,13 +2225,13 @@ Source: dbus
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
 Installed-Size: 115
 Provides: dbus-session-bus
-Depends: dbus-bin (= 1.16.4-1), dbus-daemon (= 1.16.4-1), dbus-session-bus-common (>= 1.16.4-1), libc6 (>= 2.38), libdbus-1-3 (= 1.16.4-1), libx11-6
-Filename: ./dbus-x11_1.16.4-1_amd64.deb
-Size: 64156
-MD5sum: fa9d97ce56f674bfdde4a3be7b4bb723
-SHA1: bd6151b1d9c68f2639e2eb7f3845c3472e8b88e3
-SHA256: a9b9d2e931a0c394e56d94119920335c22b4eb79b5edb45695f949526372ea35
-SHA512: 70f8498b104b58aad0f877582695df3dec71a3571b40a6296381d3caeee4df51216badc1b1595d91c7913a5f1827e835b4fb2636da290743ea95cafefa4d4beb
+Depends: dbus-bin (= 1.16.6-2), dbus-daemon (= 1.16.6-2), dbus-session-bus-common (>= 1.16.6-2), libc6 (>= 2.38), libdbus-1-3 (= 1.16.6-2), libx11-6
+Filename: ./dbus-x11_1.16.6-2_amd64.deb
+Size: 65384
+MD5sum: 8b4b6a1f69fd4b3fc353f1a25ec92332
+SHA1: de931428ed310ca6a7e920fbd09b567d09d9f06a
+SHA256: a796f83493cf78c36359f891243310441e3b28d0e67c0799f858db09aef59fef
+SHA512: 69017e677ca1af0b5ee38999ba645d4c063ceae5a662187bed25b03b6c36ac05fb6624e091337eb3c340bf9b67bb66cf1f8a74892f231245355e14a19ea08bdc
 Homepage: https://dbus.freedesktop.org/
 Description: simple interprocess messaging system (deprecated X11 integration)
  D-Bus is a message bus, used for sending messages between applications.
@@ -2248,21 +2248,21 @@ Commands: dbus-launch
 
 Package: dbus
 Architecture: amd64
-Version: 1.16.4-1
+Version: 1.16.6-2
 Multi-Arch: foreign
 Priority: standard
 Section: admin
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
 Installed-Size: 153
-Provides: dbus-system-bus (= 1.16.4-1), default-dbus-system-bus
-Depends: dbus-bin (= 1.16.4-1), dbus-daemon (= 1.16.4-1), dbus-system-bus-common (>= 1.16.4-1), libc6 (>= 2.34), libdbus-1-3 (= 1.16.4-1), libexpat1 (>= 2.9.0), libsystemd0
+Provides: dbus-system-bus (= 1.16.6-2), default-dbus-system-bus
+Depends: dbus-bin (= 1.16.6-2), dbus-daemon (= 1.16.6-2), dbus-system-bus-common (>= 1.16.6-2), libc6 (>= 2.34), libdbus-1-3 (= 1.16.6-2), libexpat1 (>= 2.9.0), libsystemd0
 Suggests: default-dbus-session-bus | dbus-session-bus
-Filename: ./dbus_1.16.4-1_amd64.deb
-Size: 70892
-MD5sum: 90406304ec4db9ba305f72b5867dab86
-SHA1: e6f21c0373a2dd3890776777e6662bd20aa54b62
-SHA256: eb6673e051532c48e0bfad84468c5fff7072d47038128b2c37c46583133552db
-SHA512: 2c164bd8bf82af33dea99c9f32e7a265f719b507d61bb33acf6bab66571e5a9cad7817a13c0518461393abc9c7c5f8d21c5acfe44a86ae3f388bfd86f9cbf9ad
+Filename: ./dbus_1.16.6-2_amd64.deb
+Size: 72064
+MD5sum: c585e735a1ac7896a0518c8ac226271e
+SHA1: 1a9f386ed318d628dcc89be4ac9408a440dea6a5
+SHA256: d59a18c75fa00b1486c90758b91f63464c07a3b9c438c702d9999d52a42ab043
+SHA512: 70ca59c1c0749c4d8ce31eaca87fe27e2ce86f2fed20947cecbc67ec5666b372ede00f7efd404638ec8f4992bf1dd2c6a17df3fb5dfe23d9be9873292741591f
 Homepage: https://dbus.freedesktop.org/
 Description: simple interprocess messaging system (system message bus)
  D-Bus is a message bus, used for sending messages between applications.
@@ -8261,21 +8261,21 @@ Description: GObject introspection data for the GStreamer libraries from the "ba
 
 Package: gir1.2-gst-plugins-base-1.0
 Architecture: amd64
-Version: 1.28.9-1
+Version: 1.28.10-1
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: gst-plugins-base1.0
 Maintainer: Maintainers of GStreamer packages <gst-plugins-base1.0@packages.debian.org>
-Installed-Size: 564
-Provides: gir1.2-gstallocators-1.0 (= 1.28.9-1), gir1.2-gstapp-1.0 (= 1.28.9-1), gir1.2-gstaudio-1.0 (= 1.28.9-1), gir1.2-gstgl-1.0 (= 1.28.9-1), gir1.2-gstglegl-1.0 (= 1.28.9-1), gir1.2-gstglwayland-1.0 (= 1.28.9-1), gir1.2-gstglx11-1.0 (= 1.28.9-1), gir1.2-gstpbutils-1.0 (= 1.28.9-1), gir1.2-gstrtp-1.0 (= 1.28.9-1), gir1.2-gstrtsp-1.0 (= 1.28.9-1), gir1.2-gstsdp-1.0 (= 1.28.9-1), gir1.2-gsttag-1.0 (= 1.28.9-1), gir1.2-gstvideo-1.0 (= 1.28.9-1)
+Installed-Size: 569
+Provides: gir1.2-gstallocators-1.0 (= 1.28.10-1), gir1.2-gstapp-1.0 (= 1.28.10-1), gir1.2-gstaudio-1.0 (= 1.28.10-1), gir1.2-gstgl-1.0 (= 1.28.10-1), gir1.2-gstglegl-1.0 (= 1.28.10-1), gir1.2-gstglwayland-1.0 (= 1.28.10-1), gir1.2-gstglx11-1.0 (= 1.28.10-1), gir1.2-gstpbutils-1.0 (= 1.28.10-1), gir1.2-gstrtp-1.0 (= 1.28.10-1), gir1.2-gstrtsp-1.0 (= 1.28.10-1), gir1.2-gstsdp-1.0 (= 1.28.10-1), gir1.2-gsttag-1.0 (= 1.28.10-1), gir1.2-gstvideo-1.0 (= 1.28.10-1)
 Depends: gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gmodule-2.0, gir1.2-gobject-2.0, gir1.2-gst-1.0 (>= 1.28.3), gir1.2-gstbase-1.0 (>= 1.28.3), libgstreamer-gl1.0-0 (>= 1.27.2), libgstreamer-plugins-base1.0-0 (>= 1.27.50)
-Filename: ./gir1.2-gst-plugins-base-1.0_1.28.9-1_amd64.deb
-Size: 175088
-MD5sum: 0d3c4e48b6b0f7123aa152686905dc68
-SHA1: 2ed01a1eda47790023b046278093d97f045b8bc9
-SHA256: 1fc5c40745c3afe3fab3b54b3b0982ff5b97d5478cfa70be874dd20addcf65bc
-SHA512: 0fb40d17584e09c19097d7817d39525f7ba2bd9e94282a15cb8ae0ce3019ea2479e3e1863985100862895197607836b20289099a8b9d5372986cdd6178212f80
+Filename: ./gir1.2-gst-plugins-base-1.0_1.28.10-1_amd64.deb
+Size: 179848
+MD5sum: 5f3f6fb316fe7a0f73a3fb942095108c
+SHA1: ae0306ae5dd064508c737a0a22b2e533bf0d6d09
+SHA256: 21da093b273918fc80b44d39fc27e8d670c5e441c0a57f9f59193c82a77870b4
+SHA512: fb71370f8468a5be502e23cf0b77693171521bd444392ac76d9d70c4a2fc9cdbbe2d2cab3ed30e41fc3a941887ed7557f7c352e18bc95aa164ce26ef2c9f7e6b
 Homepage: https://gstreamer.freedesktop.org
 Description: GObject introspection data for the GStreamer Plugins Base library
  This package contains introspection data for the GStreamer Plugins Base
@@ -8293,21 +8293,21 @@ Description: GObject introspection data for the GStreamer Plugins Base library
 
 Package: gir1.2-gstreamer-1.0
 Architecture: amd64
-Version: 1.28.9-1
+Version: 1.28.10-1
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: gstreamer1.0
 Maintainer: Maintainers of GStreamer packages <gstreamer1.0@packages.debian.org>
-Installed-Size: 435
-Provides: gir1.2-gst-1.0 (= 1.28.9-1), gir1.2-gstbase-1.0 (= 1.28.9-1), gir1.2-gstcheck-1.0 (= 1.28.9-1), gir1.2-gstcontroller-1.0 (= 1.28.9-1), gir1.2-gstnet-1.0 (= 1.28.9-1)
+Installed-Size: 438
+Provides: gir1.2-gst-1.0 (= 1.28.10-1), gir1.2-gstbase-1.0 (= 1.28.10-1), gir1.2-gstcheck-1.0 (= 1.28.10-1), gir1.2-gstcontroller-1.0 (= 1.28.10-1), gir1.2-gstnet-1.0 (= 1.28.10-1)
 Depends: gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gmodule-2.0, gir1.2-gobject-2.0, libgstreamer1.0-0 (>= 1.28.3)
-Filename: ./gir1.2-gstreamer-1.0_1.28.9-1_amd64.deb
-Size: 128460
-MD5sum: 3fcb24a0255f91a7c29258a2c2a19922
-SHA1: 73c4a0aa7a22dae481d439264d5c52bb5941c045
-SHA256: bc5e1dedab711c0610bda912844c7476702f440bded50af524d95e3e90f7d9d1
-SHA512: 05ec5f70df85f2657fbbd677169923f04e9984919e6f7c25357103a9540f6e02afb3df7c255a8247d11f13683bd1475536425072dcefac9a06d9f89a942d2933
+Filename: ./gir1.2-gstreamer-1.0_1.28.10-1_amd64.deb
+Size: 131232
+MD5sum: 3441290dc5671e14f27e5e37a2504666
+SHA1: 520fc2d343baacb9eb71b24030506c31fa30a80b
+SHA256: 5fa28e289613bade11e3535f760aab084b4d07fe1723f8047199c53299531e09
+SHA512: d9c621f4a355e0e9b62b2975d222529599b60a6c56cce532bf889e4c839e96da70879e5016ef454f9359792042ab389fe53bbd07869f393ca0a1b0c334348b15
 Homepage: https://gstreamer.freedesktop.org
 Description: GObject introspection data for the GStreamer library
  This package contains introspection data for the GStreamer streaming media
@@ -12273,23 +12273,23 @@ Description: GSettings desktop-wide schemas
 
 Package: gstreamer1.0-gl
 Architecture: amd64
-Version: 1.28.9-1
+Version: 1.28.10-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gst-plugins-base1.0
 Maintainer: Maintainers of GStreamer packages <gst-plugins-base1.0@packages.debian.org>
-Installed-Size: 494
+Installed-Size: 499
 Provides: gstreamer1.0-videosink, gstreamer1.0-videosource
 Depends: libc6 (>= 2.29), libglib2.0-0t64 (>= 2.80.0), libgraphene-1.0-0 (>= 1.5.4), libgstreamer-gl1.0-0 (>= 1.28.0), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.3), libjpeg62-turbo (>= 1.3.1), libpng16-16t64 (>= 1.6.46), libx11-6
 Breaks: gstreamer1.0-plugins-bad (<< 1.15.1)
 Replaces: gstreamer1.0-plugins-bad (<< 1.15.1)
-Filename: ./gstreamer1.0-gl_1.28.9-1_amd64.deb
-Size: 197468
-MD5sum: 601528eb5fb007c1677ce94cc4db6a72
-SHA1: 7e5d5a389c48ea7e7dac393debc8c7a2f6d310c1
-SHA256: 297d2ad9cb617d037ba6d85ab83964b7c1e74c738080380aaa26e6b7161c96e4
-SHA512: ab868c4b5a5170fe0e9541da8cfc131665052b886660a9826e82f7b1b60d73f905e5d7085dbd7ef802c5d58bf600e5fe24685b15a925ad66248c1905e26aeca9
+Filename: ./gstreamer1.0-gl_1.28.10-1_amd64.deb
+Size: 202204
+MD5sum: 5d25a690a6ce34435b836c860eb1a698
+SHA1: 17db20df9288b1e967d35a06f657f822e81d0c4a
+SHA256: 8fc407a3778a33329d447883a4c03e28a0054f8eaaff76111e182d44630999b7
+SHA512: eeefe615a9df73452a7bc070f91eaaa4032a5644e4c491fb1ccab1d7d09aceb9347b5d46bbf8d1430781b8872fc72ee9e1bb6fe24cbbd55749e31c98a5303e0f
 Homepage: https://gstreamer.freedesktop.org
 Description: GStreamer plugins for GL
  GStreamer is a streaming media framework, based on graphs of filters
@@ -12305,23 +12305,23 @@ Gstreamer-Version: 1.28
 
 Package: gstreamer1.0-gtk3
 Architecture: amd64
-Version: 1.28.9-1
+Version: 1.28.10-1
 Multi-Arch: same
 Priority: optional
 Section: graphics
 Source: gst-plugins-good1.0
 Maintainer: Maintainers of GStreamer packages <gst-plugins-good1.0@packages.debian.org>
-Installed-Size: 193
+Installed-Size: 203
 Provides: gstreamer1.0-videosink
 Depends: libc6 (>= 2.4), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.80.0), libgstreamer-gl1.0-0 (>= 1.28.0), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.0), libgtk-3-0t64 (>= 3.16.2)
 Breaks: gstreamer1.0-plugins-bad (<< 1.13.1)
 Replaces: gstreamer1.0-plugins-bad (<< 1.13.1)
-Filename: ./gstreamer1.0-gtk3_1.28.9-1_amd64.deb
-Size: 96548
-MD5sum: 162bad66af1a90ed4886ade1bad1f07f
-SHA1: b5ab8204a7ced589488d215c84b93dfd19159236
-SHA256: 4192ecb3e09421ab39ef9304c898970d5ca79cc65a1d870eb2f6dc3d68931d43
-SHA512: 099320fa92c114d581e80d2f3d30db598d9dfafa8b693f59ce49c3f9d0e711986ec7184aec6ac902f9259922d690fa98a4b29c3e267c387de2dc14e68e5c5ce5
+Filename: ./gstreamer1.0-gtk3_1.28.10-1_amd64.deb
+Size: 106832
+MD5sum: 4852aede34ef09aa27a68c89d9e29b3b
+SHA1: 22bfae877b333f1564d1a34f98b9602fda9f0039
+SHA256: 038e7843c34d74aee655dd16e8e6bc211a0e863724e0de028802c8b35a61023a
+SHA512: c4ed10c4f893485d6fe3ae6312aba771e55f9c9694b08f3325ea38df6cf25e5adaf6ded78caae0e5c653907222808d7ee6bd7f17afe46c10a65bdb05ca41f1e4
 Homepage: https://gstreamer.freedesktop.org
 Description: GStreamer plugin for GTK+3
  GStreamer is a streaming media framework, based on graphs of filters
@@ -12359,22 +12359,22 @@ Description: GStreamer GTK 4 sink elements - GStreamer plugin
 
 Package: gstreamer1.0-libcamera
 Architecture: amd64
-Version: 0.7.2-1
+Version: 0.8.0-4
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libcamera
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 250
-Depends: libc6 (>= 2.32), libcamera0.7 (>= 0.7.2), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.22.0), libgstreamer1.0-0 (>= 1.18.0), libstdc++6 (>= 13.1)
+Installed-Size: 264
+Depends: libc6 (>= 2.32), libcamera0.8 (>= 0.8.0), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.22.0), libgstreamer1.0-0 (>= 1.18.0), libstdc++6 (>= 13.1)
 Breaks: libcamera0 (<< 0.0.3-1~)
 Replaces: libcamera0 (<< 0.0.3-1~)
-Filename: ./gstreamer1.0-libcamera_0.7.2-1_amd64.deb
-Size: 68388
-MD5sum: b62d4e8e54a2cf7ca39a83cd3843eedd
-SHA1: 3833c0fa939d0eecfc16db724c181174c21af14b
-SHA256: 7fa7bd58e6097daa6b8d577d5a176666217e6f98a2bac7619d43382ad149cb18
-SHA512: 0471a9bbf9eec53bda6047a0dffea981041e76c0e411987ae38f06f8b2b0ccfec7479de87588f0c50f5cf744886493e57630a16339dad1d1027e481677283871
+Filename: ./gstreamer1.0-libcamera_0.8.0-4_amd64.deb
+Size: 71868
+MD5sum: 5e4c52af6d6dd09d8c8e124ba6e7639f
+SHA1: 92ccce12c9c94a43c43f101afe102e588e162f47
+SHA256: 9f67a6a780366405c8b86ea357046eeab0ff1484e00545fd6993f36b9fa587e6
+SHA512: f4fe1d51125d7ae980abe02de4a0cb3d862ecdcc3488bee1941a89e56c4d5fa5f62b541d9d83f506a0b06247fa324f4da93e05320d28289d0dc95c0237e3c2fd
 Homepage: https://libcamera.org/
 Description: complex camera support library (GStreamer plugin)
  libcamera is a complex camera support library which handles low-level
@@ -12412,20 +12412,20 @@ Description: GStreamer plugin to install codecs using PackageKit
 
 Package: gstreamer1.0-pipewire
 Architecture: amd64
-Version: 1.6.12-1
+Version: 1.6.12-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: pipewire
+Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 274
-Depends: pipewire (= 1.6.12-1), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.23.1), libgstreamer1.0-0 (>= 1.16.0), libpipewire-0.3-0t64 (= 1.6.12-1)
-Filename: ./gstreamer1.0-pipewire_1.6.12-1_amd64.deb
-Size: 93836
-MD5sum: dc014742dd003773d6c437a60dc3eeda
-SHA1: 96cb27a0989fd0d33fe76d9b57aeb06c5aae0bed
-SHA256: 1f6f039fc64c32513ef108f676dcecdfb5773080454de0e3a351d913ab3575ac
-SHA512: 77046256f4a09a33a5922e1e34ea678662f5ed0ab4c8a0710fc99c9141a2c4f1e5a1a72729a906e18afe9276f70c33c1518c6daef509db12e57431e333879ebd
+Installed-Size: 275
+Depends: pipewire (= 1.6.12-1+b1), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.23.1), libgstreamer1.0-0 (>= 1.16.0), libpipewire-0.3-0t64 (= 1.6.12-1+b1)
+Filename: ./gstreamer1.0-pipewire_1.6.12-1+b1_amd64.deb
+Size: 94156
+MD5sum: e5ee945c9bafe3b9cf6d20c7c3f3095c
+SHA1: 57d43e5f2648e529d5b36a02076dff496918cd3f
+SHA256: d6a683511e58309bb4f9947892403ca768db7fa7cfd689aa58e75f98be0fbab0
+SHA512: 45a057e3ce410bc6236cf605270f47e34bf3e52b63f042d64119ba48b565d0b0c771ed7f9c7355df50eed34f317c8d343047e7c2a2df0dd85cfe24df89284fe9
 Homepage: https://pipewire.org/
 Description: GStreamer 1.0 plugin for the PipeWire multimedia server
  PipeWire is a server and user space API to deal with multimedia
@@ -12482,24 +12482,24 @@ Gstreamer-Version: 1.28
 
 Package: gstreamer1.0-plugins-base
 Architecture: amd64
-Version: 1.28.9-1
+Version: 1.28.10-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gst-plugins-base1.0
 Maintainer: Maintainers of GStreamer packages <gst-plugins-base1.0@packages.debian.org>
-Installed-Size: 2700
+Installed-Size: 2705
 Provides: gstreamer1.0-audiosource, gstreamer1.0-videosource
 Depends: libc6 (>= 2.33), libcdparanoia0 (>= 3.10.2+debian), libglib2.0-0t64 (>= 2.81.1), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.3), libogg0 (>= 1.0rc3), libopus0 (>= 1.1), liborc-0.4-0t64 (>= 1:0.4.34), libtheoradec2 (>= 1.2), libtheoraenc2 (>= 1.2), libvisual-0.4-0 (>= 0.4.0), libvorbis0a (>= 1.3.1), libvorbisenc2 (>= 1.3.1)
 Suggests: gvfs
 Breaks: gstreamer1.0-plugins-bad (<< 1.15.1)
 Replaces: gstreamer1.0-plugins-bad (<< 1.15.1)
-Filename: ./gstreamer1.0-plugins-base_1.28.9-1_amd64.deb
-Size: 831508
-MD5sum: bfdab4eeeca414d6f6de307c3f020de9
-SHA1: 83685a37628798cec9d59354eb7a5da433cd16c5
-SHA256: a738e4a77949798755ef190fc12b487907654ac0135c9aa89a5253f6a2475f2e
-SHA512: bd4843182e612937372d93f01c74ebcb08fcd186e17f238b81d66a4c88747ca5ef2fc7431e9cb207a6000082080ff0bebd27a112b803f50c7ef6c2a87ab76338
+Filename: ./gstreamer1.0-plugins-base_1.28.10-1_amd64.deb
+Size: 837344
+MD5sum: 2a90ac1b1669f4f852594dc1375f712c
+SHA1: 942a33a7f42c8227c99997b3a5fcf11535f97b54
+SHA256: 0866a03a18907c29b5053a10304a03cb6f5726fecc91b592e01a14d7355a42dc
+SHA512: e616639b6295b11558cb2207193b3402ce9f1218de281bd9cd08bb7ff30e8f72002e2abec0c98b5083fef0e58bbc002984be1d051024b2b79aecf3ce9f8e86f8
 Homepage: https://gstreamer.freedesktop.org
 Description: GStreamer plugins from the "base" set
  GStreamer is a streaming media framework, based on graphs of filters
@@ -12520,24 +12520,24 @@ Gstreamer-Version: 1.28
 
 Package: gstreamer1.0-plugins-good
 Architecture: amd64
-Version: 1.28.9-1
+Version: 1.28.10-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gst-plugins-good1.0
 Maintainer: Maintainers of GStreamer packages <gst-plugins-good1.0@packages.debian.org>
-Installed-Size: 8430
+Installed-Size: 8440
 Provides: gstreamer1.0-audiosink, gstreamer1.0-audiosource, gstreamer1.0-videosink, gstreamer1.0-videosource, gstreamer1.0-visualization
 Depends: libaa1 (>= 1.4p5), libbz2-1.0, libc6 (>= 2.34), libcaca0 (>= 0.99.beta20), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.10.0), libdv4t64 (>= 1.0.0), libflac14 (>= 1.5.0), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.81.1), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.0), libgudev-1.0-0 (>= 147), libjpeg62-turbo (>= 1.3.1), libmp3lame0 (>= 3.100), libmpg123-0t64 (>= 1.32.3), libopencore-amrnb0 (>= 0.1.6), libopencore-amrwb0 (>= 0.1.6), liborc-0.4-0t64 (>= 1:0.4.34), libpng16-16t64 (>= 1.6.46), libpulse0 (>= 12.99.2), libshout3 (>= 2.4.6), libspeex1 (>= 1.2~), libssl3t64 (>= 3.0.0), libstdc++6 (>= 5), libtag2 (>= 2.0), libtwolame0 (>= 0.3.10), libv4l-0t64 (>= 0.5.0), libvpx12 (>= 1.16.0), libwavpack1 (>= 4.60), libx11-6, libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxml2-16 (>= 2.14.1), libxtst6 (>= 2:1.2.6), zlib1g (>= 1:1.1.4), gstreamer1.0-plugins-base (>= 1.28.0), libsoup-3.0-0
 Recommends: gstreamer1.0-x
 Breaks: gstreamer1.0-plugins-bad (<< 1.15.1), gstreamer1.0-plugins-ugly (<< 1.24), gstreamer1.0-pulseaudio (<< 1.18.0), libv4l-0 (<< 1.26.1-4~), libv4lconvert0 (<< 1.26.1-4~)
 Replaces: gstreamer1.0-plugins-bad (<< 1.15.1), gstreamer1.0-plugins-ugly (<< 1.24), gstreamer1.0-pulseaudio (<< 1.18.0)
-Filename: ./gstreamer1.0-plugins-good_1.28.9-1_amd64.deb
-Size: 2492796
-MD5sum: 6429dfcbc0e8f0f91e483702e4759d0b
-SHA1: 7fa1242ed8eea7d39cbce89d6df3b6c67e8520f4
-SHA256: 634b8112eca908100b36775b9031f51cc9319719e4fa59b18046c52b2c90fa45
-SHA512: bd1f614ad6c0a00c1519fc1e8bc4fb0f12fe6aee24b7f7efe599a55ab84457c5dbb499c66f013f4092c470b577967f6c155c3506aaf862859e227451e96bf869
+Filename: ./gstreamer1.0-plugins-good_1.28.10-1_amd64.deb
+Size: 2505236
+MD5sum: 0fb81fd8ec262bc4bce1590a3a110178
+SHA1: 4efc93532af103bf2b49f3f6018182d6e3e81cfb
+SHA256: e10cdc492a44e4e04ac33d1caba0f554ca35597ad96e533eda6c77b7a6ef47d1
+SHA512: dc488c7934e434ab023c14e88c5bc005301cfe1be0337115d8be0e30d85d9779efa518888544bd9397892dc7f0fa67850c813f5026198fdd9d9b922dc372ca3f
 Homepage: https://gstreamer.freedesktop.org
 Description: GStreamer plugins from the "good" set
  GStreamer is a streaming media framework, based on graphs of filters
@@ -12558,21 +12558,21 @@ Gstreamer-Version: 1.28
 
 Package: gstreamer1.0-x
 Architecture: amd64
-Version: 1.28.9-1
+Version: 1.28.10-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gst-plugins-base1.0
 Maintainer: Maintainers of GStreamer packages <gst-plugins-base1.0@packages.debian.org>
-Installed-Size: 391
+Installed-Size: 396
 Provides: gstreamer1.0-videosink
 Depends: libc6 (>= 2.14), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.3), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.22), libx11-6 (>= 2:1.2.99.901), libxext6, libxi6 (>= 2:1.2.99.4), libxv1 (>= 2:1.0.13)
-Filename: ./gstreamer1.0-x_1.28.9-1_amd64.deb
-Size: 160340
-MD5sum: 206a43eb25f89c22f28d63051b1d84f2
-SHA1: cf85e944f9cb899d1019698a7ecaf5ebd7f47f37
-SHA256: c99f6f132212e946fc30fda21050ffbb695fc05089abcc22e8db991fcd5a1dd3
-SHA512: ee34b6e7cb09cb8ab5e093f856cc1e772670efee47d828fc933b6c54f845abe137248b0c57f8d4824ac2a88ca120a442c79ea165eae8a9092ec3f13777c143bf
+Filename: ./gstreamer1.0-x_1.28.10-1_amd64.deb
+Size: 164916
+MD5sum: 339f1ca91e483d14e2ea77c95cf368f2
+SHA1: f3cdb7f6913aa79fd60e5ca94e5f66ffedb4b8d9
+SHA256: c3b2819def026286975dfe12dba37dd4b4d83581a5165ab9d416f35ca4ef6aa8
+SHA512: 20519ffd3bd0858052dd24f0e9bf9df89130e1b29f2c2e1ea65fe355d19b1f2c6d1e5b1c6b79f3a0fb4b8f79e2552f7847b40b5b850d85a9cbed052aa4e8c767
 Homepage: https://gstreamer.freedesktop.org
 Description: GStreamer plugins for X11 and Pango
  GStreamer is a streaming media framework, based on graphs of filters
@@ -17611,22 +17611,22 @@ Description: Evolution MIME message handling library
 
 Package: libcamera-ipa
 Architecture: amd64
-Version: 0.7.2-1
+Version: 0.8.0-4
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libcamera
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 823
-Depends: libc6 (>= 2.38), libcamera0.7 (>= 0.7.2), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Installed-Size: 1125
+Depends: libc6 (>= 2.38), libcamera0.8 (>= 0.8.0), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Breaks: libcamera0 (<< 0.0.3-1~)
 Replaces: libcamera0 (<< 0.0.3-1~)
-Filename: ./libcamera-ipa_0.7.2-1_amd64.deb
-Size: 170064
-MD5sum: f13025fb9a922cc72986b49dc419cccf
-SHA1: a9f627747aa3df9c5985ce4bf6b34034f2ce86f2
-SHA256: c7f29e2496544550a4f1f9129194aa7fea14b0fd63d62fba0eec7d51448f360a
-SHA512: 2a22dffe10fcba330e20c5a1e4782fe641f54fbd6eeafb10ff5ebd9714cea579bb6c71b1055a98df3f6d411f1da6675358e448216f7ca9409d4b20a0f500bf6b
+Filename: ./libcamera-ipa_0.8.0-4_amd64.deb
+Size: 235636
+MD5sum: 7928e18ec6129fdb7f22c0981be8e67e
+SHA1: 19bfb341e051b0c0921ce6fadb18e4b6c5686853
+SHA256: 112fa021547eba782e191535b8298bbf9ef6ed81f8d3b01d98c49f049550cb59
+SHA512: 63dd0a8c44cf42f634e2e5f344981914150ee7a3ff05656cbc62e0dd9703b7a3a7e96d25cb95421c360288db66de6241b7f92fa6606fe92e26d7fd9f53fc08b0
 Homepage: https://libcamera.org/
 Description: complex camera support library (IPA modules)
  libcamera is a complex camera support library which handles low-level
@@ -17880,20 +17880,20 @@ Description: library to read digital audio CDs with error correction
 
 Package: libcdr-0.1-1
 Architecture: amd64
-Version: 0.1.9-1
+Version: 0.1.11-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libcdr
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 789
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), liblcms2-2 (>= 2.2+git20110628), librevenge-0.0-0, libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4)
-Filename: ./libcdr-0.1-1_0.1.9-1_amd64.deb
-Size: 412460
-MD5sum: efefcfa2fb75e127f8f89e83d83bc8af
-SHA1: 82bd769ad478841d8da14775a7dd4b49c16d4ef0
-SHA256: 0714ef2e105dd6643a9c925ddd723d22a78c0caeb0ea21d540d38d512b926760
-SHA512: 021f49a2a62a11112c256393b976a89b1424afb47d95f0ec52bf72b454c0a49b905e5bbeb6bef6c6b2055011d1aa2091c2615a0f9a58aa445e57a51176c368f7
+Installed-Size: 880
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), liblcms2-2 (>= 2.2+git20110628), librevenge-0.0-0 (>= 0.0.7), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4)
+Filename: ./libcdr-0.1-1_0.1.11-1_amd64.deb
+Size: 468576
+MD5sum: 613caa97c19129dce18f50ff66155ec9
+SHA1: 81a8cf55720f845d00a38d2d310e6d413ed7d21d
+SHA256: e96d086f724cfa95381a0d1de083ba3a87462f6f9a1b0502258223a92113d653
+SHA512: 0a46ebb602d81bad4d0ad6a606affcfb7c46a8127ef40bdcf037d8dff4fbe87b0ac1e812ae35815508ed9f93cca4bc5d4b8d887ea224699620bb7ede36291914
 Homepage: http://freedesktop.org/wiki/Software/libcdr
 Description: library for reading and converting Corel DRAW files
  libcdr is a library and a set of tools for reading and converting binary files
@@ -18599,7 +18599,7 @@ Description: Double-array trie library
 
 Package: libdbus-1-3
 Architecture: amd64
-Version: 1.16.4-1
+Version: 1.16.6-2
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -18607,12 +18607,12 @@ Source: dbus
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
 Installed-Size: 465
 Depends: libc6 (>= 2.38), libsystemd0
-Filename: ./libdbus-1-3_1.16.4-1_amd64.deb
-Size: 186516
-MD5sum: cfca3558b78767573444479f0a976438
-SHA1: 0afd24b30c3bc80cafee690ef523df68b21aa634
-SHA256: 9d82a327a0ee19386e8ec7262791441e07c725e1beb17f5894213c52f9bbfcf9
-SHA512: 702cd34adb5d4e31e40d102bab18b27d83ebcc7d24b4d04f57278eaced0c828d7dfc613dc3768c1bc344abcd69e1c0423b1722e1b2f799de9eb7c77bf4454e8e
+Filename: ./libdbus-1-3_1.16.6-2_amd64.deb
+Size: 187708
+MD5sum: 415631e68d81a7fbefc58d35b7d7dc67
+SHA1: 4f109ed656b36b39135dff58c21260b4ba71f06c
+SHA256: 255f2be8671d180b2254ff3c80d56a70cdd7882e9540ffe2b5d80eec507753ac
+SHA512: 185af71654a2b978acc16d2a0de518d95a6b23919a136aefd2b453320dc9cf81fbe792d89f787eaac782030ece823774b25a2f9dfcb06a9043078c9282e18a2f
 Homepage: https://dbus.freedesktop.org/
 Description: simple interprocess messaging system (library)
  D-Bus is a message bus, used for sending messages between applications.
@@ -18629,20 +18629,20 @@ Description: simple interprocess messaging system (library)
 
 Package: libdbus-1-dev
 Architecture: amd64
-Version: 1.16.4-1
+Version: 1.16.6-2
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: dbus
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
 Installed-Size: 965
-Depends: libdbus-1-3 (= 1.16.4-1), libsystemd-dev, pkgconf, xml-core (>= 0.14)
-Filename: ./libdbus-1-dev_1.16.4-1_amd64.deb
-Size: 223672
-MD5sum: 8c270afbd215931f33b174cf75c55ad2
-SHA1: cbac1696eecaa8df392057e5077089096537021c
-SHA256: b848de3ff8ac68e18996cb14978caef96ae5e333aec673d7097aa0bed4e7eafe
-SHA512: 9a9166f02abe363942577812c03d24ca4dcfae75affae48382c201492c91db47773a7046d2edb515bbd595f961720892750a78e14da8b6ab98afe5b78951ab96
+Depends: libdbus-1-3 (= 1.16.6-2), libsystemd-dev, pkgconf, xml-core (>= 0.14)
+Filename: ./libdbus-1-dev_1.16.6-2_amd64.deb
+Size: 225008
+MD5sum: c35c26ace0656f357340504a4d8bda50
+SHA1: b4ca6b37ec70e3bcfcafe3eeaf1a54871c37ac48
+SHA256: f017ba1f8731836af2430cab138b9eb32c5a75ed67807ab860e29aeada532107
+SHA512: d51e1f162e0b36ee3b7348cfe90dfecf185f2bcfd54ba187cbffb4430a44ac7b54c2d6f32221956b29416567c6a27b04abcc99d40f31f8df9cb174ca2aeb527f
 Homepage: https://dbus.freedesktop.org/
 Description: simple interprocess messaging system (development headers)
  D-Bus is a message bus, used for sending messages between applications.
@@ -22653,19 +22653,19 @@ Description: geocoding and reverse geocoding GLib library using Nominatim
 
 Package: libges-1.0-0
 Architecture: amd64
-Version: 1.28.9-1
+Version: 1.28.10-1
 Priority: optional
 Section: libs
 Source: gstreamer-editing-services1.0
 Maintainer: Maintainers of GStreamer packages <gstreamer-editing-services1.0@packages.debian.org>
 Installed-Size: 1236
 Depends: libc6 (>= 2.33), libglib2.0-0t64 (>= 2.81.1), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.0), libxml2-16 (>= 2.14.1), gstreamer1.0-plugins-base (>= 1.28.0), gstreamer1.0-x (>= 1.28.0), gstreamer1.0-plugins-good (>= 1.28.0), gstreamer1.0-plugins-bad (>= 1.28.0)
-Filename: ./libges-1.0-0_1.28.9-1_amd64.deb
-Size: 392708
-MD5sum: 09f5396f6db869dc2c669eb2b46607d4
-SHA1: 452c07aa93a1bdeacbe1c9d8a390db53ebf8f3f0
-SHA256: bd11bed386a7f30f34ba71dfa26653fcd67f4ecba4577f29a26df7fd03648551
-SHA512: 2951d809f26255d90bb4e485bd9b2bc78e10855eca4d5f2e52590380dc95ac00756bbd300e0089b819f2db22bd73fe0e54804bdb129a14d1f2d1910f8e16251f
+Filename: ./libges-1.0-0_1.28.10-1_amd64.deb
+Size: 392100
+MD5sum: ef6f14968532a328155d8460035a0d18
+SHA1: cf7cfb58c553ad1e422b9a6cf2f38c51c69fe419
+SHA256: 501899cff60489452f0f73c49935022d13c467abbe3228ca3f76e1070cb9bbfa
+SHA512: bd766cba6a6e41fed4c8678d07062cd15e9f75e7133a7ae6cf2990bc53251561d8d0c6e2377748d9be7f8a5a6b24029f6ea88b58fb8201c6fbd2a6acfc111bd5
 Homepage: https://gstreamer.freedesktop.org
 Description: GStreamer editing services (shared library)
  The GStreamer multimedia framework and the accompanying NLE set of
@@ -24234,23 +24234,23 @@ Description: libgspell architecture-independent files
 
 Package: libgstreamer-gl1.0-0
 Architecture: amd64
-Version: 1.28.9-1
+Version: 1.28.10-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gst-plugins-base1.0
 Maintainer: Maintainers of GStreamer packages <gst-plugins-base1.0@packages.debian.org>
-Installed-Size: 795
+Installed-Size: 800
 Depends: libc6 (>= 2.14), libdrm2 (>= 2.4.55), libegl1, libgbm1 (>= 8.1~0), libgl1, libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.27.50), libgstreamer1.0-0 (>= 1.28.3), libgudev-1.0-0 (>= 165), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.11), libwayland-egl1 (>= 1.15.0), libx11-6, libx11-xcb1, libxcb1
 Recommends: gstreamer1.0-gl
 Breaks: libgstreamer-plugins-bad1.0-0 (<< 1.13.1)
 Replaces: libgstreamer-plugins-bad1.0-0 (<< 1.13.1)
-Filename: ./libgstreamer-gl1.0-0_1.28.9-1_amd64.deb
-Size: 299460
-MD5sum: c5d66a4c3cf96edb582160405fc1babd
-SHA1: 9796bb0824bdde140f94c2844bdbad326ec72093
-SHA256: 1f2bb8afe426cb7e0c0606c9302a469edab38eafc66344679b39e2af86a5723b
-SHA512: d02f45e3b0368a51e5e5c646b889ad3e60d1c1d5931a39bad53709d31f3303759dbb40564b2475fe833025b00c9f93ffa6c490040c1f3b87844c3a235cbf56d0
+Filename: ./libgstreamer-gl1.0-0_1.28.10-1_amd64.deb
+Size: 304708
+MD5sum: 958820f66aa3487c9d77b101a51791bb
+SHA1: 8821c251e601de4f1fdab94ed503b5e9b1866c25
+SHA256: a21ebbda61eec14b37f92275dd32b3d2027227826d89ed261c3d9b193e0f30ae
+SHA512: 75499a0a93b8683c255ee6113c392d1e20a2fc2899e06e9f1db62940f46883ee97dd76a2f2c7a651d89496d3d7504c41ae18d7fbd0878129cf61b807536f0922
 Homepage: https://gstreamer.freedesktop.org
 Description: GStreamer GL libraries
  GStreamer is a streaming media framework, based on graphs of filters
@@ -24298,24 +24298,24 @@ Description: GStreamer libraries from the "bad" set
 
 Package: libgstreamer-plugins-base1.0-0
 Architecture: amd64
-Version: 1.28.9-1
+Version: 1.28.10-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gst-plugins-base1.0
 Maintainer: Maintainers of GStreamer packages <gst-plugins-base1.0@packages.debian.org>
-Installed-Size: 3944
+Installed-Size: 3949
 Depends: libc6 (>= 2.33), libdrm2 (>= 2.4.74), libglib2.0-0t64 (>= 2.81.1), libgstreamer1.0-0 (>= 1.28.3), liborc-0.4-0t64 (>= 1:0.4.34), zlib1g (>= 1:1.1.4), iso-codes
 Recommends: gstreamer1.0-plugins-base
 Suggests: libvisual-0.4-plugins
 Conflicts: libgstreamer-plugins-bad1.0-0 (<< 1.15.1)
 Breaks: gstreamer1.0-plugins-bad (<< 1.15.1), libgstreamer-plugins-bad1.0-0 (<< 1.15.1), totem-gstreamer (<= 2.17.92-0ubuntu1)
-Filename: ./libgstreamer-plugins-base1.0-0_1.28.9-1_amd64.deb
-Size: 1096708
-MD5sum: e6e89ccaf145cd64d67e1ce3ead84e04
-SHA1: 20a596f9898e40bbbf1e653890eeaffc93873607
-SHA256: c30231470e565a9d6fbb2162aa24e4cfeb0fee253ff6bc50aa11b9e4526704d8
-SHA512: 1206b45fb760a4279aa7c65e340b5b4eadd912aa4361efcfb9f16e0a28cd6a71c2757ecfcf1c2262bba8fd2a2d315d77a834f73954000e31cf2e004cb78df194
+Filename: ./libgstreamer-plugins-base1.0-0_1.28.10-1_amd64.deb
+Size: 1101880
+MD5sum: a2f5ee571e866f9048041c85d31da63d
+SHA1: 32224260b0eb49a409697ca6d753da847f3a10c7
+SHA256: 09a5f37c7dfce095014c4195f7d8df3fe15040bb1711df6886f4d036eb3067d7
+SHA512: 10bf201f0a945c8726238965bdcfdc1c9fad45bceb13c5845610275f45634278209c0d25fd494d2a82592d0dc06ce4261c669bbfaf80804f9561cbb89cc7da66
 Homepage: https://gstreamer.freedesktop.org
 Description: GStreamer libraries from the "base" set
  GStreamer is a streaming media framework, based on graphs of filters
@@ -24330,21 +24330,21 @@ Description: GStreamer libraries from the "base" set
 
 Package: libgstreamer1.0-0
 Architecture: amd64
-Version: 1.28.9-1
+Version: 1.28.10-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gstreamer1.0
 Maintainer: Maintainers of GStreamer packages <gstreamer1.0@packages.debian.org>
-Installed-Size: 5416
+Installed-Size: 5415
 Depends: libc6 (>= 2.38), libcap2 (>= 1:2.10), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.81.1), libcap2-bin
 Suggests: gstreamer1.0-tools
-Filename: ./libgstreamer1.0-0_1.28.9-1_amd64.deb
-Size: 1524896
-MD5sum: b4c613f77fc802e16339b05d2de31b9d
-SHA1: 3980cfa6bcda7b9c042b79b4d85769b2d5941008
-SHA256: 547468959c92d56b35c34c9ddd1ddb19526d9f3cf05bee076bd83affc0912fb6
-SHA512: 5ab4335d14efe8fa48064392a4c217077b992246531149eb989d1503373b736c6414f5e2c58743f687bcf2f64254e537e20713c9599b2bc8cee1abe2ee95f9c7
+Filename: ./libgstreamer1.0-0_1.28.10-1_amd64.deb
+Size: 1525628
+MD5sum: 95182f9451f7b0582e12f00ddcd762a7
+SHA1: ee2b3ce633b0b1f7f84aabf4809f6c4c1ed1df8d
+SHA256: 942f3ae492801a59b2c5ec04faa0bcfb55f28de87ed0ec218eb78d41343037bd
+SHA512: a31917028da71c6a722c1178945640d89935e0015b035e7581e5582a7fd67c1e2465f42a5d33e23dc990223ac6e695d7cf404e5e2ab453477e90abffb02809c9
 Homepage: https://gstreamer.freedesktop.org
 Description: Core GStreamer libraries and elements
  GStreamer is a streaming media framework, based on graphs of filters
@@ -33913,23 +33913,23 @@ Description: Java database driver for MariaDB and MySQL
 
 Package: libmariadb3
 Architecture: amd64
-Version: 1:11.8.9+ds-4
+Version: 1:11.8.10+ds-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: mariadb
 Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>
-Installed-Size: 587
+Installed-Size: 588
 Depends: mariadb-common, libc6 (>= 2.34), libssl3t64 (>= 3.0.0), zlib1g (>= 1:1.1.4)
 Conflicts: mariadb-galera-server-10.0, mariadb-galera-server-5.5, mariadb-server-10.0, mariadb-server-5.1, mariadb-server-5.2, mariadb-server-5.3, mariadb-server-5.5
 Breaks: libmariadbclient18
 Replaces: libmariadbclient18
-Filename: ./libmariadb3_1%3a11.8.9+ds-4_amd64.deb
-Size: 184668
-MD5sum: d3db14251c74018ad6a85dc5619d704a
-SHA1: 10d223e4f3db2f3584cb2a6dff197b1fb77906dd
-SHA256: bed52f526f58a2312a35c728463cc657834da57e942aba2fe38234eab7813e19
-SHA512: 5f7d1ee8b26c78f90b3661ffa4cccfc7e1fdeb8bc1ad81a783b2d9f4510abb35188af47b8f8f77eb61427a6bf716d0867aa6891e1132cd922aa052659e053bb6
+Filename: ./libmariadb3_1%3a11.8.10+ds-1_amd64.deb
+Size: 187264
+MD5sum: bd5c57eb6845dd616216041d5bf60571
+SHA1: 0e9967b46539a0c36987795778db98551190a9dd
+SHA256: a74cd5bf55dfe6984db86813391f0c83c8fb7ace8d3d8601edbc0bb10cc5e6b9
+SHA512: 86844931f9b6bd49efec8fd0855e29b2354af65bd88258f2b13542e88b94804cd2ce274f01d276dbf01355b5164588685f1de53dc6be1459bb60d3aeaa6f7317
 Homepage: https://mariadb.org/
 Description: MariaDB database client library
  MariaDB is a fast, stable and true multi-user, multi-threaded SQL database
@@ -37063,25 +37063,25 @@ Description: Common library for KDE PIM - data files
 
 Package: libpipewire-0.3-0t64
 Architecture: amd64
-Version: 1.6.12-1
+Version: 1.6.12-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: pipewire
+Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 1104
-Provides: libpipewire-0.3-0 (= 1.6.12-1)
-Depends: libspa-0.2-modules (= 1.6.12-1), libc6 (>= 2.38)
+Installed-Size: 1105
+Provides: libpipewire-0.3-0 (= 1.6.12-1+b1)
+Depends: libspa-0.2-modules (= 1.6.12-1+b1), libc6 (>= 2.38)
 Recommends: libpipewire-0.3-common
-Suggests: pipewire (= 1.6.12-1)
+Suggests: pipewire (= 1.6.12-1+b1)
 Breaks: libpipewire-0.3-0 (<< 1.6.12-1)
 Replaces: libpipewire-0.3-0
-Filename: ./libpipewire-0.3-0t64_1.6.12-1_amd64.deb
-Size: 327024
-MD5sum: 896bec5a193715345a0949cae8d3a1b0
-SHA1: b9e5d66a253a9a3ff91039106065a434df0e82f2
-SHA256: ebf6b9e145fec7f6ebc36b3bf2109ebeae2079ff463836b6f23cf49d386c5c11
-SHA512: 7823c923e1c028526cea3c320c2119274acad70920ec92b1b7df3b3b0e484a496cea718079b0373f87478dcb492007dafdc105ee2595ce3ba51ae7a42054ce3f
+Filename: ./libpipewire-0.3-0t64_1.6.12-1+b1_amd64.deb
+Size: 327652
+MD5sum: ba61693fc146ab056aa43bb78891b147
+SHA1: 0c2b4c732711ee712e21546d5c98abe17b38b99a
+SHA256: c4db62c85f57c0fea1e67d6c7c091489cc34c36ff20f1aabd3d1a5f3149b0add
+SHA512: 3e0aa49b78b465bc296e96e9f392668d01f7fb3eb500920ff72ba418f0f0b6d057bf28f18c23ac3283c1be3eb2d3f75cb8e3799785265eb5ee0d9ed720ccac9a
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server
  PipeWire is a server and user space API to deal with multimedia
@@ -37122,23 +37122,23 @@ Description: libraries for the PipeWire multimedia server - common files
 
 Package: libpipewire-0.3-modules
 Architecture: amd64
-Version: 1.6.12-1
+Version: 1.6.12-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: pipewire
+Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 4682
-Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libglib2.0-0t64 (>= 2.32.0), libopus0 (>= 1.3.1-2~), libpipewire-0.3-0t64 (= 1.6.12-1), libpulse0 (>= 0.99.1), libroc0.4 (>= 0.4.0), libselinux1 (>= 3.1~), libssl3t64 (>= 3.0.0)
+Installed-Size: 4683
+Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libglib2.0-0t64 (>= 2.32.0), libopus0 (>= 1.3.1-2~), libpipewire-0.3-0t64 (= 1.6.12-1+b1), libpulse0 (>= 0.99.1), libroc0.4 (>= 0.4.0), libselinux1 (>= 3.1~), libssl3t64 (>= 3.0.0)
 Suggests: libpipewire-0.3-modules-extra
 Breaks: pipewire (<< 0.3.5)
 Replaces: pipewire (<< 0.3.5)
-Filename: ./libpipewire-0.3-modules_1.6.12-1_amd64.deb
-Size: 860600
-MD5sum: 265e8c71a91df6d7dbaa65fc12b7d598
-SHA1: c72f0349c2081f0b59e4a1714118c13561d4b987
-SHA256: f66c275b85d9a3e9cb2501db4f9d36aac6dfb91852fa9438485d469fa339c70b
-SHA512: 4ab68a8b5cae3d32b546a5877e85fa42ffa8734c4834b9a19a2b70c25dddfda4815c8b2a70dad120b71b6f69a72ef994640dd95665017db3e7b71b977b59e282
+Filename: ./libpipewire-0.3-modules_1.6.12-1+b1_amd64.deb
+Size: 859956
+MD5sum: 9fad945ca1a35408ba8b3c86e2fe515b
+SHA1: 69b0287a54bead302d7d7f932c6662faee5e711f
+SHA256: af2036f1f458a02882c0f1b673b357596402b7fb375872a563cfc9bd144d86d3
+SHA512: 20021ed1f633611374cb2eab2db0979848c9a26b2cdcb4ea11033dd3f2099aa6ab5e5ed9f7f13f019fceb8313522d9ec198f00cc491da2dd9f4fa242324f12ae
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server - modules
  PipeWire is a server and user space API to deal with multimedia
@@ -37921,44 +37921,44 @@ Description: interactive high-level object-oriented language (default python3 ve
 
 Package: libpython3.14-minimal
 Architecture: amd64
-Version: 3.14.10-1
+Version: 3.14.11-1
 Multi-Arch: same
 Priority: optional
 Section: python
 Source: python3.14
 Maintainer: Matthias Klose <doko@debian.org>
-Installed-Size: 5682
+Installed-Size: 5697
 Depends: libc6 (>= 2.14), libssl3t64 (>= 3.4.0)
 Recommends: libpython3.14-stdlib
 Conflicts: binfmt-support (<< 1.1.2)
 Breaks: libpython3.14-stdlib (<< 3.13.1-3~)
 Replaces: libpython3.14-stdlib (<< 3.13.1-3~)
-Filename: ./libpython3.14-minimal_3.14.10-1_amd64.deb
-Size: 904892
-MD5sum: b53e9b9775114022421eb56f90a52913
-SHA1: e7e9442e72c867f1716ac5f8c647d9fc22b293f1
-SHA256: a59bb22e16dde6f441b892cdfd058dd93d8149cf437a31d8985dcca3cf407367
-SHA512: ec549928e13ec85c1a8560d81bee55a63ba4b677f6816e96ae84ad1bbcb4f7603ca13dae9564616bd58d25fc160787ca436299ac55f8e66b35e78a007d21e9c8
+Filename: ./libpython3.14-minimal_3.14.11-1_amd64.deb
+Size: 907016
+MD5sum: 9feef2d245990493546fb8d55dba10c9
+SHA1: 37a9964df6c3d3aad71dc4d805869faea7214974
+SHA256: 3df447bc6a8c65d5839c33235db90a4c12275263efd266baab1698eabfc1fff7
+SHA512: d26e29ea8ef7b26019c0a8f3c850de507d6fb968b7261a1a8e9061e1075d9c8e10adb3241d497fb1e1eb01610a2f658e74a5ea41990b48520290c5cec59ff5e8
 Description: Minimal subset of the Python language (version 3.14)
  This package contains some essential modules. It is normally not
  used on it's own, but as a dependency of python3.14-minimal.
 
 Package: libpython3.14-stdlib
 Architecture: amd64
-Version: 3.14.10-1
+Version: 3.14.11-1
 Multi-Arch: same
 Priority: optional
 Section: python
 Source: python3.14
 Maintainer: Matthias Klose <doko@debian.org>
-Installed-Size: 10321
-Depends: libpython3.14-minimal (= 3.14.10-1), media-types | mime-support, netbase, tzdata, libbz2-1.0, libc6 (>= 2.42), libdb5.3t64, libffi8 (>= 3.4), liblzma5 (>= 5.1.1alpha+20120614), libncursesw6 (>= 6.1), libreadline8t64 (>= 7.0~beta), libsqlite3-0 (>= 3.36.0), libtinfo6 (>= 6), libuuid1 (>= 2.20.1), libzstd1 (>= 1.5.5)
-Filename: ./libpython3.14-stdlib_3.14.10-1_amd64.deb
-Size: 2359536
-MD5sum: 221fff6b5e3a45e08fb3e67570eb1433
-SHA1: e213e017b72da94df1473c8f8ae4bd5dabce056d
-SHA256: 0af595928d7a49c12fe33d5667da95dc2fa9868e1a9a00625428074d3b3d458a
-SHA512: 7f74f48b8804be90037b97a24355350e21e45f93f3640dfdcaea560835a6fcfca56e190b685aae7895375a3c533615fb8df5be331bdb082e47a8cb78688cd321
+Installed-Size: 10368
+Depends: libpython3.14-minimal (= 3.14.11-1), media-types | mime-support, netbase, tzdata, libbz2-1.0, libc6 (>= 2.42), libdb5.3t64, libffi8 (>= 3.4), liblzma5 (>= 5.1.1alpha+20120614), libncursesw6 (>= 6.1), libreadline8t64 (>= 7.0~beta), libsqlite3-0 (>= 3.36.0), libtinfo6 (>= 6), libuuid1 (>= 2.20.1), libzstd1 (>= 1.5.5)
+Filename: ./libpython3.14-stdlib_3.14.11-1_amd64.deb
+Size: 2369604
+MD5sum: a6e978588e2f0248af9a144dcf9ec984
+SHA1: 742b280dc604315601e4fc09175aa0658cfe01b3
+SHA256: 98d52d8c8e1ecb0ec32a9cabde6075843e12fa889ce42d038bfa6af9ff466514
+SHA512: 30a89872c74b124e3f88552793a8fdd0f70b6459e45935b1dd1b8a52c04fbc4e8a45bc59f77db75a861a3ea06a491eba7c14803d9ab5d6570320673a7740b0bd
 Description: Interactive high-level object-oriented language (standard library, version 3.14)
  Python is a high-level, interactive, object-oriented language. Its 3.14 version
  includes an extensive class library with lots of goodies for
@@ -37969,21 +37969,21 @@ Description: Interactive high-level object-oriented language (standard library, 
 
 Package: libpython3.14
 Architecture: amd64
-Version: 3.14.10-1
+Version: 3.14.11-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: python3.14
 Maintainer: Matthias Klose <doko@debian.org>
-Installed-Size: 8540
-Depends: libpython3.14-stdlib (= 3.14.10-1), libc6 (>= 2.38), libexpat1 (>= 2.9.0), zlib1g (>= 1:1.2.0)
+Installed-Size: 8553
+Depends: libpython3.14-stdlib (= 3.14.11-1), libc6 (>= 2.38), libexpat1 (>= 2.9.0), zlib1g (>= 1:1.2.0)
 Replaces: libpython3.14
-Filename: ./libpython3.14_3.14.10-1_amd64.deb
-Size: 2541172
-MD5sum: eb32f113310b6473e040a45b243c4695
-SHA1: 1a85fcb21425d0da676a0cd772f67da653b41c2c
-SHA256: fcca5b71a6b96127bcbd6134d9c05cb9e894581c60590005c51e2b768ec9662f
-SHA512: 56f464dbb7cbf57a6e5cbd88262decc1bc43bcc69ae89a56baf325bd6b7fb6075f5aeb088cac968a3ad5ff0c66a976746a2869e5c3db0dd0d7e2a2676916eddf
+Filename: ./libpython3.14_3.14.11-1_amd64.deb
+Size: 2546428
+MD5sum: 32498420daedfe3aca6f3f08cd5d084e
+SHA1: 151a7a2f3db7ec523454a1b38c5dbfadb43ab028
+SHA256: e9c0943f0d936e93c71b110347bfecbed56cbd54aaf3b5558e9b1e529936c816
+SHA512: 42ebfd2b1524ed688d9bcc0338bcf2ac1e9f8a047c516b85aba6c7feea0cb2c6aa565ed19ca9d0b9b59e687130cea8241041b7a47f43a533002fd9aceae10b7d
 Description: Shared Python runtime library (version 3.14)
  Python is a high-level, interactive, object-oriented language. Its 3.14 version
  includes an extensive class library with lots of goodies for
@@ -47842,20 +47842,20 @@ Description: HTTP library implementation in C -- Common files
 
 Package: libspa-0.2-bluetooth
 Architecture: amd64
-Version: 1.6.12-1
+Version: 1.6.12-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: pipewire
+Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 1728
-Depends: libspa-0.2-modules (= 1.6.12-1), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libfreeaptx0 (>= 0.1.1), libglib2.0-0t64 (>= 2.83.0), liblc3-1 (>= 1.0.1), libldacbt-abr2 (>= 2.0.2), libldacbt-enc2 (>= 2.0.2), libopus0 (>= 1.1), libsbc1 (>= 2.1), libspandsp2t64 (>= 0.0.6~pre18), libusb-1.0-0 (>= 2:1.0.16)
-Filename: ./libspa-0.2-bluetooth_1.6.12-1_amd64.deb
-Size: 482376
-MD5sum: 7833c352cd4018934665e4525009e9dc
-SHA1: 39be9c71ed0a9f75f6abbd43be1d728b60525fb8
-SHA256: 33d305b230abd856bdb6cdb68282778106981299c928dafdab732fb8cad9888e
-SHA512: f676c7dca7878f2aab4db850c6701e23061a37cde0a0a6bdb51068207bbf4889f4d6158b2be3c7550cf35034a8329cfe85462bbac10c52e5801d1853a5c283ff
+Installed-Size: 1729
+Depends: libspa-0.2-modules (= 1.6.12-1+b1), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libfreeaptx0 (>= 0.1.1), libglib2.0-0t64 (>= 2.83.0), liblc3-1 (>= 1.0.1), libldacbt-abr2 (>= 2.0.2), libldacbt-enc2 (>= 2.0.2), libopus0 (>= 1.1), libsbc1 (>= 2.1), libspandsp2t64 (>= 0.0.6~pre18), libusb-1.0-0 (>= 2:1.0.16)
+Filename: ./libspa-0.2-bluetooth_1.6.12-1+b1_amd64.deb
+Size: 482580
+MD5sum: a7e4a800e68d7892b6307156e097f3f0
+SHA1: a11cdd8bc41b4ff2fd1a5715647577af53b8caa5
+SHA256: 77d7004d2779d8ffb72daf66dfd7736037717cb89df95e2f5e938d5d0da15b69
+SHA512: e66cca1788b5536ce70549be078a6dca18dd779e4bc9203295dc9976e61b0233124ca391bf39ad9583f40d628e32de9f8a9264f33cadf0a812a3f31840354f8e
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server - bluetooth plugins
  PipeWire is a server and user space API to deal with multimedia
@@ -47871,23 +47871,23 @@ Description: libraries for the PipeWire multimedia server - bluetooth plugins
 
 Package: libspa-0.2-libcamera
 Architecture: amd64
-Version: 1.6.12-1
+Version: 1.6.12-1+b1
 Multi-Arch: same
 Priority: optional
 Section: video
-Source: pipewire
+Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 187
+Installed-Size: 188
 Provides: pipewire-libcamera
-Depends: libspa-0.2-modules (= 1.6.12-1), libc6 (>= 2.32), libcamera0.7 (>= 0.7.2), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Depends: libspa-0.2-modules (= 1.6.12-1+b1), libc6 (>= 2.32), libcamera0.8 (>= 0.8.0), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Breaks: pipewire-libcamera (<< 0.3.72-1~)
 Replaces: pipewire-libcamera (<< 0.3.72-1~)
-Filename: ./libspa-0.2-libcamera_1.6.12-1_amd64.deb
-Size: 73848
-MD5sum: ad083af6a98424c701372e7603b2ec67
-SHA1: ed8092345ba3372cdfed13bf57537eaa0d37d8a9
-SHA256: 3453c5f3bc9c785d01dd03d3edd2c2cc7b4419765ab3ad99cd716358528d9592
-SHA512: 8d23538a4434224ca351929f4843d57b280483ff052758081cf3072e2b84fd86ee22c7d97be6a34b424fe02700ee047bea6e658b00a1b7899eff22d06d581d5a
+Filename: ./libspa-0.2-libcamera_1.6.12-1+b1_amd64.deb
+Size: 74044
+MD5sum: 8a74474a8307da8241a724ae8b9309ae
+SHA1: 689d3806633d1da0010c7823b42234cd5cbb6dee
+SHA256: b701da722d9df07066168f0b618bff6c30724c9b96a1589dfd69961d310188bd
+SHA512: 84f784d65fe7358e239f62f90ea9c12c16ac2acd527c69814aa88f040778c8c8262f534ec7f93f239096152f9c963a23c3960c99a8f30256f4c654bd994c1e73
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server - libcamera plugin
  PipeWire is a server and user space API to deal with multimedia
@@ -47903,23 +47903,23 @@ Description: libraries for the PipeWire multimedia server - libcamera plugin
 
 Package: libspa-0.2-modules
 Architecture: amd64
-Version: 1.6.12-1
+Version: 1.6.12-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: pipewire
+Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 4675
+Installed-Size: 4676
 Depends: libasound2t64 (>= 1.2.10), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libfftw3-single3 (>= 3.3.11), libgcc-s1 (>= 3.0), libsndfile1 (>= 1.0.20), libstdc++6 (>= 12), libsystemd0, libudev1 (>= 183), libwebrtc-audio-processing-1-3 (>= 1.3)
 Suggests: libspa-0.2-modules-extra
 Breaks: pipewire (<< 0.3.5)
 Replaces: pipewire (<< 0.3.5)
-Filename: ./libspa-0.2-modules_1.6.12-1_amd64.deb
-Size: 1135420
-MD5sum: dffd5fc6b3b1c6a6e8c5ffd72194da83
-SHA1: cab6004174dad6088b7f1c48d342cfd3ad0be1aa
-SHA256: 1c053d83bd6a767d76568bca2feb493f6e32cfe1e5baff24a118d743da5c98f9
-SHA512: be4f64112676fb714acbeb407628eec4cd934d2c114b8d0a7a745c5ce8ad4075f9df961566bffb9d18a12ab329a081ac7d9fbe9dc0560a24f769e6c4f91f23a3
+Filename: ./libspa-0.2-modules_1.6.12-1+b1_amd64.deb
+Size: 1135932
+MD5sum: 6aadcf8ec8a88706cddcfe3d81b3b5b4
+SHA1: d8b2c9fb763e4c1496c478230d6577368c49e40b
+SHA256: c10cebf6a61c45b55685a7ab51dafdef6ae763979062c32d81af5906fd7aaba5
+SHA512: 68135547a18fc7f93642d9127c3960676b45c9ef3e983e994b76403749aca53ae6f2a94afb70ffe781786d24c7def26bb65b1e2cf3e92a28dabaeecbb8c7a4cd
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server Simple Plugin API - modules
  PipeWire is a server and user space API to deal with multimedia
@@ -50614,7 +50614,7 @@ Description: Windows Portable Runtime library
 
 Package: libwireplumber-0.5-0
 Architecture: amd64
-Version: 0.5.19-1
+Version: 0.5.21-1
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -50622,12 +50622,12 @@ Source: wireplumber
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 1333
 Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.68.0), liblua5.5-0 (>= 5.5.0), libpipewire-0.3-0t64 (>= 1.1.81), libsystemd0
-Filename: ./libwireplumber-0.5-0_0.5.19-1_amd64.deb
-Size: 332068
-MD5sum: 0612cef9c6efc5e3e74e292e99edf946
-SHA1: c5914a4404de3ce8dcba3eb9e18209733bc3ab4a
-SHA256: ac5beee24cdd43fd123b87354a17b19f378b12f92d0c5232be1b7bef22a8342d
-SHA512: 9c8237f738d244f9fbbc4543e83307afb59390d6523d5fd9b7b0812ee7fedf0c8e5af4ca1684990a31b2781fd8ebf9efc04de772acf2d2c7d98af0dbd98b20d1
+Filename: ./libwireplumber-0.5-0_0.5.21-1_amd64.deb
+Size: 333672
+MD5sum: 7ce745ca3034003313de04ef18ae7bdb
+SHA1: b8de20360df137f6098f5cfa81b04d52a3531984
+SHA256: a5dff2b5346e4c44afeb9dac42196df4fea66b084d8bbaa126eb1c90d63f9387
+SHA512: 1c1c5c35b39a905efcffc8770e5b5ca6ef70154d297a31a9f79063a3c2af332bcfa917801e2882ba411dd8cf5a0a19897f326ce4f0dd780e9e8c86b5f22c9c4c
 Homepage: https://gitlab.freedesktop.org/pipewire/wireplumber
 Description: Shared libraries for WirePlumber
  WirePlumber is a modular session / policy manager for PipeWire and a
@@ -52491,23 +52491,23 @@ Description: Library for the GNOME help browser
 
 Package: libyuv0
 Architecture: amd64
-Version: 0.0.1984.20261118-1
+Version: 0.0.1991.20261209-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libyuv
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 888
+Installed-Size: 932
 Provides: libyuv
 Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libjpeg62-turbo (>= 1.3.1), libstdc++6 (>= 4.1.1)
 Conflicts: libyuv
 Replaces: libyuv
-Filename: ./libyuv0_0.0.1984.20261118-1_amd64.deb
-Size: 244600
-MD5sum: f6fb520d07163d22ac04b53c186f5d17
-SHA1: c1831abe4c31f991d7f2249a6537684ada819aff
-SHA256: e8731f9e52cf403754057556876973c485688d066009f94dbb3510fdf71fc6e5
-SHA512: 5fa1d5442f33acd361c8882194d11b1625c4a18e0bcaf75104ed5c24dd51e8224c09f3393dfbef395e273991f769bdd0b40ecea63c798059beccc93e26804084
+Filename: ./libyuv0_0.0.1991.20261209-1_amd64.deb
+Size: 261192
+MD5sum: 41d115f3e346dc0ade7aff15785d0d73
+SHA1: ad869befe8ac40eb263cb40a655611328bbcf6c6
+SHA256: 1361a28b45b309a882518b7eac90083e346ae6339714b9db894d3eda9f13159c
+SHA512: 31f9677f472f6a42cfd19a94ff1dd311f9684143974b5005b1765312f4985c58ea063f319b34242643ee3d0ddba0a849d4da6b5da2b581e4ab80390859055f13
 Homepage: https://chromium.googlesource.com/libyuv/libyuv/
 Description: Library for YUV scaling (shared library)
  libyuv is an open source project that includes YUV scaling and
@@ -54625,23 +54625,23 @@ Description: lightweight GTK+ window manager for MATE
 
 Package: mariadb-client-core
 Architecture: amd64
-Version: 1:11.8.9+ds-4
+Version: 1:11.8.10+ds-1
 Priority: optional
 Section: database
 Source: mariadb
 Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>
-Installed-Size: 19763
+Installed-Size: 19817
 Provides: virtual-mysql-client-core
-Depends: libmariadb3 (>= 10.5.4), mariadb-common (>= 1:11.8.9+ds-4), libc6 (>= 2.38), libedit2 (>= 2.11-20080614-0), libgcc-s1 (>= 3.0), libncurses6 (>= 6), libssl3t64 (>= 3.0.0), libstdc++6 (>= 4.1.1), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)
+Depends: libmariadb3 (>= 10.5.4), mariadb-common (>= 1:11.8.10+ds-1), libc6 (>= 2.38), libedit2 (>= 2.11-20080614-0), libgcc-s1 (>= 3.0), libncurses6 (>= 6), libssl3t64 (>= 3.0.0), libstdc++6 (>= 4.1.1), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)
 Conflicts: mysql-client-5.5, mysql-client-5.6, mysql-client-5.7, mysql-client-8.0, virtual-mysql-client-core
-Breaks: mariadb-client-10.0, mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-client-core-5.5, mariadb-server-10.0, mariadb-server-10.1, mariadb-server-core (<< 1:11.8.9+ds-4), mariadb-server-core-10.3, mariadb-server-core-10.4, mariadb-server-core-10.5, mariadb-server-core-10.6, mysql-client-core (<< 9.9~), mysql-client-core-5.5, mysql-client-core-5.6, mysql-client-core-5.7, mysql-client-core-8.0, mysql-cluster-community-client-plugins, mysql-server-core (<< 9.9~), mysql-server-core-5.5, mysql-server-core-5.6, mysql-server-core-5.7, mysql-server-core-8.0, percona-server-server-5.6, percona-server-server-5.7, percona-server-server-8.0, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7, percona-xtradb-cluster-server-8.0
-Replaces: mariadb-client-10.0, mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-client-core-5.5, mariadb-server-10.0, mariadb-server-10.1, mariadb-server-core (<< 1:11.8.9+ds-4), mariadb-server-core-10.3, mariadb-server-core-10.4, mariadb-server-core-10.5, mariadb-server-core-10.6, mysql-client-core (<< 9.9~), mysql-client-core-5.5, mysql-client-core-5.6, mysql-client-core-5.7, mysql-client-core-8.0, mysql-cluster-community-client-plugins, mysql-server-core (<< 9.9~), mysql-server-core-5.5, mysql-server-core-5.6, mysql-server-core-5.7, mysql-server-core-8.0, percona-server-server-5.6, percona-server-server-5.7, percona-server-server-8.0, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7, percona-xtradb-cluster-server-8.0, virtual-mysql-client-core
-Filename: ./mariadb-client-core_1%3a11.8.9+ds-4_amd64.deb
-Size: 987332
-MD5sum: 1bbacc845384a1ffbc5f19568aeef507
-SHA1: 273fcb54aa4f598dd1c2ec107a646388a6978139
-SHA256: 480ce0bf6c4bb7f6adb53be71a6228bdc98137d7fffbf24e5051b4cd89d9c2db
-SHA512: 5931ecc7849e89ce85484ec4731298cf9db375e7a8a1da1919c25a9a4891ef52dea0ae93d8b6d38ae4d7c462dab3e643e5df7250d9772abc2211ec806758913e
+Breaks: mariadb-client-10.0, mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-client-core-5.5, mariadb-server-10.0, mariadb-server-10.1, mariadb-server-core (<< 1:11.8.10+ds-1), mariadb-server-core-10.3, mariadb-server-core-10.4, mariadb-server-core-10.5, mariadb-server-core-10.6, mysql-client-core (<< 9.9~), mysql-client-core-5.5, mysql-client-core-5.6, mysql-client-core-5.7, mysql-client-core-8.0, mysql-cluster-community-client-plugins, mysql-server-core (<< 9.9~), mysql-server-core-5.5, mysql-server-core-5.6, mysql-server-core-5.7, mysql-server-core-8.0, percona-server-server-5.6, percona-server-server-5.7, percona-server-server-8.0, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7, percona-xtradb-cluster-server-8.0
+Replaces: mariadb-client-10.0, mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-client-core-5.5, mariadb-server-10.0, mariadb-server-10.1, mariadb-server-core (<< 1:11.8.10+ds-1), mariadb-server-core-10.3, mariadb-server-core-10.4, mariadb-server-core-10.5, mariadb-server-core-10.6, mysql-client-core (<< 9.9~), mysql-client-core-5.5, mysql-client-core-5.6, mysql-client-core-5.7, mysql-client-core-8.0, mysql-cluster-community-client-plugins, mysql-server-core (<< 9.9~), mysql-server-core-5.5, mysql-server-core-5.6, mysql-server-core-5.7, mysql-server-core-8.0, percona-server-server-5.6, percona-server-server-5.7, percona-server-server-8.0, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7, percona-xtradb-cluster-server-8.0, virtual-mysql-client-core
+Filename: ./mariadb-client-core_1%3a11.8.10+ds-1_amd64.deb
+Size: 997652
+MD5sum: 62803e9f817cdf314e059ba250f26279
+SHA1: d2a7d8b0eec07d13b2772022b0783edd7499a55d
+SHA256: 851eedf5a673e6c0a754a4cceb4c046aaf35646eedfde8b0a1edf59a323e3172
+SHA512: 0529ed240cbd1f5156e48204d73af8991b3bba2592a1432e33d648f06939be2487f20129cb598a80dbb96c955e0a3a308d140eac1d2b2c92e5f97405c9fcc63b
 Homepage: https://mariadb.org/
 Description: MariaDB database core client binaries
  MariaDB is a fast, stable and true multi-user, multi-threaded SQL database
@@ -54654,24 +54654,24 @@ Commands: mariadb, mariadb-check, mariadb-migrate-config-file, my_print_defaults
 
 Package: mariadb-client
 Architecture: amd64
-Version: 1:11.8.9+ds-4
+Version: 1:11.8.10+ds-1
 Priority: optional
 Section: database
 Source: mariadb
 Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>
-Installed-Size: 64178
+Installed-Size: 64340
 Provides: virtual-mysql-client
-Depends: debianutils (>= 1.6), mariadb-client-core (>= 1:11.8.9+ds-4), perl:any, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpcre2-posix3 (>= 10.47), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), zlib1g (>= 1:1.2.0)
+Depends: debianutils (>= 1.6), mariadb-client-core (>= 1:11.8.10+ds-1), perl:any, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpcre2-posix3 (>= 10.47), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), zlib1g (>= 1:1.2.0)
 Suggests: libdbd-mariadb-perl | libdbd-mysql-perl, libdbi-perl, libterm-readkey-perl
 Conflicts: mysql-client-core-5.5, mysql-client-core-5.6, mysql-client-core-5.7, mysql-client-core-8.0, mytop, virtual-mysql-client
-Breaks: mariadb-client-10.0, mariadb-client-10.1, mariadb-client-10.2, mariadb-client-10.3, mariadb-client-10.4, mariadb-client-10.5, mariadb-client-10.6, mariadb-client-5.5, mariadb-client-compat (<< 1:11.8.9+ds-4), mariadb-client-core (<< 1:11.8.9+ds-4), mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-server (<< 1:11.8.9+ds-4), mariadb-server-10.0, mariadb-server-10.1, mariadb-server-10.2, mariadb-server-10.3, mariadb-server-10.4, mariadb-server-10.5 (<< 1:10.11), mariadb-server-10.6, mysql-client-5.5, mysql-client-5.6, mysql-client-5.7, mysql-client-8.0, mysql-client-core (<< 9.9~), mysql-server-5.5, mysql-server-5.7, mysql-server-core (<< 9.9~), mysql-server-core-8.0, percona-server-server-5.6, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7
-Replaces: mariadb-client-10.0, mariadb-client-10.1, mariadb-client-10.2, mariadb-client-10.3, mariadb-client-10.4, mariadb-client-10.5, mariadb-client-10.6, mariadb-client-5.5, mariadb-client-compat (<< 1:11.8.9+ds-4), mariadb-client-core (<< 1:11.8.9+ds-4), mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-server (<< 1:11.8.9+ds-4), mariadb-server-10.0, mariadb-server-10.1, mariadb-server-10.2, mariadb-server-10.3, mariadb-server-10.4, mariadb-server-10.5 (<< 1:10.11), mariadb-server-10.6, mysql-client-5.5, mysql-client-5.6, mysql-client-5.7, mysql-client-8.0, mysql-client-core (<< 9.9~), mysql-server-5.5, mysql-server-5.7, mysql-server-core (<< 9.9~), mysql-server-core-8.0, mytop, percona-server-server-5.6, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7, virtual-mysql-client
-Filename: ./mariadb-client_1%3a11.8.9+ds-4_amd64.deb
-Size: 3128184
-MD5sum: 31c022239d3e31eddf7dd54c90d8b913
-SHA1: 66223721a45e5a4a829c33d27fb6f76fe5741882
-SHA256: c7be627f065658555f85ae670b94fc81580d70cb9fba49d6bfeddab66f7bca96
-SHA512: 631ece1eedaf5c1c6858b6895a0ac8988e13c6ccfdc39403bd7f781fe152c2418d6fb2cfec19b38056c288263d7765dae7f79a40a5de2ed0f5f5fea2d0a52dee
+Breaks: mariadb-client-10.0, mariadb-client-10.1, mariadb-client-10.2, mariadb-client-10.3, mariadb-client-10.4, mariadb-client-10.5, mariadb-client-10.6, mariadb-client-5.5, mariadb-client-compat (<< 1:11.8.10+ds-1), mariadb-client-core (<< 1:11.8.10+ds-1), mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-server (<< 1:11.8.10+ds-1), mariadb-server-10.0, mariadb-server-10.1, mariadb-server-10.2, mariadb-server-10.3, mariadb-server-10.4, mariadb-server-10.5 (<< 1:10.11), mariadb-server-10.6, mysql-client-5.5, mysql-client-5.6, mysql-client-5.7, mysql-client-8.0, mysql-client-core (<< 9.9~), mysql-server-5.5, mysql-server-5.7, mysql-server-core (<< 9.9~), mysql-server-core-8.0, percona-server-server-5.6, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7
+Replaces: mariadb-client-10.0, mariadb-client-10.1, mariadb-client-10.2, mariadb-client-10.3, mariadb-client-10.4, mariadb-client-10.5, mariadb-client-10.6, mariadb-client-5.5, mariadb-client-compat (<< 1:11.8.10+ds-1), mariadb-client-core (<< 1:11.8.10+ds-1), mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-server (<< 1:11.8.10+ds-1), mariadb-server-10.0, mariadb-server-10.1, mariadb-server-10.2, mariadb-server-10.3, mariadb-server-10.4, mariadb-server-10.5 (<< 1:10.11), mariadb-server-10.6, mysql-client-5.5, mysql-client-5.6, mysql-client-5.7, mysql-client-8.0, mysql-client-core (<< 9.9~), mysql-server-5.5, mysql-server-5.7, mysql-server-core (<< 9.9~), mysql-server-core-8.0, mytop, percona-server-server-5.6, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7, virtual-mysql-client
+Filename: ./mariadb-client_1%3a11.8.10+ds-1_amd64.deb
+Size: 3154420
+MD5sum: 4f29cb1a119afd5fab51f17554c17ce0
+SHA1: bf469fcf8dab3792c5caab3e3e03096a0c7ca460
+SHA256: bc18cd9bdbba66dec65011ccb9aaf588755f43cfb476ba5c9e44ff6b0144a603
+SHA512: db46a060b6bd696a279921d2c290c3324ab06aeab74d719454e829c09f8a76f63211e8f7ad2896ee52c2e1a75747a46c8cfdf056a04e1d448bcbc42fa32a3747
 Homepage: https://mariadb.org/
 Description: MariaDB database client binaries
  MariaDB is a fast, stable and true multi-user, multi-threaded SQL database
@@ -54685,7 +54685,7 @@ Commands: innotop, mariadb-access, mariadb-admin, mariadb-analyze, mariadb-binlo
 
 Package: mariadb-common
 Architecture: all
-Version: 1:11.8.9+ds-4
+Version: 1:11.8.10+ds-1
 Multi-Arch: foreign
 Priority: optional
 Section: database
@@ -54693,12 +54693,12 @@ Source: mariadb
 Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>
 Installed-Size: 66
 Depends: mysql-common (>= 5.6.25)
-Filename: ./mariadb-common_1%3a11.8.9+ds-4_all.deb
-Size: 24492
-MD5sum: 7557bd69624b02105ee4a36ecf055dc5
-SHA1: 76765a9747dcc63ec10bafe84d10c573dca3edab
-SHA256: 411a5b285887383d8fe8d2b77f81153876b513dabc10321fa22725bdfd24d1e0
-SHA512: 45beb0fa2d8e78705242555c48010d914f068579eecd8bb1d4e63b6e3becdd617c819c3f457a93d31cc812ae64043d046d73514c27cf4ccc311651a1c838ac6d
+Filename: ./mariadb-common_1%3a11.8.10+ds-1_all.deb
+Size: 25228
+MD5sum: c3fde721960faa0bd895d33c74c54353
+SHA1: 05adca7467753944bcac48fc7a26215879a07706
+SHA256: 17ed19ca53e04c20ae334bc0399b39f333fcc09eb79b0810cba62fd4058271c1
+SHA512: 686625700e2543a494caf0d75caad7f6f43c8d134b64c0a239da023922953092ca4c1bf10568345c690bbe0cbeef0d05419e1f12dc6cfb267b4232b142eb0cf7
 Homepage: https://mariadb.org/
 Description: MariaDB database common files (/etc/mysql/mariadb.conf.d/)
  MariaDB is a fast, stable and true multi-user, multi-threaded SQL database
@@ -56924,21 +56924,21 @@ Description: universal document viewer
 
 Package: open-vm-tools-desktop
 Architecture: amd64
-Version: 2:13.0.10-1.2+b1
+Version: 2:13.1.10-1
 Priority: optional
 Section: admin
-Source: open-vm-tools (2:13.0.10-1.2)
+Source: open-vm-tools
 Maintainer: Bernd Zeimetz <bzed@debian.org>
-Installed-Size: 551
-Depends: libatkmm-1.6-1v5 (>= 2.28.5), libc6 (>= 2.38), libcairomm-1.0-1v5 (>= 1.14.6), libdrm2 (>= 2.4.3), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.16.0), libglibmm-2.4-1t64 (>= 2.66.10), libgtk-3-0t64 (>= 3.19.12), libgtkmm-3.0-1t64 (>= 3.24.11), libice6 (>= 1:1.0.0), libsigc++-2.0-0v5 (>= 2.8.0), libsm6 (>= 2:1.2.6), libstdc++6 (>= 13.1), libtirpc3t64 (>= 1.0.2), libudev1 (>= 183), libx11-6 (>= 2:1.4.99.1), libxext6, libxi6, libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.2.0), libxtst6 (>= 2:1.2.6), open-vm-tools (= 2:13.0.10-1.2+b1), fuse3, kmod
+Installed-Size: 557
+Depends: libatkmm-1.6-1v5 (>= 2.28.5), libc6 (>= 2.38), libcairomm-1.0-1v5 (>= 1.14.6), libdrm2 (>= 2.4.3), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.16.0), libglibmm-2.4-1t64 (>= 2.66.10), libgtk-3-0t64 (>= 3.19.12), libgtkmm-3.0-1t64 (>= 3.24.11), libice6 (>= 1:1.0.0), libsigc++-2.0-0v5 (>= 2.8.0), libsm6 (>= 2:1.2.6), libstdc++6 (>= 13.1), libtirpc3t64 (>= 1.0.2), libudev1 (>= 183), libx11-6 (>= 2:1.4.99.1), libxext6, libxi6, libxinerama1 (>= 2:1.1.4), libxrandr2 (>= 2:1.2.0), libxtst6 (>= 2:1.2.6), open-vm-tools (= 2:13.1.10-1), fuse3, kmod
 Recommends: xauth, xserver-xorg-video-vmware
 Suggests: xdg-utils
-Filename: ./open-vm-tools-desktop_2%3a13.0.10-1.2+b1_amd64.deb
-Size: 158252
-MD5sum: 5de53c301ac83a5c8a40c0a0237d445b
-SHA1: b12bfe6c6692fd1bc81527f5d99bd11143001107
-SHA256: d4a728d88ac337994994b8cb09e8fcbbd2c5ce0c143f9df7dec1a28da349d452
-SHA512: 4e4de0594f9a9b8cdcc8e5f5556f97828794cbf948d6164fcd1b05799b295e8729ed5b27ea6611c7e99697cf8f7b4d8c67d823fae73a3356241312979c67563c
+Filename: ./open-vm-tools-desktop_2%3a13.1.10-1_amd64.deb
+Size: 163628
+MD5sum: 5cd4382180b3c43ca09f1ebd21eb5ad1
+SHA1: 19bc09510d482c64e783c6724f1115ecc2d417ac
+SHA256: 4eef68352fbd924b9f96ef93a9d43233e4325c77e91f3ee4a29ac5a9d0a65d52
+SHA512: b778b8d5ccb311b932c976faacf1e41ec28d4caa2ea453f47e8e5fc5762db07ad879156ca91fb8b88ec9b8c229193115ceb7cea732e5163df0ef612cf4eb0cf6
 Homepage: https://github.com/vmware/open-vm-tools
 Description: Open VMware Tools for virtual machines hosted on VMware (GUI)
  The Open Virtual Machine Tools (open-vm-tools) project is an open source
@@ -56951,23 +56951,22 @@ Description: Open VMware Tools for virtual machines hosted on VMware (GUI)
 
 Package: open-vm-tools
 Architecture: amd64
-Version: 2:13.0.10-1.2+b1
+Version: 2:13.1.10-1
 Priority: optional
 Section: admin
-Source: open-vm-tools (2:13.0.10-1.2)
 Maintainer: Bernd Zeimetz <bzed@debian.org>
-Installed-Size: 3191
+Installed-Size: 3233
 Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.3), libfuse3-4 (>= 3.17.2), libgcc-s1 (>= 3.3), libglib2.0-0t64 (>= 2.76.0), libmspack0t64 (>= 0.4), libssl3t64 (>= 3.0.0), libtirpc3t64 (>= 1.0.2), libudev1 (>= 183), libxml2-16 (>= 2.14.1), libxmlsec1-10312 (>= 1.2.31), libxmlsec1-openssl10312 (>= 1.2.31), pciutils, iproute2, lsb-release
 Recommends: ethtool, zerofree, fuse3
 Suggests: open-vm-tools-desktop, cloud-init, open-vm-tools-containerinfo, open-vm-tools-salt-minion
 Breaks: open-vm-tools-sdmp (<< 2:12.1.0-2~)
 Replaces: open-vm-tools-sdmp (<< 2:12.1.0-2~)
-Filename: ./open-vm-tools_2%3a13.0.10-1.2+b1_amd64.deb
-Size: 702576
-MD5sum: 1e14ea89858a79be3cc969c9994a015a
-SHA1: 4426b6d42a254399253a1038f9c865007201fc45
-SHA256: f02a8d5e863c94bca668ccb50a2b87502dae685385e48dd962d79608426b64c1
-SHA512: bf2edf8983920897d3159dc0b3fbc001b10c7c2b62d361f2bc7214b7a16c39d3d4375a5e5f9014df899ac9ad1083ab98700b55ef1b00277057811fdd067e8953
+Filename: ./open-vm-tools_2%3a13.1.10-1_amd64.deb
+Size: 714208
+MD5sum: d9033f7e549cbf7ad95f6b219c08386d
+SHA1: 2fc3bf0fb8e4754be1e95e92aec6390e81d6f8d2
+SHA256: ffa84f97b8e42e90d21c62a30759e5a0512a802e21d6fd908c84a98c25d7de09
+SHA512: 21ba9685ac483c75365f80c817fb13b1dc4d424415c4b1269c08c3c836314b4c640c14508b7e089e633586425f0ab48d19070f7228b3150ffd14a837d49fef0c
 Homepage: https://github.com/vmware/open-vm-tools
 Description: Open VMware Tools for virtual machines hosted on VMware (CLI)
  The Open Virtual Machine Tools (open-vm-tools) project is an open source
@@ -57770,23 +57769,23 @@ Commands: sieveeditor
 
 Package: pipewire-alsa
 Architecture: amd64
-Version: 1.6.12-1
+Version: 1.6.12-1+b1
 Multi-Arch: same
 Priority: optional
 Section: sound
-Source: pipewire
+Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 197
-Depends: pipewire (= 1.6.12-1), libasound2t64 (>= 1.2.15), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.12-1)
+Installed-Size: 198
+Depends: pipewire (= 1.6.12-1+b1), libasound2t64 (>= 1.2.15), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.12-1+b1)
 Conflicts: pulseaudio
 Breaks: pipewire-audio-client-libraries (<< 0.3.54-1~)
 Replaces: pipewire-audio-client-libraries (<< 0.3.54-1~)
-Filename: ./pipewire-alsa_1.6.12-1_amd64.deb
-Size: 55000
-MD5sum: d86d734352ece18dd79c68044e95085a
-SHA1: 94abca133e09111640133d9ddbb652081e731a71
-SHA256: d90a245c09266cd63cc718f3ccb65bec91bb779412bba35f0f261925cdacd639
-SHA512: 781e926cc471dd497ee81f36a086445214ee775534d68d8419364784dd86cdf53ae45546981966f8ba2256b7d131f9e68613b6059912a64f75ac6e7f72739f92
+Filename: ./pipewire-alsa_1.6.12-1+b1_amd64.deb
+Size: 55256
+MD5sum: da1d57c04e9416627de48bc79a4207c1
+SHA1: 64f8a966fa3c23b736f50394d77fa63f7ed15007
+SHA256: 09ae858b1d3ad80e3a6c42deec3ab8e7e70bfcff2269f0ed61157c9462bfe3fa
+SHA512: bedf2bec30626b199b7f9c9b4a740314526de5c17399ec872f91372b49f24c74894f9252178463c07d98f7eab28969639d6cc040922828e340d9c03d2d9b04e6
 Homepage: https://pipewire.org/
 Description: PipeWire ALSA plugin, for ALSA applications to output via PipeWire
  PipeWire is a server and user space API to deal with multimedia
@@ -57854,23 +57853,23 @@ Description: recommended set of PipeWire packages for a standard audio desktop u
 
 Package: pipewire-bin
 Architecture: amd64
-Version: 1.6.12-1
+Version: 1.6.12-1+b1
 Multi-Arch: foreign
 Priority: optional
 Section: video
-Source: pipewire
+Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 2254
-Depends: libpipewire-0.3-modules (= 1.6.12-1), libasound2t64 (>= 1.2.6), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libncursesw6 (>= 6), libpipewire-0.3-0t64 (= 1.6.12-1), libreadline8t64 (>= 6.0), libsndfile1 (>= 1.0.20), libtinfo6 (>= 6)
+Installed-Size: 2255
+Depends: libpipewire-0.3-modules (= 1.6.12-1+b1), libasound2t64 (>= 1.2.6), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libncursesw6 (>= 6), libpipewire-0.3-0t64 (= 1.6.12-1+b1), libreadline8t64 (>= 6.0), libsndfile1 (>= 1.0.20), libtinfo6 (>= 6)
 Recommends: dbus-user-session, rtkit, wireplumber
 Breaks: pipewire (<< 0.3.5)
 Replaces: pipewire (<< 0.3.5)
-Filename: ./pipewire-bin_1.6.12-1_amd64.deb
-Size: 614820
-MD5sum: f3df395e8cf6ff55a0717c7b777f0c26
-SHA1: d7c5199c7ee44c79a25355131a19f130ac073dd3
-SHA256: f5300500833a22561b1d1a0ee27302a139c73e9abf051d5fdd2016c26f6452a9
-SHA512: 47553e73086f2788f7de697e035f583256a6459a317ce5ff653aa7952f7832a093b56e7b1893b16bce7c3040ab14051dcf9e94c0209380917d3f94c17a9e2cb0
+Filename: ./pipewire-bin_1.6.12-1+b1_amd64.deb
+Size: 612572
+MD5sum: 46191c60e2ea9ba172e1db27f4d2316e
+SHA1: a43690603cc68eff904bdadf3fe54bffa7c4ffeb
+SHA256: 296e0c0a20ae5eb7ef47d6d7bd9d28d05c4aa45fa931f514308dabaf889b7184
+SHA512: 59ae062754f04a0ce7f26383d38b490350677dbb192792cedc1043f38f2e893f1dcfedc53c699e7126f3e1428520b514078081c7c2b7bc4b57378d233a317792
 Homepage: https://pipewire.org/
 Description: PipeWire multimedia server - programs
  PipeWire is a server and user space API to deal with multimedia
@@ -57887,22 +57886,22 @@ Description: PipeWire multimedia server - programs
 
 Package: pipewire-jack
 Architecture: amd64
-Version: 1.6.12-1
+Version: 1.6.12-1+b1
 Multi-Arch: same
 Priority: optional
 Section: sound
-Source: pipewire
+Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 571
-Depends: pipewire (= 1.6.12-1), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.12-1)
+Installed-Size: 572
+Depends: pipewire (= 1.6.12-1+b1), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.12-1+b1)
 Breaks: pipewire-audio-client-libraries (<< 0.3.54-1~)
 Replaces: pipewire-audio-client-libraries (<< 0.3.54-1~)
-Filename: ./pipewire-jack_1.6.12-1_amd64.deb
-Size: 132112
-MD5sum: 1cc709bdf00df92169483e386490c2b1
-SHA1: 8d7d088142dd8d986b389a74d165b18b2f72a4b6
-SHA256: e4c40a72d09fa92a84bc97c939e00198ed5dc64601a313b72337ee02ca6d8363
-SHA512: 91dc6c5df1bacd1b42fbdfa62fad1ee93ab169303399a4deb6af2df5bd979fa54505d2bc8ab7633233079397026d929249fbf6b8d3d219f52adb90e0b85b8a7a
+Filename: ./pipewire-jack_1.6.12-1+b1_amd64.deb
+Size: 132440
+MD5sum: 042ccea171501b6b58cfabe25a0db8ff
+SHA1: 81c7f8ca103782e4c9c06e97b5be0fe07571c881
+SHA256: 1aba55dee4a8e9e684e607219680dbe374eced3abb049263df5d4fd4c6b15307
+SHA512: 996a91844dffa85d4bbd9d8115a86c95e1c3ca168756f50c84309ad8c0c62bab146194b566acb58079ebc55f03cf363d6f3260ba1c517fee4839c8628827e2a0
 Homepage: https://pipewire.org/
 Description: PipeWire JACK plugin, for JACK applications to output via PipeWire
  PipeWire is a server and user space API to deal with multimedia
@@ -57917,25 +57916,25 @@ Description: PipeWire JACK plugin, for JACK applications to output via PipeWire
 
 Package: pipewire-pulse
 Architecture: amd64
-Version: 1.6.12-1
+Version: 1.6.12-1+b1
 Multi-Arch: foreign
 Priority: optional
 Section: sound
-Source: pipewire
+Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 56
-Depends: pipewire (= 1.6.12-1), dconf-gsettings-backend | gsettings-backend
+Installed-Size: 57
+Depends: pipewire (= 1.6.12-1+b1), dconf-gsettings-backend | gsettings-backend
 Recommends: wireplumber
 Suggests: libspa-0.2-bluetooth, pulseaudio-utils
 Conflicts: pulseaudio-module-gsettings
 Breaks: pipewire-bin (<< 0.3.27-2)
 Replaces: pipewire-bin (<< 0.3.27-2)
-Filename: ./pipewire-pulse_1.6.12-1_amd64.deb
-Size: 16184
-MD5sum: 3247759984452ce94a5173501a26bfdd
-SHA1: 61ee7ed7edd21b62ee6ca2233980fe32559df82f
-SHA256: 0f289dab4b10fbd88d8acf68cd9ba3defdddd7dd519d1ed431d5a40ebd8d8c86
-SHA512: 1671b416e2d5acf12da8836feb18e0811be95a0b1df12cd3e6835ead5882e75240eccab0b18ca3c37c231e1700016e5c4bba9bf8d0222c136b4561fca0d58d9e
+Filename: ./pipewire-pulse_1.6.12-1+b1_amd64.deb
+Size: 16468
+MD5sum: 8429342727baa9831593b2d1659eaf75
+SHA1: 71a2aab166f196d638ad428c168f29bd2eb06c74
+SHA256: 95a31d6cdb58014c936f36ab9e5f7fda2b095f6d032fd587a9aed5dad2f0c119
+SHA512: 2d69b23546f311ed1d316147d544dcc1f9b1b93993e32062a0348982270068a7da3bd6debe4a8176db543f4abec9c1666ff70d7a6d98a320ccf1db0166338c68
 Homepage: https://pipewire.org/
 Description: PipeWire PulseAudio daemon
  PipeWire is a server and user space API to deal with multimedia
@@ -57950,19 +57949,20 @@ Description: PipeWire PulseAudio daemon
 
 Package: pipewire
 Architecture: amd64
-Version: 1.6.12-1
+Version: 1.6.12-1+b1
 Multi-Arch: same
 Priority: optional
 Section: video
+Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 140
-Depends: libpipewire-0.3-modules (= 1.6.12-1), pipewire-bin (= 1.6.12-1), systemd | systemd-standalone-sysusers | systemd-sysusers
-Filename: ./pipewire_1.6.12-1_amd64.deb
-Size: 119260
-MD5sum: d68d9300c8c50144816b01d94b1dcbf7
-SHA1: 26658122ecc17e1e079b55bd4340fef8816325bc
-SHA256: 9b59a5516eed27994aacec802acee2d0ad923b957c49c8341519767267aaffcf
-SHA512: 3ea19879d4837060f1ca63f13ea7fb67e5bf577a02b501fc03e7000d023d3309b4d60874bd76f30ba177ff709995fa1db0654927b61632b5754c8999b6a03aa5
+Installed-Size: 141
+Depends: libpipewire-0.3-modules (= 1.6.12-1+b1), pipewire-bin (= 1.6.12-1+b1), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: ./pipewire_1.6.12-1+b1_amd64.deb
+Size: 119548
+MD5sum: 1f09dcfa26779267f0c7255573907287
+SHA1: 37b4b304d2f03562483e571ae68f72d9e2adbd86
+SHA256: 96626a6991208f3c57d2fab4f2a01adbaf9d1b35ff7e202f6e63402314c3f649
+SHA512: 14c70838125efbd7ecc9ed8909fe9b0aa7447ff72325e1c4aadb27a001049a85cca248e04110d7e1e17db9edfc51ceccf98ab005675c03d0efe87d031db79eee
 Homepage: https://pipewire.org/
 Description: audio and video processing engine multimedia server
  PipeWire is a server and user space API to deal with multimedia
@@ -60726,24 +60726,24 @@ Description: pathlib-compatible Zipfile object wrapper - Python 3.x
 
 Package: python3.14-minimal
 Architecture: amd64
-Version: 3.14.10-1
+Version: 3.14.11-1
 Multi-Arch: allowed
 Priority: optional
 Section: python
 Source: python3.14
 Maintainer: Matthias Klose <doko@debian.org>
-Installed-Size: 8216
+Installed-Size: 8244
 Pre-Depends: libc6 (>= 2.38)
-Depends: libpython3.14-minimal (= 3.14.10-1), libexpat1 (>= 2.9.0), zlib1g (>= 1:1.2.0)
+Depends: libpython3.14-minimal (= 3.14.11-1), libexpat1 (>= 2.9.0), zlib1g (>= 1:1.2.0)
 Recommends: python3.14
 Suggests: binfmt-support
 Conflicts: binfmt-support (<< 1.1.2)
-Filename: ./python3.14-minimal_3.14.10-1_amd64.deb
-Size: 2734148
-MD5sum: c0fe015d690a45b81014d666feb9e5d9
-SHA1: 0e1d78bfe1be9ef806fb828d81d7a06acd2aee90
-SHA256: a23204aa66be03a9ad427367e75ee2142c60685c8c229bcde0bdde8b421cefb8
-SHA512: c78e3f2a4e958f332b0193fe07053991002cb57ee7acecb79428f8d219d58f4d518afba1d8bde68444f257a8701748326c08154c604d2ffd2b1c2ffac87416cc
+Filename: ./python3.14-minimal_3.14.11-1_amd64.deb
+Size: 2744292
+MD5sum: 7aba858b713766f87a7a2a938c24f559
+SHA1: 3dc0418969b488385dcddc70d14f094e0f212dae
+SHA256: ef6a0aa37652a3cf7c022f5e36854365a98213f592507e48f84505b6f016a031
+SHA512: c7634f08374bfc2f4f94cdee349de02e73c8160b24c588251fbc7390326c848f4d8fefba8442e3dd34d345149541d727ce3dd1bad0ed51be3f2593cdf855b9f5
 Description: Minimal subset of the Python language (version 3.14)
  This package contains the interpreter and some essential modules.  It can
  be used in the boot process for some basic tasks.
@@ -60753,21 +60753,21 @@ Cnf-Visible-Pkgname: python3.14
 
 Package: python3.14-venv
 Architecture: amd64
-Version: 3.14.10-1
+Version: 3.14.11-1
 Multi-Arch: allowed
 Priority: optional
 Section: python
 Source: python3.14
 Maintainer: Matthias Klose <doko@debian.org>
 Installed-Size: 27
-Depends: python3.14 (= 3.14.10-1), python3-pip-whl (>= 22.2), python3-setuptools-whl (>= 70.1)
+Depends: python3.14 (= 3.14.11-1), python3-pip-whl (>= 22.2), python3-setuptools-whl (>= 70.1)
 Breaks: python3-pip (<< 1.5.6-4)
-Filename: ./python3.14-venv_3.14.10-1_amd64.deb
-Size: 5460
-MD5sum: accba591f6260a747b987631e27d7f69
-SHA1: f3ed43e27423ec26ed5958c188033c5a699cac9e
-SHA256: 3d06bb96c8464127eea4e5f40386691d41df7cfa3f2123e2989f4a94ce2b5e4f
-SHA512: 5477e71f9b93c2d7187b45044e3a3330544aabfa6f290d49e507d6e70c9c30b907345a85eed34144366a2bdf0d2b8db74edca9f2a84a1c996786af3d49439e28
+Filename: ./python3.14-venv_3.14.11-1_amd64.deb
+Size: 5456
+MD5sum: 72f0a2ba366ef7730b0539d1d82a5b8f
+SHA1: 180bafae64e4141592a626c257141d47a36cb6b1
+SHA256: e5215fe2e063708013cb5563c7235489e9efc42b98dddc206e7a7647645122f3
+SHA512: ca9d6996ea49bed22c57797999f54732b3e6617db48e12b13a641139e9c204d8b8f7f4523ff56c90ed8b59aafd1e7ade98ba4801da3c46fb54a154c19f82b195
 Description: Interactive high-level object-oriented language (pyvenv binary, version 3.14)
  Python is a high-level, interactive, object-oriented language. Its 3.14 version
  includes an extensive class library with lots of goodies for
@@ -60777,22 +60777,22 @@ Description: Interactive high-level object-oriented language (pyvenv binary, ver
 
 Package: python3.14
 Architecture: amd64
-Version: 3.14.10-1
+Version: 3.14.11-1
 Multi-Arch: allowed
 Priority: optional
 Section: python
 Maintainer: Matthias Klose <doko@debian.org>
-Installed-Size: 957
-Depends: python3.14-minimal (= 3.14.10-1), libpython3.14-stdlib (= 3.14.10-1), media-types | mime-support, tzdata
+Installed-Size: 972
+Depends: python3.14-minimal (= 3.14.11-1), libpython3.14-stdlib (= 3.14.11-1), media-types | mime-support, tzdata
 Recommends: ca-certificates
 Suggests: python3.14-venv, python3.14-doc, binutils
 Breaks: python3-all (<< 3.6.5~rc1-1), python3-dev (<< 3.6.5~rc1-1), python3-venv (<< 3.6.5-2)
-Filename: ./python3.14_3.14.10-1_amd64.deb
-Size: 883532
-MD5sum: 4b45fd923804cb6634f80ed505fdab9a
-SHA1: 4cb601a2bbcb920274fbf83f7b89912a95b44aeb
-SHA256: 96f4d045aeb704d72ed40c0c37099d5035b57d2095f3c9e42ab103344cad05f8
-SHA512: 144c8427ec54e0915be8e56dfbefde5570cfc6f9489ed5d6eb5bbdd34480d26c111547aa8b33e60c3e4f88ab1a91db8034769a68a54bc1fce1b1c5c715c4b364
+Filename: ./python3.14_3.14.11-1_amd64.deb
+Size: 898584
+MD5sum: ab942d279096aa96cc176d0ce812de5a
+SHA1: f36fab96f630dcc10e858148a9aed9f8e8dc0427
+SHA256: ff67e540e6856e71fa310aa4a368cfe0b698b606dad3ca804f2a48cbe27f35a6
+SHA512: ac13a8f4434eee7465951d963aa0799dfa04d7a46a7cedf7cacdb56180060dacbd436bc5bd41cd2757f36a674171577dc573fbe6e82a6b4b62cc82f64e2f1842
 Description: Interactive high-level object-oriented language (version 3.14)
  Python is a high-level, interactive, object-oriented language. Its 3.14 version
  includes an extensive class library with lots of goodies for
@@ -72475,23 +72475,23 @@ Description: WebP Image format GdkPixbuf loader
 
 Package: wireplumber
 Architecture: amd64
-Version: 0.5.19-1
+Version: 0.5.21-1
 Priority: optional
 Section: video
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 882
-Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.68), libpipewire-0.3-0t64 (>= 1.0.2), libwireplumber-0.5-0 (= 0.5.19-1), default-dbus-session-bus | dbus-session-bus, pipewire (>= 1.0.2)
+Installed-Size: 886
+Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.68), libpipewire-0.3-0t64 (>= 1.0.2), libwireplumber-0.5-0 (= 0.5.21-1), default-dbus-session-bus | dbus-session-bus, pipewire (>= 1.0.2)
 Recommends: pipewire-pulse
 Suggests: libspa-0.2-bluetooth, libspa-0.2-libcamera, wireplumber-doc
 Conflicts: pipewire-media-session
 Breaks: asahi-audio (<< 2.0)
 Replaces: pipewire-media-session
-Filename: ./wireplumber_0.5.19-1_amd64.deb
-Size: 156464
-MD5sum: f2fb98cec987ea57f5c635c4cc23d3ec
-SHA1: ed5dc7e945c9e66c3a18f50b36c389ab438bdad4
-SHA256: fc55a81817a35d5f4761714db20e69a4537e7c1924512758d5afd10bc085cf30
-SHA512: d57c408f0f923e1609c25c5afb42e2531fed57d5676853cebc196e481fba56aaa26e2c42838efd1eb5caa68b52f9584cf25bb78c1cb2f760392284452a96fa43
+Filename: ./wireplumber_0.5.21-1_amd64.deb
+Size: 158152
+MD5sum: 2488f7e0955d0cd152e65830eb8b2831
+SHA1: ede89ee817529d5454437d5a828206126289ad7f
+SHA256: a098dbebb101d58b69ae482b6d5ac719abd64a72277f7d2685bcff7d579f39ce
+SHA512: 888046e7eec5f226cd5df1c4673489bd6671df0d0bba78d916e46b2bf0ea2daca8a9373f9cc3b72778948ede855e4e2ec6be731e4305d5a5c3b2f7a1fa217eb0
 Homepage: https://gitlab.freedesktop.org/pipewire/wireplumber
 Description: modular session / policy manager for PipeWire
  WirePlumber is a modular session / policy manager for PipeWire and a
