@@ -9410,20 +9410,20 @@ Description: GObject introspection data for the Totem Playlist Parser library
 
 Package: gir1.2-upowerglib-1.0
 Architecture: amd64
-Version: 1.91.5-1+b1
+Version: 1.91.6-1
 Multi-Arch: same
 Priority: optional
 Section: introspection
-Source: upower (1.91.5-1)
+Source: upower
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
-Installed-Size: 26
-Depends: gir1.2-gio-2.0, gir1.2-gobject-2.0, libupower-glib3 (>= 0.99.14)
-Filename: ./gir1.2-upowerglib-1.0_1.91.5-1+b1_amd64.deb
-Size: 8328
-MD5sum: fbfb20cdf5aee4fe6c927981487d4d69
-SHA1: 2dbc1132c22d4bef9a054f4024a798dd68b3768a
-SHA256: 0a1deffa5eb206f70772cc47b5f52e137c9d1e9da5283772ab9831facb59e352
-SHA512: 4c1ff0f783de4eb4879b29b9b3b87b76fcef4d0933ee177c228d0740100d0e5f3598fc0f81c2d65ed77059a3b16f1dd16f6e2bcbc5e615a47bf7f18ad7227e24
+Installed-Size: 27
+Depends: gir1.2-gio-2.0, gir1.2-gobject-2.0, libupower-glib3 (>= 1.91.6)
+Filename: ./gir1.2-upowerglib-1.0_1.91.6-1_amd64.deb
+Size: 8592
+MD5sum: 0a0732af3a73e7aadae96d4f7e7940d6
+SHA1: 98ebcec4904367efb2394976bad07bc5308c8f97
+SHA256: 010e6201a04009acc73f11d3d2b99aefe65d3238db21cd0c4cedfedbe468c274
+SHA512: 5e25332af99e42dfe4a0cb804a5d84e29f6da089eeb7ce4426cb1864f48bc78061618145e32c516d87e6d32fe295d22f7fc0f48bae7a0b4764304103c1dbef82
 Homepage: https://upower.freedesktop.org/
 Description: GObject introspection data for upower
  upower provides an interface to enumerate power sources on the system
@@ -49906,21 +49906,21 @@ Description: LibreOffice UNO runtime environment -- (Java) UNO loader
 
 Package: libupower-glib3
 Architecture: amd64
-Version: 1.91.5-1+b1
+Version: 1.91.6-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: upower (1.91.5-1)
+Source: upower
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
-Installed-Size: 172
+Installed-Size: 177
 Depends: libc6 (>= 2.4), libglib2.0-0t64 (>= 2.76.0)
 Recommends: upower
-Filename: ./libupower-glib3_1.91.5-1+b1_amd64.deb
-Size: 40824
-MD5sum: 42d34ca796609d3372e2b74ce1d9f025
-SHA1: c14441cea8857ffd3fa5465778fdf5509311a14d
-SHA256: 586000d5079c6ebaa2ee6cad5e2541320b2312246172ed6cad7d3600293c637b
-SHA512: ad85c6681cb59d82d8a6b5e310d466599c141988501d7decd1051836ce7a6ab5c856dc951a1743a9090ca21bdb2c8c5882fbd4f71bbddc3d737a703e0532f240
+Filename: ./libupower-glib3_1.91.6-1_amd64.deb
+Size: 41640
+MD5sum: a207d404e96ecc3b87076836412d894a
+SHA1: ebe148d754653d94b54e7d471f8ce5c7c64ec36f
+SHA256: 4043f756fbe77183d13ee63a7050cfda22b3add7a12373a2be32877c2c06d8a3
+SHA512: 341c76c7a03ba84e8c21afe4c121b6a07246c04cb83b303a184b583f6d4fb83cf827d5c48ef60000f7efe6c4da76c1448edd8b916c11b1e8e60cbf063593e4fd
 Homepage: https://upower.freedesktop.org/
 Description: abstraction for power management - shared library
  upower provides an interface to enumerate power sources on the system
@@ -71736,21 +71736,20 @@ Commands: untex
 
 Package: upower
 Architecture: amd64
-Version: 1.91.5-1+b1
+Version: 1.91.6-1
 Multi-Arch: foreign
 Priority: optional
 Section: admin
-Source: upower (1.91.5-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@lists.alioth.debian.org>
-Installed-Size: 371
-Depends: default-dbus-system-bus | dbus-system-bus, udev, libupower-glib3 (= 1.91.5-1+b1), libc6 (>= 2.42), libglib2.0-0t64 (>= 2.76.0), libgudev-1.0-0 (>= 238), libimobiledevice-1.0-6 (>= 1.3.0), libplist-2.0-12 (>= 2.8.0), libpolkit-gobject-1-0 (>= 0.99)
+Installed-Size: 390
+Depends: default-dbus-system-bus | dbus-system-bus, udev, libupower-glib3 (= 1.91.6-1), libc6 (>= 2.42), libglib2.0-0t64 (>= 2.76.0), libgudev-1.0-0 (>= 238), libimobiledevice-1.0-6 (>= 1.3.0), libplist-2.0-12 (>= 2.8.0), libpolkit-gobject-1-0 (>= 0.99)
 Recommends: polkitd
-Filename: ./upower_1.91.5-1+b1_amd64.deb
-Size: 110768
-MD5sum: 15d57dc0323c15b9b060f9a4e9043c84
-SHA1: b69ca3555b3c9ad104b3271a6ada2473aa4c13be
-SHA256: f597d409f0d8f07a31264f3b7a035fb2d6b191ae89cae3f0225cb97ca6b11bd6
-SHA512: ddbbd4f8ed8596443fe6e8842421b1e88421ef82d07db54a5b16d27f5e9b1f83964416d39b7b87f593cc0124e8bbbe8b186627141b283ef54c011a47175237cd
+Filename: ./upower_1.91.6-1_amd64.deb
+Size: 114612
+MD5sum: 6705c5b7eb44a967f0045cfd6a736a95
+SHA1: b142a912d11cd84453241892a75f47e7523bd582
+SHA256: 123574d837927b8624d244474ad4ca6864d2ab7cbc5ee599ce738fc8863c618e
+SHA512: 0dcf767babbc3e55077680890d9a80a17867a641965ae0e594020853a9567ca37248150c31b0a488a45187fdee05f5913563032b799badbbc7ea3bc98982293b
 Homepage: https://upower.freedesktop.org/
 Description: abstraction for power management
  upower provides an interface to enumerate power sources on the system
