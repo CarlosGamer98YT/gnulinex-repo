@@ -1234,20 +1234,19 @@ Description: Budgie Session Manager
 
 Package: bup
 Architecture: amd64
-Version: 0.33.10-1+b1
+Version: 0.33.11-1
 Priority: optional
 Section: admin
-Source: bup (0.33.10-1)
 Maintainer: Robert Edmonds <edmonds@debian.org>
-Installed-Size: 712
+Installed-Size: 714
 Depends: git, par2, python3 (<< 3.15), python3-pylibacl, python3-pyxattr, python3 (>= 3.14~), python3:any, libacl1 (>= 2.2.23), libc6 (>= 2.38), libpython3.14 (>= 3.14.1), libreadline8t64 (>= 6.0)
 Recommends: bup-doc, python3-fuse, python3-tornado
-Filename: ./bup_0.33.10-1+b1_amd64.deb
-Size: 166392
-MD5sum: 1726574209474333e082f907ed2e77e3
-SHA1: 9cd3119d82c90921abafb3b31512a4cbee3e1932
-SHA256: 48be84d1d2ae36c000e4c21d2801fd47a2c756904ae0a614fe8527a854e2dbd5
-SHA512: c307997a548a562410040d26a8a074754a69c7ad8e420673f0b1aa0f3475a4ecdab13577b8f7f8ff9b3b43ad0d1d688ada682185e3c0d97f9953f10b83a43df5
+Filename: ./bup_0.33.11-1_amd64.deb
+Size: 168152
+MD5sum: ad1373cf40af7c830d0aafd981b45e64
+SHA1: f617e57f7074bfd5f452cb6896af86c955daaae9
+SHA256: 42de4e9a628df2c6154ef7d336a5bdd3e62067c8f9196fbc1fe18bb9fa070c60
+SHA512: 780a8077257a64aba729b619f5a0eb688bf1bd9983b5ae7f6833b57ed60073add2b60369ee4e5da9730972b47c6fcc68da5f62f60fdaafa5a80852808b365d9f
 Homepage: https://github.com/bup/bup
 Description: highly efficient file backup system based on git
  bup is a backup tool which stores the backups in a system based around
@@ -2863,22 +2862,22 @@ Description: archive manager for MATE
 
 Package: enlightenment
 Architecture: amd64
-Version: 0.27.1-2
+Version: 0.28.0-2
 Priority: optional
 Section: x11
 Source: e17
 Maintainer: Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>
-Installed-Size: 11371
+Installed-Size: 12620
 Provides: x-window-manager
-Depends: default-dbus-session-bus | dbus-session-bus, enlightenment-data (= 0.27.1-2), libedje-bin, libevas1-engines-drm, libevas1-engines-wayland (>= 1.28.1-0~eo), libevas1-engines-x, libasound2t64 (>= 1.0.16), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libecore-audio1 (>= 1.28.1-0~eo), libecore-con1t64 (>= 1.28.1-0~eo), libecore-drm2-1 (>= 1.28.1-0~eo), libecore-evas1 (>= 1.28.1-0~eo), libecore-file1 (>= 1.28.1-0~eo), libecore-input1 (>= 1.28.1-0~eo), libecore-ipc1 (>= 1.28.1-0~eo), libecore-wl2-1 (>= 1.28.1-0~eo), libecore-x1 (>= 1.28.1-0~eo), libecore1 (>= 1.28.1-0~eo), libedje1 (>= 1.28.1-0~eo), libeet1 (>= 1.28.1-0~eo), libeeze1 (>= 1.28.1-0~eo), libefreet-bin, libefreet1a (>= 1.28.1-0~eo), libeina1t64 (>= 1.28.1-0~eo), libeio1 (>= 1.28.1-0~eo), libelementary1 (>= 1.28.1-0~eo), libelput1 (>= 1.28.1-0~eo), libemotion1 (>= 1.28.1-0~eo), libevas1 (>= 1.28.1-0~eo), libexif12 (>= 0.6.21), libpam0g (>= 0.99.7.1), libpulse0 (>= 0.99.1), libuuid1 (>= 2.16), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.9.91), libxkbcommon0 (>= 0.5.0)
+Depends: default-dbus-session-bus | dbus-session-bus, enlightenment-data (= 0.28.0-2), libedje-bin, libevas1-engines-drm, libevas1-engines-wayland (>= 1.29.0), libevas1-engines-x, libasound2t64 (>= 1.0.16), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libecore-audio1 (>= 1.29.0), libecore-con1t64 (>= 1.29.0), libecore-drm2-1 (>= 1.29.0), libecore-evas1 (>= 1.29.0), libecore-file1 (>= 1.29.0), libecore-input1 (>= 1.29.0), libecore-ipc1 (>= 1.29.0), libecore-wl2-1 (>= 1.29.0), libecore-x1 (>= 1.29.0), libecore1 (>= 1.29.0), libedje1 (>= 1.29.0), libeet1 (>= 1.29.0), libeeze1 (>= 1.29.0), libefreet-bin, libefreet1a (>= 1.29.0), libeina1t64 (>= 1.29.0), libeio1 (>= 1.29.0), libelementary1 (>= 1.29.0), libelput1 (>= 1.29.0), libemotion1 (>= 1.29.0), libevas1 (>= 1.29.0), libexif12 (>= 0.6.21), libpam0g (>= 0.99.7.1), libpipewire-0.3-0t64 (>= 0.3.6), libpulse0 (>= 0.99.1), libuuid1 (>= 2.16), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.9.91), libxkbcommon0 (>= 0.5.0)
 Recommends: acpid, bc, bluez, libddcutil5, libevas-loaders, libpam-fprintd, packagekit, terminology | x-terminal-emulator, udisks2, xdg-desktop-portal-gtk | xdg-desktop-portal-backend
 Suggests: gdb, x-display-manager
-Filename: ./enlightenment_0.27.1-2_amd64.deb
-Size: 4144236
-MD5sum: 9ef29253c2df53fcfc9176fbca07064a
-SHA1: 67e7761c3883a0426854b6167495912020891fdb
-SHA256: e19893b85fd66f182a2676db7be9027f4d09dc9336f64b25e67497981238cc84
-SHA512: 7cb7ed3361e55da3a93894086ca208334e804c75cef7df455b49a608c3d8409a48505686ebf8aac77184a0a502e0b6bf2202a2eb2dc967d825e1dc78ae99f14d
+Filename: ./enlightenment_0.28.0-2_amd64.deb
+Size: 5037396
+MD5sum: af442617f99e624de50d12f425a77956
+SHA1: 9ef51b3378ceacf558434ba14abd1f639df45f54
+SHA256: 0f736715f3c04b6a2ef217cafaa8cba1a80a86f565268769966546dba7b5012e
+SHA512: 1d198731a0b07b4623ac8ee6da57a7be5087833dd763bb731bf2476f4f23314f2041895460ec00893f0df73e3365530f0ae6a2d8cf9bc38c4a0722946d1c4d85
 Homepage: https://www.enlightenment.org
 Description: X11 window manager based on EFL
  Enlightenment is an advanced window manager for X11. Unique
@@ -22146,20 +22145,20 @@ Description: Library for Crypto UI related tasks
 
 Package: libgcrypt20
 Architecture: amd64
-Version: 1.12.4-2
+Version: 1.12.5-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Maintainer: Debian GnuTLS Maintainers <pkg-gnutls-maint@lists.alioth.debian.org>
-Installed-Size: 2164
+Installed-Size: 2182
 Depends: libc6 (>= 2.38), libgpg-error0 (>= 1.56)
 Suggests: rng-tools
-Filename: ./libgcrypt20_1.12.4-2_amd64.deb
-Size: 935536
-MD5sum: 8263256265455a99e2d97a9c6168e1aa
-SHA1: 6d48ad138a6be960e9ac9ed371ae07521cc296b9
-SHA256: e2736abceb853d036da0eb0e9f93992dcd31636fe667ef3372d203f53fe30d9c
-SHA512: dd5712606775c317ec2084f9a84d79939de27a6d4d9c43e20fb54948c87d3554b2520b7ddfc50aa21f55098c80c29fd649bd28d7fb45a7a084b47d6577d5d212
+Filename: ./libgcrypt20_1.12.5-2_amd64.deb
+Size: 948588
+MD5sum: 6730545b6c5588378dafc88f9f473db4
+SHA1: 8f4becee1eb9c50692c917d421a2bfa20899d4e3
+SHA256: 007c399f360a6c36ac8cbc5d15de3e979323f19842f7f3fcd552c085ead66b77
+SHA512: fa643cfb7233df747508442a456454fc1d8a7545370938e966ed43c5113447a9029435aa936d2914751c5a9174584799e60a73c9c0b6e44e6c57e901d43fe6b0
 Homepage: https://gnupg.org/software/libgcrypt/
 Description: LGPL Crypto library - runtime library
  libgcrypt contains cryptographic functions.  Many important free
@@ -74712,23 +74711,23 @@ Description: Display graphical dialog boxes from shell scripts
 
 Package: zsh-common
 Architecture: all
-Version: 5.9.2-1
+Version: 5.9.2-2
 Multi-Arch: foreign
 Priority: optional
 Section: shells
 Source: zsh
 Maintainer: Debian Zsh Maintainers <pkg-zsh-devel@lists.alioth.debian.org>
-Installed-Size: 17261
+Installed-Size: 17258
 Recommends: zsh
 Suggests: zsh-doc
 Breaks: zsh-doc (<= 5.8-7~)
 Replaces: zsh (<= 5.0.2-1), zsh-doc (<= 5.8-7~)
-Filename: ./zsh-common_5.9.2-1_all.deb
-Size: 4292760
-MD5sum: 186a2fdf39dd3fd2ef00d8eefdb2d49c
-SHA1: c65639e17801999df627a5111f32ec84ffb9a244
-SHA256: bebe32e32590e6e1002e8abcc63cb2ecc737db6a385def890a2c1587f40d4cbf
-SHA512: fa49b46b14f6aa6386b8127354a363cc3ba302c842da6dab6fc79025d0a1c3b28849eccc123bb70ca277bfbb7573ae112efe7598687efdd2dc1dc9ed584a7660
+Filename: ./zsh-common_5.9.2-2_all.deb
+Size: 4292872
+MD5sum: d3f9b66f1b7598c28132771d54667cf6
+SHA1: d70f43aa5c963d68f10fc00d3acec9efd2f18f3c
+SHA256: 6a1813053012bb7b31ab7592ce271916298580b0c4bdb995ff44fe3263b11daf
+SHA512: d3fd4e746c1d7388948d2f5cdba072984205a7d9a813443b971631b0efc5775336696a22e8f08fb1dbf33468f3f529cfa7e8a329c5797e5ec03d584018fb63b2
 Homepage: https://www.zsh.org/
 Description: architecture independent files for Zsh
  Zsh is a UNIX command interpreter (shell) usable as an
@@ -74744,21 +74743,20 @@ Description: architecture independent files for Zsh
 
 Package: zsh
 Architecture: amd64
-Version: 5.9.2-1+b2
+Version: 5.9.2-2
 Priority: optional
 Section: shells
-Source: zsh (5.9.2-1)
 Maintainer: Debian Zsh Maintainers <pkg-zsh-devel@lists.alioth.debian.org>
-Installed-Size: 2571
-Depends: zsh-common (= 5.9.2-1), libc6 (>= 2.38), libcap2 (>= 1:2.10), libtinfo6 (>= 6), debianutils (>= 5.3-1~)
+Installed-Size: 2570
+Depends: zsh-common (= 5.9.2-2), libc6 (>= 2.38), libcap2 (>= 1:2.10), libtinfo6 (>= 6), debianutils (>= 5.3-1~)
 Recommends: libgdbm6t64 (>= 1.16), libncursesw6 (>= 6), libpcre2-8-0 (>= 10.47)
 Suggests: zsh-doc
-Filename: ./zsh_5.9.2-1+b2_amd64.deb
-Size: 966288
-MD5sum: fdf0af8f052bf0e6d0eda5e6135b62cd
-SHA1: bd7abeafa601003db4f13c0dd10d21ba63a719d7
-SHA256: 77e77c347b31f666c77e229c74f47d8eb6140b1b15c5e4c9adbfb7635f4cd941
-SHA512: 8712cb7a0dacb6c7719dd77b4b9da3ffc4430b78823250a6f51d19d27461bf4fddcb19cefcc1ff8f7046924e2993ad2374db88793a118569d8e8dac69bb3d1b4
+Filename: ./zsh_5.9.2-2_amd64.deb
+Size: 966492
+MD5sum: 0ed0248feb58982f38ad8031fc281e11
+SHA1: ef72aa833e0fb41a67a4e912cd3f89c92609b5fe
+SHA256: 6ee2b3a73ed8a32ad808c7b8fc568c4413608579625cc91d79e125327edce11d
+SHA512: d3e7831745713ab460b987f1b6f60699c79ab07f71eaa044d72728aee8901825032abf95ba72b5e5bd74a688d26b311f75f30e29590361774d9c9f173cdf184a
 Homepage: https://www.zsh.org/
 Description: shell with lots of features
  Zsh is a UNIX command interpreter (shell) usable as an
@@ -74771,20 +74769,20 @@ Description: shell with lots of features
 
 Package: enlightenment-data
 Architecture: all
-Version: 0.27.1-2
+Version: 0.28.0-2
 Priority: optional
 Section: x11
 Source: e17
 Maintainer: Debian Pkg-e Team <pkg-e-devel@lists.alioth.debian.org>
-Installed-Size: 403117
+Installed-Size: 403129
 Conflicts: enlightenment-data
 Enhances: enlightenment
-Filename: https://github.com/CarlosGamer98YT/gnulinex-repo/releases/download/paquetes-grandes/enlightenment-data_0.27.1-2_all.deb
-Size: 400653372
-MD5sum: 1eca4262b66d69f7496f7f5886340caa
-SHA1: b6f0561b67055ef3085a5c3837ded78b27456f2c
-SHA256: c236686e8ef8df5a05ef2ffdd0e937d0928b292e93330719c5d446d974cd7539
-SHA512: e60450e0c41a2105ebf2dc452eba3280b9d4425c97817242ccafa1fd1acadaa2439482c4c39d5b9ed7746cab4534943a20ea735f125c85e30e9f0ebea735d1ec
+Filename: https://github.com/CarlosGamer98YT/gnulinex-repo/releases/download/paquetes-grandes/enlightenment-data_0.28.0-2_all.deb
+Size: 400661452
+MD5sum: 2aa42549a55bbed9912b1e7a9cd65dbf
+SHA1: 4470437d4222439664a6b881a8250385064fc85f
+SHA256: d8ebb2deaf7ec2dcc3f5f485f4c54d34ebbf17394cb30112f43b925abaeb7c31
+SHA512: deb8cb89b8f0789971135e3242e966b05d36355e114cd3bb8bf1da9b2efade8b761401c103569f6dfd77eae076e8aa2acefc710f5daa81fed4f157b7de53a06f
 Homepage: https://www.enlightenment.org
 Description: X11 window manager based on EFL - run time data files
  Enlightenment is an advanced window manager for X11. Unique
