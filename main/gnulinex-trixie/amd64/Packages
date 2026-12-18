@@ -1573,22 +1573,22 @@ Description: records CDs in Disk-At-Once (DAO) mode
 
 Package: chromium-common
 Architecture: amd64
-Version: 156.0.8078.129-1
+Version: 156.0.8078.149-1
 Priority: optional
 Section: web
 Source: chromium
 Maintainer: Debian Chromium Team <chromium@packages.debian.org>
-Installed-Size: 66891
+Installed-Size: 66892
 Depends: libc6 (>= 2.43), libgcc-s1 (>= 4.2), zlib1g (>= 1:1.2.11.dfsg), x11-utils, xdg-utils
 Recommends: upower, udev, libgl1-mesa-dri, fonts-liberation, notification-daemon, system-config-printer
-Breaks: chromium (<< 156.0.8078.129-1)
-Replaces: chromium (<< 156.0.8078.129-1)
-Filename: ./chromium-common_156.0.8078.129-1_amd64.deb
-Size: 31667796
-MD5sum: 9e163991d1a6d3f750191a41f9320e14
-SHA1: 2b294b1644e42a2f47539ebdd5ce6978eb688673
-SHA256: dfdb99f012d0d33f6992cb4a40160640f13bf5c8150b5ee1b268a7fed7b8df3f
-SHA512: b2e56a90584ed2c8799a7ab08a11028864af64b5080eee082d29ca766c510aac445380acc7dfe3f40f36d708186b25168b0518df0a2aa17af90a59dfdd396afe
+Breaks: chromium (<< 156.0.8078.149-1)
+Replaces: chromium (<< 156.0.8078.149-1)
+Filename: ./chromium-common_156.0.8078.149-1_amd64.deb
+Size: 31670188
+MD5sum: f80130272f6553a754f7c3f96b5aa0aa
+SHA1: 0bddccece799d3d89cc3dbcfb21bef5e3a3b4793
+SHA256: 1b644d107dfa24b26f55625f35d4974b8307f44a44b7048d8a5f8e0169d157ce
+SHA512: 817aab6bd56ea01841929957f244ad2021b4f66e99ce32c88b9ee58f275c406925277afe302b2435f141f3ef100f8d077f0519e1b7c8e9a60755ac87e93d7f40
 Homepage: http://www.chromium.org/Home
 Description: web browser - common resources used by the chromium packages
  Web browser that aims to build a safer, faster, and more stable internet
@@ -1599,21 +1599,21 @@ Description: web browser - common resources used by the chromium packages
 
 Package: chromium-sandbox
 Architecture: amd64
-Version: 156.0.8078.129-1
+Version: 156.0.8078.149-1
 Priority: optional
 Section: web
 Source: chromium
 Maintainer: Debian Chromium Team <chromium@packages.debian.org>
 Installed-Size: 391
 Depends: libc6 (>= 2.38)
-Breaks: chromium (<< 156.0.8078.129-1)
-Replaces: chromium (<< 156.0.8078.129-1)
-Filename: ./chromium-sandbox_156.0.8078.129-1_amd64.deb
-Size: 132228
-MD5sum: 65a26f185f6b4356cfbce29324eb32a2
-SHA1: 839dfc6680e42fcb7fc37d0a4d972bc4d45cc3f3
-SHA256: 4aaba4507561e6e5c6fae2b542133bad07d553507512955e77ae6a5258ae1117
-SHA512: 2a2e1ff0dd5cb7dc4c9a261a65321b16da717d9cadd4725442fe645934320630b3425fa9b8eab1f09b3252714e2d505a1d7324bdd9d3d9dc7aef94ead4b29c70
+Breaks: chromium (<< 156.0.8078.149-1)
+Replaces: chromium (<< 156.0.8078.149-1)
+Filename: ./chromium-sandbox_156.0.8078.149-1_amd64.deb
+Size: 132288
+MD5sum: 74da07aacf2dacf80cb8ce59e7ad029e
+SHA1: 148e7fe4a107d9df67481fb34c493c8ab39ed5e6
+SHA256: c42b6ee63d50a548eb1932ebfc7ccd91c8ccce1f5e27fbd03231fb62624e32ab
+SHA512: ea80eba9d0f425ad43dcbc669497adc17d0cc5b2a12882f4f51987db515bd4050610143ca1653a39fccb9ecaf8ce2e70b1d254082852ea86d4c7df22721d71f9
 Homepage: http://www.chromium.org/Home
 Description: web browser - setuid security sandbox for chromium
  Web browser that aims to build a safer, faster, and more stable internet
@@ -1623,22 +1623,22 @@ Description: web browser - setuid security sandbox for chromium
 
 Package: chromium
 Architecture: amd64
-Version: 156.0.8078.129-1
+Version: 156.0.8078.149-1
 Priority: optional
 Section: web
 Maintainer: Debian Chromium Team <chromium@packages.debian.org>
-Installed-Size: 324547
+Installed-Size: 324611
 Provides: gnome-www-browser, www-browser
-Depends: libasound2t64 (>= 1.0.17), libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0t64 (>= 2.32.0), libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.43), libcairo2 (>= 1.14.0), libcups2t64 (>= 1.7.0), libdav1d7 (>= 0.1.0), libdbus-1-3 (>= 1.10), libdouble-conversion3 (>= 2.0.0), libexpat1 (>= 2.1~beta3), libflac14 (>= 1.5.0), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libgbm1 (>= 21.1.0), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.50.0), libharfbuzz-subset0 (>= 6.0.0), libharfbuzz0b (>= 10.0.1), libjpeg62-turbo (>= 1:1.5.0), liblcms2-2 (>= 2.2+git20110628), libminizip1t64, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libopenh264-8 (>= 2.6.0+dfsg), libopenjp2-7 (>= 2.5.0), libopus0 (>= 1.1), libpango-1.0-0 (>= 1.14.0), libpulse0 (>= 0.99.1), libudev1 (>= 183), libx11-6, libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxnvctrl0, libxrandr2, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.11.dfsg), libgtk-3-0t64 | xdg-desktop-portal-backend, chromium-common (= 156.0.8078.129-1)
+Depends: libasound2t64 (>= 1.0.17), libatk-bridge2.0-0t64 (>= 2.5.3), libatk1.0-0t64 (>= 2.32.0), libatspi2.0-0t64 (>= 2.9.90), libc6 (>= 2.43), libcairo2 (>= 1.14.0), libcups2t64 (>= 1.7.0), libdav1d7 (>= 0.1.0), libdbus-1-3 (>= 1.10), libdouble-conversion3 (>= 2.0.0), libexpat1 (>= 2.1~beta3), libflac14 (>= 1.5.0), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libgbm1 (>= 21.1.0), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.50.0), libharfbuzz-subset0 (>= 6.0.0), libharfbuzz0b (>= 10.0.1), libjpeg62-turbo (>= 1:1.5.0), liblcms2-2 (>= 2.2+git20110628), libminizip1t64, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libopenh264-8 (>= 2.6.0+dfsg), libopenjp2-7 (>= 2.5.0), libopus0 (>= 1.1), libpango-1.0-0 (>= 1.14.0), libpulse0 (>= 0.99.1), libudev1 (>= 183), libx11-6, libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxnvctrl0, libxrandr2, libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.11.dfsg), libgtk-3-0t64 | xdg-desktop-portal-backend, chromium-common (= 156.0.8078.149-1)
 Suggests: chromium-l10n, chromium-shell, chromium-driver
 Conflicts: libgl1-mesa-swx11, libnettle4
 Breaks: chromium-lwn4chrome (<= 1.0-2), chromium-tt-rss-notifier (<= 0.5.2-2), libsecret-1-0 (<< 0.18)
-Filename: ./chromium_156.0.8078.129-1_amd64.deb
-Size: 91646672
-MD5sum: af31ccf158e6ebb9be840c59db51edee
-SHA1: 93c34f59ae7d757a9f3909ab8a806613bf5f8f3e
-SHA256: 7772514fea197c466967762db94c43614935fca4680d9206e327a0e37cf9b3a6
-SHA512: 78cdce4f7f72948a26c9cd77879630abccbfcb87aae85cc332b4ae797c1885fedc4e07ce6a45c6dfeab17e904f57f994c403519e65f506397da10914eadfa1d0
+Filename: ./chromium_156.0.8078.149-1_amd64.deb
+Size: 91673520
+MD5sum: 655b6b420328afdf018bb73e78b7341e
+SHA1: a1d9fd40fa0a50c090ed14695c6ac2de0f78bbe8
+SHA256: 67108bbec4a9c430275e5807bf0625ed21189582fa5578c5ee0ee589de4d4697
+SHA512: df9f1741cfa22357b1e45ddfe6a769abd4c2c77ec695334ad26472b344825cacd0c8535479e685470a920dba20bbc90e1213870e9fc2792f758cd2255d81dc49
 Homepage: http://www.chromium.org/Home
 Description: web browser
  Web browser that aims to build a safer, faster, and more stable internet
@@ -18339,19 +18339,19 @@ Description: parsing/manipulation of structured configuration files
 
 Package: libcpupower1
 Architecture: amd64
-Version: 7.3.8-1
+Version: 7.3.9-1
 Priority: optional
 Section: libs
 Source: linux
 Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
-Installed-Size: 499
+Installed-Size: 511
 Depends: libc6 (>= 2.38)
-Filename: ./libcpupower1_7.3.8-1_amd64.deb
-Size: 464516
-MD5sum: 657c797704f34f998bdb52198cbcaa25
-SHA1: 82d0d2d6e04642f8536b5ed47fc3e03bf8d74b64
-SHA256: 8e6fd96f642a136c0f3e62fbc592bcb14106ec2854b1dac48e90e0e5402cd81d
-SHA512: 339139c9423456e0048a6be2271db0648a91f9c6d994ee3c3f67a9ecb0fe2d0207fa5a3cf403c4986256d40aab1f9f43b72640768f40c1c227f24305ac960f80
+Filename: ./libcpupower1_7.3.9-1_amd64.deb
+Size: 476880
+MD5sum: 2e3666b19b8cdeedefe8c3ab83588e90
+SHA1: d7fa468990bd242bded5af1f2f33afc95ffbb8aa
+SHA256: 6c9566e20674bdc6fa58f4ac3d60725916908292b9de508fac1d465cb5c0654c
+SHA512: bd45be1ba158d003269e2684875fe166e929ccd0ad77eb475aece000b2405d71d9ff03f26f59cd67b4c771fdab6048dc71e3801711e28290ab20cfb4f9b71a49
 Homepage: https://www.kernel.org/
 Description: CPU frequency and voltage scaling tools for Linux (libraries)
  libcpupower is a library for inspecting and controlling cpufreq and
