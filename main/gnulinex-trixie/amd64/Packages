@@ -702,18 +702,18 @@ Description: Assistive Technology Service Provider Interface (D-Bus core)
 
 Package: atril-common
 Architecture: all
-Version: 1.28.4-1
+Version: 1.28.4-2
 Priority: optional
 Section: x11
 Source: atril
 Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
 Installed-Size: 17243
-Filename: ./atril-common_1.28.4-1_all.deb
-Size: 924068
-MD5sum: 1f6ac4ec1fcd84b7daa05a1c9e6afe21
-SHA1: fb1ee2e507c368c50d6455e2dcb3f843faad67bf
-SHA256: 03ffbe562cc5396db7be0e8f88842d998ad2013eeecfa45bc10f0aff0be99136
-SHA512: 7aba0937a07b13b0caa39e5fd0a476ad7d6d91ebd712f8dd2116e58904de857abc3e8b725b1426e5979cc653997e41c5bda7fba88697ffec51cfc43309455c5f
+Filename: ./atril-common_1.28.4-2_all.deb
+Size: 925164
+MD5sum: 7ac786bb745c00b568e27a721a97c2a2
+SHA1: 8f7d5f56cee9d251657ef1fcb98c4b7ff5145074
+SHA256: afd744c7e6133c7be014f977fe8fac6f5a2b20b3f99c0de12905a033f3d05cb1
+SHA512: 1bdff79a063ced961385f4ae2c6a33a4263cbe68cf9b618ebf9dca97b663c7b8005df1ff9a2ea63c045dbd3399b7f56cd734eca14b208ca47ee6865c4d67c504
 Homepage: https://mate-desktop.org/
 Description: MATE document viewer (common files)
  Atril is a simple multi-page document viewer.  It can display
@@ -724,22 +724,22 @@ Description: MATE document viewer (common files)
 
 Package: atril
 Architecture: amd64
-Version: 1.28.4-1
+Version: 1.28.4-2
 Multi-Arch: foreign
 Priority: optional
 Section: x11
 Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
-Installed-Size: 671
+Installed-Size: 683
 Provides: djvu-viewer, pdf-viewer, postscript-viewer
-Depends: atril-common (>= 1.28.4-1), libatrildocument3t64 (= 1.28.4-1), libatrilview3t64 (= 1.28.4-1), shared-mime-info, dconf-gsettings-backend | gsettings-backend, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.34), libcaja-extension1 (>= 1.6.3), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.21.5), libice6 (>= 1:1.0.0), libmate-desktop-2-17t64 (>= 1.28.2), libpango-1.0-0 (>= 1.14.0), libsecret-1-0 (>= 0.7), libsm6 (>= 2:1.2.6), libxml2-16 (>= 2.14.1)
+Depends: atril-common (>= 1.28.4-2), libatrildocument3t64 (= 1.28.4-2), libatrilview3t64 (= 1.28.4-2), shared-mime-info, dconf-gsettings-backend | gsettings-backend, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.43), libcaja-extension1 (>= 1.6.3), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.21.5), libice6 (>= 1:1.0.0), libmate-desktop-2-17t64 (>= 1.28.2), libpango-1.0-0 (>= 1.14.0), libsecret-1-0 (>= 0.7), libsm6 (>= 2:1.2.6), libxml2-16 (>= 2.14.1)
 Recommends: default-dbus-session-bus | dbus-session-bus, gvfs
 Suggests: caja, poppler-data
-Filename: ./atril_1.28.4-1_amd64.deb
-Size: 177988
-MD5sum: d77e61c8587d9a7d55fad66d05afdcda
-SHA1: 52c9dedb81c3b167347ade55ae3dc48f452d8a43
-SHA256: e2ae3aea2a2684b18b134ae9f55671183c069f694c556654274b4595adb66d03
-SHA512: aa99c7a396a170252b183c6d27b91967b8cb24b27dbd444dc6a551a2a14c592d107bdc320bbc73b79cbdf1e630f7c221d36495c6542635b15b7e200c854b95dc
+Filename: ./atril_1.28.4-2_amd64.deb
+Size: 185296
+MD5sum: 00b469d01968208b9dd4fc48c4b08c82
+SHA1: f3253bc18b1c2072778e13979a499fc4886b4f15
+SHA256: 5806edf82790e26c590822ecc08ed9af8de9fe666c3822355125f2d0210ba627
+SHA512: 4812e75e3e03d75ca6a6be4cba202e1355581ddea28478559538a1b2fb79aff4ea382505370830161a8410e1a7df6bc66eef8c8b723fbcfb0ee463c48d133f18
 Homepage: https://mate-desktop.org/
 Description: MATE document viewer
  Atril is a simple multi-page document viewer.  It can display
@@ -7406,21 +7406,21 @@ Description: cloud provider library - introspection data
 
 Package: gir1.2-cmenu-3.0
 Architecture: amd64
-Version: 6.6.0-2
+Version: 6.8.0-1
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: cinnamon-menus
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
 Installed-Size: 21
-Depends: libcinnamon-menu-3-0 (= 6.6.0-2), gir1.2-gio-2.0
+Depends: libcinnamon-menu-3-0 (= 6.8.0-1), gir1.2-gio-2.0
 Breaks: cinnamon (<< 5.2~)
-Filename: ./gir1.2-cmenu-3.0_6.6.0-2_amd64.deb
-Size: 5496
-MD5sum: 51ce9efc78bde0041832b378c18501a5
-SHA1: 2068cb54e2da657cc840b21d4d1d9896c349ccb4
-SHA256: 02fb148cde0e279490de55ae89f88cbddd0249bcff52d07d95b5be4052c8275a
-SHA512: 88ab3400163c0c9db68f67dfd88e0ca043e956c25d8b7ddbecb6e7295553cd2617d739a4695bef1c48aa6ea9a1272ce4df0082bcb1e7929b9cf82674d0ef60bc
+Filename: ./gir1.2-cmenu-3.0_6.8.0-1_amd64.deb
+Size: 5544
+MD5sum: e89d6d301a9766858e39dcf3dc2e81ca
+SHA1: 0c752fb244ff116968973873e335dee087e2cbf4
+SHA256: d8b3742a6dcbbfcc88dac60737e4bcbdb3e2b3083c08a970be95c861b6b3851a
+SHA512: ef030b559651dd982cd8d5a3e800c27d423798848c4e3f3f2d9e6323837d6af6d4295006570c66360f89eed66b08b704899b8b38d5d3318979a1e961644c646d
 Homepage: https://github.com/linuxmint/cinnamon-menus
 Description: GObject introspection data for the Cinnamon menu library
  This package contains introspection data for Cinnamon menu, an
@@ -9495,7 +9495,7 @@ Description: Web content engine library for GTK - GObject introspection data
 
 Package: gir1.2-xapp-1.0
 Architecture: amd64
-Version: 3.4.3-1
+Version: 3.4.4-1
 Priority: optional
 Section: introspection
 Source: xapp
@@ -9503,12 +9503,12 @@ Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
 Installed-Size: 53
 Depends: gir1.2-gobject-2.0, gir1.2-gtk-3.0, libxapp1 (>= 2.6.0), python3:any
 Breaks: cinnamon (<< 5.2), cinnamon-screensaver (<< 4.0)
-Filename: ./gir1.2-xapp-1.0_3.4.3-1_amd64.deb
-Size: 12172
-MD5sum: 5d6469b1e1a9f9b8ee3f5e7a6f45484d
-SHA1: f9b131900c1b911cd873869c68fef3452f793aab
-SHA256: fef6065551d81ba8e96c181b44b3362b538b945bc1fe7e3d6de5fecdd45c2e5f
-SHA512: 1863b3e9daa3fdff8be3915757b2d1a77e91932fd692f05140611c7df7e27f5d481f72eeb4c0e71e332514b3669a874fb33b3e608c299b084c6551836eb298b1
+Filename: ./gir1.2-xapp-1.0_3.4.4-1_amd64.deb
+Size: 12204
+MD5sum: ee46ca2e61fb7bc93780ca947a5ef825
+SHA1: e72b2bdb1f8c910d31765908e577e3abe7b079ca
+SHA256: 0a4b796cf51c2cd9198e73c67a1afd8cf0b26266514e1a96e0f3b56521edfb89
+SHA512: 8c912ceda4c00507754e24a15830e69a51e7a98eb1f392f75615f7a28976168f56db86305cf89115d0d68ecef02b98ea66c3326fbc7c8d14fe9dacc37da1553a
 Homepage: https://github.com/linuxmint/xapp
 Description: Introspection data for Xapp
  Xapp provides components which are common to multiple desktop environments
@@ -16160,23 +16160,23 @@ Description: shared library for handling ALSA topology definitions
 
 Package: libatrildocument3t64
 Architecture: amd64
-Version: 1.28.4-1
+Version: 1.28.4-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: atril
 Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
-Installed-Size: 704
-Provides: libatrildocument3 (= 1.28.4-1)
-Depends: libjs-mathjax, libarchive13t64 (>= 3.4.0), libc6 (>= 2.38), libcairo2 (>= 1.10.0), libdjvulibre21 (>= 3.5.30), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libgxps2t64 (>= 0.2.1), libkpathsea6 (>= 2026.20260303.78225+ds), libpango-1.0-0 (>= 1.14.0), libpoppler-glib8t64 (>= 0.22.1), libspectre1 (>= 0.2.3), libsynctex2 (>= 2026.20260303.78225+ds), libtiff6 (>= 4.0.3), libxml2-16 (>= 2.14.1), zlib1g (>= 1:1.1.4)
-Breaks: libatrildocument3 (<< 1.28.4-1)
+Installed-Size: 716
+Provides: libatrildocument3 (= 1.28.4-2)
+Depends: libjs-mathjax, libarchive13t64 (>= 3.4.0), libc6 (>= 2.38), libcairo2 (>= 1.10.0), libdjvulibre21 (>= 3.5.30.1), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libgxps2t64 (>= 0.2.1), libkpathsea6 (>= 2026.20260303.78225+ds), libpango-1.0-0 (>= 1.14.0), libpoppler-glib8t64 (>= 0.22.1), libspectre1 (>= 0.2.3), libsynctex2 (>= 2026.20260303.78225+ds), libtiff6 (>= 4.0.3), libxml2-16 (>= 2.14.1), zlib1g (>= 1:1.1.4)
+Breaks: libatrildocument3 (<< 1.28.4-2)
 Replaces: libatrildocument3
-Filename: ./libatrildocument3t64_1.28.4-1_amd64.deb
-Size: 179372
-MD5sum: d692a71af5bc414a10dda9877fce6746
-SHA1: 6cb5ace5666c0d0a6ca4e0af48f582bf9fdfface
-SHA256: 4a58c87aabf2c0d9d1140c5c0300ad5f069253bdfd3a5d20823b94f62bf629f2
-SHA512: 0d6ec9732ab3e628edc01ccc834040fd25941de3617c0b91b6b5fe898ff37c0145f8b5f73b6fcaebc98affcfa1ca051d90d4d525577890419fb5c23f2b3c3805
+Filename: ./libatrildocument3t64_1.28.4-2_amd64.deb
+Size: 189088
+MD5sum: ea82f08987c735b80bee4925166e26d4
+SHA1: 66731a962f001142e42f1f96d625c388693aadda
+SHA256: cb0fab42ac5ad43706bdb66bfbc5c0e4aa871eca3812c7f49eadc7e65e17729e
+SHA512: bba056161454dcdd8d20cf780c042acfa9d456b200e4acfe389daf611deb1e7710d2552faf39c487c36b7d54dd2fc0d3471ffee14e6e663e5c8f7813daf216b9
 Homepage: https://mate-desktop.org/
 Description: MATE document rendering library
  Atril is a simple multi-page document viewer.  It can display
@@ -16187,23 +16187,23 @@ Description: MATE document rendering library
 
 Package: libatrilview3t64
 Architecture: amd64
-Version: 1.28.4-1
+Version: 1.28.4-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: atril
 Maintainer: Debian+Ubuntu MATE Packaging Team <debian-mate@lists.debian.org>
-Installed-Size: 373
-Provides: libatrilview3 (= 1.28.4-1)
-Depends: libatrildocument3t64 (= 1.28.4-1), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libpango-1.0-0 (>= 1.14.0), libwebkit2gtk-4.1-0 (>= 2.5.3)
-Breaks: libatrilview3 (<< 1.28.4-1)
+Installed-Size: 381
+Provides: libatrilview3 (= 1.28.4-2)
+Depends: libatrildocument3t64 (= 1.28.4-2), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libpango-1.0-0 (>= 1.14.0), libwebkit2gtk-4.1-0 (>= 2.5.3)
+Breaks: libatrilview3 (<< 1.28.4-2)
 Replaces: libatril (<< 1.9.0), libatrilview3
-Filename: ./libatrilview3t64_1.28.4-1_amd64.deb
-Size: 112880
-MD5sum: 1700968f8933a4fec5a603f8b7ee6a2c
-SHA1: 13c59febf62fe454075d773557e7b40b60b910e6
-SHA256: adb9e67affba5af27707b231ea615e89be48bf6bf96e5dd3161115e4a3f4845b
-SHA512: ee0947594286a3fe809b427e372c8d3992b2c1ed81992caeb653ed36862e9c2841d82b4201646ccffb94a224702f928d339f1c8784e14da423e00a933f88068b
+Filename: ./libatrilview3t64_1.28.4-2_amd64.deb
+Size: 118780
+MD5sum: 309ef63ff920c4ce6e59109554ea3cb2
+SHA1: 4b786b507eb442f18c427d7fae2cff0c1db4d19b
+SHA256: ee6ea778d58fe3b12127004ab468c09f6f7be8827a7f27a66bd26b03db1d46f1
+SHA512: c1e29e4c197812012f3d27e399f76e3727ee26b14ca3c8b5a292d04dc4b614eb6104dd2894447788531547bd6f1e5d776c16a1cbf6880c59c32216942411bdfb
 Homepage: https://mate-desktop.org/
 Description: MATE document viewing library
  Atril is a simple multi-page document viewer.  It can display
@@ -17954,7 +17954,7 @@ Description: Cinnamon library for loading .desktop files
 
 Package: libcinnamon-menu-3-0
 Architecture: amd64
-Version: 6.6.0-2
+Version: 6.8.0-1
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -17963,12 +17963,12 @@ Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
 Installed-Size: 164
 Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0)
 Breaks: cinnamon (<< 5.2~), cinnamon-control-center (<< 5.2~)
-Filename: ./libcinnamon-menu-3-0_6.6.0-2_amd64.deb
-Size: 50332
-MD5sum: 959685b81c4ab11a8fffb33973fdc6d0
-SHA1: 02a2a62e21271a441ca6daa6ca32e8aef7d5d64f
-SHA256: b9a014b26377d0889b917b21eb621c18809f998264bcdd167a773fcc3d771995
-SHA512: 38e9b74aa15d389be8c33ee30b4b9e51456f87dc22375619177a59160c3b5416f34df78322b2d7c97fd5e2a433876a7e62e96a2007cb13642cfa0bf22b6de831
+Filename: ./libcinnamon-menu-3-0_6.8.0-1_amd64.deb
+Size: 50240
+MD5sum: ecb706f02772d0de027a37fa65c71ddc
+SHA1: 5e57b9b4ea571ae0200f43f902e3c3c2b68f464d
+SHA256: a2c851eca4695b77164b139304e825a760ea177c9036abbd526b5aa0d08e63ef
+SHA512: 37c802e9a07132858b749ad955f8386ea178052bba8efc0a11ac95b93e850da1d9c91af863a9fbea5e6fc5fc54a3a433c5b0231659bc5016f0e3dec092daafbf
 Homepage: https://github.com/linuxmint/cinnamon-menus
 Description: Cinnamon implementation of the freedesktop menu specification
  The package contains an implementation of the draft
@@ -18680,20 +18680,20 @@ Description: deprecated library for D-Bus IPC
 
 Package: libdbusmenu-lxqt0
 Architecture: amd64
-Version: 0.5.0-1
+Version: 0.5.0-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libdbusmenu-lxqt
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
 Installed-Size: 286
-Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.7.2), libqt6gui6 (>= 6.7.2), libqt6widgets6 (>= 6.7.2), libstdc++6 (>= 5)
-Filename: ./libdbusmenu-lxqt0_0.5.0-1_amd64.deb
-Size: 87492
-MD5sum: 112901d41343f35d4ed8fbc670a11a1e
-SHA1: 1991dce79dbfe4b9a5908be983187f9a1e076e61
-SHA256: c081f650c4adf136e6d435bb37753dc31309b2925feb8e809c5daf6a08e7dd23
-SHA512: 9ef0bd07f2ffb5ab679d16fa01e1973a3c3fd0777aa1400dc86a858fa583bd6d364fc93f41622b071707b7f98820151549c394576cfb7334d62dd0c1756621a3
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.10.0), libqt6gui6 (>= 6.10.0), libqt6widgets6 (>= 6.10.0), libstdc++6 (>= 5)
+Filename: ./libdbusmenu-lxqt0_0.5.0-2_amd64.deb
+Size: 87656
+MD5sum: 8d4d8f9123d584fce75a865f7a21ea4b
+SHA1: e87b86e56b26e38153ed9c6c219fda1ffeee568b
+SHA256: ab2ebbf72758c8f3eb978cc9cf46695ad776e53049aa4701d06f24d33c9a7be7
+SHA512: 1c753d88942e665a8e96fd9c5da29ef0f0f61a42b2251bf8db2d02a91395a024ff510597b9f9aaf035cdcfacf2df82c2484caa6a9b948915f4c2fb604452b57d
 Homepage: https://github.com/lxqt/libdbusmenu-lxqt
 Description: DBusMenu protocol implementation for lxqt
  This library provides DBusMenu protocol implementation for lxqt.
@@ -39923,7 +39923,7 @@ Description: Qt 6 Wayland ShellIntegration library
 
 Package: libqt6xdg4
 Architecture: amd64
-Version: 4.5.0-1
+Version: 4.5.0-2
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39934,12 +39934,12 @@ Provides: libqt6xdg
 Depends: file, libfile-mimeinfo-perl, libglib2.0-bin, shared-mime-info, libc6 (>= 2.14), libglib2.0-0t64 (>= 2.40.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libqt6xdgiconloader4 (>= 4.4.0~), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2)
 Recommends: qt6-translations-l10n
 Conflicts: libqt5xdg3
-Filename: ./libqt6xdg4_4.5.0-1_amd64.deb
-Size: 122456
-MD5sum: a0c252c39467178ac90b4881af3df47b
-SHA1: 30e0231d557b3e8f333853edbf99328a50436694
-SHA256: 2620858bed87cc53e6a14cc128a25dccdeecf573c682848646917345c33946d8
-SHA512: d6774bf41d966682da764170468350ec6f5ad99a75ae004d8b487639d7e1e527a58c271f8e7e06f4b6ad9aa49cc10aff52167ad3d475f69977bc749b807a74e5
+Filename: ./libqt6xdg4_4.5.0-2_amd64.deb
+Size: 122392
+MD5sum: a904d68a070911e47fec0290d9771d61
+SHA1: dcea8a2a40f2fbbf1717a5d0ecff09b658a747d6
+SHA256: 9ac22e87f8610f2223aae6d622e3f3114d21a27de299d5485564b92b81b5940b
+SHA512: 7dae20f060a54c5f78ae6c176bfc7927e22f02ce90b8122659d05e94d1785eee5bfebf556f6c10e30eeacb8818f1e443ed7c2c1bf8c15063730336335ef3d9e7
 Homepage: https://github.com/lxqt/libqtxdg
 Description: Implementation of the XDG Specifications for Qt (shared lib)
  This library implements functions of the XDG Specifications in Qt.  It is part
@@ -39949,7 +39949,7 @@ Description: Implementation of the XDG Specifications for Qt (shared lib)
 
 Package: libqt6xdgiconloader4
 Architecture: amd64
-Version: 4.5.0-1
+Version: 4.5.0-2
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39959,12 +39959,12 @@ Installed-Size: 121
 Provides: libqt6xdgiconloader
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.8.2), libqt6svg6 (>= 6.6.0), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-svg-private-abi (= 6.11.2)
 Recommends: gtk-update-icon-cache
-Filename: ./libqt6xdgiconloader4_4.5.0-1_amd64.deb
-Size: 46496
-MD5sum: 488d7599add673a9bb5a41ae14742acf
-SHA1: 374dcc0cae77fbb0670f3a38646a1996717113ce
-SHA256: 405bfd9350d2454e99c32c016b95157833ff0f3b50292cc3aeb1c763e9f2e01d
-SHA512: ecd311418e3b4cb296a8e10ed152fff9f22f85855281f173505fbca528d551601ca665f3e49d84b1801ae315c68bb8fe3e66ae649045d5967972c1812aa228d6
+Filename: ./libqt6xdgiconloader4_4.5.0-2_amd64.deb
+Size: 46636
+MD5sum: e17393e3233dc73f3d4755eba19786c5
+SHA1: 1e5335c1de64f273521b100408c3b74c5b691e13
+SHA256: d266b6b4b82b0a2addacd985da930a11707764f3f52da555cef727aef0c0f1f5
+SHA512: 7c8300cd2b79263e33846df4a7ce48f5d0e82e474e3e6a2bbd00d9d42f026c81b75a4b2d4a8e05fbd4476a47d7f617a5a86922ab966a4957f673f79dcbb5fa99
 Homepage: https://github.com/lxqt/libqtxdg
 Description: Implementation of the XDG Iconloader for Qt (shared lib)
  This library implements the backend to load icons which are handled according
@@ -48401,20 +48401,20 @@ Description: TeX Live: SyncTeX parser library
 
 Package: libsysstat-qt6-1
 Architecture: amd64
-Version: 1.1.0-1+b2
+Version: 1.2.0-1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: libsysstat (1.1.0-1)
+Source: libsysstat
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
 Installed-Size: 100
-Depends: libc6 (>= 2.34), libqt6core6t64 (>= 6.10.2), libstdc++6 (>= 5)
-Filename: ./libsysstat-qt6-1_1.1.0-1+b2_amd64.deb
-Size: 29352
-MD5sum: 5b92ce269489bae431a718685da210d0
-SHA1: d7530b1816534ed640f74dcf9cd182bca077a8b1
-SHA256: 2e862620370d3b9d155eb56c5b2600a584a24977959e37647ccc2b78e64e3d10
-SHA512: 84154f1e7d66ce33eb207422938e6fb0c8d3325d468a50ba2334a112979947e13c5835be2d936f95a7d7ba2932499214ffb759e44719da262b1f1c1d36bd0599
+Depends: libc6 (>= 2.34), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 5)
+Filename: ./libsysstat-qt6-1_1.2.0-1_amd64.deb
+Size: 30296
+MD5sum: e3c77264f38362d3d1f34747a17de331
+SHA1: 3b4dba8e850bdd1dc53653fa2019de4cd96d8fed
+SHA256: 2a547c703a182873bc58c197f4c60fe84b53febdf18410eadcff482f38b6ca14
+SHA512: a7f1078f1e32555b38a43d513a426b12eaff0ee06ae3bd837bbb3fd7385a97e21421b5fea69e6c859b6de209a6f70a47b0e2aa9cad35277ca8b7aac1dc639df8
 Homepage: https://github.com/lxqt/libsysstat
 Description: Qt-based interface to system statistics
  SysStat is a Qt-based interface to system statistics.
@@ -48947,7 +48947,7 @@ Description: Thrift C++ library
 
 Package: libthunarx-3-0
 Architecture: amd64
-Version: 4.20.10-1
+Version: 4.20.11-1
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -48956,12 +48956,12 @@ Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 Installed-Size: 364
 Depends: thunar-data, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libexif12 (>= 0.6.21), libexo-2-0 (>= 4.19.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.21.4), libpango-1.0-0 (>= 1.14.0), libpcre2-8-0 (>= 10.47), libx11-6, libxfce4ui-2-0 (>= 4.17.6), libxfce4util7 (>= 4.17.2), libxfconf-0-3 (>= 4.6.0)
 Recommends: libxfce4panel-2.0-4 (>= 4.13.0)
-Filename: ./libthunarx-3-0_4.20.10-1_amd64.deb
-Size: 132116
-MD5sum: 8b9dce3603c6f6a7d7d561a60802dfbd
-SHA1: 47ecc878314f2b3323fad5cdfcb50136bbed6456
-SHA256: ce06e5ac3485d12ab632c669236f043fbfb1e4add36e67f550709b5b0d918787
-SHA512: 0f6dc631e300d72a3d4c663f92b17e1c946f8df760542f09ac46a640be886ab6e23839481a3543ead4d2c59aac4caaae2aad33c33f412e5a8a7b0ff2fe80c314
+Filename: ./libthunarx-3-0_4.20.11-1_amd64.deb
+Size: 132044
+MD5sum: f1cae795c245a90e9bf2c08f28457816
+SHA1: b726f2646ff665e05e998f8f41a46fd51ea1d87c
+SHA256: b2464d7b87230b9c6408cbb730a6a6648987e8ccf3b7073a8d3f28cace29a051
+SHA512: 74d496ce8928472dc83330cc1dc0b098aceff269c35628af02c9c88e39fc8a6b7cc7ce2b64525528675d6a1cf1e873b5c1444c546fe7099dfa1d02594313a7cd
 Homepage: https://docs.xfce.org/xfce/thunar/start
 Description: extension library for thunar
  This package contains the Thunar extension library which permits adding new
@@ -49191,24 +49191,24 @@ Description: open-source TCG Software Stack (library)
 
 Package: libtss2-esys-3.0.2-0t64
 Architecture: amd64
-Version: 4.2.1-1
+Version: 4.2.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: tpm2-tss
 Maintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>
 Installed-Size: 727
-Provides: libtss2-esys-3.0.2-0 (= 4.2.1-1)
+Provides: libtss2-esys-3.0.2-0 (= 4.2.3-1)
 Depends: libtss2-tcti-cmd0t64, libtss2-tcti-device0t64, libtss2-tcti-mssim0t64, libtss2-tcti-swtpm0t64, libc6 (>= 2.34), libssl3t64 (>= 3.0.0), libtss2-mu-4.0.1-0t64 (>= 3.0.1), libtss2-sys1t64 (>= 4.2.0)
-Recommends: tpm-udev (>= 4.2.1-1)
-Breaks: libtss2-esys-3.0.2-0 (<< 4.2.1-1), libtss2-esys0 (<< 3.0.2-1)
+Recommends: tpm-udev (>= 4.2.3-1)
+Breaks: libtss2-esys-3.0.2-0 (<< 4.2.3-1), libtss2-esys0 (<< 3.0.2-1)
 Replaces: libtss2-esys-3.0.2-0, libtss2-esys0 (<< 3.0.2-1)
-Filename: ./libtss2-esys-3.0.2-0t64_4.2.1-1_amd64.deb
-Size: 187644
-MD5sum: 5ddf1238b09610009aedf69e56f1bc93
-SHA1: d5612ac8142d6a09d83d522ac9768d3ea0368a37
-SHA256: 4d4b1656b148e913a85c860622243eb8c69a7a758a7e386babb710db5f5f5e8d
-SHA512: d0f21744bdf29d6acefe950330da10c2a327fed3257968ca8032adf5ad8ca7827a37ed8a875687f87c13d0c9aa36884e1bd4b13a26d97a7d816b453dad223200
+Filename: ./libtss2-esys-3.0.2-0t64_4.2.3-1_amd64.deb
+Size: 187352
+MD5sum: d012ecd1f550a07803dfda8a9b2c41bd
+SHA1: 7504b7044ef0db0a17d5e339deabe3004475be5b
+SHA256: 980781f65f797761df599ea775819a1e6019cbd62aa3df23b3d990ad117daa9d
+SHA512: a3bc7c52c16d996b9026c374f169da7958f94cc702d83de79757ef4be68591a3edd076aef6c5e321138a6cabdfe4290d04814a5952449d83c267bbb063f60283
 Homepage: https://github.com/tpm2-software/tpm2-tss
 Description: TPM2 Software stack library - TSS and TCTI libraries
  TPM2.0 TSS (Software Stack) consists of API layers provided to support
@@ -49225,25 +49225,25 @@ Description: TPM2 Software stack library - TSS and TCTI libraries
 
 Package: libtss2-mu-4.0.1-0t64
 Architecture: amd64
-Version: 4.2.1-1
+Version: 4.2.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: tpm2-tss
 Maintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>
 Installed-Size: 395
-Provides: libtss2-mu-4.0.1-0 (= 4.2.1-1)
+Provides: libtss2-mu-4.0.1-0 (= 4.2.3-1)
 Depends: libc6 (>= 2.14)
-Recommends: tpm-udev (>= 4.2.1-1)
+Recommends: tpm-udev (>= 4.2.3-1)
 Conflicts: libtss2-mu0
-Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-mu-4.0.1-0 (<< 4.2.1-1)
+Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-mu-4.0.1-0 (<< 4.2.3-1)
 Replaces: libtss2-esys0 (<< 3.0.1-2), libtss2-mu-4.0.1-0, libtss2-mu0 (<< 4.0.1-4)
-Filename: ./libtss2-mu-4.0.1-0t64_4.2.1-1_amd64.deb
-Size: 88016
-MD5sum: 7e28df1e0633ac45f0fa1237058fc5db
-SHA1: c59a4151faaee4a3b9d3dbacf01b599af234ca77
-SHA256: d5c85dabb901bbaf335fcdf4f2c6d6b90d0ed1ad17c665b8fa416a9ecd3e2e5e
-SHA512: d2dd0dcdaca9cc3a2d60ba2df53d78ca8b636d452365902bb62c66bd6c8faeb1000acd16bd7234d2a9b4bcde25693ec4edc1871f5e1402cb57529c75d0384329
+Filename: ./libtss2-mu-4.0.1-0t64_4.2.3-1_amd64.deb
+Size: 88332
+MD5sum: 242761660d5a63feae6f6c3d604887d0
+SHA1: eb1f6bbd6c26b066728fad1daeeb0f5db961eb26
+SHA256: 18bd4fc71f73f7fbe00b5cadd5e81ad15dc8bb50a86034fe8c5bdf78ffee7dd7
+SHA512: aed0ee9daa9b65e2299e4123fa620d9e687668ba910ae8dbfbd619e9604ad697906cd29406785bcdac6428aab30dbee19a35f4032e2f2455cb39e825549fdbbe
 Homepage: https://github.com/tpm2-software/tpm2-tss
 Description: TPM2 Software stack library - TSS and TCTI libraries
  TPM2.0 TSS (Software Stack) consists of API layers provided to support
@@ -49260,24 +49260,24 @@ Description: TPM2 Software stack library - TSS and TCTI libraries
 
 Package: libtss2-rc0t64
 Architecture: amd64
-Version: 4.2.1-1
+Version: 4.2.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: tpm2-tss
 Maintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>
 Installed-Size: 99
-Provides: libtss2-rc0 (= 4.2.1-1)
+Provides: libtss2-rc0 (= 4.2.3-1)
 Depends: libc6 (>= 2.4)
-Recommends: tpm-udev (>= 4.2.1-1)
-Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-rc0 (<< 4.2.1-1)
+Recommends: tpm-udev (>= 4.2.3-1)
+Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-rc0 (<< 4.2.3-1)
 Replaces: libtss2-esys0 (<< 3.0.1-2), libtss2-rc0
-Filename: ./libtss2-rc0t64_4.2.1-1_amd64.deb
-Size: 38724
-MD5sum: 382ba98c7b042e0b8e47e052f1062ecd
-SHA1: d377ad4339eadc270990679099b9498908d6c8e8
-SHA256: 984c2b7b4373aaa939f2dc1048d51e50dd1f32d665bb70eca21f64b2c7c1995b
-SHA512: 54f797bbfa97183765020127a3628eeed1555281cf014b9a7c5b4a7a96fab54411a66b5071b0f46e8ed0800ad84b99a3e7328b1d83b009d2a9745a1ba06adc54
+Filename: ./libtss2-rc0t64_4.2.3-1_amd64.deb
+Size: 39028
+MD5sum: 237dae7cb92203e9f5ff07b8b4041221
+SHA1: ca205851d7bfdb76359d8a3d96b6250d4340b2f9
+SHA256: cb41ea2bdee339d84f9ab817af7bc913ff3aa4cb845d646ff39c8c327b5a6dae
+SHA512: d16198bf38e7c74ffd1ecc3f5a5d997e1a0e4c0eb90bbcee230163987bcc4a28d8caf37a298994a1d9ca88898dc34b933f758a15f8c8f3c637c85c2fa5e40bce
 Homepage: https://github.com/tpm2-software/tpm2-tss
 Description: TPM2 Software stack library - TSS and TCTI libraries
  TPM2.0 TSS (Software Stack) consists of API layers provided to support
@@ -49294,24 +49294,24 @@ Description: TPM2 Software stack library - TSS and TCTI libraries
 
 Package: libtss2-sys1t64
 Architecture: amd64
-Version: 4.2.1-1
+Version: 4.2.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: tpm2-tss
 Maintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>
 Installed-Size: 215
-Provides: libtss2-sys1 (= 4.2.1-1)
+Provides: libtss2-sys1 (= 4.2.3-1)
 Depends: libc6 (>= 2.14), libtss2-mu-4.0.1-0t64 (>= 3.0.1)
-Recommends: tpm-udev (>= 4.2.1-1)
-Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-sys1 (<< 4.2.1-1)
+Recommends: tpm-udev (>= 4.2.3-1)
+Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-sys1 (<< 4.2.3-1)
 Replaces: libtss2-esys0 (<< 3.0.1-2), libtss2-sys1
-Filename: ./libtss2-sys1t64_4.2.1-1_amd64.deb
-Size: 65880
-MD5sum: 2680244f1bc54cc1211df2bbff3e02b7
-SHA1: de2188a9ef01a940aefca4783b25c643912d720c
-SHA256: 5aff5a64d5dfffe22ba2e4ce320acd5506efb4f8385ac2b544986d4c5f75d353
-SHA512: 8b18f2ed7377adc8229652d80c586326abbff23fe547c74f5d9fc74607ada8c939da594cf78ab9b2c153a4404b829cf8971d812f99cf5f9d2fa6ad7e652bfdbb
+Filename: ./libtss2-sys1t64_4.2.3-1_amd64.deb
+Size: 66012
+MD5sum: 6faad75b6566c220acd2013f70e513a3
+SHA1: 089663eb2b6393dc222ab43f61be35c9d765091a
+SHA256: ae4fc4dc7ca47e48ce900c24bc184b7ef66ad9cef85a9fab0b9f9dc81dcf27b5
+SHA512: eb09ca554c3ff1a9756b37b615aa732011c89153e1cbe6aefbce26bee676271daeb1fe84522346f4c04dac803321581e3aecc4b8edd6e66634ac8d9c64e653e9
 Homepage: https://github.com/tpm2-software/tpm2-tss
 Description: TPM2 Software stack library - TSS and TCTI libraries
  TPM2.0 TSS (Software Stack) consists of API layers provided to support
@@ -49328,24 +49328,24 @@ Description: TPM2 Software stack library - TSS and TCTI libraries
 
 Package: libtss2-tcti-cmd0t64
 Architecture: amd64
-Version: 4.2.1-1
+Version: 4.2.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: tpm2-tss
 Maintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>
 Installed-Size: 94
-Provides: libtss2-tcti-cmd0 (= 4.2.1-1)
+Provides: libtss2-tcti-cmd0 (= 4.2.3-1)
 Depends: libc6 (>= 2.4), libtss2-mu-4.0.1-0t64 (>= 3.0.1)
-Recommends: tpm-udev (>= 4.2.1-1)
-Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-tcti-cmd0 (<< 4.2.1-1)
+Recommends: tpm-udev (>= 4.2.3-1)
+Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-tcti-cmd0 (<< 4.2.3-1)
 Replaces: libtss2-esys0 (<< 3.0.1-2), libtss2-tcti-cmd0
-Filename: ./libtss2-tcti-cmd0t64_4.2.1-1_amd64.deb
-Size: 42504
-MD5sum: e5fa62f197291e910320ac160a7219a2
-SHA1: 417a3c0af2189341dc08e32ac4fcdcc263d5c7a4
-SHA256: e31d742eb7cc86e3c5cd5449e4270367a50a70a6337f8a863570864f25a6d3d6
-SHA512: 7392c3bb6ff68f67ad159ae415393d9801e42e6873ea0d9fe26f4748a43148655577391ad89b63fe54f4ee4636b598e660793a140b87aee2c93398fd3830ccb7
+Filename: ./libtss2-tcti-cmd0t64_4.2.3-1_amd64.deb
+Size: 42812
+MD5sum: ab8f3ccffbd817244910f8b61eb8ccbb
+SHA1: c533537118daef961b31464048d6a8cc4e81a191
+SHA256: 671eea7537aec687f7aee32f0373b73089217992e843fbb0b088e3ea61e8080c
+SHA512: e6092aec57789d4ceffb61e9d2cae8e4f5ad7fa4333ae3e976ca0e05de09071cb6f6132f537d93d5efa42345a2e6d53e508fc3fb03b34233bf059bb8bbe53b40
 Homepage: https://github.com/tpm2-software/tpm2-tss
 Description: TPM2 Software stack library - TSS and TCTI libraries
  TPM2.0 TSS (Software Stack) consists of API layers provided to support
@@ -49362,24 +49362,24 @@ Description: TPM2 Software stack library - TSS and TCTI libraries
 
 Package: libtss2-tcti-device0t64
 Architecture: amd64
-Version: 4.2.1-1
+Version: 4.2.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: tpm2-tss
 Maintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>
 Installed-Size: 94
-Provides: libtss2-tcti-device0 (= 4.2.1-1)
+Provides: libtss2-tcti-device0 (= 4.2.3-1)
 Depends: libc6 (>= 2.4), libtss2-mu-4.0.1-0t64 (>= 3.0.1)
-Recommends: tpm-udev (>= 4.2.1-1)
-Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-tcti-device0 (<< 4.2.1-1)
+Recommends: tpm-udev (>= 4.2.3-1)
+Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-tcti-device0 (<< 4.2.3-1)
 Replaces: libtss2-esys0 (<< 3.0.1-2), libtss2-tcti-device0
-Filename: ./libtss2-tcti-device0t64_4.2.1-1_amd64.deb
-Size: 44196
-MD5sum: 047b0f084404684a364e6ead49be06b4
-SHA1: 47df2518f8aeba6c2d371d9aabb96d5bbbb1dde0
-SHA256: e675184fbd46488281af067c560bccdabd051b9302e3e64a10ff91e930ccf826
-SHA512: 4e39ea05eded9259bce21112b7a9f769c7d0997d5cddcb9230815e3d2be3a3bfc87a3a2eecb3652160782588e7ca6efe82e481a2a10deecbf190c046b97d868b
+Filename: ./libtss2-tcti-device0t64_4.2.3-1_amd64.deb
+Size: 44512
+MD5sum: 19ef3d9ea1dbba66e08947b331196f8a
+SHA1: d50d04cd3b6f5477d58ec06e0345cfffcdc7d519
+SHA256: c3fa287135b102099b866b4ffa22c8c5942956840791940885a5182a3ce860e2
+SHA512: 03688bd7f4b6b7bbc1ec86f9db43aab62150a9cd6b40cb5673144cdc3fdc5decef03fe028ec294908a651973e5dab80a34296be531b0928b917fa64062fef162
 Homepage: https://github.com/tpm2-software/tpm2-tss
 Description: TPM2 Software stack library - TSS and TCTI libraries
  TPM2.0 TSS (Software Stack) consists of API layers provided to support
@@ -49396,24 +49396,24 @@ Description: TPM2 Software stack library - TSS and TCTI libraries
 
 Package: libtss2-tcti-libtpms0t64
 Architecture: amd64
-Version: 4.2.1-1
+Version: 4.2.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: tpm2-tss
 Maintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>
 Installed-Size: 94
-Provides: libtss2-tcti-libtpms0 (= 4.2.1-1)
+Provides: libtss2-tcti-libtpms0 (= 4.2.3-1)
 Depends: libc6 (>= 2.34), libtss2-mu-4.0.1-0t64 (>= 3.0.1)
-Recommends: tpm-udev (>= 4.2.1-1)
-Breaks: libtss2-tcti-libtpms0 (<< 4.2.1-1)
+Recommends: tpm-udev (>= 4.2.3-1)
+Breaks: libtss2-tcti-libtpms0 (<< 4.2.3-1)
 Replaces: libtss2-tcti-libtpms0
-Filename: ./libtss2-tcti-libtpms0t64_4.2.1-1_amd64.deb
-Size: 43124
-MD5sum: 07f02ea00935bb2d8f7c487bb3a83abb
-SHA1: 75963ee3123eb1cf361d160c0ae2d9fe831d91a0
-SHA256: 93aa0f0febccb3225a083a414d2a7e354c372ba0d23cd831e47766dc997f6002
-SHA512: 589441aa1f3184e2631705877f25c14fd51841f5e4a1eb563f22eefb200df5777fe051234bef5ad04bfdfa9d6291fe6b5564f9d1ffca9791cd80ad72c71d9f39
+Filename: ./libtss2-tcti-libtpms0t64_4.2.3-1_amd64.deb
+Size: 43456
+MD5sum: f84c106adef51059e5340b6b41deeece
+SHA1: 615b470b18bb587e2f54a187ae0f0d4274c0c3bf
+SHA256: 935188990926c0695b11b7542f2b10a20b08b96027de927a78dd62b9d0e2f23d
+SHA512: c0f77937d3de8053139c587d2cb2d278dfb7411c6c9c0912cd40af07c81da3d7f5296e4718c5f0767bf77999734b824a1fb2149267b45cc55880a34b02296c2f
 Homepage: https://github.com/tpm2-software/tpm2-tss
 Description: TPM2 Software stack library - TSS and TCTI libraries
  TPM2.0 TSS (Software Stack) consists of API layers provided to support
@@ -49430,24 +49430,24 @@ Description: TPM2 Software stack library - TSS and TCTI libraries
 
 Package: libtss2-tcti-mssim0t64
 Architecture: amd64
-Version: 4.2.1-1
+Version: 4.2.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: tpm2-tss
 Maintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>
 Installed-Size: 98
-Provides: libtss2-tcti-mssim0 (= 4.2.1-1)
+Provides: libtss2-tcti-mssim0 (= 4.2.3-1)
 Depends: libc6 (>= 2.38), libtss2-mu-4.0.1-0t64 (>= 3.0.1)
-Recommends: tpm-udev (>= 4.2.1-1)
-Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-tcti-mssim0 (<< 4.2.1-1)
+Recommends: tpm-udev (>= 4.2.3-1)
+Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-tcti-mssim0 (<< 4.2.3-1)
 Replaces: libtss2-esys0 (<< 3.0.1-2), libtss2-tcti-mssim0
-Filename: ./libtss2-tcti-mssim0t64_4.2.1-1_amd64.deb
-Size: 44104
-MD5sum: 708fea8c94896375046a9d7681a09b3b
-SHA1: d2e9d6b7e6ed30fb1af7aad7dda669325305bf44
-SHA256: 3392d76f508c85fa356e2c443a5ca34585dcbff86050080ba271f0791b00915a
-SHA512: 3c99d1154ac5320f3b0fcb1748746a71523e55308d86ea6e1306007a0c9f4ee69ee4d7cb495a8fc7f4233fa02fe27db2db7c208a7db417e7c0babe514afe4223
+Filename: ./libtss2-tcti-mssim0t64_4.2.3-1_amd64.deb
+Size: 44404
+MD5sum: 8c56b3111826ce49e53f47031e51ecc9
+SHA1: c81cb7f9fa8d842362031eebe420ec92611edd7d
+SHA256: 3a1ec61f653541b3359ace1ccca11425cca5926b4c0aa3fe9a3bd21c8aecfc26
+SHA512: 71805050d0799e7f5eca63cb2eeb7b0b0f7418110484a82e677fae0a5719a52c880af1532bdf8507854eec50590d25c949d468ec3334259e00ec73cd6f0170b6
 Homepage: https://github.com/tpm2-software/tpm2-tss
 Description: TPM2 Software stack library - TSS and TCTI libraries
  TPM2.0 TSS (Software Stack) consists of API layers provided to support
@@ -49464,24 +49464,24 @@ Description: TPM2 Software stack library - TSS and TCTI libraries
 
 Package: libtss2-tcti-spi-helper0t64
 Architecture: amd64
-Version: 4.2.1-1
+Version: 4.2.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: tpm2-tss
 Maintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>
 Installed-Size: 94
-Provides: libtss2-tcti-spi-helper0 (= 4.2.1-1)
+Provides: libtss2-tcti-spi-helper0 (= 4.2.3-1)
 Depends: libc6 (>= 2.4), libtss2-mu-4.0.1-0t64 (>= 3.0.1)
-Recommends: tpm-udev (>= 4.2.1-1)
-Breaks: libtss2-tcti-spi-helper0 (<< 4.2.1-1)
+Recommends: tpm-udev (>= 4.2.3-1)
+Breaks: libtss2-tcti-spi-helper0 (<< 4.2.3-1)
 Replaces: libtss2-tcti-spi-helper0
-Filename: ./libtss2-tcti-spi-helper0t64_4.2.1-1_amd64.deb
-Size: 42940
-MD5sum: 5c1ef41ae4e8115fa9ca06b26dfa7ed1
-SHA1: 0d957b17e7c453620f296dd3e037f10dc757967c
-SHA256: 9b5e244f43fa4ef4116fd80fb85b74be021b3009400a5a74f608c28d48e1e16d
-SHA512: 9f96ab723d4a49905e53b2e30e6bf88ee9042863ee95d8261819af9e3064f0cbfcbd2933ecf60ff5f28266ba84551bc096ba63eaa4ed76414106a973695176ad
+Filename: ./libtss2-tcti-spi-helper0t64_4.2.3-1_amd64.deb
+Size: 43248
+MD5sum: 66bd2d8e26fa009b0a9affc87bb28896
+SHA1: 5a28032dc4463421818178c41c6941b927783d17
+SHA256: c96120f71d3bb3708152c0da1533ddfffafd75d982f8256aee57b44afd2af8c1
+SHA512: d9683b5e826979af10733ab79421e3fb77a65a553f89ccbf147703eb536da2bdcf9539c8160e90040738880d2ba4d417629aded2bb104af662d601d5472d4a95
 Homepage: https://github.com/tpm2-software/tpm2-tss
 Description: TPM2 Software stack library - TSS and TCTI libraries
  TPM2.0 TSS (Software Stack) consists of API layers provided to support
@@ -49498,24 +49498,24 @@ Description: TPM2 Software stack library - TSS and TCTI libraries
 
 Package: libtss2-tcti-swtpm0t64
 Architecture: amd64
-Version: 4.2.1-1
+Version: 4.2.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: tpm2-tss
 Maintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>
 Installed-Size: 98
-Provides: libtss2-tcti-swtpm0 (= 4.2.1-1)
+Provides: libtss2-tcti-swtpm0 (= 4.2.3-1)
 Depends: libc6 (>= 2.38), libtss2-mu-4.0.1-0t64 (>= 3.0.1)
-Recommends: tpm-udev (>= 4.2.1-1)
-Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-tcti-swtpm0 (<< 4.2.1-1)
+Recommends: tpm-udev (>= 4.2.3-1)
+Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-tcti-swtpm0 (<< 4.2.3-1)
 Replaces: libtss2-esys0 (<< 3.0.1-2), libtss2-tcti-swtpm0
-Filename: ./libtss2-tcti-swtpm0t64_4.2.1-1_amd64.deb
-Size: 44228
-MD5sum: 91fdb4414767c4bbd3a2ba7b303d1d0d
-SHA1: 3d1f3489d748094a083a432bad64a280df7b8768
-SHA256: 5632d056931f28a20ddcc5524e9f1e93b7c910f3637b39ed0dd35811c651a353
-SHA512: 93875c8b0a4c4bd7d51d63fd96e6c2b873471b37be98aeaee52a55fca23ba6bb5bb72e3e454de6d724382b0321a2d68b634602560790520444bc200eb40d2b13
+Filename: ./libtss2-tcti-swtpm0t64_4.2.3-1_amd64.deb
+Size: 44636
+MD5sum: 487fb1ab62d404672a8fb7ac416ea402
+SHA1: a14b8340cfe306c91c45eada42963c5dc20f8848
+SHA256: 7983696a908e2e5a18aa5535294c12d590da38a68e78b3cb4aefca88ec5b3313
+SHA512: 504acb0805eb286d9386e89719ab8da4bd1f377e3987089ee7c2060c7a50080369591e116a3c5ed95390efa05ca92c0bbdf46d2a512cb345fd9f2a26265df328
 Homepage: https://github.com/tpm2-software/tpm2-tss
 Description: TPM2 Software stack library - TSS and TCTI libraries
  TPM2.0 TSS (Software Stack) consists of API layers provided to support
@@ -49532,24 +49532,24 @@ Description: TPM2 Software stack library - TSS and TCTI libraries
 
 Package: libtss2-tctildr0t64
 Architecture: amd64
-Version: 4.2.1-1
+Version: 4.2.3-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: tpm2-tss
 Maintainer: Mathieu Trudel-Lapierre <cyphermox@ubuntu.com>
 Installed-Size: 94
-Provides: libtss2-tctildr0 (= 4.2.1-1)
+Provides: libtss2-tctildr0 (= 4.2.3-1)
 Depends: libtss2-tcti-cmd0t64, libtss2-tcti-device0t64, libtss2-tcti-libtpms0t64, libtss2-tcti-mssim0t64, libtss2-tcti-spi-helper0t64, libtss2-tcti-swtpm0t64, libc6 (>= 2.34)
-Recommends: tpm-udev (>= 4.2.1-1)
-Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-tctildr0 (<< 4.2.1-1)
+Recommends: tpm-udev (>= 4.2.3-1)
+Breaks: libtss2-esys0 (<< 3.0.1-2), libtss2-tctildr0 (<< 4.2.3-1)
 Replaces: libtss2-esys0 (<< 3.0.1-2), libtss2-tctildr0
-Filename: ./libtss2-tctildr0t64_4.2.1-1_amd64.deb
-Size: 43128
-MD5sum: ca94b98f570ee3d0e5b4f7fd6a6ddcd8
-SHA1: 59c4a5f8b1515a6198ba0e0557fde2063e39d0e5
-SHA256: c988726b51ca428e197f2dc1a1e45fbff645b9e854d8a0f74b4aebf14532ee91
-SHA512: e893e185b1bafab22db8fb1e8bc6293670501d22c66ff69afbd373d3fc1de2c0e9c15a55a4d570088306eccc3f808b99a8ecdd0c9c821d1fcb86e687267e6c2a
+Filename: ./libtss2-tctildr0t64_4.2.3-1_amd64.deb
+Size: 43412
+MD5sum: 5d30e8ad485e20f1a2c19844e4e90c6d
+SHA1: ecef95b74b869753b7249d13a2b4fa4700ca6dc0
+SHA256: c26a9eb03baf81b27d362e30af4f5b0a0ec03bf42d5ef317c8c9689b2e02905b
+SHA512: 2eb15a403f1ad7f45281ea2134353a99da5599300bd0dffb45a624ba13750a0fc2e8fd09bd1cb9cf12f859767bb80db2e8b9f8f9cb937a19820c2dc70dc00dd6
 Homepage: https://github.com/tpm2-software/tpm2-tss
 Description: TPM2 Software stack library - TSS and TCTI libraries
  TPM2.0 TSS (Software Stack) consists of API layers provided to support
@@ -50795,22 +50795,22 @@ Description: H.265/HEVC video stream encoder (shared library)
 
 Package: libxapp-gtk3-module
 Architecture: amd64
-Version: 3.4.3-1
+Version: 3.4.4-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: xapp
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
 Installed-Size: 37
-Depends: xapps-common (>= 3.4.3-1), libglib2.0-0t64 (>= 2.26.0), libgtk-3-0t64 (>= 3.9.10), libxapp1 (>= 2.0.0)
+Depends: xapps-common (>= 3.4.4-1), libglib2.0-0t64 (>= 2.26.0), libgtk-3-0t64 (>= 3.9.10), libxapp1 (>= 2.0.0)
 Breaks: libxapp1 (<< 2.2.6-1~), xapp (<< 2.4.2-1~), xapps-common (<< 2.4.2-1~)
 Replaces: libxapp1 (<< 2.2.6-1~), xapp (<< 2.4.2-1~), xapps-common (<< 2.4.2-1~)
-Filename: ./libxapp-gtk3-module_3.4.3-1_amd64.deb
-Size: 7404
-MD5sum: fef4e959b1fc9640d4c072a8221157fa
-SHA1: ac454676ea7f84fa5996cf32b5700a1efc9120b0
-SHA256: 361c16d8846773736bc1ba0291bc2cca94a3feab46315d9f1eccc618d001f392
-SHA512: bcc1285047b5e6a03cb5466df824d50e530e16472058dd6f75a9f969e7aa2261954b716d9038e77e8aac6f41baa2291696b322b8e72eedb5563c2ce2026b0cc8
+Filename: ./libxapp-gtk3-module_3.4.4-1_amd64.deb
+Size: 7432
+MD5sum: 55409441ac4388079e1c1f6551d473a4
+SHA1: 065928d39fe8ef7f6ecd863f23daaf1d38b52e8b
+SHA256: 0b485ab2113ffbd7a4bcc37b98e49f04f9aaf1e2feceda01c601125d5550f5e1
+SHA512: b9cd19a94e9b069ad2784797368960028c883bd1b237749a1bdf14fb1872e65a6b695b6be85b04dade537e80e3972a33f1dcbf10bd2a5b47b7fdd410085ef96c
 Homepage: https://github.com/linuxmint/xapp
 Description: GTK 3.0 module for the XApp library
  Xapp provides components which are common to multiple desktop environments
@@ -50821,23 +50821,23 @@ Description: GTK 3.0 module for the XApp library
 
 Package: libxapp1
 Architecture: amd64
-Version: 3.4.3-1
+Version: 3.4.4-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: xapp
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
 Installed-Size: 279
-Depends: xapps-common (>= 3.4.3-1), libc6 (>= 2.14), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.23.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.23.0), libgtk-layer-shell0 (>= 0.6.0), libpango-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libx11-6
-Recommends: libxapp-gtk3-module (= 3.4.3-1), xapp-sn-watcher (= 3.4.3-1)
+Depends: xapps-common (>= 3.4.4-1), libc6 (>= 2.14), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.23.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.23.0), libgtk-layer-shell0 (>= 0.6.0), libpango-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libx11-6
+Recommends: libxapp-gtk3-module (= 3.4.4-1), xapp-sn-watcher (= 3.4.4-1)
 Breaks: nemo (<< 5.2), xapps-common (<< 2.0.6-2~)
 Replaces: xapps-common (<< 2.0.6-2~)
-Filename: ./libxapp1_3.4.3-1_amd64.deb
-Size: 78808
-MD5sum: 839d0322734df58178e4b476a2b6993f
-SHA1: a1a1440ce3a603a0424da0afda15b8197137eca8
-SHA256: 4cb1b943925e6d7e873e2c6ed510d5a37b7d6e7b24f6e004c62adac1ad49bed6
-SHA512: d14014ef8963f97d095c637fdad6fea0d4cc39221c17df954ba629c69084157a7135fa1468aaf5d97f09ce2a0bd3272e500a45837f7a07c1733ff3b4ba4f0dc8
+Filename: ./libxapp1_3.4.4-1_amd64.deb
+Size: 78956
+MD5sum: abc13189356b79913c6430cd209a2c9d
+SHA1: d74e1adc729070ff45e848404a8c92801739b60b
+SHA256: 580fe27a72aca56f9d90c22b258d808bbbd3e8f317db384924d8e9b37977ff62
+SHA512: 98145add99637987aad299b301dc7421c8db92620a0bf300f00d4dafd3d261bf70a555a380b7cd57647821463dc88ba293d1b16ba4b8aa1a8b1b52f40668c260
 Homepage: https://github.com/linuxmint/xapp
 Description: XApp library
  Xapp provides components which are common to multiple desktop environments
@@ -60609,19 +60609,19 @@ Description: built-package format for Python
 
 Package: python3-xapp
 Architecture: all
-Version: 3.0.4-1
+Version: 3.0.6-1
 Priority: optional
 Section: python
 Source: python-xapp
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
-Installed-Size: 273
+Installed-Size: 354
 Depends: gir1.2-glib-2.0, gir1.2-gtk-3.0, gir1.2-pango-1.0, gir1.2-xapp-1.0, python3-gi, python3-psutil, python3:any
-Filename: ./python3-xapp_3.0.4-1_all.deb
-Size: 28988
-MD5sum: c7f99d395ad6a47762a85fd9428b9001
-SHA1: 385fb667c330928b0eb5f245be7439ef74d6b305
-SHA256: c193928c5bdffabd5c0997feba3d1329e73207697073c877dd19d3d07f84af05
-SHA512: 130a9178e2e1e6c8289379dafc5c79eafeac319be01a1898b8ef3eedad0f859fb216904aa4998959bf518029afa824bc4c1e96c0f61567f2ce6119a50a7cefb6
+Filename: ./python3-xapp_3.0.6-1_all.deb
+Size: 33588
+MD5sum: d4a60ac7c64612a6cead869fe245e29f
+SHA1: 2e954f8cda353e9b247e82628878d5c7198d2918
+SHA256: 63dfb6d60029cfde349b570fcb35a84c14e43c292ec9337745e6dffbe694d1b4
+SHA512: ab8781b2ddb8d579045941538bd8030e99ce58b59ae1680024bdfc3187ddf01f5be5235426282249c2a53454cae208ff5679b6362b5d0b7bc48ed1f3fc42898a
 Homepage: https://github.com/linuxmint/python3-xapp
 Description: Python 3 XApp library
  This package contains the Python 3 version of the library.
@@ -63715,18 +63715,18 @@ Description: QtWayland platform plugin
 
 Package: qtxdg-tools
 Architecture: amd64
-Version: 4.4.0-1
+Version: 4.5.0-1
 Priority: optional
 Section: libs
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 109
-Depends: libc6 (>= 2.34), libqt6core6t64 (>= 6.10.2), libqt6xdg4 (>= 4.4.0~), libstdc++6 (>= 13.1)
-Filename: ./qtxdg-tools_4.4.0-1_amd64.deb
-Size: 25948
-MD5sum: 6af2abebfb8aaadb8abf7ea9af1115b9
-SHA1: 77894aff2980f0e4c082d499ac42ace6f9df1b47
-SHA256: 3df6ca6193f24699cd39664c26251c0e9f3443c0d767cc06dca4548087bd7dc2
-SHA512: 52bc4375008e63e86f85b2734504da92aacea030fac4d16c62c291e5e79b8b72df68a212c10ae6759020470c9b1ad35761e0122f27a927215b17bd60275fa1ac
+Installed-Size: 113
+Depends: libc6 (>= 2.34), libqt6core6t64 (>= 6.11.2), libqt6xdg4 (>= 4.4.0~), libstdc++6 (>= 13.1)
+Filename: ./qtxdg-tools_4.5.0-1_amd64.deb
+Size: 26424
+MD5sum: 7c72c232b28bd1cd6fedab55dd0ecccf
+SHA1: 42e74f988500676b54a57deab931dd43e8c2d087
+SHA256: 4b924713e2cbc6b5fc274e185e9f055afb1ef73ef24bcd4b293d9c83a6dff308
+SHA512: fd6321787801e933c87de8bd4d265b6b5a192576493367b1b1483b201f023425dd2dec5157d8fc1582b66e823ed6d771c56c2729da1062960b76c1b71006d9ef
 Homepage: https://github.com/lxqt/qtxdg-tools
 Description: User tools for libqtxdg
  LXQt is an advanced, easy-to-use, and fast desktop environment based on Qt
@@ -63736,6 +63736,7 @@ Description: User tools for libqtxdg
  .
  This package contains a CLI MIME tool, qtxdg-mat, for handling file
  associations and opening files with their default applications.
+Commands: qtxdg-mat
 
 Package: quadrapassel
 Architecture: amd64
@@ -71161,19 +71162,19 @@ Description: Archive plugin for Thunar file manager
 
 Package: thunar-data
 Architecture: all
-Version: 4.20.10-1
+Version: 4.20.11-1
 Multi-Arch: foreign
 Priority: optional
 Section: xfce
 Source: thunar
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 6227
-Filename: ./thunar-data_4.20.10-1_all.deb
-Size: 940332
-MD5sum: 1229ee2fc73679ae1c9b6a35fa557f54
-SHA1: aa03e5dad976ffdfbb545c9bd181b9acf4ad58c1
-SHA256: 064a82a485d8054157c9148d13d315373d65ef79fa7f5362f84d756802b06f68
-SHA512: 483d52d68702aa7ba37dd7f19dc693937d8ef124e27e08bdaff8db7b089556c9cf0c933d4eb326d740440e57d12a158de59cfc43da9e342b42564b6e20a9cf68
+Installed-Size: 6297
+Filename: ./thunar-data_4.20.11-1_all.deb
+Size: 940360
+MD5sum: f14f53d5411c0e9b6b6c471a23e30eec
+SHA1: 0d80bcbcf93e18221e458a68e05da473b9f61308
+SHA256: dca4f0ccd888f0d0b8504387eb2f2cdd3a6334c99674dffa7cf7378d29d2838b
+SHA512: b0331f8a6faadb60b5c1dee37e06b013e913e1403966dd1e0295badce837b90d102d005c57b5767d5b68f0d799faa0b08898a5a211df4bbd5899d613df9117fe
 Homepage: https://docs.xfce.org/xfce/thunar/start
 Description: Provides thunar documentation, icons and translations
  This package contains architecture-independent files for thunar, the file
@@ -71221,22 +71222,22 @@ Description: Thunar extension for volumes management
 
 Package: thunar
 Architecture: amd64
-Version: 4.20.10-1
+Version: 4.20.11-1
 Priority: optional
 Section: xfce
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 1299
-Depends: desktop-file-utils, exo-utils, shared-mime-info, thunar-data (= 4.20.10-1), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libexo-2-0 (>= 4.19.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libgudev-1.0-0 (>= 146), libice6 (>= 1:1.0.0), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.6), libsm6 (>= 2:1.2.6), libthunarx-3-0 (>= 1.7.0), libxfce4ui-2-0 (>= 4.17.6), libxfce4util7 (>= 4.17.2), libxfconf-0-3 (>= 4.6.0)
+Installed-Size: 1301
+Depends: desktop-file-utils, exo-utils, shared-mime-info, thunar-data (= 4.20.11-1), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libexo-2-0 (>= 4.19.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libgudev-1.0-0 (>= 146), libice6 (>= 1:1.0.0), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.6), libsm6 (>= 2:1.2.6), libthunarx-3-0 (>= 1.7.0), libxfce4ui-2-0 (>= 4.17.6), libxfce4util7 (>= 4.17.2), libxfconf-0-3 (>= 4.6.0)
 Recommends: default-dbus-session-bus | dbus-session-bus, gvfs, policykit-1-gnome | polkit-1-auth-agent, thunar-volman, tumbler, udisks2, xdg-user-dirs, libxfce4panel-2.0-4 (>= 4.13.0)
 Suggests: thunar-archive-plugin, thunar-media-tags-plugin, gvfs-backends
 Breaks: thunar-data (<< 1.2.3-3)
 Replaces: thunar-data (<< 1.2.3-3)
-Filename: ./thunar_4.20.10-1_amd64.deb
-Size: 438808
-MD5sum: fe3181e6a31ddbe918bf4cf09c2ae5f1
-SHA1: f9528ef972f941eb6067b5ec82f999c4f3f2ebf9
-SHA256: 36874827fe3f106812b23f203fe1e22fbcbeb910cdb35d609af3cc526bcce24a
-SHA512: 4283d86d13ddca952252a3b993a1626078ed69562815abac86e125bc604c0be17da43cd6921c89d587f2d978e1dabe5968bd7d96e91bc37cc21619d28e07f1fe
+Filename: ./thunar_4.20.11-1_amd64.deb
+Size: 437892
+MD5sum: 47f858402f3f0fecfc1d127d6cfbfa4a
+SHA1: dc8f2f0230cc3a1b14cfbecf442feb4cdff8b195
+SHA256: 6ee2430a4bab4e280cdcf1a96ba17bf864b30ff5d81cd7c151c27f28c25e5fdd
+SHA512: 2ffcb4efd8996aef50c0b894e1bad609af6e5d2b980341ea7d314dfca76a73ab4e1fc65478d23c807b38c6e605b75d7ea425ba9a2402ac970dd3f0b9b504883c
 Homepage: https://docs.xfce.org/xfce/thunar/start
 Description: File Manager for Xfce
  Thunar is the file manager designed to be the default file manager for the
@@ -71472,7 +71473,7 @@ Description: Simple media player for the GNOME desktop based on GStreamer
 
 Package: tpm-udev
 Architecture: all
-Version: 4.2.1-1
+Version: 4.2.3-1
 Multi-Arch: foreign
 Priority: optional
 Section: libs
@@ -71483,12 +71484,12 @@ Depends: systemd | systemd-standalone-sysusers | systemd-sysusers
 Breaks: libtss2-fapi1t64 (<< 4.1.3-6)
 Replaces: libtss2-fapi1t64 (<< 4.1.3-6)
 Enhances: udev
-Filename: ./tpm-udev_4.2.1-1_all.deb
-Size: 35496
-MD5sum: 6e11de3fe7eba04e9437f33b0d82b8e4
-SHA1: 813d189bbc05256cea7506e98269cf246a33b579
-SHA256: 3fefa9f3d0fa0b86c3f0499a0f283f3916d999f3dd7a903d1b9566566c7b2d2f
-SHA512: 6d23348b7e7410bebea8011e3e749cf305c4d3ba4e05e3bcc93329a772e6b3be34f0abf409ac2d5caee389799f1ee6b32a3ca5534a24265fbe9a878da0d632c0
+Filename: ./tpm-udev_4.2.3-1_all.deb
+Size: 35792
+MD5sum: fb8c103c1919944ebf6c92ea1b21b18c
+SHA1: e28bc2a057e7f331780d3da33675770b55078596
+SHA256: 8df19d7894f5ba6f1746bda1e87514c6bb64c427575c65ff9c0f76846e32d585
+SHA512: 515d0ce77572509854dd557c079f2ba97f3c72a1328e18086347e7bfa90382d7190498998afa51f4eb097da21cca8eeddf04ab47904480c01d1cff3889f120fb
 Homepage: https://github.com/tpm2-software/tpm2-tss
 Description: TPM2 Software stack library - udev rules for TPM modules
  This package provides udev rules for the TPM modules. Both TPM1 or TPM2 need
@@ -72711,22 +72712,22 @@ Description: VNC server to allow remote access to an existing X session
 
 Package: xapp-sn-watcher
 Architecture: amd64
-Version: 3.4.3-1
+Version: 3.4.4-1
 Priority: optional
 Section: x11
 Source: xapp
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
 Installed-Size: 136
-Depends: default-dbus-session-bus | dbus-session-bus, xapps-common (>= 3.4.3-1), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libdbusmenu-gtk3-4 (>= 0.4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.9.10), libxapp1 (>= 2.4.0)
+Depends: default-dbus-session-bus | dbus-session-bus, xapps-common (>= 3.4.4-1), libc6 (>= 2.34), libcairo2 (>= 1.2.4), libdbusmenu-gtk3-4 (>= 0.4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.9.10), libxapp1 (>= 2.4.0)
 Suggests: mate-xapp-status-applet
 Breaks: libxapp1 (<< 2.2.6-1~), xapp (<< 2.4.2-1~), xapps-common (<< 2.4.2-1~)
 Replaces: libxapp1 (<< 2.2.6-1~), xapp (<< 2.4.2-1~), xapps-common (<< 2.4.2-1~)
-Filename: ./xapp-sn-watcher_3.4.3-1_amd64.deb
-Size: 32520
-MD5sum: 63eff3cf80f360624cb6b6c27e2ba16b
-SHA1: 7bebefaa4612723dfee22dc0e202ec06f30194da
-SHA256: e177f0546aea274bedbed2dc044f6e95d196eb7a9dfca4c787bd4fbc1a3886ca
-SHA512: 4e9459e63570747c247ba8ba4a2a8f4abc3cc4bb04708c579aef39f109a51fd8ce3a16ce7b291d9846732ddfcedfaaf729c2a7c05ccea493a0380db3d2070112
+Filename: ./xapp-sn-watcher_3.4.4-1_amd64.deb
+Size: 32452
+MD5sum: 7c28f463d70a59f369ab0f970100232a
+SHA1: 16bcee322ae18a6b2f6593be73e27c1fd67f6144
+SHA256: 765ff0d2666bb8594f3fd339d14c506897dd26543e531e7c632a12f2007d369c
+SHA512: 10c7c2b6fca3dcfbe863cb6963c963d2af5ddb3d8d33f6d09d9dffba7ed69773dfab6d5ceb63dbe94e34561ce466daabb0348af96a8d49e1c97153d99549281c
 Homepage: https://github.com/linuxmint/xapp
 Description: D-Bus session bus service to support the XApp library
  Xapp provides components which are common to multiple desktop environments
@@ -72757,7 +72758,7 @@ Description: Set of symbolic icons for GTK applications
 
 Package: xapps-common
 Architecture: all
-Version: 3.4.3-1
+Version: 3.4.4-1
 Multi-Arch: foreign
 Priority: optional
 Section: x11
@@ -72767,12 +72768,12 @@ Installed-Size: 611
 Depends: python3, python3-gi, xapp-symbolic-icons, xdg-utils, dconf-gsettings-backend | gsettings-backend, python3:any
 Recommends: inxi, netcat
 Breaks: cinnamon (<< 4.0)
-Filename: ./xapps-common_3.4.3-1_all.deb
-Size: 58532
-MD5sum: 8213e420a476db6ee91c0b5405bd5f3f
-SHA1: 35c095070d98007e33ccf2d61e1bd5f52aa28b94
-SHA256: 8bfae06ed149b82b827f5b7ef0030659bed8298ebc34eabd180fc62ccbcbcc5d
-SHA512: 6cb6aaed354b81ef401afac9e9f57052ee39247b177cb3f8f2a2675d375294faa0868e0f290a1fee18595379fda447320a094b02d68f83e76ede7ce5f42e8c26
+Filename: ./xapps-common_3.4.4-1_all.deb
+Size: 58676
+MD5sum: 519c224ab14f842c34ccf40f336802f1
+SHA1: c072c1edb3b081c481af99a824086f93f3af8b50
+SHA256: f2ab887bb9fe565529d2503557c86c9e9d8257c185f421aea465948aa60b54e5
+SHA512: eccc650c856eb869a0378d95e4f4d7bd8eee2a1f3e17e2103328852a8aecaa704cb7f0c219b1338ef5eabff1078524c75ff21cdc8a09abd7350ebceee5d0e3b7
 Homepage: https://github.com/linuxmint/xapp
 Description: Files that are common across Xapp desktop applications
  Xapp provides components which are common to multiple desktop environments
@@ -74088,19 +74089,19 @@ Description: utilities for managing settings in Xfce
 
 Package: xfdesktop4-data
 Architecture: all
-Version: 4.20.2-2
+Version: 4.20.3-1
 Multi-Arch: foreign
 Priority: optional
 Section: xfce
 Source: xfdesktop4
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 4229
-Filename: ./xfdesktop4-data_4.20.2-2_all.deb
-Size: 1142908
-MD5sum: 4e427ea0536f70a80716299fc1012d7a
-SHA1: 03a210e32e21009bda3491b647413e0c2c15c085
-SHA256: b995c3696f62b3121097b3653987187a138fb949dd1aca69e2a055c6ddd0d6ca
-SHA512: fc47dcead08e330118b89c8f829d3a4355569254ac0fc0324ec013190016c2882bfa3f09cb5c12b5028a841eb3fd874a28b148d703fd04ec20b62ba7e1203c99
+Installed-Size: 4306
+Filename: ./xfdesktop4-data_4.20.3-1_all.deb
+Size: 1153560
+MD5sum: e46d3e03d30645bdb7cb4f009f42a4c3
+SHA1: 92b827af75812939d7395d2d5261234cbddc9c5d
+SHA256: d90a244d770a6a6b98603c09e80a59d37e391621c2028d442b11f3bd31ff324f
+SHA512: c034e680dc60a6df89d46cb153151ffbb2215bf270671aed2399c4d02098f4b0b882f14decfd376fd52f2c9cf6fc2489191c8b3d66b4ab96ad8856a66ff7b1d0
 Homepage: https://docs.xfce.org/xfce/xfdesktop/start
 Description: Xfce desktop background, icons and root menu (common files)
  xfdesktop4 sets the background image, provides a right-click menu to
@@ -74113,19 +74114,19 @@ Description: Xfce desktop background, icons and root menu (common files)
 
 Package: xfdesktop4
 Architecture: amd64
-Version: 4.20.2-2
+Version: 4.20.3-1
 Priority: optional
 Section: xfce
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 840
-Depends: exo-utils, xfdesktop4-data (= 4.20.2-2), libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 0.3.0), libgarcon-gtk3-1-0 (>= 0.6.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.68.0), libgtk-3-0t64 (>= 3.21.4), libgtk-layer-shell0 (>= 0.6.0), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.6), libthunarx-3-0 (>= 4.17.10~), libx11-6, libxfce4ui-2-0 (>= 4.15.6), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.19.9), libxfconf-0-3 (>= 4.19.3), libyaml-0-2
+Installed-Size: 853
+Depends: exo-utils, xfdesktop4-data (= 4.20.3-1), libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 0.3.0), libgarcon-gtk3-1-0 (>= 0.6.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.68.0), libgtk-3-0t64 (>= 3.21.4), libgtk-layer-shell0 (>= 0.6.0), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.6), libthunarx-3-0 (>= 4.17.10~), libx11-6, libxfce4ui-2-0 (>= 4.15.6), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.20.6), libxfconf-0-3 (>= 4.19.3), libyaml-0-2
 Recommends: default-dbus-session-bus | dbus-session-bus, librsvg2-common, tumbler, xdg-user-dirs
-Filename: ./xfdesktop4_4.20.2-2_amd64.deb
-Size: 207364
-MD5sum: d352058cc4d430dece1df11976af545a
-SHA1: 4f7b85e225d9688a376f2e628bf85d77bfbe30b7
-SHA256: e968a4b0a7bb9fbb4d66602d2144c78027f61f00507d709581fdab723bb73682
-SHA512: 6bbe350ddc9a7506acd1bc8f46220d264530126efcaee04ee45b091c11fa447106045632dfd1deb83050f3961c6d5fb5df4f3049866aa979d0e39ce249f2de87
+Filename: ./xfdesktop4_4.20.3-1_amd64.deb
+Size: 217496
+MD5sum: e8e4790ba122fd663b7570c5f0702471
+SHA1: a47ffa932d36016bff5636d781254bf6b2793ab2
+SHA256: 8348bd2fefa4ea3a28d914347bb70ae2a793022f8858554c9212aa851bb6e144
+SHA512: 6f1fbf18c63797eee155f89f88315b233976a067139db4356fc07a3fdce351710cf5eac0ea1841d718242b930e909e8a8377131a89034ccdac7f69f9dc550879
 Homepage: https://docs.xfce.org/xfce/xfdesktop/start
 Description: Xfce desktop background, icons and root menu manager
  xfdesktop4 sets the background image, provides a right-click menu to
