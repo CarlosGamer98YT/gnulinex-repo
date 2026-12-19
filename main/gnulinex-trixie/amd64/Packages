@@ -2670,19 +2670,18 @@ Description: dmenu-ish notification-daemon
 
 Package: dvdauthor
 Architecture: amd64
-Version: 0.7.2-3+b1
+Version: 0.7.2-5
 Priority: optional
 Section: otherosfs
-Source: dvdauthor (0.7.2-3)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
-Installed-Size: 636
+Installed-Size: 643
 Depends: libc6 (>= 2.38), libdvdread8t64 (>= 4.1.3), libfreetype6 (>= 2.2.1), libfribidi0 (>= 0.19.2), libpng16-16t64 (>= 1.6.46), libxml2-16 (>= 2.14.1)
-Filename: ./dvdauthor_0.7.2-3+b1_amd64.deb
-Size: 191084
-MD5sum: 0525e97b27b7813c68bb258900a0a987
-SHA1: c1bc037f80e446a3305f97b8115153b68c1856db
-SHA256: 2fd0905256ea1ff7878443cb6d45020bd075c20a102fc3196a1b02c42694941f
-SHA512: 3b36bf603da2bcb729fa3bcd7dfe0431ecdcf2f0a95815825c839ae3c6e04d3bc177a47e46738c225b735161a3370c7cc55b4c7aa53bf09e1a6c0eaf058786b5
+Filename: ./dvdauthor_0.7.2-5_amd64.deb
+Size: 194384
+MD5sum: 4cf267f74ee0104fe966fdcaaf07bdd0
+SHA1: 0e89b28ba7ab4375e4d4194fa7525c9074b025fa
+SHA256: a2442b00c57bc9b7cbc4e4c995af96d62ac699dc2a619747b499bb3b177e7430
+SHA512: 48252df8e85b7aaf8d6ca8e339b8ae2ee61b3447f5d05315112e819701b7be2b8bf938423dc09c381339ab874ba29dd8f4bb4cb57600dfab5ef38c3236d8322e
 Homepage: https://dvdauthor.sourceforge.net
 Description: create DVD-Video file system
  DVDAuthor is a program that will generate a DVD movie from a valid
@@ -3447,23 +3446,23 @@ Description: common files for firebird 4.0 server, client and utilities
 
 Package: firebird4.0-server-core
 Architecture: amd64
-Version: 4.0.7.3271.ds6-1+b2
+Version: 4.0.7.3271.ds6-1+b3
 Multi-Arch: same
 Priority: optional
 Section: database
 Source: firebird4.0 (4.0.7.3271.ds6-1)
 Maintainer: Damyan Ivanov <dmn@debian.org>
-Installed-Size: 15302
-Depends: firebird4.0-common (= 4.0.7.3271.ds6-1), firebird4.0-common-doc (= 4.0.7.3271.ds6-1), libicu78, libc6 (>= 2.38), libfbclient2 (>= 4.0.0.2496.ds1), libgcc-s1 (>= 3.0), libre2-11-absl20260526, libstdc++6 (>= 14), libtomcrypt1 (>= 1.18.2), libtommath1 (>= 1.1.0)
+Installed-Size: 15698
+Depends: firebird4.0-common (= 4.0.7.3271.ds6-1), firebird4.0-common-doc (= 4.0.7.3271.ds6-1), libicu78, libc6 (>= 2.38), libfbclient2 (>= 4.0.0.2496.ds1), libgcc-s1 (>= 3.0), libre2-11-absl20260817, libstdc++6 (>= 14), libtomcrypt1 (>= 1.18.2), libtommath1 (>= 1.1.0)
 Recommends: firebird4.0-utils
 Suggests: firebird4.0-server
 Enhances: libfbclient2
-Filename: ./firebird4.0-server-core_4.0.7.3271.ds6-1+b2_amd64.deb
-Size: 3570916
-MD5sum: afc98197178175123f541fb6dcb2b329
-SHA1: 73f96da7cdf4b6f97a9204f493e8705e63ae8c43
-SHA256: 243a89c93bec44a291ea4af844160e8d6b1d330f2bfa6928727c26b82c10ee62
-SHA512: bad35490481ee93901559e7af8b24396ac3cb1d0a185319dd27b58296874c1bb27feb845a7f65a180cf4ea739a1dbdfb47e9e651d522d19d669a090571a04a5c
+Filename: ./firebird4.0-server-core_4.0.7.3271.ds6-1+b3_amd64.deb
+Size: 3680228
+MD5sum: 8a09465a852edc1b0677e81b680b269c
+SHA1: 1898f3955bb6faf048b323eef12179f0a945ad97
+SHA256: a38ef45f58894a64f91511b8cff464b29fad149f53bff4be4c0b59acfc981d82
+SHA512: 65fefaef2049a01350fb70fc8243cf05d1850ede2d906d416b1f2f42eaf02724212d35a1ed425c352800d1d710afc9436bfa329d874f71aeaf94fb43830f0e39
 Homepage: https://firebirdsql.org/
 Description: Firebird engine core
  Firebird database engine and support libraries. This package is required for
@@ -3476,21 +3475,21 @@ Description: Firebird engine core
 
 Package: firebird4.0-utils
 Architecture: amd64
-Version: 4.0.7.3271.ds6-1+b2
+Version: 4.0.7.3271.ds6-1+b3
 Priority: optional
 Section: database
 Source: firebird4.0 (4.0.7.3271.ds6-1)
 Maintainer: Damyan Ivanov <dmn@debian.org>
-Installed-Size: 7114
-Depends: firebird-utils, firebird4.0-common (= 4.0.7.3271.ds6-1), firebird4.0-common-doc (= 4.0.7.3271.ds6-1), libfbclient2 (>= 4.0.7.3271.ds6-1), libc6 (>= 2.38), libedit2 (>= 2.11-20080614-0), libgcc-s1 (>= 3.0), libre2-11-absl20260526, libstdc++6 (>= 14)
+Installed-Size: 7303
+Depends: firebird-utils, firebird4.0-common (= 4.0.7.3271.ds6-1), firebird4.0-common-doc (= 4.0.7.3271.ds6-1), libfbclient2 (>= 4.0.7.3271.ds6-1), libc6 (>= 2.38), libedit2 (>= 2.11-20080614-0), libgcc-s1 (>= 3.0), libre2-11-absl20260817, libstdc++6 (>= 14)
 Recommends: firebird4.0-server-core
 Suggests: firebird4.0-doc, firebird4.0-server
-Filename: ./firebird4.0-utils_4.0.7.3271.ds6-1+b2_amd64.deb
-Size: 1370724
-MD5sum: 4a34c84e513921bc7eea0075c699f238
-SHA1: 9d1d09135eaa703ee7e05fa746b272aaacb8142c
-SHA256: c0e92caf8b9dde739d4e5a1058bf2fa359d84e35ff8aef8088e331bd65e646cf
-SHA512: 99249355f07e84261780d4bf91b93b05c3242b0c42c459db68ed77faa15ee273607941feb241ac3221b90f6f07c19189d835149260a8a8f3758b8288adeaaf19
+Filename: ./firebird4.0-utils_4.0.7.3271.ds6-1+b3_amd64.deb
+Size: 1406156
+MD5sum: 95f04e642e3ebf4e5f061869c1a818be
+SHA1: fe4e92dea415fdad1765f3d8a11da5b61196ff38
+SHA256: a7d5ec79397b3db4cf1205de4ebc7a4f9cf562b010b4105a6c95e2d5185c01c5
+SHA512: 3283c9673230ba16c7e443b8100ed46be13fdd2e7cdfc74508c6d396716d8212120d62fa5ca45f252bad3f576c09851dbec9cbffa7ddd5995d2b10b0bb195689
 Homepage: https://firebirdsql.org/
 Description: Firebird command line utilities
  This package contains the utilities for managing Firebird databases:
@@ -7804,20 +7803,20 @@ Description: GObject introspection data for the GNOME Display Manager
 
 Package: gir1.2-gegl-0.4
 Architecture: amd64
-Version: 1:0.4.72-3
+Version: 1:0.4.72-4
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: gegl
 Maintainer: Debian GNOME Extras Maintainers <pkg-gnome-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 103
+Installed-Size: 102
 Depends: gir1.2-babl-0.1 (>= 1:0.1.116), gir1.2-glib-2.0, gir1.2-gobject-2.0, libgegl-0.4-0t64 (>= 1:0.4.72)
-Filename: ./gir1.2-gegl-0.4_1%3a0.4.72-3_amd64.deb
-Size: 31256
-MD5sum: f72279934493c50aec7992af3473fc34
-SHA1: d9375a3eb6b8b7ed0f3f4b624dfb570e2dbdd34d
-SHA256: 0e67e08e3e3c3ce1b9f4dda770a9b08a554075974dc05e0567d9c865c4da58b6
-SHA512: a9ceeae08c315f8f5a8ace9892b0bac6ecb93cd6a574a0af1eb72eca311922cf36489cfe65d1a9f9d615d7e1fc191fce5e725c691dd42a6f564b433ecf423a4d
+Filename: ./gir1.2-gegl-0.4_1%3a0.4.72-4_amd64.deb
+Size: 31044
+MD5sum: 1e6f6a6f288be1fac7d3526bc6814dd1
+SHA1: a302fef3694fa8c7f32a8cf97d26e96f8d9be211
+SHA256: f151849b4f9b39d26913deb05ee38e3415a565ad83bd405624073fec8b4e7964
+SHA512: 85cffcb5a83a079abec6ae398a80a1b17255a99974d1a3c6677dd2dfae528b003abe2c9a79208a83a3d706e01e1335e13a44f5e378f5df5c2bbdac6f777739a9
 Homepage: https://gegl.org/
 Description: GObject introspection data for the Generic Graphics Library
  GEGL (Generic Graphics Library) is a graph based image processing
@@ -13281,21 +13280,22 @@ Description: GUI utilities for Hyprland
 
 Package: hyprland
 Architecture: amd64
-Version: 0.57.2+ds-1
+Version: 0.57.2+ds-1+b1
 Multi-Arch: allowed
 Priority: optional
 Section: x11
+Source: hyprland (0.57.2+ds-1)
 Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
-Installed-Size: 21305
-Provides: hyprland-abi-54ffd5d, hyprland-api-0.2
-Depends: binutils, libgl1-mesa-dri, libaquamarine15 (>= 0.16.0), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcanberra0 (>= 0.2), libdrm2 (>= 2.4.116), libegl1, libeis1 (>= 1.0.0), libgbm1 (>= 7.11~1), libgcc-s1 (>= 13), libgles2 (>= 1.0.0), libglib2.0-0t64 (>= 2.40.0), libhyprcursor0 (>= 0.1.14), libhyprgraphics5 (>= 0.6.0), libhyprutils13 (>= 0.14.3), libhyprwire3 (>= 0.3.1), libinput10 (>= 1.30.0), liblcms2-2 (>= 2.2+git20110628), liblua5.5-0 (>= 5.5.0), libmuparser2v5 (>= 2.3.4), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.11.2), libre2-11-absl20260526, libreadline8t64 (>= 6.0), libstdc++6 (>= 16.2), libtomlplusplus3t64 (>= 3.2.0), libudis86-0 (>= 1.7.2+git20221013.5336633), libuuid1 (>= 2.16), libwayland-server0 (>= 1.23.0), libxcb-composite0, libxcb-errors0 (>= 1.0.1), libxcb-icccm4 (>= 0.4.2), libxcb-render0, libxcb-res0 (>= 1.10), libxcb-xfixes0, libxcb1, libxcursor1 (>> 1.1.2), libxkbcommon0 (>= 1.12.3)
+Installed-Size: 21306
+Provides: hyprland-abi-5f53af4, hyprland-api-0.2
+Depends: binutils, libgl1-mesa-dri, libaquamarine15 (>= 0.16.0), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcanberra0 (>= 0.2), libdrm2 (>= 2.4.116), libegl1, libeis1 (>= 1.0.0), libgbm1 (>= 7.11~1), libgcc-s1 (>= 13), libgles2 (>= 1.0.0), libglib2.0-0t64 (>= 2.40.0), libhyprcursor0 (>= 0.1.14), libhyprgraphics6 (>= 0.7.0), libhyprutils13 (>= 0.14.4), libhyprwire3 (>= 0.3.1), libinput10 (>= 1.30.0), liblcms2-2 (>= 2.2+git20110628), liblua5.5-0 (>= 5.5.0), libmuparser2v5 (>= 2.3.4), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.11.2), libre2-11-absl20260817, libreadline8t64 (>= 6.0), libstdc++6 (>= 16.2), libtomlplusplus3t64 (>= 3.2.0), libudis86-0 (>= 1.7.2+git20221013.5336633), libuuid1 (>= 2.16), libwayland-server0 (>= 1.23.0), libxcb-composite0, libxcb-errors0 (>= 1.0.1), libxcb-icccm4 (>= 0.4.2), libxcb-render0, libxcb-res0 (>= 1.10), libxcb-xfixes0, libxcb1, libxcursor1 (>> 1.1.2), libxkbcommon0 (>= 1.12.3)
 Recommends: libcap2-bin, xdg-desktop-portal-hyprland, xwayland
-Filename: ./hyprland_0.57.2+ds-1_amd64.deb
-Size: 5600260
-MD5sum: fd8728040f789c0b03866233c53e154f
-SHA1: b29c5dd264d7b1cabbc48789866e63ec12a9bafb
-SHA256: d1529c564012e6e8423c500e6d389d78915110004b1b3d70169598ca4e88ea41
-SHA512: 6a1aee7d894bad4bce475a7ba270beeceb74ca357fcd8866df5c4e998bd3d502d40a444b8193193f35a19d804fb367540f3fd3d0da590ed7c42bc72fcccb6a4f
+Filename: ./hyprland_0.57.2+ds-1+b1_amd64.deb
+Size: 5602884
+MD5sum: a6434b86a7208ce1641ebda8f11e07f4
+SHA1: 8dd19f75d6d57d07ecc82da986bea89acc8bca1d
+SHA256: 3174421b611972c4f3064b88db23e0dfaf63cd5080ff5a4d5fcda006410b2bdb
+SHA512: 061c85d4a4130ea81538d17e92f805aa0beb66998e0aeeb7b99dbef51e4ac9695346732f5337f7b6c0a125f94c94fbbc3e6c827b0e1b2c91b29272b1f0edc129
 Homepage: https://hypr.land
 Description: Dynamic tiling Wayland compositor
  Hyprland is a 100% independent, dynamic tiling Wayland compositor that doesn't
@@ -14777,21 +14777,22 @@ Description: user documentation for Konqueror
 
 Package: konqueror
 Architecture: amd64
-Version: 4:26.08.3-1
+Version: 4:26.08.3-1+b1
 Priority: optional
 Section: web
+Source: konqueror (4:26.08.3-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 8191
+Installed-Size: 8192
 Provides: info-browser, man-browser, www-browser
-Depends: dolphin, install-info, konqueror-data (= 4:26.08.3-1), kio6, kwallet6, libc6 (>= 2.34), libkf6archive6 (>= 6.0.0), libkf6bookmarks6 (>= 6.0.0), libkf6bookmarkswidgets6 (>= 6.0.0), libkf6codecs6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6completion6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6crash6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6iconwidgets6 (>= 6.0.0), libkf6itemviews6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kcmutils6 (>= 6.13.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6konq7 (>= 4:26.08.3), libkf6konqsettings7 (>= 4:26.08.3), libkf6parts6 (>= 6.4.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6sonnetui6 (>= 6.0.0), libkf6textwidgets6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libplasmaactivities7 (>= 6.0.5), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.4.0), libqt6printsupport6 (>= 6.4.0~), libqt6webenginecore6 (>= 6.10.2), libqt6webenginecore6-bin (>= 6.10.2), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.8.2), libqt6xml6 (>= 6.4.0~), libstdc++6 (>= 13.1), qt6-base-private-abi (= 6.11.2), qt6-webengine-private-abi (= 6.11.2)
+Depends: dolphin, install-info, konqueror-data (= 4:26.08.3-1), kio6, kwallet6, libc6 (>= 2.34), libkf6archive6 (>= 6.0.0), libkf6bookmarks6 (>= 6.0.0), libkf6bookmarkswidgets6 (>= 6.0.0), libkf6codecs6 (>= 6.0.0), libkf6colorscheme6 (>= 6.0.0), libkf6completion6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libkf6configwidgets6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6crash6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.0.0), libkf6iconwidgets6 (>= 6.0.0), libkf6itemviews6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kcmutils6 (>= 6.13.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6konq7 (>= 4:26.08.3), libkf6konqsettings7 (>= 4:26.08.3), libkf6parts6 (>= 6.4.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6sonnetcore6 (>= 6.0.0), libkf6sonnetui6 (>= 6.0.0), libkf6textwidgets6 (>= 6.0.0), libkf6wallet6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libplasmaactivities7 (>= 6.0.5), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.4.0), libqt6printsupport6 (>= 6.4.0~), libqt6webenginecore6 (>= 6.140.0), libqt6webenginecore6-bin (>= 6.140.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.8.2), libqt6xml6 (>= 6.4.0~), libstdc++6 (>= 13.1), qt6-base-private-abi (= 6.11.2), qt6-webengine-private-abi (= 6.140.0)
 Recommends: kfind, konqueror-doc, libkf6kcmutils-bin
 Suggests: konq-plugins
-Filename: ./konqueror_4%3a26.08.3-1_amd64.deb
-Size: 1074960
-MD5sum: 6f207860d13462086041a9e0499ea5eb
-SHA1: 3fb316f5c29f712f43d140f62e29a7677ec8471f
-SHA256: d882d562c8194c37b00e2b597e7a25908be10d1c0f8798c9225672b9492f8e4e
-SHA512: d7d87b0f4d2d5bb5804efc06e66093b3909b90c11e3725ad1ad2018c96ca11b194ae3bc0ddb25027044600c1b6cb9ebd35c88c683e98c2925333c89b5971d89a
+Filename: ./konqueror_4%3a26.08.3-1+b1_amd64.deb
+Size: 1077336
+MD5sum: 8b9e5dd08263b801ab679135068c95a6
+SHA1: 2ceeac9bd120ea48f7524e150fc0b21ab6994536
+SHA256: aba0ea40f9b4dad5d8557cb9b1f83f295bcb58f035bc5d8a00265f5f599a6fdb
+SHA512: 203122a4703f575b8ae158db1728a04912ec22e63b969f5795491775acf74af03edca2833235ca19e28aa48663ec85023259df5f513b6fb39ebfb903f70de165
 Homepage: https://apps.kde.org/konqueror
 Description: advanced file manager, web browser and document viewer
  Konqueror is KDE's Webbrowser and swiss-army-knife for any kind of
@@ -21124,21 +21125,21 @@ Description: FarmHash, a family of hash functions (shared library)
 
 Package: libfbclient2
 Architecture: amd64
-Version: 4.0.7.3271.ds6-1+b2
+Version: 4.0.7.3271.ds6-1+b3
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: firebird4.0 (4.0.7.3271.ds6-1)
 Maintainer: Damyan Ivanov <dmn@debian.org>
-Installed-Size: 2772
+Installed-Size: 2872
 Depends: firebird4.0-common (= 4.0.7.3271.ds6-1), firebird4.0-common-doc (= 4.0.7.3271.ds6-1), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14), libtommath1 (>= 1.1.0)
 Breaks: firebird3.0-server (<< 3.0.12.ds7-7+exp~), libreoffice-sdbc-firebird (<< 4:24.8.4-2~)
-Filename: ./libfbclient2_4.0.7.3271.ds6-1+b2_amd64.deb
-Size: 839408
-MD5sum: 74ee70c2d2277102d13205eeec5b2421
-SHA1: 7ed530ec86a047d8a3a9447804c00a6f104bf3fc
-SHA256: 407f1a8ae8256b3df478d23bbcb488eaad8acab378828f3773e261acaef9c004
-SHA512: 04f75de95db219c8b8439a130c359ca17f2400ee6291bdf1aa7179378112d2a95ebeb1b98d47a0b646988410309d186e04f13d82314247714c9fdadf2f780713
+Filename: ./libfbclient2_4.0.7.3271.ds6-1+b3_amd64.deb
+Size: 877472
+MD5sum: df1855d11a66e40f3e965a331b07ce46
+SHA1: 6c77af980e3d2d0722f5c218cf01a261956d62db
+SHA256: bf8466f37d569e79635fa5106aee096fe16e868bce87a2394676fe3230aa8fc7
+SHA512: 292d72618afadbd3b954b8483200d8cad870c08531e909c223b5d902fbd6844343ba92bfc51f4517d4de599e82377cab3c9d277d7ab475e7b7e877105780b850
 Homepage: https://firebirdsql.org/
 Description: Firebird client library
  Client library for connecting to the Firebird server. It can also be used for
@@ -22549,24 +22550,24 @@ Description: GObject based collection and utility library
 
 Package: libgegl-0.4-0t64
 Architecture: amd64
-Version: 1:0.4.72-3
+Version: 1:0.4.72-4
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gegl
 Maintainer: Debian GNOME Extras Maintainers <pkg-gnome-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 8830
-Provides: libgegl-0.4-0 (= 1:0.4.72-3)
-Depends: libgegl-common (>= 1:0.4.72-3), libbabl-0.1-0 (>= 1:0.1.116), libc6 (>= 2.43), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.80.0), libgomp1 (>= 4.9), libjpeg62-turbo (>= 1.3.1), libjson-glib-1.0-0 (>= 1.5.2), liblcms2-2 (>= 2.2+git20110628), libopenexr-3-4-33-imath-3-2, libpango-1.0-0 (>= 1.37.5), libpangocairo-1.0-0 (>= 1.14.0), libpng16-16t64 (>= 1.6.46), libpoppler-glib8t64 (>= 0.18.0), libraw25 (>= 0.22.0), librsvg2-2 (>= 2.52.5), libsdl2-2.0-0 (>= 2.0.12), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1), libtiff6 (>= 4.0.3), libumfpack6 (>= 1:7.0.1), libwebp7 (>= 1.6.0)
+Installed-Size: 8811
+Provides: libgegl-0.4-0 (= 1:0.4.72-4)
+Depends: libgegl-common (>= 1:0.4.72-4), libbabl-0.1-0 (>= 1:0.1.116), libc6 (>= 2.43), libcairo2 (>= 1.2.4), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.80.0), libgomp1 (>= 4.9), libjpeg62-turbo (>= 1.3.1), libjson-glib-1.0-0 (>= 1.5.2), liblcms2-2 (>= 2.2+git20110628), libopenexr-3-4-33-imath-3-2, libpango-1.0-0 (>= 1.37.5), libpangocairo-1.0-0 (>= 1.14.0), libpng16-16t64 (>= 1.6.46), libpoppler-glib8t64 (>= 0.18.0), libraw25 (>= 0.22.0), librsvg2-2 (>= 2.52.5), libsdl3-0 (>= 3.2.0), libstdc++6 (>= 13.1), libtiff6 (>= 4.0.3), libumfpack6 (>= 1:7.0.1), libwebp7 (>= 1.6.0)
 Suggests: graphviz
-Breaks: libgegl-0.4-0 (<< 1:0.4.72-3)
+Breaks: libgegl-0.4-0 (<< 1:0.4.72-4)
 Replaces: libgegl-0.4-0
-Filename: ./libgegl-0.4-0t64_1%3a0.4.72-3_amd64.deb
-Size: 1979196
-MD5sum: 73d0ee40d5d1eddae19cca1db76ed8eb
-SHA1: e6a3a499402b9c1e992429f21f7bd9511d051795
-SHA256: fa8fb107efd4faeb95b596ea5a00508222961424de07019dabe43a79d1a8155d
-SHA512: 412ea87d827877ac43a42ed55700a293a8d66c0b3af1155489020fc7804d4db58ef9e2ba5651a86850780808f83d7face3379dffb4ba1890b1c3a6b4f47e4567
+Filename: ./libgegl-0.4-0t64_1%3a0.4.72-4_amd64.deb
+Size: 1977156
+MD5sum: 8b98a33690b4e0841db6dd04884b57de
+SHA1: e5552e4c7824512967789d2805bd7afb1dc4ac32
+SHA256: e04411c737c99d2feedf04269ab103c67f35d07b32088390044607b0b83ceddb
+SHA512: edc86950c1f4e583699cd016b0f0807ba7226693b304f5707d3e63bedd1e3f4b0531166e523abf26b708ed629651329ed24c36eada30cb004c2b3e8e542ac1b6
 Homepage: https://gegl.org/
 Description: Generic Graphics Library
  GEGL (Generic Graphics Library) is a graph based image processing
@@ -22578,19 +22579,19 @@ Description: Generic Graphics Library
 
 Package: libgegl-common
 Architecture: all
-Version: 1:0.4.72-3
+Version: 1:0.4.72-4
 Multi-Arch: foreign
 Priority: optional
 Section: devel
 Source: gegl
 Maintainer: Debian GNOME Extras Maintainers <pkg-gnome-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 6816
-Filename: ./libgegl-common_1%3a0.4.72-3_all.deb
-Size: 1030072
-MD5sum: a33d2b374b5743875da6f7b0ae4b9f57
-SHA1: 656f7b4b24c67d9186f494c67f83e6e12474d0b5
-SHA256: 764b564e5bce3782b66dc7c1e9b67b1d00655215ce4035e91e860ef97c5ca42e
-SHA512: c6944f374ccbcffcc3ab5c643a1e4af535dffbe99f2db05735784952e146a07f49d7bc1f553df2a1a76633b6f6758ed89f42eca656718b4dc6117ca5b94ea406
+Installed-Size: 6815
+Filename: ./libgegl-common_1%3a0.4.72-4_all.deb
+Size: 1029512
+MD5sum: 475f60b241fc698e6b93f60bf4f9447b
+SHA1: 57a693084cfcec267ba1832e233ac02e34308730
+SHA256: 4b391edd6273a3aa75bca2df66633b1e793717e26d8ec86f2d2abc634c540c6b
+SHA512: 47275a623818470b3dfebb3e8c7a6423732f59788b0aad41ed35512953194d248ed3f0324d73f0031849d1aff940a48f5483d4a6255bf653e9db63cba2f55587
 Homepage: https://gegl.org/
 Description: Generic Graphics Library - common files
  GEGL (Generic Graphics Library) is a graph based image processing
@@ -28472,22 +28473,22 @@ Description: resource and network access abstraction (KIO widgets library)
 
 Package: libkf6konq7
 Architecture: amd64
-Version: 4:26.08.3-1
+Version: 4:26.08.3-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: konqueror
+Source: konqueror (4:26.08.3-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 746
+Installed-Size: 747
 Depends: kio6, libc6 (>= 2.14), libkf6bookmarks6 (>= 6.0.0), libkf6bookmarkswidgets6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6konqsettings7 (>= 4:26.08.3), libkf6parts6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0~), libqt6gui6 (>= 6.4.0~), libqt6network6 (>= 6.4.0), libqt6widgets6 (>= 6.4.0~), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 5), zlib1g (>= 1:1.1.4)
 Breaks: libkf5konq6
 Replaces: libkf5konq6
-Filename: ./libkf6konq7_4%3a26.08.3-1_amd64.deb
-Size: 131512
-MD5sum: c48d2c53ad19275b086855fdc0091ac6
-SHA1: 3adfa37c74d6ef82951ee33aef9a7a868f0d1b57
-SHA256: b9104c91ce08ea5567aa2df7f87cbbd10f5a77a504dcf4e1e93457d8ff63bf12
-SHA512: b9ddacb1a5dda80ae17647ab7f7f2a6ef9829a758f247c974a4fd77ac4f4709e1bdaf3872dbbfab92e25ad1acd85c67a51cdcf98dae9a2ee9229e5104b944d2e
+Filename: ./libkf6konq7_4%3a26.08.3-1+b1_amd64.deb
+Size: 131724
+MD5sum: c9265017a946615f7a237a218151bc25
+SHA1: b1b68a0626315f2ec10b829a7a9840363b38f701
+SHA256: 2c1bb164733a461866fb6b2a14190758d6a800d5e3999708747b8426f8bb8c4e
+SHA512: 01723eb26b1f8fad793bc585b86c3a8ca4acc4546b8a9ae47b0ae7284755994262b4a498ff740936bae01e1f9608f1a2ab4c5a4aad90b4a2eb0b9c2b2fa596b8
 Homepage: https://apps.kde.org/konqueror
 Description: core library for Konqueror
  Konqueror is the KDE web browser and an advanced file manager.
@@ -28497,20 +28498,20 @@ Description: core library for Konqueror
 
 Package: libkf6konqsettings7
 Architecture: amd64
-Version: 4:26.08.3-1
+Version: 4:26.08.3-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: konqueror
+Source: konqueror (4:26.08.3-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 164
+Installed-Size: 165
 Depends: libc6 (>= 2.14), libkf6configcore6 (>= 6.0.0), libkf6configgui6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.4.0~), libstdc++6 (>= 5)
-Filename: ./libkf6konqsettings7_4%3a26.08.3-1_amd64.deb
-Size: 47892
-MD5sum: 383f5bc6009a5deb7e5db29e3c2d5158
-SHA1: 3288041c1bde231adb3b01915c9eb89c11f6cfd3
-SHA256: e0f3049ce10de4659c36b72b58f73391758150aa0905deab2918ae80f3159e01
-SHA512: b56f3da4ad59cc8e09066e395ca221b3fc8fec4a9031b6ff5e9d0dd551934d86d67713939dffebd50642f896e21fd635f681d1a6407a6efb5f886f178ae91fea
+Filename: ./libkf6konqsettings7_4%3a26.08.3-1+b1_amd64.deb
+Size: 48168
+MD5sum: 2bbbb03bf1b92713a9450d8f391072c9
+SHA1: bccbf6e0c9ac4c510669040ba44b6aed794cc117
+SHA256: 92242878b1fcd315b0c8e3b06ca6bbc68dac866e963b028029471e79949ecbd5
+SHA512: 8c421a1fd3742b7b2a72a439811f2fa66d36b769f3a0ae39e8f5a0b9964ab5c4c56237334e9557719f35f19f0567a9b8b146c7cb105b435b6d90f9e103a7f847
 Homepage: https://apps.kde.org/konqueror
 Description: settings management library for Konqueror
  Konqueror is the KDE web browser and an advanced file manager.
@@ -33564,41 +33565,42 @@ Description: Shared library for the Lua interpreter version 5.5
 
 Package: liblxqt-backlight-helper
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.1-1
 Priority: optional
 Section: libs
 Source: liblxqt
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 41
-Depends: liblxqt2 (= 2.4.0-1), libc6 (>= 2.38)
+Installed-Size: 40
+Depends: liblxqt2 (= 2.5.1-1), libc6 (>= 2.34)
 Breaks: liblxqt1 (<< 1.2.0-2)
 Replaces: liblxqt1 (<< 1.2.0-2)
-Filename: ./liblxqt-backlight-helper_2.4.0-1_amd64.deb
-Size: 19120
-MD5sum: 72c6d1a319b4b243c71d8f0aa2ca7d2e
-SHA1: 3ced37338b0af3fa24d0a2c3de6eb90dcbeeb2f9
-SHA256: 59fab978f0f77e28f9e35cf05da1a792d7829a7358399f6b97d0782241067b07
-SHA512: 3d22ece2a6a6f9dd7929ccf7344d3545e5ee5daf128465f054a08c362de00776301e98421d3960d1e2ce8b8af13d920618b0101ad53140dd6547d772d0ec9c71
+Filename: ./liblxqt-backlight-helper_2.5.1-1_amd64.deb
+Size: 19596
+MD5sum: d6692d89c28fc041ecde5335c2e77178
+SHA1: 5767c0576cead6970239a6ba0134e8938666faed
+SHA256: c88dee8bf2e5913a67bcecabbe207eeb4010167445dc453642a9e27e360e3438
+SHA512: 351499751350bcbd64470afc3c29dc0ee513cf177a52b78a215f655b843905ab45933678ab9312292fc23f813d8a57447112fd5bdab5691bd0ee6e07cc47bd84
 Homepage: https://github.com/lxqt/liblxqt
 Description: backlight helper for liblxqt
  This package contains the backlight helper for liblxqt.
+Commands: lxqt-backlight_backend
 
 Package: liblxqt-globalkeys-ui2
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: lxqt-globalkeys
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
 Installed-Size: 52
-Depends: liblxqt-globalkeys2 (= 2.4.0-1), libc6 (>= 2.4), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.2.0), libstdc++6 (>= 5)
-Filename: ./liblxqt-globalkeys-ui2_2.4.0-1_amd64.deb
-Size: 16468
-MD5sum: c8fb72e4a8e5e93c38be8f69bd512a3a
-SHA1: 99d3ef35757546aa1521fc0f0869d99bfd01ac23
-SHA256: 933a5578664467c60e0335e6e5b191254658d86127fc3479f06ce85633c1e796
-SHA512: 2afb48668cbd3315b530ed975e1becc4cac087ab1de255fb1cb35bfd0df2cfca4e5e8252e1407eadd971a31ca374103ed1543dc760f1ecce7744fc4f597f7919
+Depends: liblxqt-globalkeys2 (= 2.5.0-1), libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.2.0), libstdc++6 (>= 5)
+Filename: ./liblxqt-globalkeys-ui2_2.5.0-1_amd64.deb
+Size: 16620
+MD5sum: 3db255cdfb85ebd72eabcb0c372af7e0
+SHA1: b5526a14ee1eb7124dc77893d5eb75c79649675e
+SHA256: de9376846008264f6fe10b0f2882af2432044cd5785ddbea0aa17d36ee520d0d
+SHA512: 5b250f79138cf6a0c1d79773d35e538aa02ca88b0efaa12fea19411f240dacff6471fb0823920b544eced860bdc486ce31c507225dc153067ab04d11f0e992a0
 Homepage: https://github.com/lxqt/lxqt-globalkeys
 Description: daemon used to register global keyboard shortcuts (ui files)
  Daemon used to register global keyboard shortcuts.
@@ -33607,20 +33609,20 @@ Description: daemon used to register global keyboard shortcuts (ui files)
 
 Package: liblxqt-globalkeys2
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: lxqt-globalkeys
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 133
-Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libstdc++6 (>= 5)
-Filename: ./liblxqt-globalkeys2_2.4.0-1_amd64.deb
-Size: 40664
-MD5sum: 0c078386961f79775869038bb7f9dced
-SHA1: eb08c8779746079b248df3279b293580bbc593bc
-SHA256: aa17c233da35863a4959bda2186ab45c86b1e3dd5f0dd03ce456cf00e016433b
-SHA512: 5648ad6ea1cace465423585180139af6c41b4bfa22ee9652ad725121e331fa876e0748b468c877a1e1e788b0788e93a1e6078b29d62f0ddc05c85a43e4484cfc
+Installed-Size: 129
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libstdc++6 (>= 5)
+Filename: ./liblxqt-globalkeys2_2.5.0-1_amd64.deb
+Size: 41088
+MD5sum: 2ad42755e7c98494d81e9e0c15f56a72
+SHA1: 18c696de249c4b853dfd60d347f1965db6fd9ced
+SHA256: 4b717e20eb131b1bdf30808e8a0b63f02f1b383626eaef6da2f48630c9264e3c
+SHA512: bd8d7643ba54738671c60a4e8ca0f0b397f0401eef783c253fe490f7dcd093866cdebf21a2eb02e36176f6987460c4eba261ced0d2023dfaa3290ce944670bcf
 Homepage: https://github.com/lxqt/lxqt-globalkeys
 Description: daemon used to register global keyboard shortcuts (shared libs)
  Daemon used to register global keyboard shortcuts.
@@ -33629,43 +33631,43 @@ Description: daemon used to register global keyboard shortcuts (shared libs)
 
 Package: liblxqt-l10n
 Architecture: all
-Version: 2.4.0-1
+Version: 2.5.1-1
 Multi-Arch: foreign
 Priority: optional
 Section: localization
 Source: liblxqt
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 289
+Installed-Size: 278
 Depends: qt6-translations-l10n
-Filename: ./liblxqt-l10n_2.4.0-1_all.deb
-Size: 47872
-MD5sum: 37cd9a9a8855955a3c5047ff4298d073
-SHA1: d38831b603b14ad90d775e26aa6b5d4de39c0c6d
-SHA256: f9ac15a0b40f1fbcdef2831d54850d472ef68f21f4a10e898038f53b0ab863e5
-SHA512: 2b1af62c99083aadec3595586c5c37b049c66b5a08f6a504cd681055b045ee92fb3c14031d7bc2f9ff38fb348ba4f66b1b37ea8e5be2e26fb6b14a9652c73b37
+Filename: ./liblxqt-l10n_2.5.1-1_all.deb
+Size: 48824
+MD5sum: 9ac9e92eaf18b6ae594b603b1cf6b538
+SHA1: 392550a4beb591c2457320553ef21573fbec9083
+SHA256: 47d1d80413e1b45a2fdfb292d34ec6238639e2db1663399693b73cfefad071c7
+SHA512: 21e968037e1e5339c0e3f3e7f13f3140ec615c26660e94153dadbd3e84e0f2894540e28042e6d85b58d0a59e98530e3d06a5ac84bafef35e172b2a91e4f0a8b5
 Homepage: https://github.com/lxqt/liblxqt
 Description: Language package for liblxqt
  This package contains the l10n files needed by the liblxqt.
 
 Package: liblxqt2
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.1-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: liblxqt
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 392
-Depends: desktop-file-utils, shared-mime-info, libc6 (>= 2.38), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.2.0), libqt6widgets6 (>= 6.1.2), libqt6xdg4 (>= 4.4.0~), libstdc++6 (>= 5), libx11-6, libxss1
+Installed-Size: 395
+Depends: desktop-file-utils, shared-mime-info, libc6 (>= 2.38), libkf6windowsystem6 (>= 6.0.0), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.2.0), libqt6widgets6 (>= 6.1.2), libqt6xdg4 (>= 4.4.0~), libstdc++6 (>= 5), libx11-6, libxss1
 Recommends: liblxqt-backlight-helper, liblxqt-l10n
 Conflicts: liblxqt1
 Replaces: liblxqt1
-Filename: ./liblxqt2_2.4.0-1_amd64.deb
-Size: 117308
-MD5sum: 80abe133def0c87ea5498f476ac560a7
-SHA1: 0860e55e064278afba5861fa4c6a408657005de5
-SHA256: a54d73fb6913aaee68141abed1a906ca9bf5ce7486c9d81869f0bcf57849651b
-SHA512: c69a2a39aba7ba542d3973712622ffa0dfa0a615fc970db07fc014d4c5ca5b51862eb43c3db47cfe86d57354953c6520a5b1cfc18e375ad22b1c40e6baad6764
+Filename: ./liblxqt2_2.5.1-1_amd64.deb
+Size: 120000
+MD5sum: 455f65530d65a4223b1b995fd8a41b68
+SHA1: d6f7931b34838c679f463a418daa71641d151162
+SHA256: 96307fcf7c12bb9ea4648422ddec9c3216d2e0890fe7a4e72fe70dfe5cd101bb
+SHA512: fb3097dd0f76e2ed72ebc7799de13b05a6c5fb95e3f344314673aebcec487e77290afa4dbbba159b570f8dba2fd3b1d7eb163df645fd1ae4e301bfa02b9df73e
 Homepage: https://github.com/lxqt/liblxqt
 Description: Shared libraries for LXQt desktop environment (libs)
  LXQt is an advanced, easy-to-use, and fast desktop environment based on Qt
@@ -35886,22 +35888,22 @@ Description: Open Neural Network Exchange (ONNX) (libs)
 
 Package: libonnxruntime-providers
 Architecture: amd64
-Version: 1.23.2+dfsg-6.1
+Version: 1.23.2+dfsg-6.1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: onnxruntime
+Source: onnxruntime (1.23.2+dfsg-6.1)
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
-Installed-Size: 925
+Installed-Size: 926
 Depends: libc6 (>= 2.38), libdnnl3.6 (>= 3.5.3), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Breaks: libonnxruntime1.21 (<< 1.21.0+dfsg-2~)
 Replaces: libonnxruntime1.21 (<< 1.21.0+dfsg-2~)
-Filename: ./libonnxruntime-providers_1.23.2+dfsg-6.1_amd64.deb
-Size: 315944
-MD5sum: f2965824bc470f2a0c74493edbf53371
-SHA1: ff56d0e022adfb753ba9a245ae75a3f3f4495e81
-SHA256: fd45bc8f62f9063f99463d9ae5e80cf30cf44ef6d16cbb260371db053a9b4d4a
-SHA512: 8746ef0201f7ee1b0a0d493701af10666ce31d43341561433871b5b9edab8d61e8eed52a1bf986cd7273e5707d33f0d580e34dd20c16e6a635c3339fdc2e4ce8
+Filename: ./libonnxruntime-providers_1.23.2+dfsg-6.1+b1_amd64.deb
+Size: 316312
+MD5sum: e008409bc18b02adc3301853e0aef3c5
+SHA1: fccace8ef2ad698e80363c603d650886679ffdc0
+SHA256: 2e7e8be68f365609bfbe37d988c840801c139fc77e335c78328c63b896b493e6
+SHA512: 780f6c725c7d02b0dd1d65de686d1ef7da4d16b1ab02dfd7c2b4b17f654055017abcfd17f2d011eed1392fe3aa60443647f0b198e568da135e3e63415449664f
 Homepage: https://github.com/microsoft/onnxruntime
 Description: cross-platform inference and training ML accelerator (providers)
  ONNX Runtime is a performance-focused complete scoring engine for Open Neural
@@ -35916,23 +35918,23 @@ Description: cross-platform inference and training ML accelerator (providers)
 
 Package: libonnxruntime1.23
 Architecture: amd64
-Version: 1.23.2+dfsg-6.1
+Version: 1.23.2+dfsg-6.1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: onnxruntime
+Source: onnxruntime (1.23.2+dfsg-6.1)
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
-Installed-Size: 20796
-Depends: libc6 (>= 2.43), libcpuinfo0 (>= 0.0~git20240830.fa1c679), libgcc-s1 (>= 4.0), libonnx1l (>= 1.20.0), libprotobuf32t64 (>= 3.21.12), libpthreadpool0 (>= 0.0~git20200423.6acde9c), libre2-11-absl20260526, libstdc++6 (>= 14), libxnnpack0.20241108 (>= 0.0~git20241108.4ea82e5), libonnxruntime-providers (= 1.23.2+dfsg-6.1)
+Installed-Size: 20793
+Depends: libc6 (>= 2.43), libcpuinfo0 (>= 0.0~git20240830.fa1c679), libgcc-s1 (>= 4.0), libonnx1l (>= 1.20.0), libprotobuf32t64 (>= 3.21.12), libpthreadpool0 (>= 0.0~git20200423.6acde9c), libre2-11-absl20260817, libstdc++6 (>= 14), libxnnpack0.20241108 (>= 0.0~git20241108.4ea82e5), libonnxruntime-providers (= 1.23.2+dfsg-6.1+b1)
 Conflicts: libonnxruntime1.19.2, libonnxruntime1.20.1
 Breaks: libonnxruntime-dev (<< 1.20.1+dfsg-1~exp2~)
 Replaces: libonnxruntime-dev (<< 1.20.1+dfsg-1~exp2~), libonnxruntime1.19.2, libonnxruntime1.20.1
-Filename: ./libonnxruntime1.23_1.23.2+dfsg-6.1_amd64.deb
-Size: 5561276
-MD5sum: 2b1f912ec20ae1be8977abecca36f729
-SHA1: 74864435302ff7a7e89584153be01a7fa8a2090f
-SHA256: bb6f4e8212793ed6484e541d01812dff7525db6e268f37a94295b95fbdd7fdf2
-SHA512: 9788774b5ecc28b69c75e3605a4548acc4616b185bcab60ad32dd0c06ece4ab5700dbfd334c64d5cad93b71654b7c22f2dfbb28bf82d4b16fab3d034e3c1e97f
+Filename: ./libonnxruntime1.23_1.23.2+dfsg-6.1+b1_amd64.deb
+Size: 5563156
+MD5sum: b60f2c78cf1444ab4da53e1bd6ef5656
+SHA1: f2cf0f11ffc8ef9a4ab2857499edf6be4dae0d52
+SHA256: b625ad0700fe3232f5a8d34c5eaaf742b837f3714642cb9238de17c723b66a59
+SHA512: 3c86af13f9802c58768babe86612b3febaedf3485076921c026e5d2034ed07101e2afb1365998980bb6565ed14465d66b16dac7713720f110cd574343fd34646
 Homepage: https://github.com/microsoft/onnxruntime
 Description: cross-platform inference and training ML accelerator (shared lib)
  ONNX Runtime is a performance-focused complete scoring engine for Open Neural
@@ -38907,21 +38909,21 @@ Description: Qt 6 OpenGL widgets module
 
 Package: libqt6pdf6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.140.0+dfsg-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: qt6-webengine
+Source: qt6-webengine (6.140.0+dfsg-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 4447
-Provides: qt6-pdf-private-abi (= 6.11.2)
-Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libopenjp2-7 (>= 2.5.0), libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6network6 (>= 6.11.2+dfsg~), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), zlib1g (>= 1:1.1.4)
-Filename: ./libqt6pdf6_6.11.2+dfsg-4_amd64.deb
-Size: 1897508
-MD5sum: 8834df2b6bcc5713d8b850fa45030c66
-SHA1: 5a6438d15ebe59d1cae1c0ac2b6364823375acdd
-SHA256: 4de8280fe7902e528527549376dd9c93ea24c5c0d1de5dd3d4db2fc1214c9203
-SHA512: 8d2181b1e96a5ad0db02d81c798a2e7b83048f6c068bbd70552eda89dfb921d6c20ffadf3067c0c81ad25d4ee09153dc6f94e045f2041818f86d1f701fa20c16
+Installed-Size: 4449
+Provides: qt6-pdf-private-abi (= 6.140.0)
+Depends: libc6 (>= 2.43), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libopenjp2-7 (>= 2.5.0), libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.8), libqt6network6 (>= 6.8), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), zlib1g (>= 1:1.1.4)
+Filename: ./libqt6pdf6_6.140.0+dfsg-1+b1_amd64.deb
+Size: 1898556
+MD5sum: 7ddc8a4771acbf2fe83dac40c1f1a195
+SHA1: c3c0713b8e300f6091011a96ea59adb5c286b499
+SHA256: 432becd878de989c0d319bb94a67bc2d6813e21b13b3fe7cfdb7a26a7575ec2a
+SHA512: b7192f61e27fda747a6128eb041fe40a32a10bcc1d876e77977079deed6434419e39150d865cdb5a3da8d929addaface099161cfe880e08bf6caf3829640d70f
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 PDF library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38933,20 +38935,20 @@ Description: Qt 6 PDF library
 
 Package: libqt6pdfwidgets6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.140.0+dfsg-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: qt6-webengine
+Source: qt6-webengine (6.140.0+dfsg-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 280
-Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6pdf6 (>= 6.6.0), libqt6widgets6 (>= 6.11.2+dfsg~), libstdc++6 (>= 5)
-Filename: ./libqt6pdfwidgets6_6.11.2+dfsg-4_amd64.deb
-Size: 69192
-MD5sum: 6c4301e9b5fd34ae37afa2de8824df9d
-SHA1: 294cce84d93eadf8ceba39ae52fce867734f4418
-SHA256: ad22313aad6a58a3485ee3a740e4557c75948d0b3d4b9c3a744b0e0812836965
-SHA512: 91a5b90c67ac56d0bb1a5a7d535bddb6ba449f49a8731789a29682bbd16af7882c02161d16cbbc2b07ed6384cb3b9437eebfa6aee80b76ff31d624f1239f28b6
+Installed-Size: 285
+Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6pdf6 (>= 6.140.0), libqt6widgets6 (>= 6.8), libstdc++6 (>= 5)
+Filename: ./libqt6pdfwidgets6_6.140.0+dfsg-1+b1_amd64.deb
+Size: 71928
+MD5sum: 79f7e7253a4fa126ad08b21c661f67aa
+SHA1: 08b6d45a1ad1666d7c9fcf2b6543ac5de8e51395
+SHA256: e54f0e2067d92b39808885f8ca9fc31be910ab67f986ec7721c99460c04f9ba6
+SHA512: f53d680b58cd78cdf8a0dde114197ef8a59ef3f91d2fd0ba45c273d9294ab81f3941a39163b2a5564a7eb7c825dd3082998838ffa3ab755056ecaf4a973e6e0a
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 PDF Widgets library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39713,19 +39715,19 @@ Description: Qt 6 WebChannel Quick library
 
 Package: libqt6webengine6-data
 Architecture: all
-Version: 6.11.2+dfsg-4
+Version: 6.140.0+dfsg-1
 Multi-Arch: foreign
 Priority: optional
 Section: libs
 Source: qt6-webengine
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 57068
-Filename: ./libqt6webengine6-data_6.11.2+dfsg-4_all.deb
-Size: 20217700
-MD5sum: ae2b3208d33104ced4a5ae6242acab05
-SHA1: fd02e98e43b479a943854286aa389c2f7d62768f
-SHA256: e98a9d2679019ff0198e902e5d713adcb0b79b911eeeb436554f6c34679c456f
-SHA512: 1e471165cf51e0a5ffa08a7587910af16a1c3cecd68e58bac20ea9ed18e573e66c6f9f101d56c8e0344a3d3d7792696999645955d5925c6d57f23f3bf27f8d7a
+Installed-Size: 57066
+Filename: ./libqt6webengine6-data_6.140.0+dfsg-1_all.deb
+Size: 20209584
+MD5sum: f3988764b1183ac2a0a95798975f9ea8
+SHA1: 775659b7c548eb2be3670dec4de668eb1074c115
+SHA256: 2199d13715f69c3fd9233d3b303b9c9d18ad06c09f946eea244d5fc652fbfa24
+SHA512: 1d640c8a7acf773f3938ba3c2045659a05c6fb7b1b74ea6363b1d56a784425a8e4e69e6ebf50b9e97fc71b01d785ee8a75e04f13eef6432fb6b6dbc7034f6a53
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Web content engine library - data
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39738,20 +39740,20 @@ Description: Qt 6 Web content engine library - data
 
 Package: libqt6webenginecore6-bin
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.140.0+dfsg-1+b1
 Multi-Arch: foreign
 Priority: optional
 Section: libs
-Source: qt6-webengine
+Source: qt6-webengine (6.140.0+dfsg-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 20776
-Depends: libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libexpat1 (>= 2.0.1), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.4), libharfbuzz-subset0 (>= 6.0.0), libharfbuzz0b (>= 0.6.0), libicu78 (>= 78.1-1~), libjpeg62-turbo (>= 1.3.1), libminizip1t64, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6webenginecore6 (>= 6.6.0), libre2-11-absl20260526, libstdc++6 (>= 12), libwebp7 (>= 1.6.0), libwebpmux3 (>= 1.6.0), libxcb1 (>= 1.9.2), zlib1g (>= 1:1.2.11.dfsg)
-Filename: ./libqt6webenginecore6-bin_6.11.2+dfsg-4_amd64.deb
-Size: 7593780
-MD5sum: 80f8477e18af05adb3f3ca115f74323b
-SHA1: 8896ce1e8aa2d4e7f0bde700770c18464249a897
-SHA256: 6380529916c97387720568bca4861d65a8e3c38eaea14cf3cf577364e0bf28b8
-SHA512: 289f37b5e51b5bb1959f4992c431195351e488518ab33345c09b46849feb49c17fe3f32a0378795eb6c45789d1d8278b32e6e5f79b245858f324fe5c9376a8c3
+Installed-Size: 20870
+Depends: libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libexpat1 (>= 2.0.1), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libgcc-s1 (>= 3.4), libharfbuzz-subset0 (>= 6.0.0), libharfbuzz0b (>= 0.6.0), libicu78 (>= 78.1-1~), libjpeg62-turbo (>= 1.3.1), libminizip1t64, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.11.2), libqt6webenginecore6 (>= 6.6.0), libre2-11-absl20260817, libstdc++6 (>= 12), libwebp7 (>= 1.6.0), libwebpmux3 (>= 1.6.0), libxcb1 (>= 1.9.2), zlib1g (>= 1:1.2.11.dfsg)
+Filename: ./libqt6webenginecore6-bin_6.140.0+dfsg-1+b1_amd64.deb
+Size: 7642040
+MD5sum: af6571534a64c228752d9003b26eade9
+SHA1: ad67f975d2b17d97cccc31888ef0e761454452c8
+SHA256: 7d09220601a9bf71072c44f17e8957e7d62b7bdda5fbcba1d720c99f4be0b14e
+SHA512: 19b31d1f8a069ee2d6c547498946f556ba4b438c46f1283e093e2bcac22b04646249cd27377ec6bab23b03ad02a8787932a18ec9b0645fd38e5d53159fb8d64d
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 WebEngine Core binaries
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39761,25 +39763,24 @@ Description: Qt 6 WebEngine Core binaries
  from the World Wide Web into your Qt application.
  .
  This package contains the Qt 6 WebEngine Core binaries.
-Commands: QtWebEngineProcess6
 
 Package: libqt6webenginecore6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.140.0+dfsg-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: qt6-webengine
+Source: qt6-webengine (6.140.0+dfsg-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 208804
-Provides: qt6-webengine-private-abi (= 6.11.2)
-Depends: libqt6webengine6-data (= 6.11.2+dfsg-4), sse3-support, libasound2t64 (>= 1.0.17), libc6 (>= 2.43), libdbus-1-3 (>= 1.10), libexpat1 (>= 2.1~beta3), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libgbm1 (>= 21.1.0), libgcc-s1 (>= 4.0), libglx0, libharfbuzz-subset0 (>= 6.0.0), libharfbuzz0b (>= 2.6.0), libicu78 (>= 78.1-1~), libjpeg62-turbo (>= 1:1.5.0), liblcms2-2 (>= 2.2+git20110628), libminizip1t64, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libopenh264-8 (>= 2.6.0+dfsg), libopenjp2-7 (>= 2.5.0), libopus0 (>= 1.3.1), libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6network6 (>= 6.11.2+dfsg~), libqt6positioning6 (>= 6.11.2~), libqt6qml6 (>= 6.11.2+dfsg~), libqt6quick6 (>= 6.11.2+dfsg~), libqt6webchannel6 (>= 6.11.2~), libre2-11-absl20260526, libsnappy1v5 (>= 1.3.1), libstdc++6 (>= 12), libtiff6 (>= 4.7.0), libudev1 (>= 183), libvpx12 (>= 1.16.0), libwebp7 (>= 1.6.0), libwebpdemux2 (>= 1.6.0), libwebpmux3 (>= 1.6.0), libx11-6 (>= 2:1.4.99.1), libxcb-dri3-0, libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxml2-16 (>= 2.14.1), libxrandr2, libxslt1.1 (>= 1.1.27), libxtst6 (>= 2:1.2.5), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), zlib1g (>= 1:1.2.11.dfsg)
-Filename: ./libqt6webenginecore6_6.11.2+dfsg-4_amd64.deb
-Size: 64911592
-MD5sum: 17f8e446d7b0e70ac5889c0090c65bc7
-SHA1: 4fed88b856e6b53df6fc7fb88d66dfd018ad7afd
-SHA256: 38c2f0ef4b6669ec82679d3d9ccfaed720765bb30a5a9fcbdbda13c4456bce3a
-SHA512: d9afc4f6edbae18fd13377da8c285420ca9ce6ca3300d0ec4b7b9b4881a49400d4e17cb6c5b333d4bd6e295d07c842a9686de1ce84ba07668e331a54ef53a23f
+Installed-Size: 209747
+Provides: qt6-webengine-private-abi (= 6.140.0)
+Depends: libqt6webengine6-data (= 6.140.0+dfsg-1), sse3-support, libasound2t64 (>= 1.0.17), libc6 (>= 2.43), libdbus-1-3 (>= 1.10), libexpat1 (>= 2.1~beta3), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libgbm1 (>= 21.1.0), libgcc-s1 (>= 4.0), libglx0, libharfbuzz-subset0 (>= 6.0.0), libharfbuzz0b (>= 2.6.0), libicu78 (>= 78.1-1~), libjpeg62-turbo (>= 1:1.5.0), liblcms2-2 (>= 2.2+git20110628), libminizip1t64, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libopenh264-8 (>= 2.6.0+dfsg), libopenjp2-7 (>= 2.5.0), libopus0 (>= 1.3.1), libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.8.2), libqt6positioning6 (>= 6.8), libqt6qml6 (>= 6.8), libqt6quick6 (>= 6.8), libqt6webchannel6 (>= 6.8), libre2-11-absl20260817, libsnappy1v5 (>= 1.3.1), libstdc++6 (>= 12), libtiff6 (>= 4.7.0), libudev1 (>= 183), libvpx12 (>= 1.16.0), libwebp7 (>= 1.6.0), libwebpdemux2 (>= 1.6.0), libwebpmux3 (>= 1.6.0), libx11-6 (>= 2:1.4.99.1), libxcb-dri3-0 (>= 1.13), libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxkbfile1 (>= 1:1.1.0), libxml2-16 (>= 2.14.1), libxrandr2, libxslt1.1 (>= 1.1.27), libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2), qt6-declarative-private-abi (= 6.11.2), zlib1g (>= 1:1.2.11.dfsg)
+Filename: ./libqt6webenginecore6_6.140.0+dfsg-1+b1_amd64.deb
+Size: 65185264
+MD5sum: f2c94d89bf4c5b97d7d5bae872901a5a
+SHA1: e38e4bf590a097a011ac2f7c4ff7ffd70232a652
+SHA256: f9a065ae63b381b465b386b00de7b3787babd163be405158f9a5a4c311efcbf5
+SHA512: dcf034270625c391dfc5ce8aa59466fb85a7afdd61abdcde2c5dc65dde944147065338d66cec2952d7b333b44c90846a0e0269720a67a4479a63253d97b536dc
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 WebEngine Core library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39792,20 +39793,20 @@ Description: Qt 6 WebEngine Core library
 
 Package: libqt6webenginequick6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.140.0+dfsg-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: qt6-webengine
+Source: qt6-webengine (6.140.0+dfsg-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 1130
-Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6network6 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.11.2+dfsg~), libqt6quick6 (>= 6.11.2+dfsg~), libqt6webchannelquick6 (>= 6.11.2~), libqt6webenginecore6 (>= 6.10.2), libqt6webenginecore6-bin (>= 6.10.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-webengine-private-abi (= 6.11.2)
-Filename: ./libqt6webenginequick6_6.11.2+dfsg-4_amd64.deb
-Size: 229188
-MD5sum: eb380db88a9c88e69ca2b1163a67139e
-SHA1: a51e826dc3c80e15d77dcadb7c11ae670b307eb2
-SHA256: a83eecc0026d2eb1ee0426090503b0537cc558fcd480791e1bd58da376608e35
-SHA512: 8f3d56f62dba3a8cd937f125794630daabfb242df26179b5fbd8bafc2f5f3fa17d91c81168b014fbee200d862c7a03e5377052931c44dd274aefdf91e2c61268
+Installed-Size: 1139
+Depends: libc6 (>= 2.32), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6network6 (>= 6.8), libqt6qml6 (>= 6.8), libqt6quick6 (>= 6.8), libqt6webchannelquick6 (>= 6.8), libqt6webenginecore6 (>= 6.140.0), libqt6webenginecore6-bin (>= 6.140.0), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2), qt6-webengine-private-abi (= 6.140.0)
+Filename: ./libqt6webenginequick6_6.140.0+dfsg-1+b1_amd64.deb
+Size: 230716
+MD5sum: fee10a124277f8f151ad95b0957a690f
+SHA1: e0fa1b3ec4be11362f097fd810fc370051dbd42d
+SHA256: 0bb9cf6cd5155a79544c2df6f6682406e9348a8b52005feaf72dd38dbf669bbe
+SHA512: 9a89ec00eb5dec8f9d53b925f195fd8d54b4fc2792cfe780acaa69aa976a4e5ea18e81e00b467ddf0954a7a450c0f763544cd296eaa2a64b373b3554a911c4dd
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 WebEngine Quick library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39818,20 +39819,20 @@ Description: Qt 6 WebEngine Quick library
 
 Package: libqt6webenginewidgets6
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.140.0+dfsg-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: qt6-webengine
+Source: qt6-webengine (6.140.0+dfsg-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 344
-Depends: libqt6webengine6-data (= 6.11.2+dfsg-4), libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libqt6printsupport6 (>= 6.11.2+dfsg~), libqt6quick6 (>= 6.11.2+dfsg~), libqt6quickwidgets6 (>= 6.11.2+dfsg~), libqt6webenginecore6 (>= 6.9.1), libqt6webenginecore6-bin (>= 6.9.1), libqt6widgets6 (>= 6.11.2+dfsg~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-webengine-private-abi (= 6.11.2)
-Filename: ./libqt6webenginewidgets6_6.11.2+dfsg-4_amd64.deb
-Size: 82580
-MD5sum: dc75e4fc97325f30afe68691dc4d1c58
-SHA1: b4a4a616bfa776503de998284cd0e3205bdbd743
-SHA256: 4a248d8afd169daea9fef1e9e5ea32f3c12c806b9f4bb7a7ee327425b03f516d
-SHA512: 3c1962139bbb638d9224bd13505796acbfe435039eff44641956aae690fd52454a69bae25f141881e5c9c92d17aa1d928b672390fc409198fc385d4bb017d0aa
+Installed-Size: 345
+Depends: libqt6webengine6-data (= 6.140.0+dfsg-1), libc6 (>= 2.32), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6printsupport6 (>= 6.8), libqt6quick6 (>= 6.8), libqt6quickwidgets6 (>= 6.8), libqt6webenginecore6 (>= 6.140.0), libqt6webenginecore6-bin (>= 6.140.0), libqt6widgets6 (>= 6.10.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2), qt6-webengine-private-abi (= 6.140.0)
+Filename: ./libqt6webenginewidgets6_6.140.0+dfsg-1+b1_amd64.deb
+Size: 83960
+MD5sum: e3fc23e46ed97a5e264a6f4c07d891b6
+SHA1: d5df7912cb884f9a5d71cabed39e0e7d5f286d51
+SHA256: 7503792e09818f002a670cbb4e9e4af5211abff011a5bc6a4c34ae4d0dc98277
+SHA512: 26eface2d1e312c597472999d140591787a0c940d1d907ab0a893b2f335dca9edaba4917446aa484fb2f1f0848e7aaf58025596b96574fb101aaa7ca1e2e0294
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 WebEngine Widgets library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39844,20 +39845,20 @@ Description: Qt 6 WebEngine Widgets library
 
 Package: libqt6webview6
 Architecture: amd64
-Version: 6.11.2-2
+Version: 6.11.2-2+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: qt6-webview
+Source: qt6-webview (6.11.2-2)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 78
+Installed-Size: 79
 Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6gui6 (>= 6.11.2+dfsg~), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2)
-Filename: ./libqt6webview6_6.11.2-2_amd64.deb
-Size: 18636
-MD5sum: 39e1fb87069af06d7cf6938a14748c0d
-SHA1: 5cd41b4c25435cc8c12d37f4f56bebef3144f7eb
-SHA256: 790ac49d0b9c7683f57f96b1a5eabef389fdf9ca921d6cb31a0a869082ddc4b6
-SHA512: 02e7f019e7187aeba7754467e634fbdccfbe70626a584b1cd1a851770784ef06aec81e69af2e1d1b3c50ab692f94129ae2fe8498a9980f861c360f4779c448ba
+Filename: ./libqt6webview6_6.11.2-2+b1_amd64.deb
+Size: 18940
+MD5sum: e465d255664ca3e08dd6373b01829dd6
+SHA1: 213c4871e82582a20bf41a035a6d3f29fdec2e62
+SHA256: bd296d6df36feea9a0f75d8c5469f0908aa5585869a34994ad6505b10fbe81ed
+SHA512: 918715a579459ebf92a6686a7e6ef9a4f32eaa7a6a8a5052265150d29875720da74d9c0ff84163e464c1a284122a80c646c0d19e9a13884af0cc36ae4831734b
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 WebView library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -40254,22 +40255,22 @@ Description: Remote Desktop Awareness (shared library)
 
 Package: libre2-11
 Architecture: amd64
-Version: 20251105-1+b3
+Version: 20251105-2+b1
 Built-Using: unicode-data (= 17.0.0-2)
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: re2 (20251105-1)
-Maintainer: Stefano Rivera <stefanor@debian.org>
-Installed-Size: 465
-Provides: libre2-11-absl20260526
-Depends: libabsl20260526 (>= 20260526.0-0~), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
-Filename: ./libre2-11_20251105-1+b3_amd64.deb
-Size: 175792
-MD5sum: 25e6ce2711aa311d4eba8b41c1e9ac4c
-SHA1: 4010a286443d5640323b084f90bc7412df61447e
-SHA256: f50684ebac9b2279f4918fd7aa4f562755083fc08c5ca0cdc637f6fdcb55c84b
-SHA512: 19a96bdf1d83e0c5a6ceaf360555423c16cefcbb90cc74ac2bd2f285482709ec79ccadaac44110c269c2eff9fd6406004c5e3000e09ddef754d332ab6ce2eee7
+Source: re2 (20251105-2)
+Maintainer: Debian Commons <re2@packages.debian.org>
+Installed-Size: 461
+Provides: libre2-11-absl20260817
+Depends: libabsl20260817 (>= 20260817.0-0~), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Filename: ./libre2-11_20251105-2+b1_amd64.deb
+Size: 174928
+MD5sum: 65ccda0512811e849cd4029b72d3a630
+SHA1: 0e692faca986017db2ff6b11c550af9a74d9ff39
+SHA256: 24fbdee36e39da0e47e23bcd21af14f930dcb7c20fb3d96fb81baa9c247179bb
+SHA512: 1b6cbac77146a0606b05f2d129fc507ac179ae6d75d2893f10db4151ec7499fd56589486d3eae62abf20a354f57acfeec94d640b49e47ff71dfcac4eb7c0953a
 Homepage: https://github.com/google/re2
 Description: efficient, principled regular expression library
  RE2 is a fast, safe, thread-friendly alternative to backtracking regular
@@ -53733,20 +53734,20 @@ Description: Metapackage for the LXQt core
 
 Package: lxqt-globalkeys-l10n
 Architecture: all
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: localization
 Source: lxqt-globalkeys
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 179
+Installed-Size: 181
 Depends: qt6-translations-l10n
-Filename: ./lxqt-globalkeys-l10n_2.4.0-1_all.deb
-Size: 31852
-MD5sum: 370983a66ee2963bc4d6170caf250adc
-SHA1: 9c217f1ff14f12711aa4e60edf45a8a2ff918eaa
-SHA256: 09e60b91253fb7657266bec5d6fa5d0c093cd0e17f44ba98d0058b5fc8468e67
-SHA512: fa234ed847fe14182ed70656e66ee7cefdac67338d178ee621bdbfbbbb94ab10ecde13e7b8300ab4aec2eabfc9b6accb117fb7e0acb90f6770dc289468d50f6a
+Filename: ./lxqt-globalkeys-l10n_2.5.0-1_all.deb
+Size: 32284
+MD5sum: d84985404dc6183d7da24f528b4620e0
+SHA1: cf4b1fa8ac2ad543a19bed3b6a5953af8fce0842
+SHA256: 6f0e541b4f807b6ec834d1195ad6f53616ba6cf698d62f66827246caa10bc646
+SHA512: b9a9192ea6cef2e79c80a7832e7b033fd0eefba8fa40084ee68dbbee2f758ad0db0c480d81c327aeac2509c5e566629c7bdb20b8f7c9a92a3e21ff11af063066
 Homepage: https://github.com/lxqt/lxqt-globalkeys
 Description: Language package for lxqt-globalkeys
  The l10n files for lxqt-globalkeys.
@@ -53755,42 +53756,41 @@ Description: Language package for lxqt-globalkeys
 
 Package: lxqt-globalkeys
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.0-1
 Priority: optional
 Section: x11
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 709
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblxqt2 (>= 2.4.0~), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.2.0), libstdc++6 (>= 13), libx11-6
+Installed-Size: 716
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), liblxqt2 (>= 2.4.0~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.2.0), libstdc++6 (>= 13), libx11-6
 Recommends: lxqt-globalkeys-l10n, lxqt-qtplugin, lxqt-session
 Suggests: lxqt | lxqt-core
-Filename: ./lxqt-globalkeys_2.4.0-1_amd64.deb
-Size: 196748
-MD5sum: 3d362896849a423f48bb130f75c597e8
-SHA1: e1fe37a843476150ba0173cb98c79e85a12fd993
-SHA256: 020cc04aadcca023cfe64fc28ba2380d37cf81d93cbc8950413dab2bf7b6637b
-SHA512: aecb08c4fd15927042fc22a34bb47ee8207991575992a5fab11d5c34146d13dc1df2c88c58f061ee591283928aab4e11c740ab03c426f1cac2ff755dd7f4139d
+Filename: ./lxqt-globalkeys_2.5.0-1_amd64.deb
+Size: 201376
+MD5sum: 9a17dad392f56abbbc10b141b2da44a0
+SHA1: 9cc21aef160e33dbe21664450226d4ea9ef21031
+SHA256: cef5384c18bdf357d18178331a60e68a7d158a3d976ffcbb9dfd7edc5365587d
+SHA512: cfe62dfb838e321bdc33fe23af070d4f2aae5ca57ebeef729a8f416e2673889b4771de0140b6213412607164ebc8d4b000ce60340ea5531255cf5f9f2048ffc6
 Homepage: https://github.com/lxqt/lxqt-globalkeys
 Description: daemon used to register global keyboard shortcuts (appl.)
  Daemon used to register global keyboard shortcuts.
  .
  This package contain the program files for LXQt globalskeys.
+Commands: lxqt-config-globalkeyshortcuts, lxqt-globalkeysd
 
 Package: lxqt-menu-data
 Architecture: all
-Version: 2.5.0-1
+Version: 2.5.0-3
 Multi-Arch: foreign
 Priority: optional
 Section: libs
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 208
-Breaks: lxqt-config (<< 1.4), lxqt-panel (<< 1.4)
-Replaces: lxqt-config (<< 1.4), lxqt-panel (<< 1.4)
-Filename: ./lxqt-menu-data_2.5.0-1_all.deb
-Size: 47436
-MD5sum: ba8b739649f23775e7319ea2b2f9999c
-SHA1: 02c0d326d67f61ec81514a841f691bba9d81d910
-SHA256: 48697123f986942a16a2d9b6660ca49f0c1da5df0fa107b2bd98a21f39c4eb3a
-SHA512: 04fe275fcfdefcf6685af92126f29b62c56d44b7dbc4c769b86170f5a2558610887300317a9b3e922106d9cd5c9bac9cee6adfc0b72ce5cd03147fce2d3be77c
+Installed-Size: 209
+Filename: ./lxqt-menu-data_2.5.0-3_all.deb
+Size: 47552
+MD5sum: 6692dca76aa92d085d2e03fcffb55146
+SHA1: 0ac65157e18d598599496544227979bb1c6885d5
+SHA256: e749436057f6929c91c8d87bf0027dc448bc29b055656665b39570a6af7725ea
+SHA512: 28c2f738725ebb1e6d75e979cf1a59556188b2cc0c86a7076ed6be099a08c02d71caad949696bdf3c2e31f657939ea722f7c1e2826a25adab5751f54ee192afd
 Homepage: https://github.com/lxqt/lxqt-menu-data
 Description: menu files for LXQt Panel, Configuration Center and PCManFM-Qt/libfm-qt
  Freedesktop.org compliant menu files for LXQt Panel, Configuration
@@ -53953,47 +53953,48 @@ Description: LXQt desktop panel
 
 Package: lxqt-policykit-l10n
 Architecture: all
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: localization
 Source: lxqt-policykit
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 90
+Installed-Size: 71
 Depends: qt6-translations-l10n
-Filename: ./lxqt-policykit-l10n_2.4.0-1_all.deb
-Size: 14272
-MD5sum: 2b0574a4d5b00c35e02b6072887adffc
-SHA1: 7a56b0378641a803594ae547779318cade88d052
-SHA256: 3f02d55b878bebb5b9c26a11909d5fcbf77ab4ead8de2bc2ec16fc5fb5b7f224
-SHA512: 3a1a0c7b2e30a0bc4fca2d9de41dab300335d0e72207db83c33d7d0c4331833697078861982c39c1a8178b986c9e3bbf18068d599833802114e63664fded24e5
+Filename: ./lxqt-policykit-l10n_2.5.0-1_all.deb
+Size: 14008
+MD5sum: d5f588fdbbf8bcb4f09a31ad63c03f95
+SHA1: ec7ae7c42afbf6e33a3b5cc900f846c262e6d923
+SHA256: 0d1b4ca77fc08db310b3110056de89e822dcdcb52075c4401fd7c9a28c7a22e5
+SHA512: b59306af9c6be12a9b203a61de1adbed90b31d3deaf8a7f700744b6eb9198201eb414945df4b551a40c1dbf296f7571defe3a52085ead745f7c6a569fcf62056
 Homepage: https://github.com/lxqt/lxqt-policykit
 Description: Language package for lxqt-policykit
  This package contains the l10n files needed by the lxqt-policykit.
 
 Package: lxqt-policykit
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.0-1
 Priority: optional
 Section: x11
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
 Installed-Size: 86
 Provides: polkit-1-auth-agent
-Depends: lxqt-session, libc6 (>= 2.34), liblxqt2 (>= 2.4.0~), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5)
+Depends: lxqt-session, libc6 (>= 2.34), liblxqt2 (>= 2.4.0~), libpolkit-qt6-1-1 (>= 0.200.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5)
 Recommends: lxqt-policykit-l10n
 Suggests: lxqt | lxqt-core
-Filename: ./lxqt-policykit_2.4.0-1_amd64.deb
-Size: 24388
-MD5sum: 338ed50961e2e4ec79360c37f14c8c91
-SHA1: 357db3c3800dc88d9c474a98a33d95cf7ec63c7a
-SHA256: 0ea6be519c6ddf4039c47fbb0815c12fbf99a8ff439fd3dfc059c63c6e1065ba
-SHA512: 78ebe47b98686001df0c6984e81c9e2568dcc7e01e7750d55f56e9d773bcb19e7e03133b7aed72c0331375c990ea60c90ed3d15e4204c37e2bb4b470536f37a5
+Filename: ./lxqt-policykit_2.5.0-1_amd64.deb
+Size: 24824
+MD5sum: 80d4d6cca1d37627621300e1beb71f68
+SHA1: 5bea5e5c15bbbf84420cba76c300bbeb3cfc635d
+SHA256: 3a36aad654698453df7a019ab36a3332f1632d24dee7b8653373142916afd205
+SHA512: 19b5e33448882965036dffb9bcb01898d7c49986ebebdb60479365334a8c88cba91abee7e51c62911dbbffcf796b5dba290058c4f1fb5519a3348049376564d7
 Homepage: https://github.com/lxqt/lxqt-policykit
 Description: LXQt authentication agent for PolicyKit
  The lxqt-policykit D-Bus session bus service that is used to
  bring up authentication dialogs used for obtaining privileges.
  .
  This package contains the LXQt policy kit authentication agent.
+Commands: lxqt-policykit-agent
 
 Package: lxqt-powermanagement-l10n
 Architecture: all
@@ -56596,24 +56597,24 @@ Description: File manager and graphical shell for Cinnamon (data files)
 
 Package: nemo-fileroller
 Architecture: amd64
-Version: 6.6.0-1
+Version: 6.8.2-1
 Priority: optional
 Section: misc
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
 Installed-Size: 35
-Depends: file-roller, nemo (>= 4.6), libc6 (>= 2.2.5), libglib2.0-0t64 (>= 2.18.0), libnemo-extension1 (>= 4.6)
-Recommends: cinnamon-l10n (>= 4.6)
-Filename: ./nemo-fileroller_6.6.0-1_amd64.deb
-Size: 7020
-MD5sum: 30ed23852eef21345588506987a41597
-SHA1: 14644e333958f682fed73a5bf2508ca10d3d3bfc
-SHA256: 75fed2eb196e45ec056bbd305d3278cda5c79681072c9fe01115a2882c722e70
-SHA512: 680adab1e28179e5386353c59c6bd9d03fba813cc1819db1a207b32d00b814c8305c1ed16f233d53b1ef34d0c4cf688e3dcfae430166134b9b8386e6f92ab891
+Depends: file-roller, nemo, xapp-symbolic-icons, libc6 (>= 2.2.5), libglib2.0-0t64 (>= 2.18.0), libnemo-extension1 (>= 2.6.5)
+Recommends: cinnamon-l10n
+Filename: ./nemo-fileroller_6.8.2-1_amd64.deb
+Size: 7236
+MD5sum: aef628ceb69a620c13dd2ecd9880bb4f
+SHA1: bd6dd31af00d80cfe7f59270500de63da551cdfb
+SHA256: 746b456a7c5f272c76cbfa5b76fc65877faf6ebbf61f4691f803d1551d1c888e
+SHA512: 31554af1cd169172510b32bb7c2d66fe2f64bed2c69f387516de0ec9a7b99043172ea7c9007ca240398cbe834e559e56ac0ab00381455dd778dcaa22d9ea5738
 Homepage: https://github.com/linuxmint/nemo-extensions/
 Description: File Roller integration for Nemo
- Nemo File Roller is an Nemo extension which allows you to create and extract
- archives in Nemo. This extension adds "Extract Here" (for archive files) and
- "Compress..." items to the right-click menu.
+ Nemo File Roller is a Nemo extension which allows you to create and extract
+ archives in Nemo. This extension adds "Extract Here", "Extract To..." (for
+ archive files) and "Compress..." items to the right-click menu.
 
 Package: nemo
 Architecture: amd64
@@ -62777,22 +62778,22 @@ Description: Qt 6 WebChannel QML module
 
 Package: qml6-module-qtwebengine-controlsdelegates
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.140.0+dfsg-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: qt6-webengine
+Source: qt6-webengine (6.140.0+dfsg-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 389
-Depends: qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.11.2+dfsg~), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.11.2)
+Installed-Size: 390
+Depends: qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.10.2), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.11.2)
 Breaks: libqt6webenginequickdelegatesqml6
 Replaces: libqt6webenginequickdelegatesqml6
-Filename: ./qml6-module-qtwebengine-controlsdelegates_6.11.2+dfsg-4_amd64.deb
-Size: 75360
-MD5sum: 0bb8db426509ddea6989c8de1c9a834c
-SHA1: 9c50356119ffcebbecd107c431a23a43f664da11
-SHA256: e0e744594b2ffe11d368550077246eae7bc92d0ffc6bffca5a526cd1d46a4ce8
-SHA512: 2bbec2ff27e3db4b33706166a3c3f750002baac8af9605fe49daa2a7296bf544553c6b9033cef4d41ffdb499af2bcd3e69fe152a2ed71c079f10c1e29e2b32bd
+Filename: ./qml6-module-qtwebengine-controlsdelegates_6.140.0+dfsg-1+b1_amd64.deb
+Size: 75952
+MD5sum: 315d5ee807524579353f6d671886c80b
+SHA1: 53868ae37355209834b5514bfcc48978af879a3b
+SHA256: 81c2a08934af082390608b00a65deaa67c85f8122a8d645c452a8204734c6d38
+SHA512: 3f55abb3428c4046f1da8afeb4425e1ea11f9f48f00d9bc20a2b3e70dc8b1a09687a2c82775daf8d3b462bad718a381401521d83b144f9168ec18a7d4faa84f3
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 WebEngine Controls Delegates QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62806,20 +62807,20 @@ Description: Qt 6 WebEngine Controls Delegates QML module
 
 Package: qml6-module-qtwebengine
 Architecture: amd64
-Version: 6.11.2+dfsg-4
+Version: 6.140.0+dfsg-1+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: qt6-webengine
+Source: qt6-webengine (6.140.0+dfsg-1)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 337
-Depends: qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtwebchannel, qml6-module-qtwebengine-controlsdelegates, libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.11.2+dfsg~), libqt6webenginequick6 (>= 6.6.0), libstdc++6 (>= 5), qt6-webengine-private-abi (= 6.11.2)
-Filename: ./qml6-module-qtwebengine_6.11.2+dfsg-4_amd64.deb
-Size: 55640
-MD5sum: 1ce6b127afeb7148934fe071824ec9d7
-SHA1: b2932e903ccd7ba25d5aef287d7c49db8872c218
-SHA256: d593b0f8acede5f36916a617269dc9fd1765fa81476b370d2e20cd549faa9777
-SHA512: 1d263c292deb8d2ef5750b03e50d981e30d0cdae1f3c207b20a6ff082300882dd80bda16d754262334d19218c18682842ca40df343f029aaec01565f3b0622e3
+Installed-Size: 338
+Depends: qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtwebchannel, qml6-module-qtwebengine-controlsdelegates, libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2), libqt6qml6 (>= 6.8), libqt6webenginequick6 (>= 6.6.0), libstdc++6 (>= 5), qt6-webengine-private-abi (= 6.140.0)
+Filename: ./qml6-module-qtwebengine_6.140.0+dfsg-1+b1_amd64.deb
+Size: 56168
+MD5sum: b199c94939bc2c3047741f78d29ea265
+SHA1: 120a6e1a9acb40ed0bb1a4a4cca1b8a2a4ab7859
+SHA256: 4a211b87984568156908745e4579d6f643ce6cb99af993eb1ac80e9a5d1c59e8
+SHA512: 0b1f42a6330bbf210634f3592c507c70a2cdcbe8890891cd53013baa86b74037a0af5b5eb8a76ecef0917b9010c0626c4fa08c1b36e0d081cec3cbddd93fec79
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 WebEngine QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -62832,22 +62833,22 @@ Description: Qt 6 WebEngine QML module
 
 Package: qml6-module-qtwebview
 Architecture: amd64
-Version: 6.11.2-2
+Version: 6.11.2-2+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: qt6-webview
+Source: qt6-webview (6.11.2-2)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 134
+Installed-Size: 135
 Depends: qml6-module-qtquick, qml6-module-qtwebengine, libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2+dfsg~), libqt6qml6 (>= 6.11.2+dfsg~), libqt6quick6 (>= 6.11.2+dfsg~), libqt6webview6 (>= 6.11.2), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.11.2)
 Breaks: libqt6webviewquick6
 Replaces: libqt6webviewquick6
-Filename: ./qml6-module-qtwebview_6.11.2-2_amd64.deb
-Size: 29864
-MD5sum: ca5f482a34302fa702025d53c4dc2d7a
-SHA1: c0e12c271a310f7b3b27dad0f9ccfa8a16b495c7
-SHA256: 374f8fb7cfd87e14a24cfbc03a39d51497c95cd13f77e1efc7e54e5b1b36d8d2
-SHA512: b98ce4aabdf90cb8d81ff93d55f59f45df09694f908cdc67b688a1ddf2e24246a1a815a7dc85ee8ecccb647d327ed832b00352c3d39a3be4724bc276dbcf909a
+Filename: ./qml6-module-qtwebview_6.11.2-2+b1_amd64.deb
+Size: 30184
+MD5sum: 4f7a341e7b0ace54bd08a33b41c2acdc
+SHA1: a4f236d3af580607886943eb4c9c6792a8d29835
+SHA256: 208717bb68a6efa0e7668910ca10016a79a2e45124be4754ad565838282b3c99
+SHA512: 84e88e74b44bf01196f7703e8b71ccc667e12cab895b03da302d78a6ac0117b5bc4169cabb2a365e3b93f7be4b0ba9f380ac7b076a514fb9232376ff9c99833a
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 WebView QML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
