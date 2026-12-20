@@ -6729,20 +6729,20 @@ Description: Adjust display hue to outside lighting conditions
 
 Package: gcc-16-base
 Architecture: amd64
-Version: 16.2.0-8
+Version: 16.2.0-9
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gcc-16
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
-Installed-Size: 107
+Installed-Size: 108
 Breaks: gnat (<< 7)
-Filename: ./gcc-16-base_16.2.0-8_amd64.deb
-Size: 40276
-MD5sum: 9b84d849ccf21a610e353e5db3173ed8
-SHA1: 70a4dcd6c5036e442a02c5f888e8bd280783311b
-SHA256: f97295bb891df8d2c7fe544a6dd862aa62766f84a1076edd06b459aee0902253
-SHA512: 216cc6d5461f1329b6b7b92133e39d74ef466a207c579c361e2bd0834f09810193804f161c9c68cdb408911cecf5f5a06c8aea1e96fd03a4c31b0651e8f75f86
+Filename: ./gcc-16-base_16.2.0-9_amd64.deb
+Size: 40336
+MD5sum: 7427f7b86f9af238a64d15c5e0d30858
+SHA1: 639bcfc4e61a79bbb0c1419ec366c476ad785ecd
+SHA256: 7a39ee604f09f369c7fd776d3201e6ed32232e70af3d1fe71210db8e934edf8a
+SHA512: a078efb1526d66b590e5d1673e5c65ea204af549fdf6d3938a160627e8289ae1d2cc3ebdfda15c78140ec04f905ebfe2a02b835153630b6ecfc32e612ad0cc76
 Homepage: https://gcc.gnu.org/
 Description: GCC, the GNU Compiler Collection (base package)
  This package contains files common to all languages and libraries
@@ -15819,20 +15819,20 @@ Description: Apache Arrow data processing library
 
 Package: libasan8
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
-Installed-Size: 11299
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
-Filename: ./libasan8_16.2.0-8_amd64.deb
-Size: 2888948
-MD5sum: e225590b2bd7c6ec95028c02563d91ce
-SHA1: 22673f6981d0db8957b6cf8ec863447e629b8381
-SHA256: 880588f23707c36b7cc51cb518cac5c861f716da211868732c3cdcfe00125ce2
-SHA512: 6d559fc0e4bfba136ae6965585d41f09fb1888b51f7ed406b21d77341f7dd500414224f97e22f3f094ff66941ed5e755b37ccf1d1b4a61ba7efe893082fae18a
+Installed-Size: 11475
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
+Filename: ./libasan8_17-20261212-2_amd64.deb
+Size: 2919544
+MD5sum: 91b352efcc31ce2bf643a56395203ca0
+SHA1: 0f888e7d8499e49e88d29218511ac69b4a0a1e88
+SHA256: 34bcd4b81d85fe8f8be687fe95f5f9c314d5cae7a519e5f59f50702b0b96d07c
+SHA512: bf596b3d77ae71f306d2d3b34f912c300713055c0444616f6dd1dccf2cd5464e8e8efae4b4a0ffab028d8bcc723c9933340ed2505dfbc54c5f38118d53031ddf
 Homepage: https://gcc.gnu.org/
 Description: AddressSanitizer -- a fast memory error detector
  AddressSanitizer (ASan) is a fast memory error detector.  It finds
@@ -16115,20 +16115,20 @@ Description: Development files for the ATK accessibility toolkit
 
 Package: libatomic1
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 49
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.14)
-Filename: ./libatomic1_16.2.0-8_amd64.deb
-Size: 10404
-MD5sum: 9d076392a75cb0e0cb41d93f78f09a3c
-SHA1: 59d4b923761f75e49a1e1e505513f4ecfaa0727b
-SHA256: 5139e17be9694984ca6732cdf189948ceddaeac7fc9d39178dfbf2da08cc9f90
-SHA512: 7eaf5919d4b8899d4f71aefda25a6f3624bf238cef19b794056b349d654fbe702f988c723573dcf7cf23f8afb27ef49dfab34210b4a10405123f0f3efdecc49d
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.14)
+Filename: ./libatomic1_17-20261212-2_amd64.deb
+Size: 9952
+MD5sum: 5998c019ff6e1fb95807e3858e6010c6
+SHA1: 1fa012ea8a1dcc8e8ea9341568549c559e67b94a
+SHA256: e04e3f2961741da95e18e4bbc1d378d108f364c50a1fbe4465c32b7735b4e27a
+SHA512: 2473610843f5d0d65e563f0cb4d226acac5ffa0ab8bf500a2debe69d122cb33ba8c3fa49127aa5a5f4bd8f49ad156446a16d748762a3709373c1a2c7867644b4
 Homepage: https://gcc.gnu.org/
 Description: support library providing __atomic built-in functions
  library providing __atomic built-in functions. When an atomic call cannot
@@ -17808,20 +17808,20 @@ Description: Configurable on screen keyboard with scanning mode - library
 
 Package: libcc1-0
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
-Installed-Size: 148
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
-Filename: ./libcc1-0_16.2.0-8_amd64.deb
-Size: 46088
-MD5sum: 6501ae66e7f1121b0b88fc389341dc2f
-SHA1: 1b1c6d9981e57990902a33d2d42704460d660c2c
-SHA256: 0d63365494e30ed28370dcd869145cc083dc27092461abfe044ff4b29e86118d
-SHA512: cc099993a0ce19051ab872bac059943d506593d78a2a682ab66d471efce7775635b8bce22ebc704922863e60e1f7bdc37043416bea4225a294233424780ca2f3
+Installed-Size: 144
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Filename: ./libcc1-0_17-20261212-2_amd64.deb
+Size: 45520
+MD5sum: 8546721c3f90f95359ad0b50f59fbf4a
+SHA1: 2a150c49f30ec85effbd1dd4d420e99edc45acee
+SHA256: 656dfdd7a72342f4b2d526ba20b43a171f385be399b0028466fe064810517214
+SHA512: 6d7095bd2aab4f993a813cc4903c25f3e819100550b8e586c7beacda2b2fa6bab5e291cc2c9845df0a9cbd322329c9b44e2de614710823276e21cf67693f8e78
 Homepage: https://gcc.gnu.org/
 Description: GCC cc1 plugin for GDB
  libcc1 is a plugin for GDB.
@@ -21999,24 +21999,24 @@ Description: AV1 decoder developed by Google -- runtime library
 
 Package: libgcc-s1
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Protected: yes
 Important: yes
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 197
-Provides: libgcc1 (= 1:16.2.0-8)
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.35)
+Provides: libgcc1 (= 1:17-20261212-2)
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.35)
 Replaces: libgcc1 (<< 1:10)
-Filename: ./libgcc-s1_16.2.0-8_amd64.deb
-Size: 74104
-MD5sum: 4c8003dd8eae3cf6f0f5bbe34a597a73
-SHA1: 87105a025b57c84ceb7718abe0c1c43d635b52f1
-SHA256: 6f1092ce35ce5a7d770e48e359c457f660941112a5ed49efede74751a76084b8
-SHA512: b2cfbc2806579ef211f2bf3d6004ab343e269a38e8545a22dfb7b6bdc0366ad968d0cb556f0856fc2345b60eb4d244ddaa63c506bb8b8ba16e9c59a16cdd7696
+Filename: ./libgcc-s1_17-20261212-2_amd64.deb
+Size: 74476
+MD5sum: 57810706ec0a4994f06f7765fe166463
+SHA1: 640b6efdeb39441900aef61bd221d74d7bb9b066
+SHA256: 031a54f505f99a0e28f7127abd30aa026c52f83a80a714e181d49d204a9f1a62
+SHA512: 2ec06b55e4dd401c24024733468eda40ef5452f717948d4eab38120e7fad53cc61ea4a232c92bb12050faac67450576456e67afbf3099cc3f390e3151bffa9ed
 Homepage: https://gcc.gnu.org/
 Description: GCC support library
  Shared version of the support library, a library of internal subroutines
@@ -22713,21 +22713,21 @@ Description: GObject-based wrapper around the Exiv2 library
 
 Package: libgfortran5
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
-Installed-Size: 3530
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.43), libgcc-s1 (>= 4.3)
+Installed-Size: 3531
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.43), libgcc-s1 (>= 4.3)
 Breaks: gcc-4.3 (<< 4.3.6-1), gcc-4.4 (<< 4.4.6-4), gcc-4.5 (<< 4.5.3-2)
-Filename: ./libgfortran5_16.2.0-8_amd64.deb
-Size: 877256
-MD5sum: 29a2a23078cbe0c1f8ef175f784a301b
-SHA1: e9ae2209e441707bfa89ae0b0c80bd5016b45654
-SHA256: c308aa06740a59a8fdeac8fdd0b10a4ad8b0738bbd3f282411f4d6968f9d10d9
-SHA512: 67cd5e64661e0172e8e3195a8581aae4f2c88962f4640c84edd274746c6f6a2796b6a5b482b1bb9e1fc5b22500a8b8ba4399e91516a330be9e270e9b06f99338
+Filename: ./libgfortran5_17-20261212-2_amd64.deb
+Size: 868424
+MD5sum: 4ef285cda5ba63b33e66d2cfb7b80c29
+SHA1: 5cf6eaf857251f653e2da6d18308b3f8eb34d298
+SHA256: 724d1c294f02f4bbb53f4d4382dd35f21b7c8acc9531484b864d70038a3594d2
+SHA512: 9f2726d42955cde3629dc0ad6ea2026cdb2f5de6edcb684e5da93cd9cdcaba4c2eb7b150a4818835897a84c2ffb116067f46418241aadb5d41f5e9c706ad1f74
 Homepage: https://gcc.gnu.org/
 Description: Runtime library for GNU Fortran applications
  Library needed for GNU Fortran applications linked against the
@@ -23694,21 +23694,21 @@ Description: Object mapper from GObjects to SQLite
 
 Package: libgomp1
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
-Installed-Size: 402
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.38)
+Installed-Size: 432
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.38)
 Breaks: gcc-4.3 (<< 4.3.6-1), gcc-4.4 (<< 4.4.6-4), gcc-4.5 (<< 4.5.3-2)
-Filename: ./libgomp1_16.2.0-8_amd64.deb
-Size: 151100
-MD5sum: fc1a3480daad0eb441c4b5e132836c46
-SHA1: 9933b6472637a2376c9e650362c83f80e7b007ab
-SHA256: 37914eb73314873f60193b3138a96cda953a542eb1633a5ee8155d64ddb43c1b
-SHA512: 70ef7a7f42ee2965c85517ea7d2f37d37e3fe8046fcf1ab00201c29c8f323ceca87a7e730665b587172200863f6266f0e397138b5180c6216ab0c35be00a5623
+Filename: ./libgomp1_17-20261212-2_amd64.deb
+Size: 163620
+MD5sum: 240fcc8c34810023b4ca116d83ce4bfc
+SHA1: 855934e94dafc29ccf09ce768a88bc5bd8dc7e70
+SHA256: b1cb9627b8d2836c7eabd00edd7868d5285afe08e2bcb29b4af964c62507fd91
+SHA512: 27539c1dd0794e0427ed680995d60ade5c815912db61c873be4b94e8619fc56451e17b78a8faa676a79e7a3496083f0f0ce849615312e1364e3cabc731dedebc
 Homepage: https://gcc.gnu.org/
 Description: GCC OpenMP (GOMP) support library
  GOMP is an implementation of OpenMP for the C, C++, and Fortran compilers
@@ -25513,20 +25513,20 @@ Description: spell checker and morphological analyzer (shared library)
 
 Package: libhwasan0
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
-Installed-Size: 5089
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
-Filename: ./libhwasan0_16.2.0-8_amd64.deb
-Size: 1580172
-MD5sum: 34f9156761533f3cf0cea4fdf42f3ad5
-SHA1: dbff16b08db11872c7cfb9f8f3b98f35cd13fb87
-SHA256: 2b9a164ac86bb8c1c2c4e3241ca32aac62f4daae53099ab0cd302903b913dd1a
-SHA512: 30cf0678211e5e462a76cde0d49a8805801d8f1518880dabb770dbb580219523186595269566642b147491fa11ee2373070ce1c8b1e790888bed365875ad1d8b
+Installed-Size: 5175
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
+Filename: ./libhwasan0_17-20261212-2_amd64.deb
+Size: 1599128
+MD5sum: 9fc76c3d7242d4a5efb4dd81d93dc968
+SHA1: e5e7f73829b9f2cd546c51997fb8b99b04287799
+SHA256: e5d6bfd51307ea028ccfe0d8e3cbd053cad0d6a1ce48ee009e46bb86ae6ba7ac
+SHA512: 7d30edd27084e95f91fad4e9d10f86f35c10dc6e90fb9076a934554378d4f4d7072a4d7eb37d72c361503c47ea9bad09f0c149fe69c3930b202e8382c12bb054
 Homepage: https://gcc.gnu.org/
 Description: AddressSanitizer -- a fast memory error detector
  AddressSanitizer (HWASan) is a fast memory error detector.  It finds
@@ -25992,20 +25992,20 @@ Description: Java Library to create and manipulate PDF on the fly
 
 Package: libitm1
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 115
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.34)
-Filename: ./libitm1_16.2.0-8_amd64.deb
-Size: 26940
-MD5sum: dbe39e2ecbe91f36b0f32bb273524e67
-SHA1: 6020803aa1cda7e062336c26b4c48cb87bca200c
-SHA256: bf438d62697caa4bfe482b4a2c07fa6516e8a7de92bf69c5df86b9952b59a636
-SHA512: 39997dea2c491b3f083966aa9b3a7fe73041a193bc4fe95893bd3297b6b48a3aff6126102cf6a583331320cf9afd1de44f8aed0b5d4341b3c2ede9d683b5d0a1
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.34)
+Filename: ./libitm1_17-20261212-2_amd64.deb
+Size: 26836
+MD5sum: 2c44582a616258d9f7e110f0646fd8d2
+SHA1: 0acd8c9be6cc21620d69e0d13f16d5d24ae54bf2
+SHA256: 788db8a2ddd59e79e3602844be8bd9da2f8195ee0d512b14b43ac58c4f034b37
+SHA512: a0981e4c9871a0454742efd5c9343efd2e41f36dbe28481f59f11787bbb7910363d2129ca83383ac51fed702a68f1f640cdebd160a63d2f1d20cc719a18a3c01
 Homepage: https://gcc.gnu.org/
 Description: GNU Transactional Memory Library
  GNU Transactional Memory Library (libitm) provides transaction support for
@@ -33379,20 +33379,20 @@ Description: module using libc functions for internationalization in Perl
 
 Package: liblsan0
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
-Installed-Size: 3977
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
-Filename: ./liblsan0_16.2.0-8_amd64.deb
-Size: 1280488
-MD5sum: d642edfd1b1e7d422093362b3642e9b8
-SHA1: 708166d411bc0cb37bb63d4ce3e14ef01e4c9613
-SHA256: 8a80a5f286f4ac2fdc6972f822a2ed83daca57f4cd2127fe65737e42ffb8fd4e
-SHA512: 213d5b3e77e17bb7ba1b194e7642e64eb57ccf647bb394bf6613aa222a8a730e4d3810cb2c26893c4be24b6a6c3a65ac75078d7b6dfe51b63b690c3926c46cd0
+Installed-Size: 3998
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.34), libgcc-s1 (>= 3.3)
+Filename: ./liblsan0_17-20261212-2_amd64.deb
+Size: 1285916
+MD5sum: a911e15fe578efa0d2cb6e1218ad0db2
+SHA1: 08245c2780c016f788e7daa44658106c7abf3a61
+SHA256: c8584731f10d986ec973325fbaaea0cd2b17a81cd3824c09e8055e3162251855
+SHA512: edbcf2d4abc88beb7ea99e139d03823785db5854f6881af91106563731b212e3f692d80a24ca9d030e20410e51c1518f5051b1020940cf24ed68dc39effd3bc4
 Homepage: https://gcc.gnu.org/
 Description: LeakSanitizer -- a memory leak detector (runtime)
  LeakSanitizer (Lsan) is a memory leak detector which is integrated
@@ -35689,20 +35689,20 @@ Description: C library implementing OAuth Core 1.0a API (runtime)
 
 Package: libobjc4
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
 Installed-Size: 209
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.38), libgc1 (>= 1:7.2d), libgcc-s1 (>= 3.0)
-Filename: ./libobjc4_16.2.0-8_amd64.deb
-Size: 44924
-MD5sum: a6e154f0b754afb1c82292bcb201cb6e
-SHA1: 1ab784e3bba5357b095e652be09cf029261acaf8
-SHA256: ecbed073345f4628750a608ef670e4f54243a4242dfb8aec61c3c5482b680531
-SHA512: e066f8add42af42d87586cd4be9b5fe9d0dcd11a572e8cf71a23fcac3dc405b1b5f998d2d42987814d70e1013de7e0a05a4870d8b0bd31be9733f20407d44b03
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.38), libgc1 (>= 1:7.2d), libgcc-s1 (>= 3.0)
+Filename: ./libobjc4_17-20261212-2_amd64.deb
+Size: 44776
+MD5sum: b6c5505dbd09479e1901313ea8cc4f20
+SHA1: 5b84d7ea23186caaa654d3d0359388bad4ec49fe
+SHA256: 9aa30eff8ff8706b5126d7d9e4b6c63edccc9ea9a4ee2de9cb17368aa6664ab9
+SHA512: f876f9d46add11eea0d0c96e1ad8e1ab896aacc438ff9a4bb53bcaacfe518157b4ec8739ee905f4d394344211fbee804e7baa41c8f09e10e944c3bb10662979b
 Homepage: https://gcc.gnu.org/
 Description: Runtime library for GNU Objective-C applications
  Library needed for GNU ObjC applications linked against the shared library.
@@ -40025,20 +40025,20 @@ Description: Terminal emulator widget for Qt 6 (shared libraries)
 
 Package: libquadmath0
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
-Installed-Size: 300
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.38)
-Filename: ./libquadmath0_16.2.0-8_amd64.deb
-Size: 147384
-MD5sum: c8aca4b134d5bec0800b6561361877ff
-SHA1: b66274c6f1ee3b2104208734b4642e5380d45926
-SHA256: 7525386a16ba6feb2b27e1d32c14374e0dfb571f545a22739ed4bc5cb976b178
-SHA512: 18ecb9481a5ac500f404518c77be6059d4d9c61e40d3e95b3949478928f7e7607f7650fce761f3156116b3373647a6e27fde218b9176f0cf84ad3319561e00cc
+Installed-Size: 296
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.38)
+Filename: ./libquadmath0_17-20261212-2_amd64.deb
+Size: 146836
+MD5sum: 457ba75854ac98e2048967b5d2aa34f5
+SHA1: 550894d4b9881eed94f944997d5a24932470e2aa
+SHA256: ebaff47164e2c793432de1cfe8b50f53a7f70532d07cdadf5b383db4d391d3a9
+SHA512: 3574747140340d01bce6d865552ee65fccd582fe15a4af340526cf48f50ecca083a48d6010438e9fee0b78f00f9687fdc7aea6dedac854373d7ddb67e8d6ae6a
 Homepage: https://gcc.gnu.org/
 Description: GCC Quad-Precision Math Library
  A library, which provides quad-precision mathematical functions on targets
@@ -48164,23 +48164,23 @@ Description: library being useful interface to system statistics
 
 Package: libstdc++6
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
-Installed-Size: 3321
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.38), libgcc-s1 (>= 4.3)
+Installed-Size: 3310
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.38), libgcc-s1 (>= 4.3)
 Conflicts: scim (<< 1.4.2-1)
 Breaks: gcc-4.3 (<< 4.3.6-1), gcc-4.4 (<< 4.4.6-4), gcc-4.5 (<< 4.5.3-2)
-Replaces: libstdc++6-16-dbg (<< 4.9.0-3)
-Filename: ./libstdc++6_16.2.0-8_amd64.deb
-Size: 823532
-MD5sum: b07e610b3d2bd73f318250c66f847434
-SHA1: d28e352d0cba62de5b891845916c9b22309e556f
-SHA256: ac2b36b83a4b2aa812048c541969ef049caedb017754cd51ac9a1dcbc0daa364
-SHA512: 241fff36bb2bd4a8383ed5d8e3077155fe32183dabbca18cab20f1aa949d4fb86b51c4bba05748c03fd0708d2659e23f150f7c304f0b91e1849ad0dc33949a64
+Replaces: libstdc++6-17-dbg (<< 4.9.0-3)
+Filename: ./libstdc++6_17-20261212-2_amd64.deb
+Size: 821404
+MD5sum: 518a675ec35c9a09383d56bf925f217f
+SHA1: 61f5611b04503b78bee9851abf5f1daf3b5738fd
+SHA256: c5b06a7a6fd8045bcca204af1087240fcf4af25ad20791620000edfda5944441
+SHA512: 94f0ea0329c8560b2a44400f8105b27db20f1ecd8a90c903de26c4959a00aba4de4a50bc487ab2d16354491f67967a720027463bcbf196ea93504c19419ad258
 Homepage: https://gcc.gnu.org/
 Description: GNU Standard C++ Library v3
  This package contains an additional runtime library for C++ programs
@@ -49146,20 +49146,20 @@ Description: Main library for the Totem media player
 
 Package: libtsan2
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
-Installed-Size: 9181
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.34), libgcc-s1 (>= 3.4)
-Filename: ./libtsan2_16.2.0-8_amd64.deb
-Size: 2572680
-MD5sum: 7622925cc35964a907343ee776b80c03
-SHA1: 11122cc6b05fb0ccd9fa8ea110f2d88e0a28cb5c
-SHA256: d7667f4e9ee3e4ff64d56eb796dc41c607f8a9a2254b753f66da8cfdfecf72cb
-SHA512: 31728c34e2e47013d0fe2d78a2bf901f0ecafc50a217d578d4241cfcb09382aa2d07aca66de88d945c089dcad5eeada65b7ed4f9bb1fa8beadecf11a1516a433
+Installed-Size: 9459
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.34), libgcc-s1 (>= 3.4)
+Filename: ./libtsan2_17-20261212-2_amd64.deb
+Size: 2643992
+MD5sum: 86737981bb70da82a30123ad906b52a8
+SHA1: 4ca8f15c71477d80ef6b583c06010426d2c5303c
+SHA256: 9be0cd41e8ed6be62be76b67acb56d2689665ca4bf2b854b3aba6d58663cfffb
+SHA512: 9dfa3639c7af362b6b32057638816bce42497104cf5b95f8c8f9ebb909ad7373636d3be10104e3bc6078b6118d04cfe1a5797dfebe8e22e260511804e8da8209
 Homepage: https://gcc.gnu.org/
 Description: ThreadSanitizer -- a Valgrind-based detector of data races (runtime)
  ThreadSanitizer (Tsan) is a data race detector for C/C++ programs.
@@ -49622,20 +49622,20 @@ Description: TurboJPEG runtime library - SIMD optimized
 
 Package: libubsan1
 Architecture: amd64
-Version: 16.2.0-8
+Version: 17-20261212-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gcc-16
+Source: gcc-17
 Maintainer: Debian GCC Maintainers <debian-gcc@lists.debian.org>
-Installed-Size: 3483
-Depends: gcc-16-base (= 16.2.0-8), libc6 (>= 2.34), libgcc-s1 (>= 3.3), libstdc++6 (>= 4.1.1)
-Filename: ./libubsan1_16.2.0-8_amd64.deb
-Size: 1136420
-MD5sum: 0e432997fc7968af563518e64b43add5
-SHA1: 6c7d0fb6da0f19ccaf978475090af9278e90297e
-SHA256: e117e3b0de629f3144f130c1584ead4e3bcd0cebac2dd61b2e996bac403329e1
-SHA512: 03b29ec8a00c336eb2d47ed71398091ccdf0101a00962b035b5c6262b568e1eca6fe8015d4171a50d2e427014c8ca9c67d1856e6aed26309e0b3342eb629b7ab
+Installed-Size: 3511
+Depends: gcc-17-base (= 17-20261212-2), libc6 (>= 2.34), libgcc-s1 (>= 3.3), libstdc++6 (>= 4.1.1)
+Filename: ./libubsan1_17-20261212-2_amd64.deb
+Size: 1145884
+MD5sum: 832ae7758679c8426d421b6b0f9ac40a
+SHA1: 8ca8deba335dc732edb64c88c5120307ad03e3f7
+SHA256: c739e7d0e7a883324ff07b38b6f2226048a6dc7bc7ac474b8eac31e0f6298976
+SHA512: eaaf6589002bd9f53b9f9f5f9573de840be5e8d7e047072137a88646b8d1d08a3de8e7406010e25721326c8df119918ef622fee7d83d1d8c649c9679bfd7aaf0
 Homepage: https://gcc.gnu.org/
 Description: UBSan -- undefined behaviour sanitizer (runtime)
  UndefinedBehaviorSanitizer can be enabled via -fsanitize=undefined.
