@@ -6933,21 +6933,21 @@ Commands: gedit
 
 Package: geoclue-2.0
 Architecture: amd64
-Version: 2.8.2-1
+Version: 2.8.2-2
 Priority: optional
 Section: utils
 Maintainer: Laurent Bigonville <bigon@debian.org>
-Installed-Size: 500
+Installed-Size: 503
 Depends: systemd | systemd-standalone-sysusers | systemd-sysusers, libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libavahi-glib1 (>= 0.6.16), libc6 (>= 2.34), libglib2.0-0t64 (>= 2.83.0), libjson-glib-1.0-0 (>= 1.5.2), libmm-glib0 (>= 1.18.2), libnotify4 (>= 0.7.0), libsoup-3.0-0 (>= 3.0.3)
 Recommends: avahi-daemon, iio-sensor-proxy, modemmanager, wpasupplicant
 Breaks: geoclue (>= 2.0)
 Replaces: geoclue (>= 2.0)
-Filename: ./geoclue-2.0_2.8.2-1_amd64.deb
-Size: 131232
-MD5sum: d1ae1f11c0817cda365c09266933f667
-SHA1: 36af895342e06067ebf585a0f0536de5a59323af
-SHA256: dc39c6318c9555eed9eb66670298ba57747ac363307debedd33fde29f3118ff5
-SHA512: ed6a6af8f1ae3b293d4700fada1c3cbfa84c11d1b68b74d0a490f81c94ce54b555660000c6344f672bbc3399b62512da5b89925dafcf23aa9fd6637166f1b1ee
+Filename: ./geoclue-2.0_2.8.2-2_amd64.deb
+Size: 132184
+MD5sum: 29d91128748d691a1f4907845493ab4c
+SHA1: 5474d616731180e5682ab3e014f50210a0463f03
+SHA256: 9abc7f4eba2397c06d12cf8037e588ee537cec1e4048172c59a3424ec621dd58
+SHA512: 09d29f495a0469a5c233e7c8984390150414cb2a8eb0f496e1983fa203630ab86ec22f0fb2e03097687024b229c078fd4173fe9707f55d799a6604a9ad47f17e
 Homepage: https://gitlab.freedesktop.org/geoclue/geoclue/wikis/home
 Description: geoinformation service
  GeoClue is a D-Bus geoinformation service. The goal of the Geoclue project
@@ -7833,20 +7833,20 @@ Description: GObject introspection data for the Generic Graphics Library
 
 Package: gir1.2-geoclue-2.0
 Architecture: amd64
-Version: 2.8.2-1
+Version: 2.8.2-2
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: geoclue-2.0
 Maintainer: Laurent Bigonville <bigon@debian.org>
-Installed-Size: 41
+Installed-Size: 42
 Depends: gir1.2-gio-2.0, gir1.2-gobject-2.0, libgeoclue-2-0 (>= 2.6.0)
-Filename: ./gir1.2-geoclue-2.0_2.8.2-1_amd64.deb
-Size: 18452
-MD5sum: 33645bbbab8397272401c8746af1364a
-SHA1: 8d533e57593768bd58bb921a514021ac2fe8aaf3
-SHA256: 5e12d8294d95b4174a7edf422475b6f0c0a95acb730a6f62c8155acbc58b782a
-SHA512: 06e3d074f1650655bf86e73c1a217119f12fbda1885f25847547b2b41cf6223e68b386cdd92ed91377b330bee473e78c8765db6d8060034c245f119ae03c417e
+Filename: ./gir1.2-geoclue-2.0_2.8.2-2_amd64.deb
+Size: 18872
+MD5sum: 9fe541231e01404efcc75c1d89a7ae2f
+SHA1: 90e78ea8568b2511319ad1d17b9be58c08ac4277
+SHA256: 2a93f0d3c0b5a8ee973de93c0d327071a7e864b8ad9cf708023f1e02fb827271
+SHA512: a7f914a6bb3c03b217d1a312865a6a0d163e29a6c3ac92fa8ffc892c9f9426c603ed0c7e8ec83ff312d206c7c6445aa669610f5615b789b90861b9599abb0b5d
 Homepage: https://gitlab.freedesktop.org/geoclue/geoclue/wikis/home
 Description: convenience library to interact with geoinformation service (introspection)
  GeoClue is a D-Bus geoinformation service. The goal of the Geoclue project
@@ -8224,21 +8224,21 @@ Description: small library for playing system sounds (gir bindings)
 
 Package: gir1.2-gst-plugins-bad-1.0
 Architecture: amd64
-Version: 1.28.9-1+b1
+Version: 1.28.10-3
 Multi-Arch: same
 Priority: optional
 Section: introspection
-Source: gst-plugins-bad1.0 (1.28.9-1)
+Source: gst-plugins-bad1.0
 Maintainer: Maintainers of GStreamer packages <gst-plugins-bad1.0@packages.debian.org>
-Installed-Size: 693
-Provides: gir1.2-cudagst-1.0 (= 1.28.9-1+b1), gir1.2-gstanalytics-1.0 (= 1.28.9-1+b1), gir1.2-gstbadaudio-1.0 (= 1.28.9-1+b1), gir1.2-gstcodecparsers-1.0 (= 1.28.9-1+b1), gir1.2-gstcodecs-1.0 (= 1.28.9-1+b1), gir1.2-gstcuda-1.0 (= 1.28.9-1+b1), gir1.2-gstdxva-1.0 (= 1.28.9-1+b1), gir1.2-gsthip-1.0 (= 1.28.9-1+b1), gir1.2-gsthipgl-1.0 (= 1.28.9-1+b1), gir1.2-gstinsertbin-1.0 (= 1.28.9-1+b1), gir1.2-gstmpegts-1.0 (= 1.28.9-1+b1), gir1.2-gstmse-1.0 (= 1.28.9-1+b1), gir1.2-gstplay-1.0 (= 1.28.9-1+b1), gir1.2-gstplayer-1.0 (= 1.28.9-1+b1), gir1.2-gsttranscoder-1.0 (= 1.28.9-1+b1), gir1.2-gstva-1.0 (= 1.28.9-1+b1), gir1.2-gstwebrtc-1.0 (= 1.28.9-1+b1)
-Depends: gir1.2-gobject-2.0, gir1.2-gst-1.0 (>= 1.28.3), gir1.2-gstaudio-1.0 (>= 1.28.0), gir1.2-gstbase-1.0 (>= 1.28.3), gir1.2-gstgl-1.0 (>= 1.28.0), gir1.2-gstpbutils-1.0 (>= 1.28.0), gir1.2-gstsdp-1.0 (>= 1.28.0), gir1.2-gsttag-1.0 (>= 1.28.0), gir1.2-gstvideo-1.0 (>= 1.28.0), libgstreamer-plugins-bad1.0-0 (>= 1.28.9)
-Filename: ./gir1.2-gst-plugins-bad-1.0_1.28.9-1+b1_amd64.deb
-Size: 286144
-MD5sum: d08b0b9c58392aae156a20b1ce851224
-SHA1: 5e873cafd215d8edb6e08a39502d19731ca88ece
-SHA256: d3e83371f9be6314f6126707668e05ce0d95b2e9905404e9b8348995149882de
-SHA512: 1b1a50c03f1cdb56eebd4b7f9baccaf0cab4b0ca57eecb2dd3c035c580906aec315ef854441ed2655a9c467e79321f2bbe7f4e0b63e914b77ed370f2d9b0df19
+Installed-Size: 760
+Provides: gir1.2-cudagst-1.0 (= 1.28.10-3), gir1.2-gstanalytics-1.0 (= 1.28.10-3), gir1.2-gstbadaudio-1.0 (= 1.28.10-3), gir1.2-gstcodecparsers-1.0 (= 1.28.10-3), gir1.2-gstcodecs-1.0 (= 1.28.10-3), gir1.2-gstcuda-1.0 (= 1.28.10-3), gir1.2-gstdxva-1.0 (= 1.28.10-3), gir1.2-gsthip-1.0 (= 1.28.10-3), gir1.2-gsthipgl-1.0 (= 1.28.10-3), gir1.2-gstinsertbin-1.0 (= 1.28.10-3), gir1.2-gstmpegts-1.0 (= 1.28.10-3), gir1.2-gstmse-1.0 (= 1.28.10-3), gir1.2-gstplay-1.0 (= 1.28.10-3), gir1.2-gstplayer-1.0 (= 1.28.10-3), gir1.2-gsttranscoder-1.0 (= 1.28.10-3), gir1.2-gstva-1.0 (= 1.28.10-3), gir1.2-gstvulkan-1.0 (= 1.28.10-3), gir1.2-gstvulkanwayland-1.0 (= 1.28.10-3), gir1.2-gstvulkanxcb-1.0 (= 1.28.10-3), gir1.2-gstwebrtc-1.0 (= 1.28.10-3)
+Depends: gir1.2-gobject-2.0, gir1.2-gst-1.0 (>= 1.28.3), gir1.2-gstaudio-1.0 (>= 1.28.0), gir1.2-gstbase-1.0 (>= 1.28.3), gir1.2-gstgl-1.0 (>= 1.28.0), gir1.2-gstpbutils-1.0 (>= 1.28.0), gir1.2-gstsdp-1.0 (>= 1.28.0), gir1.2-gsttag-1.0 (>= 1.28.0), gir1.2-gstvideo-1.0 (>= 1.28.0), gir1.2-vulkan-1.0, libgstreamer-plugins-bad1.0-0 (>= 1.28.10)
+Filename: ./gir1.2-gst-plugins-bad-1.0_1.28.10-3_amd64.deb
+Size: 315404
+MD5sum: 66425496cbd74db8880555cab42974ab
+SHA1: 2c140ac5ef36a17b6457e0582e6aeaa5e91778d5
+SHA256: 3050dd2c5530bfcf6182ea0e288a6d04a8a0bd9cf59f6e28dc5e3a1ba8bdf131
+SHA512: 18a90f1ef0c7fb2d6eeda462e8cbf4880111d250422b94f599568d62a2b3abd475c728dbd15f498575a5668ab237a96618c31cd9b232b17f74a80cc483703be2
 Homepage: https://gstreamer.freedesktop.org
 Description: GObject introspection data for the GStreamer libraries from the "bad" set
  GStreamer is a streaming media framework, based on graphs of filters
@@ -9278,20 +9278,20 @@ Description: GTK4 widgets for embedded maps - gir bindings
 
 Package: gir1.2-soup-3.0
 Architecture: amd64
-Version: 3.8.1-1
+Version: 3.8.2-2
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: libsoup
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 92
-Depends: gir1.2-gio-2.0, libsoup-3.0-0 (= 3.8.1-1)
-Filename: ./gir1.2-soup-3.0_3.8.1-1_amd64.deb
-Size: 27152
-MD5sum: 557064bb8a37d453b071bd1342476a2a
-SHA1: 04ed819151aedd622208fd4677c4fa68d871c40e
-SHA256: f00e481245b41d75998fa92a9667304d734aa65ef7821cb22b133ebd2b130b33
-SHA512: ebaa02272f508d6b5755b40fc68be15592a7a3fbe2d66b7141e9bcb82f48275c684b2c80e2546d1430730cfa441c68193fe09b396469768d79e187c39994ec08
+Installed-Size: 93
+Depends: gir1.2-gio-2.0, libsoup-3.0-0 (= 3.8.2-2)
+Filename: ./gir1.2-soup-3.0_3.8.2-2_amd64.deb
+Size: 27404
+MD5sum: 5488fa776fbbf9e79da83974263edc13
+SHA1: 46b31206ec7e4a66ad19cd8c6ad067d6c76437d1
+SHA256: 1f7e8f32213ab4eaa9dc52554cb48772f836922ca80d025fec71d0ba4fb1f1e9
+SHA512: 5bceef65bcb1e7fff0b02885660db049d192f78957a0d829b22a02c813c5508bafe073c4825ead1391941c915be6e513b35a416c19c26af1bb689dbff69c2db4
 Homepage: https://libsoup.gnome.org/libsoup-3.0/index.html
 Description: GObject introspection data for the libsoup HTTP library
  This package contains introspection data for the libsoup HTTP library.
@@ -12439,25 +12439,25 @@ Description: GStreamer 1.0 plugin for the PipeWire multimedia server
 
 Package: gstreamer1.0-plugins-bad
 Architecture: amd64
-Version: 1.28.9-1+b1
+Version: 1.28.10-3
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gst-plugins-bad1.0 (1.28.9-1)
+Source: gst-plugins-bad1.0
 Maintainer: Maintainers of GStreamer packages <gst-plugins-bad1.0@packages.debian.org>
-Installed-Size: 12652
+Installed-Size: 13023
 Provides: gstreamer1.0-audiosink, gstreamer1.0-audiosource, gstreamer1.0-plugins-bad-faad, gstreamer1.0-plugins-bad-videoparsers, gstreamer1.0-videosink, gstreamer1.0-videosource, gstreamer1.0-visualization
-Depends: gstreamer1.0-plugins-base (>= 1.28.0), gstreamer1.0-plugins-good (>= 1.28.0), libgstreamer-plugins-bad1.0-0 (= 1.28.9-1+b1), libaom3 (>= 3.2.0), libass9 (>= 1:0.13.6), libavtp0 (>= 0.2.0), libbs2b0 (>= 3.1.0+dfsg), libbz2-1.0, libc6 (>= 2.43), libcairo2 (>= 1.6.0), libchromaprint1 (>= 1.3.2), libcurl4-gnutls (>= 8.20.0-3~), libdc1394-25 (>= 2.2.6), libdca0 (>= 0.0.5), libde265-0 (>= 0.9), libdrm2 (>= 2.4.108), libdvdnav4 (>= 4.1.3), libdvdread8t64 (>= 4.1.3), libfaad2 (>= 2.7), libflite1 (>= 1.4-release-9~), libfluidsynth3 (>= 2.2.0), libfreeaptx0 (>= 0.1.1), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.83.0), libgme0 (>= 0.6.0), libgsm1 (>= 1.0.18), libgstreamer-gl1.0-0 (>= 1.28.0), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.3), libgtk-3-0t64 (>= 3.15.0), libgudev-1.0-0 (>= 165), libimath-3-2-30 (>= 3.2.3), libjson-glib-1.0-0 (>= 1.5.2), liblc3-1 (>= 1.0.1), liblcms2-2 (>= 2.7), libldacbt-enc2 (>= 2.0.2), liblilv-0-0 (>= 0.22), liblrdf0 (>= 0.4.0-1.2), libltc11 (>= 1.2.0), libmjpegutils-2.2-0 (>= 1:2.2.1), libmodplug1 (>= 1:0.8.8.5), libmpcdec6 (>= 1:0.1~r435), libmpeg2encpp-2.2-0 (>= 1:2.2.1), libmplex2-2.2-0 (>= 1:2.2.1), libneon27t64, libnettle8t64 (>= 3), libonnxruntime1.23 (>= 1.23.1), libopenal1 (>= 1:1.14), libopenexr-3-4-33-imath-3-2, libopenh264-8 (>= 2.6.0+dfsg), libopenjp2-7 (>= 2.2.0), libopenmpt0t64 (>= 0.5.10), libopenni2-0 (>= 2.2.0.33+dfsg), libopus0 (>= 1.1), liborc-0.4-0t64 (>= 1:0.4.34), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.22), libqrencode4 (>= 3.2.0), librsvg2-2 (>= 2.36.2), librtmp1 (>= 2.3), libsbc1 (>= 2.1), libsndfile1 (>= 1.0.20), libsoundtouch1 (>= 2.0.0), libspandsp2t64 (>= 0.0.6~pre18), libsrt1.5-gnutls (>= 1.5.7), libsrtp2-1 (>= 2.0.0+20170516), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), libsvtav1enc4 (>= 4.0.1), libtensorflow-lite2.14.1 (>= 2.14.1), libusb-1.0-0 (>= 2:1.0.8), libva2 (>= 2.2.0), libvo-aacenc0 (>= 0.1.3), libvo-amrwbenc0 (>= 0.1.3), libvpl2 (>= 1:2.17.0), libwayland-client0 (>= 1.20.0), libwebp7 (>= 1.6.0), libwebpmux3 (>= 1.6.0), libwebrtc-audio-processing-1-3 (>= 1.3), libwildmidi2 (>= 0.4.2), libx11-6, libx265-217 (>= 4.3), libxml2-16 (>= 2.14.1), libzbar0t64 (>= 0.10), libzvbi0t64 (>= 0.2.35), libzxing4 (>= 3.0)
+Depends: gstreamer1.0-plugins-base (>= 1.28.0), gstreamer1.0-plugins-good (>= 1.28.0), libgstreamer-plugins-bad1.0-0 (= 1.28.10-3), libaom3 (>= 3.2.0), libass9 (>= 1:0.13.6), libavtp0 (>= 0.2.0), libbs2b0 (>= 3.1.0+dfsg), libbz2-1.0, libc6 (>= 2.43), libcairo2 (>= 1.6.0), libchromaprint1 (>= 1.3.2), libcurl4-gnutls (>= 8.20.0-3~), libdc1394-25 (>= 2.2.6), libde265-0 (>= 1.0.2), libdrm2 (>= 2.4.108), libdvdnav4 (>= 4.1.3), libdvdread8t64 (>= 4.1.3), libfaad2 (>= 2.7), libflite1 (>= 1.4-release-9~), libfluidsynth3 (>= 2.2.0), libfreeaptx0 (>= 0.1.1), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.83.0), libgme0 (>= 0.6.0), libgsm1 (>= 1.0.18), libgstreamer-gl1.0-0 (>= 1.28.0), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.3), libgtk-3-0t64 (>= 3.15.0), libgudev-1.0-0 (>= 165), libimath-3-2-30 (>= 3.2.3), libjson-glib-1.0-0 (>= 1.5.2), liblc3-1 (>= 1.0.1), liblcms2-2 (>= 2.7), libldacbt-enc2 (>= 2.0.2), liblilv-0-0 (>= 0.22), liblrdf0 (>= 0.4.0-1.2), libltc11 (>= 1.2.0), libmjpegutils-2.2-0 (>= 1:2.2.1), libmodplug1 (>= 1:0.8.8.5), libmpcdec6 (>= 1:0.1~r435), libmpeg2encpp-2.2-0 (>= 1:2.2.1), libmplex2-2.2-0 (>= 1:2.2.1), libneon27t64, libnettle8t64 (>= 3), libonnxruntime1.23 (>= 1.23.1), libopenal1 (>= 1:1.14), libopenexr-3-4-33-imath-3-2, libopenh264-8 (>= 2.6.0+dfsg), libopenjp2-7 (>= 2.2.0), libopenmpt0t64 (>= 0.5.10), libopenni2-0 (>= 2.2.0.33+dfsg), libopus0 (>= 1.1), liborc-0.4-0t64 (>= 1:0.4.34), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.22), libqrencode4 (>= 3.2.0), librsvg2-2 (>= 2.36.2), librtmp1 (>= 2.3), libsbc1 (>= 2.1), libsndfile1 (>= 1.0.20), libsoundtouch1 (>= 2.0.0), libspandsp2t64 (>= 0.0.6~pre18), libsrt1.5-gnutls (>= 1.5.7), libsrtp2-1 (>= 2.0.0+20170516), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), libsvtav1enc4 (>= 4.0.1), libtensorflow-lite2.14.1 (>= 2.14.1), libusb-1.0-0 (>= 2:1.0.8), libva2 (>= 2.2.0), libvo-aacenc0 (>= 0.1.3), libvo-amrwbenc0 (>= 0.1.3), libvpl2 (>= 1:2.17.0), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.20.0), libwebp7 (>= 1.6.0), libwebpmux3 (>= 1.6.0), libwebrtc-audio-processing-1-3 (>= 1.3), libwildmidi2 (>= 0.4.2), libx11-6, libx265-217 (>= 4.3), libxml2-16 (>= 2.14.1), libzbar0t64 (>= 0.10), libzvbi0t64 (>= 0.2.35), libzxing4 (>= 3.2.0)
 Suggests: frei0r-plugins
 Conflicts: gstreamer1.0-plugins-bad-faad (<< 1.11.91-1ubuntu1), gstreamer1.0-plugins-bad-videoparsers (<< 1.11.91-1ubuntu1)
 Breaks: gstreamer1.0-plugins-base (<< 0.11.94), gstreamer1.0-plugins-good (<< 1.1.2)
 Replaces: gstreamer1.0-plugins-bad-faad (<< 1.11.91-1ubuntu1), gstreamer1.0-plugins-bad-videoparsers (<< 1.11.91-1ubuntu1), gstreamer1.0-plugins-base (<< 0.11.94), gstreamer1.0-plugins-good (<< 1.1.2)
-Filename: ./gstreamer1.0-plugins-bad_1.28.9-1+b1_amd64.deb
-Size: 3631972
-MD5sum: cab0eb6ce6a33c93c87e61e6c4f4c7b0
-SHA1: 7460d04ee68bfd46313698d4f24b442673345893
-SHA256: b65ebe5da4e8532ae8b862c4983dba6621e4d8c5702e1c2b5585a6fddc182899
-SHA512: 1197a8631872e5041a3a368d59ff34fb8ccfb60dd9313c51b22011f7db2408480068d75cee2080487d08f467113ecd16ce1a7cf74d64d4bc6feeb15099a676aa
+Filename: ./gstreamer1.0-plugins-bad_1.28.10-3_amd64.deb
+Size: 3758104
+MD5sum: 050861fb25ef39866bd7401251f13637
+SHA1: 6770653c8d0013d6133f88c2c500c3dfe5324342
+SHA256: 1325f74516def58b64f91d73fd43206a906d0d6facafb05515dee858e88484c4
+SHA512: 70f030ab6a5b6f2eeccb6db6fc436512df74e5e88559c4462a89fb5824424c1dd4e8c3afc56b4ba7ec205e17068679f32525ac7524e9bb7f7dff80abb21ef1a3
 Homepage: https://gstreamer.freedesktop.org
 Description: GStreamer plugins from the "bad" set
  GStreamer is a streaming media framework, based on graphs of filters
@@ -12471,8 +12471,8 @@ Description: GStreamer plugins from the "bad" set
  to the rest. They might be close to being good quality, but they're missing
  something - be it a good code review, some documentation, a set of tests, a
  real live maintainer, or some actual wide use.
-Gstreamer-Decoders: application/dash+xml; application/mxf; application/vnd.ms-sstr+xml; application/x-hls; audio/midi; audio/mpeg, mpegversion=(int)4, stream-format=(string){ raw, adts }; audio/mpeg, mpegversion=(int)2; audio/ms-gsm; audio/riff-midi; audio/x-adpcm, layout=(string){ microsoft, dvi }; audio/x-aiff; audio/x-ay; audio/x-dts; audio/x-gbs; audio/x-gsm; audio/x-gym; audio/x-hes; audio/x-ircam; audio/x-it; audio/x-kss; audio/x-midi-event; audio/x-mod; audio/x-musepack, streamversion=(int){ 7, 8 }; audio/x-nist; audio/x-nsf; audio/x-paris; audio/x-private1-dts; audio/x-rf64; audio/x-s3m; audio/x-sap; audio/x-sbc, parsed=(boolean)true; audio/x-sds; audio/x-siren, dct-length=(int)320; audio/x-spc; audio/x-stm; audio/x-svx; audio/x-vgm; audio/x-voc; audio/x-w64; audio/x-xi; audio/x-xm; image/jp2; image/jpeg; image/png; image/svg; image/svg+xml; image/webp; image/x-exr; image/x-j2c; image/x-jpc; image/x-jpc-striped; image/x-portable-anymap; image/x-portable-bitmap; image/x-portable-graymap; image/x-portable-pixmap; video/mpeg, mpegversion=(int){ 1, 2 }, systemstream=(boolean){ true, false }; video/mpeg, mpegversion=(int)4, systemstream=(boolean)false; video/mpegts, systemstream=(boolean)true; video/x-av1; video/x-cdxa; video/x-divx, divxversion=(int)[ 4, 5 ]; video/x-h263, variant=(string)itu; video/x-h264; video/x-h265; video/x-h266; video/x-ivf; video/x-vmnc, version=(int)1; video/x-vp8, codec-alpha=(boolean)true; video/x-vp9
-Gstreamer-Elements: a2dpsink, accurip, adpcmdec, adpcmenc, aesdec, aesenc, aiffmux, aiffparse, alphacombine, asfmux, asfparse, assrender, atscmux, audiobuffersplit, audiochannelmix, audiolatency, audiomixmatrix, audioparse, audiosegmentclip, autoconvert, autodeinterlace, autovideoconvert, autovideoflip, av12json, av1dec, av1enc, av1parse, avdtpsink, avdtpsrc, avtpaafdepay, avtpaafpay, avtpcrfcheck, avtpcrfsync, avtpcvfdepay, avtpcvfpay, avtprvfdepay, avtprvfpay, avtpsink, avtpsrc, avwait, bayer2rgb, bpmdetect, bs2b, bulge, burn, bz2dec, bz2enc, camerabin, cccombiner, ccconverter, ccextractor, cea608mux, checksumsink, chopmydata, chromahold, chromaprint, chromium, circle, classifiertensordecoder, clockselect, codecalphademux, coloreffects, combdetect, compare, curlfilesink, curlftpsink, curlhttpsink, curlhttpsrc, curlsftpsink, curlsmtpsink, dashdemux, dashsink, dc1394src, debugqroverlay, debugspy, decklinkaudiosink, decklinkaudiosrc, decklinkvideosink, decklinkvideosrc, diffuse, dilate, diracparse, dodge, dtlsdec, dtlsenc, dtlssrtpdec, dtlssrtpdemux, dtlssrtpenc, dtmfdetect, dtsdec, dvbbasebin, dvbsrc, dvbsubenc, dvbsuboverlay, dvdspu, errorignore, exclusion, faad, faceoverlay, fakeaudiosink, fakevideosink, fbdevsink, festival, fieldanalysis, fisheye, flitetestsrc, fluiddec, fpsdisplaysink, freeverb, gaussianblur, gdpdepay, gdppay, gmedec, gsmdec, gsmenc, gtkwaylandsink, h263parse, h2642json, h264ccextractor, h264ccinserter, h264parse, h264timestamper, h2652json, h265ccextractor, h265ccinserter, h265parse, h265timestamper, h266parse, hlsdemux, hlssink, hlssink2, id3mux, insertbin, interaudiosink, interaudiosrc, interlace, intersubsink, intersubsrc, intervideosink, intervideosrc, ioutracker, ipcpipelinesink, ipcpipelinesrc, ipcslavepipeline, irtspparse, ivfparse, ivtc, jifmux, jp2kdecimator, jpeg2000parse, jpegparse, kaleidoscope, kmssink, ladspa-amp-so-amp-mono, ladspa-amp-so-amp-stereo, ladspa-delay-so-delay-5s, ladspa-filter-so-hpf, ladspa-filter-so-lpf, ladspa-sine-so-sine-faaa, ladspa-sine-so-sine-faac, ladspa-sine-so-sine-fcaa, ladspasrc-noise-so-noise-white, ladspasrc-sine-so-sine-fcac, lc3dec, lc3enc, lcms, ldacenc, libde265dec, line21decoder, line21encoder, marble, midiparse, mirror, modplug, mpeg2enc, mpeg4videoparse, mpegpsdemux, mpegpsmux, mpegtsmux, mpegvideoparse, mplex, msesrc, mssdemux, musepackdec, mxfdemux, mxfmux, neonhttpsrc, netsim, objectdetectionoverlay, onnxinference, openalsink, openalsrc, openaptxdec, openaptxenc, openexrdec, openh264dec, openh264enc, openjpegdec, openjpegenc, openmptdec, openni2src, opusparse, pcapparse, perspective, pinch, pitch, pngparse, pnmdec, pnmenc, proxysink, proxysrc, qroverlay, removesilence, rfbsrc, rgb2bayer, ristrtpdeext, ristrtpext, ristrtxreceive, ristrtxsend, ristsink, ristsrc, rotate, roundrobin, rsndvdbin, rsvgdec, rsvgoverlay, rtmp2sink, rtmp2src, rtmpsink, rtmpsrc, rtpasfpay, rtponvifparse, rtponviftimestamp, rtpsink, rtpsrc, sbcdec, sbcenc, scenechange, sctpdec, sctpenc, sdpdemux, sdpsrc, segmentationoverlay, sfdec, shmsink, shmsrc, simplevideomark, simplevideomarkdetect, sirendec, sirenenc, smooth, solarize, spacescope, spanplc, spectrascope, speed, sphere, square, srtclientsink, srtclientsrc, srtenc, srtpdec, srtpenc, srtserversink, srtserversrc, srtsink, srtsrc, ssdobjectdetector, ssdtensordec, stretch, svtav1enc, switchbin, synaescope, teletextdec, tensordecodebin, testsrcbin, tfliteinference, timecodestamper, tonegeneratesrc, transcodebin, tsdemux, tsparse, ttmlparse, ttmlrender, tunnel, twirl, ultralightfacedetectortensordec, unixfdsink, unixfdsrc, uritranscodebin, uvch264mjpgdemux, uvch264src, uvcsink, vc1parse, videoanalyse, videocodectestsink, videodiff, videoframe-audiolevel, videoparse, videosegmentclip, viewfinderbin, vmncdec, voaacenc, voamrwbenc, vp82json, vp8alphadecodebin, vp9alphadecodebin, vp9parse, watchdog, waterripple, wavescope, waylandsink, webpdec, webpenc, webrtcbin, webrtcdsp, webrtcechoprobe, webvttenc, wildmididec, wrappercamerabinsrc, x265enc, yolosegv8tensordec, yolov8tensordec, zbar, zebrastripe, zxing
+Gstreamer-Decoders: application/dash+xml; application/mxf; application/vnd.ms-sstr+xml; application/x-hls; audio/midi; audio/mpeg, mpegversion=(int)4, stream-format=(string){ raw, adts }; audio/mpeg, mpegversion=(int)2; audio/ms-gsm; audio/riff-midi; audio/x-adpcm, layout=(string){ microsoft, dvi }; audio/x-aiff; audio/x-ay; audio/x-gbs; audio/x-gsm; audio/x-gym; audio/x-hes; audio/x-ircam; audio/x-it; audio/x-kss; audio/x-midi-event; audio/x-mod; audio/x-musepack, streamversion=(int){ 7, 8 }; audio/x-nist; audio/x-nsf; audio/x-paris; audio/x-rf64; audio/x-s3m; audio/x-sap; audio/x-sbc, parsed=(boolean)true; audio/x-sds; audio/x-siren, dct-length=(int)320; audio/x-spc; audio/x-stm; audio/x-svx; audio/x-vgm; audio/x-voc; audio/x-w64; audio/x-xi; audio/x-xm; image/jp2; image/jpeg; image/png; image/svg; image/svg+xml; image/webp; image/x-exr; image/x-j2c; image/x-jpc; image/x-jpc-striped; image/x-portable-anymap; image/x-portable-bitmap; image/x-portable-graymap; image/x-portable-pixmap; video/mpeg, mpegversion=(int){ 1, 2 }, systemstream=(boolean){ true, false }; video/mpeg, mpegversion=(int)4, systemstream=(boolean)false; video/mpegts, systemstream=(boolean)true; video/x-av1; video/x-cdxa; video/x-divx, divxversion=(int)[ 4, 5 ]; video/x-h263, variant=(string)itu; video/x-h264; video/x-h265; video/x-h266; video/x-ivf; video/x-vmnc, version=(int)1; video/x-vp8, codec-alpha=(boolean)true; video/x-vp9
+Gstreamer-Elements: a2dpsink, accurip, adpcmdec, adpcmenc, aesdec, aesenc, aiffmux, aiffparse, alphacombine, asfmux, asfparse, assrender, atscmux, audiobuffersplit, audiochannelmix, audiolatency, audiomixmatrix, audioparse, audiosegmentclip, autoconvert, autodeinterlace, autovideoconvert, autovideoflip, av12json, av1dec, av1enc, av1parse, avdtpsink, avdtpsrc, avtpaafdepay, avtpaafpay, avtpcrfcheck, avtpcrfsync, avtpcvfdepay, avtpcvfpay, avtprvfdepay, avtprvfpay, avtpsink, avtpsrc, avwait, bayer2rgb, bpmdetect, bs2b, bulge, burn, bz2dec, bz2enc, camerabin, cccombiner, ccconverter, ccextractor, cea608mux, checksumsink, chopmydata, chromahold, chromaprint, chromium, circle, classifiertensordecoder, clockselect, codecalphademux, coloreffects, combdetect, compare, curlfilesink, curlftpsink, curlhttpsink, curlhttpsrc, curlsftpsink, curlsmtpsink, dashdemux, dashsink, dc1394src, debugqroverlay, debugspy, decklinkaudiosink, decklinkaudiosrc, decklinkvideosink, decklinkvideosrc, diffuse, dilate, diracparse, dodge, dtlsdec, dtlsenc, dtlssrtpdec, dtlssrtpdemux, dtlssrtpenc, dtmfdetect, dvbbasebin, dvbsrc, dvbsubenc, dvbsuboverlay, dvdspu, errorignore, exclusion, faad, faceoverlay, fakeaudiosink, fakevideosink, fbdevsink, festival, fieldanalysis, fisheye, flitetestsrc, fluiddec, fpsdisplaysink, freeverb, gaussianblur, gdpdepay, gdppay, gmedec, gsmdec, gsmenc, gtkwaylandsink, h263parse, h2642json, h264ccextractor, h264ccinserter, h264parse, h264timestamper, h2652json, h265ccextractor, h265ccinserter, h265parse, h265timestamper, h266parse, hlsdemux, hlssink, hlssink2, id3mux, insertbin, interaudiosink, interaudiosrc, interlace, intersubsink, intersubsrc, intervideosink, intervideosrc, ioutracker, ipcpipelinesink, ipcpipelinesrc, ipcslavepipeline, irtspparse, ivfparse, ivtc, jifmux, jp2kdecimator, jpeg2000parse, jpegparse, kaleidoscope, kmssink, ladspa-amp-so-amp-mono, ladspa-amp-so-amp-stereo, ladspa-delay-so-delay-5s, ladspa-filter-so-hpf, ladspa-filter-so-lpf, ladspa-sine-so-sine-faaa, ladspa-sine-so-sine-faac, ladspa-sine-so-sine-fcaa, ladspasrc-noise-so-noise-white, ladspasrc-sine-so-sine-fcac, lc3dec, lc3enc, lcms, ldacenc, libde265dec, line21decoder, line21encoder, marble, midiparse, mirror, modplug, mpeg2enc, mpeg4videoparse, mpegpsdemux, mpegpsmux, mpegtsmux, mpegvideoparse, mplex, msesrc, mssdemux, musepackdec, mxfdemux, mxfmux, neonhttpsrc, netsim, objectdetectionoverlay, onnxinference, openalsink, openalsrc, openaptxdec, openaptxenc, openexrdec, openh264dec, openh264enc, openjpegdec, openjpegenc, openmptdec, openni2src, opusparse, pcapparse, perspective, pinch, pitch, pngparse, pnmdec, pnmenc, proxysink, proxysrc, qroverlay, removesilence, rfbsrc, rgb2bayer, ristrtpdeext, ristrtpext, ristrtxreceive, ristrtxsend, ristsink, ristsrc, rotate, roundrobin, rsndvdbin, rsvgdec, rsvgoverlay, rtmp2sink, rtmp2src, rtmpsink, rtmpsrc, rtpasfpay, rtponvifparse, rtponviftimestamp, rtpsink, rtpsrc, sbcdec, sbcenc, scenechange, sctpdec, sctpenc, sdpdemux, sdpsrc, segmentationoverlay, sfdec, shmsink, shmsrc, simplevideomark, simplevideomarkdetect, sirendec, sirenenc, smooth, solarize, spacescope, spanplc, spectrascope, speed, sphere, square, srtclientsink, srtclientsrc, srtenc, srtpdec, srtpenc, srtserversink, srtserversrc, srtsink, srtsrc, ssdobjectdetector, ssdtensordec, stretch, svtav1enc, switchbin, synaescope, teletextdec, tensordecodebin, testsrcbin, tfliteinference, timecodestamper, tonegeneratesrc, transcodebin, tsdemux, tsparse, ttmlparse, ttmlrender, tunnel, twirl, ultralightfacedetectortensordec, unixfdsink, unixfdsrc, uritranscodebin, uvch264mjpgdemux, uvch264src, uvcsink, vc1parse, videoanalyse, videocodectestsink, videodiff, videoframe-audiolevel, videoparse, videosegmentclip, viewfinderbin, vmncdec, voaacenc, voamrwbenc, vp82json, vp8alphadecodebin, vp9alphadecodebin, vp9parse, vulkancolorconvert, vulkandownload, vulkanimageidentity, vulkanoverlaycompositor, vulkanshaderspv, vulkanupload, vulkanviewconvert, watchdog, waterripple, wavescope, waylandsink, webpdec, webpenc, webrtcbin, webrtcdsp, webrtcechoprobe, webvttenc, wildmididec, wrappercamerabinsrc, x265enc, yolosegv8tensordec, yolov8tensordec, zbar, zebrastripe, zxing
 Gstreamer-Encoders: application/mxf; application/x-bzip; application/x-dtls; application/x-gdp; application/x-rtp, media=(string){ audio, video, application }, encoding-name=(string)X-ASF-PF; application/x-sctp; application/x-subtitle; application/x-subtitle-vtt; audio/AMR-WB; audio/aptx; audio/aptx-hd; audio/mpeg, mpegversion=(int)4, stream-format=(string){ adts, raw }, base-profile=(string)lc; audio/x-adpcm, layout=(string)dvi; audio/x-aiff; audio/x-gsm; audio/x-lc3, frame-bytes=(int)[ 20, 400 ], frame-duration-us=(int){ 10000, 7500 }, framed=(boolean)true; audio/x-ldac, channel-mode=(string){ mono, dual, stereo }; audio/x-sbc, channel-mode=(string){ mono, dual, stereo, joint }, blocks=(int){ 4, 8, 12, 16 }, subbands=(int){ 4, 8 }, allocation-method=(string){ snr, loudness }, bitpool=(int)[ 2, 64 ]; audio/x-siren, dct-length=(int)320; image/jp2; image/webp; image/x-j2c, num-components=(int)[ 1, 4 ], sampling=(string){ RGB, BGR, RGBA, BGRA, YCbCr-4:4:4, YCbCr-4:2:2, YCbCr-4:2:0, YCbCr-4:1:1, YCbCr-4:1:0, GRAYSCALE, YCbCrA-4:4:4:4 }, colorspace=(string){ sRGB, sYUV, GRAY }; image/x-jpc, num-components=(int)[ 1, 4 ], num-stripes=(int)[ 1, 2147483647 ], alignment=(string){ frame, stripe }, sampling=(string){ RGB, BGR, RGBA, BGRA, YCbCr-4:4:4, YCbCr-4:2:2, YCbCr-4:2:0, YCbCr-4:1:1, YCbCr-4:1:0, GRAYSCALE, YCbCrA-4:4:4:4 }, colorspace=(string){ sRGB, sYUV, GRAY }; image/x-jpc-striped, num-components=(int)[ 1, 4 ], sampling=(string){ RGB, BGR, RGBA, BGRA, YCbCr-4:4:4, YCbCr-4:2:2, YCbCr-4:2:0, YCbCr-4:1:1, YCbCr-4:1:0, GRAYSCALE, YCbCrA-4:4:4:4 }, colorspace=(string){ sRGB, sYUV, GRAY }, num-stripes=(int)[ 2, 2147483647 ], stripe-height=(int)[ 1, 2147483647 ]; image/x-portable-anymap; image/x-portable-bitmap; image/x-portable-graymap; image/x-portable-pixmap; video/mpeg, systemstream=(boolean)false, mpegversion=(int){ 1, 2 }; video/mpeg, systemstream=(boolean)true; video/mpegts, systemstream=(boolean)true, packetsize=(int){ 192, 188 }; video/x-av1, stream-format=(string)obu-stream, alignment=(string)tu; video/x-h264, stream-format=(string)byte-stream, alignment=(string)au, profile=(string){ constrained-baseline, baseline, main, constrained-high, high }; video/x-h265, stream-format=(string)byte-stream, alignment=(string)au, profile=(string){ main, main-still-picture, main-intra, main-444, main-444-intra, main-444-still-picture, main-10, main-10-intra, main-422-10, main-422-10-intra, main-444-10, main-444-10-intra, main-12, main-12-intra, main-422-12, main-422-12-intra, main-444-12, main-444-12-intra }; video/x-ms-asf, parsed=(boolean)true
 Gstreamer-Uri-Sinks: rtmfp, rtmp, rtmpe, rtmps, rtmpt, rtmpte, rtmpts, rtp, srt
 Gstreamer-Uri-Sources: dvb, dvd, http, https, mse, rfb, rist, rtmfp, rtmp, rtmpe, rtmps, rtmpt, rtmpte, rtmpts, rtp, sdp, srt, testbin
@@ -21433,20 +21433,20 @@ Description: file management support (loadable modules for library)
 
 Package: libfm-qt-l10n
 Architecture: all
-Version: 2.4.0-1
+Version: 2.5.0-3
 Multi-Arch: foreign
 Priority: optional
 Section: localization
 Source: libfm-qt
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 1358
+Installed-Size: 1407
 Depends: qt6-translations-l10n
-Filename: ./libfm-qt-l10n_2.4.0-1_all.deb
-Size: 200192
-MD5sum: 730d65a5a7622d68e3df1f141ddd7857
-SHA1: 8c4094df5c4b7aa2cc462b57e5e53432f49992c6
-SHA256: 9e3ac0f9cb648dc2318b8f1e81e9dae81d916dbcb131c132b5051b75764810d9
-SHA512: 5a32044f29503a999ad336b5aef2c822a45761c9da5efdbf87e40ff7f67bb6634e9cd5998d5d1887294fc8300a4d4f9bdae81f2b510e292707473d2fbf0228d9
+Filename: ./libfm-qt-l10n_2.5.0-3_all.deb
+Size: 207708
+MD5sum: 1deaf07a6c5ab1b30ee922281708ad95
+SHA1: 001580474d8c9d31346d9d8f9354597a3fe3d836
+SHA256: 807a2d9bd8eaf5c865e8a56d7fe4f8e35d82cced390c2d1c141f97ed56e76078
+SHA512: 7a4bd5bf1e8c92ffb6584f3a781598c26e1c468100c4c3ce7cc3f9f561fd956ac3bc30bb2fceebda8c0b46e1ac937bbbdc717886a0e1a2bda8a07119a542b3b3
 Homepage: https://github.com/lxqt/libfm-qt
 Description: Language package for libfm-qt
  Libfm-Qt is a companion library providing components to build desktop file
@@ -22605,20 +22605,20 @@ Description: Generic Graphics Library - common files
 
 Package: libgeoclue-2-0
 Architecture: amd64
-Version: 2.8.2-1
+Version: 2.8.2-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: geoclue-2.0
 Maintainer: Laurent Bigonville <bigon@debian.org>
-Installed-Size: 155
+Installed-Size: 156
 Depends: libc6 (>= 2.4), libglib2.0-0t64 (>= 2.83.0)
-Filename: ./libgeoclue-2-0_2.8.2-1_amd64.deb
-Size: 45144
-MD5sum: eb8e48549ce179e9a5e893d558b82fc7
-SHA1: 4ebdef67a4ec029d3b1af0dfcf92ca2dbe2cee10
-SHA256: de259cfcf34a67df9f8455e58a256386fd3ca597d1377f2c67bd0965284078c6
-SHA512: 6f38a7a8927f167c46b5c84f55a7faa877595b0a104e1349880c1ceaf59c7c83f3c1b4fc4d3e16fe4143e9bc1efe0dcba716c33c08162b0ebb7f586eab614650
+Filename: ./libgeoclue-2-0_2.8.2-2_amd64.deb
+Size: 45744
+MD5sum: 15d34604cfe397e1e88e6e917c397a8e
+SHA1: d695530abffde57ed61800a81972024cd15b6ac6
+SHA256: 1e97fd2149b92798648c6559241a78a0473eeda59da5868a527082d5a0504da6
+SHA512: 36e4088f9ea51fa7114f1c9b669df928e05f773d30a9302845c98f882a45281a028c96f1bb718043f650f6fa81048421d6ce846044cc53192113054dbae25306
 Homepage: https://gitlab.freedesktop.org/geoclue/geoclue/wikis/home
 Description: convenience library to interact with geoinformation service
  GeoClue is a D-Bus geoinformation service. The goal of the Geoclue project
@@ -24264,21 +24264,21 @@ Description: GStreamer GL libraries
 
 Package: libgstreamer-plugins-bad1.0-0
 Architecture: amd64
-Version: 1.28.9-1+b1
+Version: 1.28.10-3
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gst-plugins-bad1.0 (1.28.9-1)
+Source: gst-plugins-bad1.0
 Maintainer: Maintainers of GStreamer packages <gst-plugins-bad1.0@packages.debian.org>
-Installed-Size: 3223
-Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.98), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.81.1), libgstreamer-gl1.0-0 (>= 1.28.0), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.3), libnice10 (>= 0.1.21), libstdc++6 (>= 14), libva-drm2 (>= 1.8), libva2 (>= 2.21.0), libwayland-client0 (>= 1.23.0)
+Installed-Size: 3655
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.98), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.81.1), libgstreamer-gl1.0-0 (>= 1.28.0), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.3), libnice10 (>= 0.1.21), libstdc++6 (>= 14), libva-drm2 (>= 1.8), libva2 (>= 2.21.0), libvulkan1 (>= 1.3.204.0), libwayland-client0 (>= 1.23.0), libxcb1, libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0)
 Conflicts: pitivi (<< 0.9999)
-Filename: ./libgstreamer-plugins-bad1.0-0_1.28.9-1+b1_amd64.deb
-Size: 1071504
-MD5sum: 740059a670b4afba3bbcb66d010c73e9
-SHA1: 2267084717085736748d04cfe4488c9159f7e935
-SHA256: 40594c8d92108be14d7eee24cbb2f199eba934a54e6f7bb6a7d5af75864639f3
-SHA512: b3996651793eb4b1a4a1705a6752fbb222b9385528d97c176c58b1a5533844e3bba42b6a3794e5ca422f33d7a887222cc34f2f399ec71296ef2283e57efb6c10
+Filename: ./libgstreamer-plugins-bad1.0-0_1.28.10-3_amd64.deb
+Size: 1215868
+MD5sum: ae63492f9239d25e7a752712cd0d163c
+SHA1: 28c718fe9d890a91393def683f65326db09d1464
+SHA256: e06fedc2e808ccdf1d3135ed6dcb7fbc532ced299e999cfc38f821e5f277eb63
+SHA512: 9e846eceb6ef93f7643dbf859548139fd80b7371c6183ccec80cb2b91736c9302b4e7de797e5eb1135e8fc723e1935c56d9349d70a0551de84b7b55dfd30ffbf
 Homepage: https://gstreamer.freedesktop.org
 Description: GStreamer libraries from the "bad" set
  GStreamer is a streaming media framework, based on graphs of filters
@@ -47780,20 +47780,20 @@ Description: Network communication, cryptography and signaturing library
 
 Package: libsoup-3.0-0
 Architecture: amd64
-Version: 3.8.1-1
+Version: 3.8.2-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libsoup
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 797
+Installed-Size: 798
 Depends: glib-networking, libsoup-3.0-common, libbrotli1 (>= 1.1.0), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgssapi-krb5-2 (>= 1.17), libnghttp2-14 (>= 1.50.0), libpsl5t64 (>= 0.16.0), libsqlite3-0 (>= 3.5.9), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.0)
-Filename: ./libsoup-3.0-0_3.8.1-1_amd64.deb
-Size: 308152
-MD5sum: ae2588aa8bc7c6113cf4390934b00b3b
-SHA1: b80d50ca7745cfa048fa73a7904eed8924e2398f
-SHA256: 11bd7c51a8523a677de228b5ced80bed6d18cf5ce4272de57ff486a1814de211
-SHA512: 29bfad38ba15b8ceaa10e8976bcde3ff56c99dbd5e4f51f9121b11f2a9c99cd1b46f63877f0ce5f5ef45b887146a07634290f6c22d643997e181b245d37a1056
+Filename: ./libsoup-3.0-0_3.8.2-2_amd64.deb
+Size: 308980
+MD5sum: f12401a0760b7117dcdf679480c1e4b7
+SHA1: 8e86cc015798c107f1bba03098b734047737ecf6
+SHA256: 12613f5894032ffde55c207056d8ff55bf405aec513d14464c1051be7fc2d3e0
+SHA512: 01d86db0df973428ac5004767b2fcb4beabd542067f893fc0fde4c8d618973701612e585a3269ed43732c5a00918b3be628bd8dfaff8969b24d00e5a4d0c4454
 Homepage: https://libsoup.gnome.org/libsoup-3.0/index.html
 Description: HTTP library implementation in C -- Shared library
  It was originally part of a SOAP (Simple Object Access Protocol)
@@ -47819,19 +47819,19 @@ Description: HTTP library implementation in C -- Shared library
 
 Package: libsoup-3.0-common
 Architecture: all
-Version: 3.8.1-1
+Version: 3.8.2-2
 Multi-Arch: foreign
 Priority: optional
 Section: devel
 Source: libsoup
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 498
-Filename: ./libsoup-3.0-common_3.8.1-1_all.deb
-Size: 65580
-MD5sum: 7175bda6b384ab659ab4efa4cd0664fe
-SHA1: 21461b4b026aa952590aa4a6f214d9b77079214d
-SHA256: 006fbe0c5e3fca24cf699986d2b396e1b637361305392b96efff3620708df6e3
-SHA512: aa195f19817c6a7a4b273f2cd2364c03af09b73be5fc7302511a61ba61e2bebbada0eb0592a2cd67c128b820d210fdab254dd1ee82ba1faaed7045bebc0a10b9
+Installed-Size: 499
+Filename: ./libsoup-3.0-common_3.8.2-2_all.deb
+Size: 65792
+MD5sum: 98863b618232ec3214ee5da4dbb137f0
+SHA1: b127567ce0ec89ad80e6932d02e34c9ac3f157c1
+SHA256: 96ebc16b2e80902424e5e3c42d7b1fd95f74ca805e58aa658f592ea051467b01
+SHA512: ba3e1da8937de9c9f6504e0bef4676f800bc138ddc9ba02c522d8d1fc1d37908c6d852d631a57b3c3f1ea54a522267435b42043dde340c1d5c975ebe05e5a9f6
 Homepage: https://libsoup.gnome.org/libsoup-3.0/index.html
 Description: HTTP library implementation in C -- Common files
  It was originally part of a SOAP (Simple Object Access Protocol)
@@ -52715,7 +52715,7 @@ Description: simple screen locker for lightDM display manager
 
 Package: lightdm-gtk-greeter
 Architecture: amd64
-Version: 2.0.9-5
+Version: 2.0.9-6
 Priority: optional
 Section: x11
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
@@ -52723,12 +52723,12 @@ Installed-Size: 616
 Provides: lightdm-greeter
 Depends: libayatana-ido3-0.4-0 (>= 0.4.0), libayatana-indicator3-7 (>= 0.6.0), libc6 (>= 2.38), libcairo2 (>= 1.10.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.9.10), liblightdm-gobject-1-0 (>= 1.8.7), libx11-6
 Recommends: adwaita-icon-theme, polkitd, desktop-base
-Filename: ./lightdm-gtk-greeter_2.0.9-5_amd64.deb
-Size: 109836
-MD5sum: c0017c791ffb5a6dc7536deca8d7d6ba
-SHA1: 2b38dca079a63b07aa80c7bc70c253abf4db9a1c
-SHA256: ea6f93a1ab086c2a135af63ddfb69e88854c52ccdd30fe886c11d3305abb7242
-SHA512: 78524d06d08f777e17a7ae3856e7a9075af61b0614a32a22751d156f501da0786ca8054688efe06e21ed7cc994baac27938f3d64f4b22fb36a5bb38f31b58ead
+Filename: ./lightdm-gtk-greeter_2.0.9-6_amd64.deb
+Size: 110048
+MD5sum: 404b79d24c8b25f4a600a2f74bbea8f3
+SHA1: bad23842da453764bb99f6c40d88f03c67341a13
+SHA256: 0d8d999b50a1533eb2aa3c91fb09c058e8c24917f154fb6b57134cabc3d81618
+SHA512: 4889bcbcdbb1685412ca2d1d1ab271f0d9bf294a8e0cd3dba59d6174eaa5951ef1bc6a2d5f899cc5bbb97c7b52ec55c3e4ece5d6176a4aadbf4dcbd27aabf3b4
 Homepage: https://github.com/Xubuntu/lightdm-gtk-greeter
 Description: simple display manager (GTK+ greeter)
  lightdm-gtk-greeter is greeter shell for the LightDM login manager. It uses
