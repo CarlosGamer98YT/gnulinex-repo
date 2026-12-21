@@ -7529,21 +7529,21 @@ Description: GObject introspection data for the eom library
 
 Package: gir1.2-evince-3.0
 Architecture: amd64
-Version: 48.4+dfsg-2
+Version: 48.6+dfsg-1
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: evince-gtk3
 Maintainer: Debian GNOME Extras Maintainers <pkg-gnome-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 166
-Provides: gir1.2-evincedocument-3.0 (= 48.4+dfsg-2), gir1.2-evinceview-3.0 (= 48.4+dfsg-2)
-Depends: gir1.2-gdk-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gobject-2.0, gir1.2-gtk-3.0, libevdocument3-4t64 (>= 43~alpha), libevview3-3t64 (>= 43~alpha)
-Filename: ./gir1.2-evince-3.0_48.4+dfsg-2_amd64.deb
-Size: 45452
-MD5sum: 8ec8b516421b1e331ac00dfe200018fb
-SHA1: 63e71f59abb0ea4d39dfcbfeec105ffb7578f92b
-SHA256: 1e713a5f2cc10226294c9f115ddcd6fe89a59a87430513dc774c98e652c2b0c4
-SHA512: d51b16ddbb4f192752cb38731a9a7b9fbb4a262a10eaeac1347d4f2b446219e673176f15886d78df9debd433728845248b448a3e7add1ae3410cacd9c44c0c23
+Installed-Size: 170
+Provides: gir1.2-evincedocument-3.0 (= 48.6+dfsg-1), gir1.2-evinceview-3.0 (= 48.6+dfsg-1)
+Depends: gir1.2-gdk-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gobject-2.0, gir1.2-gtk-3.0, libevdocument3-4t64 (>= 48.6), libevview3-3t64 (>= 43~alpha)
+Filename: ./gir1.2-evince-3.0_48.6+dfsg-1_amd64.deb
+Size: 46680
+MD5sum: 89464770457478f1e7b3f7385251bcb6
+SHA1: 19ab8fe0dee64833afbc1d1cb91ce908cc1245c2
+SHA256: f5abde9f560283d74bf04ce9de30ec324b6e28f3d8f2b1018e2362c6597be7dd
+SHA512: 078b1627329b896c662791cb98c6bae02e8c4a18bc2e3cdf3134a6281967d128bee5826f2b3acee3a7fdc0742bf4fcaf7724bef7484ca84865c94229b9ada0d7
 Homepage: https://apps.gnome.org/Evince/
 Description: GObject introspection data for the evince libraries
  This package contains introspection data for the libevview and
@@ -20787,23 +20787,23 @@ Description: Document (PostScript, PDF) rendering library
 
 Package: libevdocument3-4t64
 Architecture: amd64
-Version: 48.4+dfsg-2
+Version: 48.6+dfsg-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: evince-gtk3
 Maintainer: Debian GNOME Extras Maintainers <pkg-gnome-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 677
-Provides: libevdocument3-4 (= 48.4+dfsg-2)
-Depends: libarchive13t64 (>= 3.4.0), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libdjvulibre21 (>= 3.5.30), libgdk-pixbuf-2.0-0 (>= 2.39.2), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libgxps2t64 (>= 0.2.1), libkpathsea6 (>= 2026.20260303.78225+ds), libpango-1.0-0 (>= 1.18.0), libpoppler-glib8t64 (>= 22.02.0), libspectre1 (>= 0.2.3), libsynctex2 (>= 2026.20260303.78225+ds), libtiff6 (>= 4.0.3), libxml2-16 (>= 2.14.1)
-Breaks: libevdocument3-4 (<< 48.4+dfsg-2)
+Installed-Size: 706
+Provides: libevdocument3-4 (= 48.6+dfsg-1)
+Depends: libarchive13t64 (>= 3.4.0), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libdjvulibre21 (>= 3.5.30.1), libgdk-pixbuf-2.0-0 (>= 2.39.2), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libgxps2t64 (>= 0.2.1), libkpathsea6 (>= 2026.20260303.78225+ds), libpango-1.0-0 (>= 1.18.0), libpoppler-glib8t64 (>= 22.02.0), libspectre1 (>= 0.2.3), libsynctex2 (>= 2026.20260303.78225+ds), libtiff6 (>= 4.0.3), libxml2-16 (>= 2.14.1)
+Breaks: libevdocument3-4 (<< 48.6+dfsg-1)
 Replaces: libevdocument3-4
-Filename: ./libevdocument3-4t64_48.4+dfsg-2_amd64.deb
-Size: 189796
-MD5sum: bf0d88dd25a51d72b9fd9c95dbd72509
-SHA1: c54d35c838e0ff7deac905b7678e07df8594b404
-SHA256: 8ebc5ac29d4c969fcd024478cc975c11eb7a49bbbbdf983d713ed90ea1cdf3cb
-SHA512: e5219d126c7e31522deb06d6c4ee5d007b14ab9c9bc3dfa7ecd99eca4c6f8af1a7e92b01942e9e4e76b244ec597da5632241948f3f67122bb0a556680c6fa75d
+Filename: ./libevdocument3-4t64_48.6+dfsg-1_amd64.deb
+Size: 198432
+MD5sum: 7b743db683e0481c015e169f9affb13a
+SHA1: 49faf3cee38b29f7f6f8c185db5a9d23cab7e8bb
+SHA256: acc7cc24c3414bf0c0594a8951946c6b3cee01ef89a5664ac634b5ed485c7028
+SHA512: eff917755747471b77267e9ab444ae30177189187669eec59c0851ba8fa9291d45afd0be6fc4e615ed15c12a46c12991081525078a2d9ae3f46f183ddf144075
 Homepage: https://apps.gnome.org/Evince/
 Description: Document (PostScript, PDF) rendering library
  This package contains libevdocument, which performs the rendering of the
@@ -20925,23 +20925,23 @@ Description: Document (PostScript, PDF) rendering library - Gtk+ widgets
 
 Package: libevview3-3t64
 Architecture: amd64
-Version: 48.4+dfsg-2
+Version: 48.6+dfsg-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: evince-gtk3
 Maintainer: Debian GNOME Extras Maintainers <pkg-gnome-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 470
-Provides: libevview3-3 (= 48.4+dfsg-2)
-Depends: gstreamer1.0-plugins-base, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libevdocument3-4t64 (>= 43~alpha), libglib2.0-0t64 (>= 2.80.0), libgspell-1-3 (>= 1.8.2), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0)
-Breaks: libevview3-3 (<< 48.4+dfsg-2)
+Installed-Size: 502
+Provides: libevview3-3 (= 48.6+dfsg-1)
+Depends: gstreamer1.0-plugins-base, libatk1.0-0t64 (>= 2.10.0), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libevdocument3-4t64 (>= 48.6), libglib2.0-0t64 (>= 2.80.0), libgspell-1-3 (>= 1.8.2), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.18.0)
+Breaks: libevview3-3 (<< 48.6+dfsg-1)
 Replaces: libevview3-3
-Filename: ./libevview3-3t64_48.4+dfsg-2_amd64.deb
-Size: 152048
-MD5sum: 6cb0afc20ca8dc069bad439aa6372649
-SHA1: d41310a11c40f7b279e22d6cb8282bc7ab5fd27a
-SHA256: 3f1ec2d8d89185a39ea97bb029319ffb706c3d19da16146902826797e3d216c3
-SHA512: ac8f761e1290893eef0d131fceaf87963a7cc03558b137f57b8d9f1342e19df2d31fb69cf04e7141e7fdedb76d7c7f2b5b15dbff71e53fa87adc9c1de5d23586
+Filename: ./libevview3-3t64_48.6+dfsg-1_amd64.deb
+Size: 164780
+MD5sum: 061c2c4e9786def84988a16dc0e4f072
+SHA1: e1f9ebfe75cd50b5794411a4327651f74a1e72d1
+SHA256: 7bf5e29e73e50afe7235da339d13492e17bec79bf3b7a2a674f03f929373e37e
+SHA512: bf745ccfd647f98cefe5603fe8ea460b42bb95616c55569defb7fe1477ec6006279896aab86f1465234bd35d16218f5e1ca154f2e3cc3fc1fdea6c1fc76b0c8c
 Homepage: https://apps.gnome.org/Evince/
 Description: Document (PostScript, PDF) rendering library - Gtk+ widgets
  This package contains libevview, which provides GTK+ widgets for displaying
