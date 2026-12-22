@@ -17177,22 +17177,22 @@ Description: Theme library for budgie-desktop
 
 Package: libc-bin
 Architecture: amd64
-Version: 2.43-9
+Version: 2.44-6
 Multi-Arch: foreign
 Priority: required
 Essential: yes
 Section: libs
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
-Installed-Size: 2119
-Depends: libc6 (>> 2.43), libc6 (<< 2.44)
+Installed-Size: 2264
+Depends: libc6 (>> 2.44), libc6 (<< 2.45)
 Recommends: manpages
-Filename: ./libc-bin_2.43-9_amd64.deb
-Size: 621640
-MD5sum: 58bc04efb8d8cb1d2792ad4bc5e418d3
-SHA1: e06487882349d303fa03021720cf22be62f6b8c6
-SHA256: 1e80414b91c7afb5271613ad478cbc679ec9d25c06656897a62da0da08695d21
-SHA512: 3d19fbe7080327f34de841c2c4c9900f2c24af89605d41da5faf472558d005e24aebecd08d48a82b56d7ca137d1feffdc06364409bd8d044dc20ea24268194dc
+Filename: ./libc-bin_2.44-6_amd64.deb
+Size: 672504
+MD5sum: fa95608cf475857cc830d95661d8c600
+SHA1: 103e4add307f3bed06ae84ae48026582bb68cc4b
+SHA256: 0598e275571e5bf06bfed0ae855c33219250f2cc86bd13873b77b251bf8d48b2
+SHA512: 72420eac5df0e67d99090dd207cae736816621ecb12310a21b65cd69a1a852e4615cbb11d89965429a913d9becc58b86b60b0b89e68857e12eb7a969cd35bea6
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: Binaries
  This package contains utility programs related to the GNU C Library.
@@ -17206,22 +17206,22 @@ Description: GNU C Library: Binaries
 
 Package: libc-dev-bin
 Architecture: amd64
-Version: 2.43-9
+Version: 2.44-6
 Multi-Arch: foreign
 Priority: optional
 Section: libdevel
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
-Installed-Size: 109
-Depends: libc6 (>> 2.43), libc6 (<< 2.44)
+Installed-Size: 110
+Depends: libc6 (>> 2.44), libc6 (<< 2.45)
 Recommends: manpages, manpages-dev
-Suggests: libc-devtools (>> 2.43)
-Filename: ./libc-dev-bin_2.43-9_amd64.deb
-Size: 40616
-MD5sum: 44e69ac4c3d99d2c33bfb89a271c8b81
-SHA1: 16c0e9faa5f960cb8958920388f03c2e93c636fc
-SHA256: 5c836776e1cf58a09880d16404e52658c1ebcb46eea3ff183df4463e44da1fdf
-SHA512: fa438ffaac90fce7838a6dca5516afe918cbaa482c82e53bf0452e863fff9d816bc8784f1a630dc7b3750493ca048e02a02c11de802e72d2f959895a3437ab9e
+Suggests: libc-devtools (>> 2.44)
+Filename: ./libc-dev-bin_2.44-6_amd64.deb
+Size: 41612
+MD5sum: af9b27b7957a91ee08478e1270d2203a
+SHA1: 9a855ac61ec48927fdcdaf2d0547f8e8bc1dae0a
+SHA256: cd889dcdf1fa56512e6ff53ee92733ae48ca29395e94d20d05d88a96d444c100
+SHA512: fd81557623542693dc7d47acabd52860a0de4dbce6835161543fd8c1707c43adf33fc1342d97f61b81c2f93c9d99747f48d853791b9d3bb99f2497c3ce68bae7
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: Development binaries
  This package contains utility programs related to the GNU C Library
@@ -17231,21 +17231,21 @@ Description: GNU C Library: Development binaries
 
 Package: libc-gconv-modules-extra
 Architecture: amd64
-Version: 2.43-9
+Version: 2.44-6
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
-Installed-Size: 7990
+Installed-Size: 7999
 Breaks: libc6 (<< 2.42-1)
 Replaces: libc6 (<< 2.42-1)
-Filename: ./libc-gconv-modules-extra_2.43-9_amd64.deb
-Size: 1102244
-MD5sum: 3bf015df1a603addeff65d873e869218
-SHA1: 61e5510f51aed250505e335453c45196d49465b7
-SHA256: 9d51cf98624cc91b39f4d34e95fe1f35ad89aca45dcad193ea05c7ba9ed793fb
-SHA512: cb1760a5457bb44764c45a405773bdd8b79ef8e3e6c5efb43894b98e7aca7f2bd90648b9db7d41b4eae69267d03fc8b3768963dc07687389d07c0b5259032820
+Filename: ./libc-gconv-modules-extra_2.44-6_amd64.deb
+Size: 1100820
+MD5sum: d5b94fab891403d09c416ca5c70c189e
+SHA1: bcda00c974908cf9fc55dd6df741799aa45ad01e
+SHA256: 53454bcff1bea21c2502db3186e909c59c9ed882e1e387351ffc59bfab9ea527
+SHA512: 9f0ade8469919376a020691eecaac8ed3af036e2e1959129f831bbefb0bb2d62cba1a97d7ee3dc4562f43c85322a752239457c5773051e89e22aed2d41595cb4
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: Non-essential gconv modules
  This package provides additional character set conversion modules for the GNU
@@ -17254,19 +17254,19 @@ Description: GNU C Library: Non-essential gconv modules
 
 Package: libc-l10n
 Architecture: all
-Version: 2.43-9
+Version: 2.44-6
 Multi-Arch: foreign
 Priority: standard
 Section: localization
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
-Installed-Size: 4945
-Filename: ./libc-l10n_2.43-9_all.deb
-Size: 751084
-MD5sum: ba439b1d8e9e3e1eed65568087f798f2
-SHA1: 2cefe17fb3c8c4476d6a482234f3c1770bdd05cd
-SHA256: 53d2edee9a17263a1e6f5924641edc04a6ebff5289301b409649bddf3db06ff6
-SHA512: dc63efec1c359d8fe1c725d563f62f9714beb149a295f180201e10d050953de23d17ba185e825b7c2e55f31be4c1aebebb91000a70fd50ac62b40c6ec726cae8
+Installed-Size: 4936
+Filename: ./libc-l10n_2.44-6_all.deb
+Size: 756400
+MD5sum: e27c4981077fb0e1d54602a02b2a695b
+SHA1: f138325a4cb6f64ab95f3b51f0bdfe9dd7dcee19
+SHA256: 9414251d59df804babad324376de0cd9a446879f5b881a7363d7cb480afd0d38
+SHA512: 29da9f3d95ca2a7c0d0f9538795ed44a943bc799d141f882313a823f8d118d5a6f16453d5dc44892381dab85c365f60635aeb5a5acd29dae09fc64d07930a743
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: localization files
  This package contains the translation files for the GNU C library and
@@ -17274,24 +17274,24 @@ Description: GNU C Library: localization files
 
 Package: libc6-dev
 Architecture: amd64
-Version: 2.43-9
+Version: 2.44-6
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
-Installed-Size: 12865
-Provides: libc-dev (= 2.43-9)
-Depends: libc6 (= 2.43-9), libc-dev-bin (= 2.43-9), linux-libc-dev
+Installed-Size: 13434
+Provides: libc-dev (= 2.44-6)
+Depends: libc6 (= 2.44-6), libc-dev-bin (= 2.44-6), linux-libc-dev
 Suggests: glibc-doc, manpages-dev
 Conflicts: libc0.3-dev, libc6.1-dev
-Breaks: catch (<< 1.12.2-0.1), libc6-dev-amd64-cross (<< 2.43~), libdpkg-perl (<< 1.22.22), libmysqlclient-dev (<= 8.0.29-1)
-Filename: ./libc6-dev_2.43-9_amd64.deb
-Size: 2070212
-MD5sum: 24e07db627e50b7e34bf0ed946da9e76
-SHA1: 8425bfc632b9a0d5bd539151d62e6637a853d90e
-SHA256: fcd218bf240f5ee9a63255bce201e5510685705ad099231140b91fb4c9193b1d
-SHA512: 5a8ecc9faeaa9c4df535ce979201298e6b9cb552cf142fc72e91b35e12bbd1543bf4ce071a39bda45674b664a257bec405f8ffc137ab4703cef58765e850bd8c
+Breaks: catch (<< 1.12.2-0.1), libc6-dev-amd64-cross (<< 2.44~), libdpkg-perl (<< 1.22.22), libmysqlclient-dev (<= 8.0.29-1)
+Filename: ./libc6-dev_2.44-6_amd64.deb
+Size: 2110228
+MD5sum: 6c455d342487fd5e6ceeccbcffc1ac82
+SHA1: 6f8d6cb6417b0291fdb7e96474ed4cee9a006a9a
+SHA256: a144481818ba54623ae4af4833273c04a48c5fe45d59bacd8a5ac3f2dd61ca11
+SHA512: 36173e4c6fdd15c35998bb8796c582fed4d4e7d6adab14048a105bb8a0911f6a3be419fe18b163b5efa1cc6f88cfc1e3b805b9e813465faf750c2b044de8d4a2
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: Development Libraries and Header Files
  Contains the symlinks, headers, and object files needed to compile
@@ -17299,21 +17299,21 @@ Description: GNU C Library: Development Libraries and Header Files
 
 Package: libc6-i386
 Architecture: amd64
-Version: 2.43-9
+Version: 2.44-6
 Priority: optional
 Section: libs
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
-Installed-Size: 12294
-Depends: libc6 (= 2.43-9)
+Installed-Size: 12375
+Depends: libc6 (= 2.44-6)
 Conflicts: libc6-amd64, libc6-i386:x32, libc6-mips32, libc6-mips64, libc6-mipsn32, libc6-powerpc, libc6-ppc64, libc6-sparc, libc6-sparc64, libc6-x32:i386
 Replaces: libc6-dev-i386
-Filename: ./libc6-i386_2.43-9_amd64.deb
-Size: 2608812
-MD5sum: 70d4b861be6062363ed68a683076d2df
-SHA1: 247eed2303f2370f3e6c51a0945a8977ad7cce16
-SHA256: a78a71e5af66f839fdab49cc4261e3ea60f01cdd24236d5f73f8d83dcb853385
-SHA512: f26ff01dcd33e96aa4b01dc94ca3c419adecdb44e0a5c4b0cab289b2027bfe54091ca5aef8c249e1d0414a4e6be4c7bc00de72586d88ccbb2d11478dc6eaba7e
+Filename: ./libc6-i386_2.44-6_amd64.deb
+Size: 2637256
+MD5sum: cee74b4edd28c2c9751001cd84feb398
+SHA1: c0dbe6357952ed17b54f36b4896efdf6bb9baa6d
+SHA256: 85df6de27382497eb275d1f4134a9b60d3315845fa3c6959ff847501090cd4e1
+SHA512: b123db8956889920d165ec4e3e267b0e2c62a57e6077830c36f4c7a42b609d92b3297a4b2e87f49b37ecf7c3e78d1c0113f7ce3eed0aac77c481efb3b95031e7
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: 32-bit shared libraries for AMD64
  This package includes shared versions of the standard C
@@ -17322,24 +17322,24 @@ Description: GNU C Library: 32-bit shared libraries for AMD64
 
 Package: libc6
 Architecture: amd64
-Version: 2.43-9
+Version: 2.44-6
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
-Installed-Size: 5485
-Depends: libgcc-s1, libc-gconv-modules-extra (= 2.43-9)
+Installed-Size: 5568
+Depends: libgcc-s1, libc-gconv-modules-extra (= 2.44-6)
 Recommends: libidn2-0 (>= 2.0.5~)
 Suggests: glibc-doc, debconf | debconf-2.0, libc-l10n, locales, libnss-nis
-Breaks: base-files (<< 13.3~), dhcpcd (<< 1:10.1.0-7~), libamdhip64-5 (<< 5.7.1-5+b1), libhiprtc-builtins5 (<< 5.7.1-5+b1), librccl1 (<< 5.4.3-3+b1), libswupdate0.1 (<< 2024.12.1+dfsg-1+b3), locales (<< 2.43), locales-all (<< 2.43), lua-swupdate (<< 2024.12.1+dfsg-1+b3), nscd (<< 2.43), pd-scaf (<< 1:0.14.1+darcs20180201-6+b4), postgresql-15-pllua (<< 1:2.0.12-4), postgresql-17-pllua (<< 1:2.0.12-3+b2), python3-mrgingham (<< 1.25-1), python3-onnxruntime (<< 1.20.1+dfsg-2~), sysvinit (<< 3.09-2~), sysvinit-core (<< 3.09-2~), uwsgi-plugin-pypy3 (<< 0.0.2+b1)
+Breaks: base-files (<< 13.3~), dhcpcd (<< 1:10.1.0-7~), libamdhip64-5 (<< 5.7.1-5+b1), libhiprtc-builtins5 (<< 5.7.1-5+b1), librccl1 (<< 5.4.3-3+b1), libswupdate0.1 (<< 2024.12.1+dfsg-1+b3), locales (<< 2.44), locales-all (<< 2.44), lua-swupdate (<< 2024.12.1+dfsg-1+b3), nscd (<< 2.44), pd-scaf (<< 1:0.14.1+darcs20180201-6+b4), postgresql-15-pllua (<< 1:2.0.12-4), postgresql-17-pllua (<< 1:2.0.12-3+b2), python3-mrgingham (<< 1.25-1), python3-onnxruntime (<< 1.20.1+dfsg-2~), sysvinit (<< 3.09-2~), sysvinit-core (<< 3.09-2~), uwsgi-plugin-pypy3 (<< 0.0.2+b1)
 Replaces: libc6-amd64
-Filename: ./libc6_2.43-9_amd64.deb
-Size: 1870044
-MD5sum: 5aaf251ac13c57f8228716b26615c982
-SHA1: 6bbef867cbabf76fcb6ea9a395071a1cd3345f95
-SHA256: 3fc8ff537fff1ef5f01e2d4a8d1002f912c06f3e53ef959996422da554eb70b9
-SHA512: 0826b9f814556a186941c83af18106e8a5ff51dfdb63915f64eb5fe6e9d8279f46ddd6318490606a87feddb34c83cc62dab1f1c9f853b1bd3fde70acb6629125
+Filename: ./libc6_2.44-6_amd64.deb
+Size: 1903368
+MD5sum: c3cca8b654a06387537a17eba85c1ef9
+SHA1: 0b5ada2ab4ec479c455bac38fb0536c61d48c3d5
+SHA256: 772078e5dadd349fdb66976c9c49565416e07b862e02793dc7641da44534b058
+SHA512: 85db570bf84079626cacca9abef61fa328b8ca3cff7237dd9d9e63580f20bc5fd7de119f1107d70195d71a8fec57f6904a2a80cbdc2425692ab4f735c8770840
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: Shared libraries
  Contains the standard libraries that are used by nearly all programs on
@@ -52842,20 +52842,20 @@ Description: scalable PostScript and OpenType fonts based on Computer Modern
 
 Package: locales-all
 Architecture: amd64
-Version: 2.43-9
+Version: 2.44-6
 Multi-Arch: foreign
 Priority: optional
 Section: localization
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
-Installed-Size: 236588
-Depends: libc-l10n (>> 2.43)
-Filename: ./locales-all_2.43-9_amd64.deb
-Size: 11172352
-MD5sum: d1ffc26d343c26f5512b29fd1b955a20
-SHA1: 7ca9eed881c0c343d0ec1413a9a3dffc258d67a1
-SHA256: 123c9e8ba2ee6607e53f77fd7907ae2e34aa270890d19ed26305c5b30fa44f37
-SHA512: f75338f988c1bb787219b30e5bfb02c583c00264b8eb110c244007e160cef89ed2074c25375c8467c2d6857b358e21d5afefbbeea86d24715afd36880db1b194
+Installed-Size: 236606
+Depends: libc-l10n (>> 2.44)
+Filename: ./locales-all_2.44-6_amd64.deb
+Size: 11148228
+MD5sum: 2235d7d3710a9053d3afa2f07b3c5d55
+SHA1: 96048a88f2c8563614454a37f5063ef78e340843
+SHA256: 8ccdeb7ea108e09dc2c069a16cc73c6e2e92d3bb490ed679f18a819bd0f804b8
+SHA512: e4e37cd24d957ea87fcc6b94da956a1d2ffba96b1b904e4c42b2de3be3704e54194f685415de74b3407086387d3d345770b8f680780424639689b5d4f6cf1d0d
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: Precompiled locale data
  This package contains the precompiled locale data for all supported locales.
@@ -52865,19 +52865,19 @@ Description: GNU C Library: Precompiled locale data
 
 Package: locales
 Architecture: all
-Version: 2.43-9
+Version: 2.44-6
 Priority: standard
 Section: localization
 Source: glibc
 Maintainer: GNU Libc Maintainers <debian-glibc@lists.debian.org>
-Installed-Size: 15772
-Depends: libc-bin (>> 2.43), libc-l10n (>> 2.43), debconf (>= 0.5) | debconf-2.0
-Filename: ./locales_2.43-9_all.deb
-Size: 3913200
-MD5sum: b5978b445b593b398ed25c049f22ca73
-SHA1: 2071e39c443ddf12e4125eda0048edf20ea544c6
-SHA256: e24287eafe4dd838943726c678ace03f9bb7e2d771baf7704be7756da5db38cc
-SHA512: 5804cf4e81aa87693456196ba480d2903706d6109451ea216ebd4f5ec6bf2d7ff481b2850d81ed96775c775d79ab4270011f60e4b6577d77487e88114a43ca9f
+Installed-Size: 15780
+Depends: libc-bin (>> 2.44), libc-l10n (>> 2.44), debconf (>= 0.5) | debconf-2.0
+Filename: ./locales_2.44-6_all.deb
+Size: 3915788
+MD5sum: b45b0f0fb35fbcfc3429003c81812e1a
+SHA1: aa10b775ceb2b3af7e1998ee91b97c47a75d7ac2
+SHA256: b2e3651be8a0c0e89bb46b66e57bd798610af4d69bdfa9696676b30021782708
+SHA512: 1335727095fec0b1d39d3c4969643dfdefeaeb9deb5ae3192135f0ce9fcb31f354fb0ad9c32cc9f94e721f9d5e98b1424f62a65b0dae84daaca5e11345b031cb
 Homepage: https://www.gnu.org/software/libc/libc.html
 Description: GNU C Library: National Language (locale) data [support]
  Machine-readable data files, shared objects and programs used by the
@@ -64322,22 +64322,22 @@ Ruby-Versions: all
 
 Package: ruby-rubygems
 Architecture: all
-Version: 4.0.24-1
+Version: 4.1.2-1
 Multi-Arch: foreign
 Priority: optional
 Section: ruby
 Source: rubygems
 Maintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 1740
+Installed-Size: 1917
 Depends: ruby:any, ruby
 Breaks: ruby (<< 1:2.7+2~)
 Replaces: ruby (<< 1:2.7+2~)
-Filename: ./ruby-rubygems_4.0.24-1_all.deb
-Size: 404120
-MD5sum: 4f91094d9f3e105bdae2b5a12be0e741
-SHA1: 65ecfeb45c30fcbdd321f88ad2403b3eb60d13e0
-SHA256: a1beb0adc80149f083f78a5433a63eb80fe7b8964f7d5b25b718189b19925182
-SHA512: ae56f6c48fd7c623bc6cd9e098aedc8294188bc94aa3866327dd79305acdc0813d2cd7179af340f1efd80a0cb744d79d458ca0e5822b9ddb7d1d3417fd9e2e05
+Filename: ./ruby-rubygems_4.1.2-1_all.deb
+Size: 452432
+MD5sum: 41a852cf4d9c4e9252847a8370f06447
+SHA1: 4d373ca1d92dfe28563f6cb2bd0658da1a75a1a6
+SHA256: fca29b2ccbe8ee62b46dc775871c8cdfeb8c6babe098be645a7dd70bfa47242e
+SHA512: 4a664681f1ea9aea56bcb5b6a86083b2a8715a5ea61a34f7aa324bd7e5cf15a7b0396081d0e9111c24210219ca4d5e7ed546f0aa68a1f03bba2895a1b717bd8b
 Homepage: https://github.com/ruby/rubygems
 Description: Package management framework for Ruby
  A package (also known as a library) contains a set of functionality that can
