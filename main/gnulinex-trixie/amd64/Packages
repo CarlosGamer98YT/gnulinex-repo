@@ -38545,7 +38545,7 @@ Description: Qt 5 XML module
 
 Package: libqt6concurrent6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -38553,14 +38553,14 @@ Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 171
 Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 11)
-Breaks: libqt6concurrent6t64 (<< 6.11.2+dfsg-8)
+Breaks: libqt6concurrent6t64 (<< 6.11.2+dfsg-10)
 Replaces: libqt6concurrent6t64
-Filename: ./libqt6concurrent6_6.11.2+dfsg-8_amd64.deb
-Size: 38624
-MD5sum: ecb00d31fb15bfc443b61e1e1354c6b3
-SHA1: adf34d2664dac5b3f618dcd3a003fa0cec5c13a2
-SHA256: 9f8a7262804dff70eb13a7c3085711096cbdfefa5f6cfb5bb5a7d26ac983ca26
-SHA512: bdb9563a455aac38f3005af04e0ec289a0c9541471a42d8057b2bce9f15d16eb67ba6e273ab7267fe3bed89fc6b97bbd63c7edcb6788053ca07a7c2a4dd23dca
+Filename: ./libqt6concurrent6_6.11.2+dfsg-10_amd64.deb
+Size: 38684
+MD5sum: 705ff02daddfd3651d4ebca4e67743c5
+SHA1: 0a6a6105ceae45263bc012fe5e9525142e2df978
+SHA256: c21dd5c2b4aa628bfac28721ea8de6dfbbb56b41c114a3079fcc9a05ce9a1605
+SHA512: f2e6d95386f8743453033650602a3c2411a33678a8b6390c482e684f1f181edaab50e462563612372e9126f21bf1037afd3bff6bf713484307ad7e25fa93b9ae
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 concurrent module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38594,24 +38594,24 @@ Description: Qt 6 Qt5Compat library
 
 Package: libqt6core6t64
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 7202
-Provides: libqt6core6 (= 6.11.2+dfsg-8), qt6-base-private-abi (= 6.11.2)
+Installed-Size: 7206
+Provides: libqt6core6 (= 6.11.2+dfsg-10), qt6-base-private-abi (= 6.11.2)
 Depends: shared-mime-info, libb2-1 (>= 0.98.1), libc6 (>= 2.35), libdouble-conversion3 (>= 2.0.0), libgcc-s1 (>= 12), libglib2.0-0t64 (>= 2.26.0), libicu78 (>= 78.1-1~), libpcre2-16-0 (>= 10.47), libstdc++6 (>= 14), liburing2 (>= 2.3), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.0)
 Recommends: qt6-translations-l10n
-Breaks: libqt6core5compat6 (<< 6.6.0~), libqt6core6 (<< 6.11.2+dfsg-8)
+Breaks: libqt6core5compat6 (<< 6.6.0~), libqt6core6 (<< 6.11.2+dfsg-10)
 Replaces: libqt6core6
-Filename: ./libqt6core6t64_6.11.2+dfsg-8_amd64.deb
-Size: 2074824
-MD5sum: fa390e98c89aafee35c6f4dd83a63290
-SHA1: f38cbe4eaf6b81399b93577cdfda3327c31d6fbe
-SHA256: 76f0c6b9b7078d6a9bf5de93203a853208cf8c86136e500af79304fb03f9a466
-SHA512: 770f131c415174ac1b77b21c7d6115d9c4c6076273fa2d5261bbd6a1fd2a20c7fd5c5077960f7a60f595a09af69e5b195e4bb2e1cf364a30c429cda295f6bf7b
+Filename: ./libqt6core6t64_6.11.2+dfsg-10_amd64.deb
+Size: 2077396
+MD5sum: 67f1cc5300ffc4a0deb165c1f0e1f002
+SHA1: 3adc1c41b31dcf43d5b268a43ec9ed1633efeca0
+SHA256: f6eaaf88c9ca168ae7958b29ad13601c3f2c6c04e52d541af84626ba00eddb85
+SHA512: 36035b88ae1a810ab77f96966c5c53c625f70cb5461f4c2a3a8071ee01f19c8de6e911eb2a711106b5fcbfdf7d262d7d8efaa54e277bf083e1beb9e6b73e8965
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 core module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38621,7 +38621,7 @@ Description: Qt 6 core module
 
 Package: libqt6dbus6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -38629,14 +38629,14 @@ Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1049
 Depends: libc6 (>= 2.14), libdbus-1-3 (>= 1.10), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2)
-Breaks: libqt6dbus6t64 (<< 6.11.2+dfsg-8)
+Breaks: libqt6dbus6t64 (<< 6.11.2+dfsg-10)
 Replaces: libqt6dbus6t64
-Filename: ./libqt6dbus6_6.11.2+dfsg-8_amd64.deb
-Size: 294076
-MD5sum: 921aa5b2a776fc53128e296992356959
-SHA1: 401b18b12ae880f03763e91d64f699be9376b334
-SHA256: 302ea90dfd84c743477287c68d26cc78706a4694932c0ccd2e6dee8e651bd6de
-SHA512: f9eab4be363b97e5ff24e9a5c646b7686ba7fba71a4b2278ac7ab8bda0a773c06537ef9329f7c8980785478e29da56188a119a868c4a13c39f5ad7009fdb88c7
+Filename: ./libqt6dbus6_6.11.2+dfsg-10_amd64.deb
+Size: 293668
+MD5sum: 2ba7ce8f89df25e717cbe3e50fa0460c
+SHA1: c79926e9cfa512e998e629362df45b6540463a77
+SHA256: a30664207343b6fe5c2716fd77ed549f5579eb1de1fb37a0a9396f4f58514216
+SHA512: ded9c187f2926f1cc33d2c16026e4e3a0657dcaed09bb33a525fea842172f234440e87b208b5da037419a39b1f03192e046f04771d7946ede72bb21ff32fd369
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 D-Bus module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38651,7 +38651,7 @@ Description: Qt 6 D-Bus module
 
 Package: libqt6gui6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -38660,14 +38660,14 @@ Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 12259
 Depends: fontconfig, libc6 (>= 2.43), libdrm2 (>= 2.4.62), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libgcc-s1 (>= 12), libglib2.0-0t64 (>= 2.26.0), libglx0, libharfbuzz0b (>= 2.1.1), libice6 (>= 1:1.0.0), libinput10 (>= 1.19.1), libjpeg62-turbo (>= 1.3.1), libmd4c0 (>= 0.2.7), libmtdev1t64 (>= 1.0.8), libopengl0, libpng16-16t64 (>= 1.6.46), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libsm6 (>= 2:1.2.6), libstdc++6 (>= 12), libts0t64 (>= 1.15), libudev1 (>= 183), libx11-6, libx11-xcb1, libxcb-cursor0 (>= 0.0.99), libxcb-glx0, libxcb-icccm4 (>= 0.4.2), libxcb-image0 (>= 0.2.1), libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.12), libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-sync1, libxcb-xfixes0, libxcb-xinput0 (>= 1.17.0), libxcb-xkb1, libxcb1 (>= 1.8), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.11.2), zlib1g (>= 1:1.1.4)
 Recommends: qt6-gtk-platformtheme, qt6-qpa-plugins, qt6-svg-plugins, qt6-wayland
-Breaks: crystal-dock (<< 2.16-2), libkf6idletime6 (<< 6.30.0-2), libmpvqt3 (<< 1.2.0-3+b1), libqt6gui6t64 (<< 6.11.2+dfsg-8), obs-studio (<< 32.2.2+ds-1+b2), virtualbox-qt (<< 7.2.22-dfsg-2), waycheck (<< 1.7.0-2)
+Breaks: crystal-dock (<< 2.16-2), libkf6idletime6 (<< 6.30.0-2), libmpvqt3 (<< 1.2.0-3+b1), libqt6gui6t64 (<< 6.11.2+dfsg-10), obs-studio (<< 32.2.2+ds-1+b2), virtualbox-qt (<< 7.2.22-dfsg-2), waycheck (<< 1.7.0-2)
 Replaces: libqt6gui6t64
-Filename: ./libqt6gui6_6.11.2+dfsg-8_amd64.deb
-Size: 3517112
-MD5sum: 2f210d02e67af643fc9adffdaccfb069
-SHA1: 90d81032c30141254bcbc4d3ff1b3a304b4f25d8
-SHA256: 1e7563c9931717165b5e7590087a150d1eac220b882ed9507d37b071d2a8eef1
-SHA512: c5d1f878675fd157065d8bdb08f56148e4302012dfa748015985ec0855a740bbd5ea007f0125656daf11de43bb7315953fdda646bdf1ea2e18c12cc234c1061d
+Filename: ./libqt6gui6_6.11.2+dfsg-10_amd64.deb
+Size: 3512576
+MD5sum: 23ad897ded17d228ac3fec7506ccbf84
+SHA1: de3dd1d685501f4862ddfbdaf706666d842b41a5
+SHA256: ff5733d65d716af1a39602f48b80d67fd7864997cffbfbe2b25c26fef763e22c
+SHA512: 09606341db03bc0f0a5f8e3f27a1be97da56db6d64d9b294ad93409426bac2e179e181a02f3404fc43757917aaff6e4813ce0b7ea22dae464a68198531926257
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 GUI module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38797,7 +38797,7 @@ Description: Qt 6 Multimedia Widgets library
 
 Package: libqt6network6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -38805,14 +38805,14 @@ Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 3023
 Depends: libssl3t64, libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libgcc-s1 (>= 3.4), libglib2.0-0t64 (>= 2.46.0), libgssapi-krb5-2 (>= 1.17), libproxy1v5 (>= 0.5.3), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libstdc++6 (>= 12), libzstd1 (>= 1.5.5), qt6-base-private-abi (= 6.11.2), zlib1g (>= 1:1.1.4)
-Breaks: libqt6network6t64 (<< 6.11.2+dfsg-8)
+Breaks: libqt6network6t64 (<< 6.11.2+dfsg-10)
 Replaces: libqt6network6t64
-Filename: ./libqt6network6_6.11.2+dfsg-8_amd64.deb
-Size: 880720
-MD5sum: a014dc8b094b4003b7365f10a9657670
-SHA1: f23531a8ca198d2f56d6e65e682bcac65d16f0ac
-SHA256: bf3feabdc2b6a420923e460829c120c683b41a9f977224e3bab3c9bca822ecbe
-SHA512: 531b6a55f23ea829bafc38e9ab4c6ccf8537bf6b82ac06fae28964d10b873d85c389ab06b79c9757263b906eb7bd4564a808f5aea693245840e8d0202f05edc6
+Filename: ./libqt6network6_6.11.2+dfsg-10_amd64.deb
+Size: 880344
+MD5sum: 8bb8a4c3b2e9c47a08990a7050174c70
+SHA1: 0ad2252e069499bc2b4baaf93a915741f608bd73
+SHA256: ab6f21071c60e81542a78e133063df9fb9d814edb26ae35e84931c830bbd60f2
+SHA512: 228859d30cff99d3bb8955c44633f7e8fdcb7f2e4754816f644b3fff9c83aa7a1d04d9963d7d3373fb14c7dbcb52d507a2db1ddae53715e4d34d3d25be1cc9f7
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 network module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38850,7 +38850,7 @@ Description: Qt 6 NetworkAuth library
 
 Package: libqt6opengl6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -38858,14 +38858,14 @@ Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1829
 Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.62), libegl1, libgbm1 (>= 17.1.0~rc2), libinput10 (>= 1.19.1), libmtdev1t64 (>= 1.0.8), libopengl0, libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.9.1), libstdc++6 (>= 12), libts0t64 (>= 1.15), libudev1 (>= 183), libx11-6, libx11-xcb1, libxcb1, libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.11.2)
-Breaks: libqt6opengl6t64 (<< 6.11.2+dfsg-8)
+Breaks: libqt6opengl6t64 (<< 6.11.2+dfsg-10)
 Replaces: libqt6opengl6t64
-Filename: ./libqt6opengl6_6.11.2+dfsg-8_amd64.deb
-Size: 462180
-MD5sum: ea1f34a6f5e3ed222502efa10c6f3756
-SHA1: f587ed3bc0dd5147a4750b0c9ed73ddca68e791d
-SHA256: 3df9f4b5016c7b4f1533b28243ca4e54bbeef6dad771b98430040f8442912c1e
-SHA512: a6ac4d1e053bdd66d5c521bc2c3f3a3cdec9874ea95e8a46e5d59b98e5f5a8d1cc73f317377193f8c56eb8d226b38922b4206bb39d50d58b5e2acb34a37c2946
+Filename: ./libqt6opengl6_6.11.2+dfsg-10_amd64.deb
+Size: 461412
+MD5sum: f2a53252e079419ffcea7ad77d258815
+SHA1: 8c637db3e513107eebe5dca488be9c16cb60c2d4
+SHA256: 04d493b42c3dd404f09ecee971f2ef22bc08f98fa787d25d0987962961cad380
+SHA512: 0a6ce8ee813b04f27c0179853a3b91c4987b43e003105fbf93f2f91a099572e7d609aa7b46c43cea898eddea8f7c07530b579037d7eafeb608d14335db49e0ba
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 OpenGL module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38879,7 +38879,7 @@ Description: Qt 6 OpenGL module
 
 Package: libqt6openglwidgets6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -38887,14 +38887,14 @@ Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 208
 Depends: libc6 (>= 2.4), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.8.2), libqt6opengl6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2)
-Breaks: libqt6openglwidgets6t64 (<< 6.11.2+dfsg-8)
+Breaks: libqt6openglwidgets6t64 (<< 6.11.2+dfsg-10)
 Replaces: libqt6openglwidgets6t64
-Filename: ./libqt6openglwidgets6_6.11.2+dfsg-8_amd64.deb
-Size: 48120
-MD5sum: 558888f455ca6a0020d19e7c95ca97ee
-SHA1: 82b9afd201907d93291804433c94977dcf247113
-SHA256: 5992a2ab5fd1e525d21dbf43b23a96e58096e5ce55a606bb37728eedbfdf94d2
-SHA512: 4c4017791e21447cf96fced2face59b0d314576c6657001d0b9dc120bcd82dce2a5471d82b367df121ddee232201ccfa6c2d39f12eb5d4b0948920d159d31c35
+Filename: ./libqt6openglwidgets6_6.11.2+dfsg-10_amd64.deb
+Size: 48228
+MD5sum: 8ace606f63b2b7ce202cac4eff1a8e7e
+SHA1: ae2764abd30b65f23898f601da2e620c0cb4c562
+SHA256: 6db967a893ae9b1172e5eea47a45655f34ed0f6c782d753b46a8f9f80d7c2859
+SHA512: 1b624ab7edee18b50cb41e391e7d5a97a9d1ed3bc5f7de28d2a7d1223cfb03538a434ee19823e9815cf87ebf998039cb7dabdb9d8a2a37a5a9c381044f3e5de8
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 OpenGL widgets module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39031,7 +39031,7 @@ Description: Qt 6 Positioning library - Qt Quick library
 
 Package: libqt6printsupport6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39040,14 +39040,14 @@ Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 823
 Depends: libc6 (>= 2.14), libcups2t64 (>= 1.4.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2)
 Recommends: libcups2
-Breaks: libqt6printsupport6t64 (<< 6.11.2+dfsg-8)
+Breaks: libqt6printsupport6t64 (<< 6.11.2+dfsg-10)
 Replaces: libqt6printsupport6t64
-Filename: ./libqt6printsupport6_6.11.2+dfsg-8_amd64.deb
-Size: 227800
-MD5sum: 3b05407a9d7b32bc35d16630cebdc500
-SHA1: 9e0f23b40b75b8ac1a4019a02f41ad02d978b5f6
-SHA256: 9e683ac889790966e7ce494db4fcd04496a71f57a69d7129d2f6864c2db44c6c
-SHA512: dbdac41eeae0a4cfbac047e1ae3061f717464df3b2d27b85150fa30cf889af907a55865285b6fa82cddf8780ac1cb7bd66a65bc766c9fa5b70871ba324e21d73
+Filename: ./libqt6printsupport6_6.11.2+dfsg-10_amd64.deb
+Size: 227740
+MD5sum: a9f7c6819cd14b85f6e84f7bb3416a3f
+SHA1: c785102c0fa9101f7750a8d572f2778798f6fffd
+SHA256: cf3131a03b2622d6b2d5895fb1e151a221adff1ebec47b1b13b6a234292bb8ff
+SHA512: e12f19d4813dcca8df96aa997b552007383de555705b7e76c15e2595494067ac3b08e7fa52c83e99fb78e54381a4c819ab0d1fa4f9a610a06a914efd874e0838
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 print support module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39371,7 +39371,7 @@ Description: Qt 6 shader tools module
 
 Package: libqt6sql6-sqlite
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39379,12 +39379,12 @@ Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 250
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6sql6 (>= 6.6.0), libsqlite3-0 (>= 3.7.3), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2)
-Filename: ./libqt6sql6-sqlite_6.11.2+dfsg-8_amd64.deb
-Size: 66412
-MD5sum: 9ff216cb6d4ef5f56e1dd120c9f68a42
-SHA1: 16430e54ca5fa9b6e82793c7eba444b746d6661c
-SHA256: 62f093eeb7cf49a075eb041907d466f659fe48d94037e05a8e91c6fb97e79799
-SHA512: b1dbae18c17330857737f8e22e0186ab8ca32ff35073243a9f15d60fb590fcfe479138f96b1a469d4007cd249f1fd44af5c0e4eed92a4ca5fdcae091465397a8
+Filename: ./libqt6sql6-sqlite_6.11.2+dfsg-10_amd64.deb
+Size: 66604
+MD5sum: 1fc8c62c2252dabc9925cb3ca2ed342b
+SHA1: d7a8e7048544b1af5534a9de583babd4f4667b97
+SHA256: b24c5485574ce71a3ea775e515cdc08e33e4be996e3e785598b013f38113ec34
+SHA512: d26abd323a8f8dc79eb49477ab2f1604b9b33fe85873ddeb9f6598d3420cc73b15defdbb62b2f03dc429b640d4897a37a146885c6892ee5021a8e58fbd078651
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 SQLite 3 database driver
  This package contains the SQLite 3 plugin for Qt 6.
@@ -39394,7 +39394,7 @@ Description: Qt 6 SQLite 3 database driver
 
 Package: libqt6sql6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39403,14 +39403,14 @@ Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 536
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2)
 Recommends: libqt6sql6-sqlite | libqt6sql6-mysql | libqt6sql6-odbc | libqt6sql6-psql | libqt6sql6-ibase
-Breaks: libqt6sql6t64 (<< 6.11.2+dfsg-8)
+Breaks: libqt6sql6t64 (<< 6.11.2+dfsg-10)
 Replaces: libqt6sql6t64
-Filename: ./libqt6sql6_6.11.2+dfsg-8_amd64.deb
-Size: 157176
-MD5sum: 2b80d9c1d85446ebe533083e29b0876f
-SHA1: 0a3bcf4c318937f02c5fc6b13753899d81285df8
-SHA256: 83f2c3b78fdc8caa6ff300f64def04ec3599d0833ab2e15e1169943f4b7b4338
-SHA512: 6e80081491dac501698c454a3ae58bdbe2c6ffd36854c63234544fa41ba24138eb6fe934143c0866effcfaea8af098511711508d4e9a1669bf3f3cbe0404e865
+Filename: ./libqt6sql6_6.11.2+dfsg-10_amd64.deb
+Size: 157404
+MD5sum: ac1d3527c23e75b7b75e1f04e05690d7
+SHA1: 028d25839ec1160f1fb6934f3ace27a4fdd0d928
+SHA256: 36f8cc63dc83f52ab48de90bf2e8e0cc678429427b03c471a8c2e4ca08d17dd6
+SHA512: af5f31ac67188d46b91bf9994a9b10e1f3621bf47d1067913d6efa9121bf0e191cacf12509cbf3a9c7f4ad8b92b80daac579a1ef68a9d6510f42e225c7cc17e5
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 SQL module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39508,7 +39508,7 @@ Description: Qt 6 SVG Widgets library
 
 Package: libqt6test6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39516,14 +39516,14 @@ Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 652
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 12), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2)
-Breaks: libqt6test6t64 (<< 6.11.2+dfsg-8)
+Breaks: libqt6test6t64 (<< 6.11.2+dfsg-10)
 Replaces: libqt6test6t64
-Filename: ./libqt6test6_6.11.2+dfsg-8_amd64.deb
-Size: 201124
-MD5sum: f85a03e40330f5db39ca8f9baa47ed7e
-SHA1: 9ed3287ee964de88d734fc12944a1c198acfa665
-SHA256: 1523a034ce11ccaa9c35c043952dc2aa6df5b809c88aa8d3ad15dc2318cfa94e
-SHA512: c5b0b05493c79ab22ef7c43f329e57d6e77b4ef37b22f1973082b754d6ca05abca8a4343f943e3728eadab8505c1b7bc90f3865479ed626a2d447fedcba995fa
+Filename: ./libqt6test6_6.11.2+dfsg-10_amd64.deb
+Size: 201516
+MD5sum: 90c25d8fc5a5e56fd1bcea9ce0f0a764
+SHA1: 2c2e66fd542143a4cbd5765ab75e4df80e317cb3
+SHA256: d59b3e1697652aca1bfbdbb0766981525da24846f1ba570c2f758057e0d8134e
+SHA512: ab71b207024ecc31454e49423e42ec47972b80e343edb737c80830ad1d6e9218fff296729dd2bc8504464c0c834b57370cb80d56f3ed16b3269f0c8be9fc8690
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 test module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39608,22 +39608,22 @@ Description: Qt 6 Virtual Keyboard library
 
 Package: libqt6waylandclient6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 1904
+Installed-Size: 1908
 Depends: libc6 (>= 2.14), libegl1, libopengl0, libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6opengl6 (>= 6.1.2), libstdc++6 (>= 12), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.8.1), libwayland-egl1 (>= 1.15.0), libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.11.2)
 Breaks: qt6-wayland (<< 6.10.2~)
 Replaces: qt6-wayland (<< 6.10.2~)
-Filename: ./libqt6waylandclient6_6.11.2+dfsg-8_amd64.deb
-Size: 387380
-MD5sum: f73f984bae25c9c3400bd5ddc8586857
-SHA1: 29b21478cc37f534d05dcb40e1b1622c8fe807fb
-SHA256: 32ac56a23a4def1683fc66c9572fdcca0b3e679b4f0286a280505eef691443b8
-SHA512: a6ee303e2ec3a7cd380cdbb34aed186df3e19196385f70ca0940f52f8d2f66bcccd863e43a3c1c81db4372b865e676b960406cb1b8e5776615ef89f5e03b52a8
+Filename: ./libqt6waylandclient6_6.11.2+dfsg-10_amd64.deb
+Size: 387588
+MD5sum: 894e878caf4821bbbeb62b1a48b876eb
+SHA1: f68ceb98df735afd9a14563aabe13af66c6afc53
+SHA256: a406a4df6558c11b79fa173cc5ea7cf8321190428f080b13276e7736bd218210
+SHA512: f983764c7970f3245b42b12a59b206fea7d87c3d46b45e41de62ce1987aa45794916cb0765984a94a108415fdf7d21bfa020fe0ecc437518eeb765ba07701a9a
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland client module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39873,22 +39873,22 @@ Description: Qt 6 WebView library
 
 Package: libqt6widgets6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 9121
+Installed-Size: 9113
 Depends: libc6 (>= 2.35), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2)
-Breaks: libqt6widgets6t64 (<< 6.11.2+dfsg-8)
+Breaks: libqt6widgets6t64 (<< 6.11.2+dfsg-10)
 Replaces: libqt6widgets6t64
-Filename: ./libqt6widgets6_6.11.2+dfsg-8_amd64.deb
-Size: 2801324
-MD5sum: aa83f4f2aa1708835231eea260acac43
-SHA1: 9a02634075f1e43d0b0c664dcc4b7cf649e48cd1
-SHA256: 7d60ad3ab95508ecd83fa5f29fad7d912e37d7766c71beaefb3c7d066441c220
-SHA512: 262e9151ae82ed2eef6d11c855a910e89f8947600350d8b0ac866a122167c2ce563b4b825d0b2d7475a1407613b4e39466a7afb70203523f0c7d1d6347849320
+Filename: ./libqt6widgets6_6.11.2+dfsg-10_amd64.deb
+Size: 2790524
+MD5sum: cf20bec04d9f43aa7832011193f5ba08
+SHA1: 627d0dbc2b004d5792701ebe24d7c1bb154ddfa1
+SHA256: b104a8e11df66b2994e3243c91472fab01573d0a6c0c532522a7c8753b942cd2
+SHA512: 4018be6f8e28aeee66e8f8d4ad51f7ce296c1d7a800e89e1faa63f346378408d1ec0b21e93745714c1a5eb5275269e1af662ac32f2f5de790ce3b1038c634cf0
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 widgets module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39898,7 +39898,7 @@ Description: Qt 6 widgets module
 
 Package: libqt6wlshellintegration6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39908,12 +39908,12 @@ Installed-Size: 505
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6waylandclient6 (>= 6.11.2), libstdc++6 (>= 12), libwayland-client0 (>= 1.20.0), qt6-base-private-abi (= 6.11.2)
 Breaks: qt6-wayland (<< 6.10.2~)
 Replaces: qt6-wayland (<< 6.10.2~)
-Filename: ./libqt6wlshellintegration6_6.11.2+dfsg-8_amd64.deb
-Size: 99088
-MD5sum: ed08dddb37d459ba3d8f1e19edd48a9e
-SHA1: 09f8bb55d600a69e7685b0cfd3b6553e8cf5c0e9
-SHA256: d8f7c3b9c368cd57e2d849feb49ce240aba3ed30808bb7779cfe2c5e24db3939
-SHA512: ce0b701273caf57f69f696b572bf53326da27279f8ab6a8cc636ba7c8b01c9750100f694794a13f3b2010bd035644e32d333fa37fd0f323b86e65d7113405693
+Filename: ./libqt6wlshellintegration6_6.11.2+dfsg-10_amd64.deb
+Size: 99376
+MD5sum: 7dda5337f7866d53342580b792b1beb6
+SHA1: fc6e434ef6f2ebe2ff3a7ca7439824916be01b3e
+SHA256: d3bf77bc1302ba629f3481682af36fe64f9a7e17feeb61cb79a222037978d18a
+SHA512: 71783bdd73af6d8449c1f1f5196a277387df26da671ab8607c91f21b9c9c479d9c08229638a580a0b473a932496da628de92625969ba1efd40516efb33da36c8
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 Wayland ShellIntegration library
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -39976,7 +39976,7 @@ Description: Implementation of the XDG Iconloader for Qt (shared lib)
 
 Package: libqt6xml6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -39984,14 +39984,14 @@ Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 337
 Depends: libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2)
-Breaks: libqt6xml6t64 (<< 6.11.2+dfsg-8)
+Breaks: libqt6xml6t64 (<< 6.11.2+dfsg-10)
 Replaces: libqt6xml6t64
-Filename: ./libqt6xml6_6.11.2+dfsg-8_amd64.deb
-Size: 88512
-MD5sum: ee1f3bf65b4191d16b949a0676311a39
-SHA1: b356f104a74575e13f66feca2c6d9eee578ace23
-SHA256: 8ead35ce04be6a9f119df50097f78015edd227b96202541c50bae1777c2fc671
-SHA512: 99b94a5f7a90d4b8e0996a2b1ce6142a9b8345e4644b5715523495f824a89c621a2dec290cc7d1b1836828a65262ae2687bc72df4f2c98fb292ce23cd0006918
+Filename: ./libqt6xml6_6.11.2+dfsg-10_amd64.deb
+Size: 88684
+MD5sum: cac6ad0a63a8ceb0b26923834158937a
+SHA1: 3aa27fa79d07143cdfca822a18103b7052d2b12e
+SHA256: 208a75e68ae7d04b47f64568fc53a0ddd75e8e7a33f84e6d857e073d33f17c43
+SHA512: d9024b72eda85c2edbad2bb058f8ace1091e7002d941a0bad3bf33a7ecd4b7e3c08df13ff8d7dd5ea2a57f1e7a0c31c911d40291253a7cc3ab791b995f1fe125
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 XML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -60934,7 +60934,7 @@ Description: Lightweight and cross-platform clipboard history applet
 
 Package: qmake6-bin
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: foreign
 Priority: optional
 Section: devel
@@ -60944,12 +60944,12 @@ Installed-Size: 2261
 Depends: libc6 (>= 2.34), libqt6core6t64 (>= 6.10.2), libstdc++6 (>= 12), qt6-base-private-abi (= 6.11.2)
 Breaks: qmake6 (<< 6.11.2+dfsg~)
 Replaces: qmake6 (<< 6.11.2+dfsg~)
-Filename: ./qmake6-bin_6.11.2+dfsg-8_amd64.deb
-Size: 706120
-MD5sum: e3babf6d1996295d3c1f32df0f4da6be
-SHA1: 5662d42c3234feab8f78e60110cd2fc560d99571
-SHA256: 0a039188810e1e96515f31ce40af8068f33864465f802e582c942cbff45141a5
-SHA512: e6e5a6536036b5d50137e50f7c736e302fcda65650dc4d8ebdde7a850ed7972e7cdffda281d5a899414ff924c2be27dd6fbd720ab5a70412e2ba93d988501e91
+Filename: ./qmake6-bin_6.11.2+dfsg-10_amd64.deb
+Size: 706504
+MD5sum: e7b5a5a5a8aec0e683c36b84fb5e9cea
+SHA1: e2ce6eecbd428dbc6f1304168248d8c7cbb4832a
+SHA256: f15eaf56d8b28064b1af6287cc73fb8cd7dafc00f067fb5b06f9058b928a6d22
+SHA512: d7c1f7339c1a9df21fbcfa7a02e3af2e7632a9e7bb037b92260d5f2c94a433080fe6a770690bfced8641484d0c7a4186361f2012fbfdca7cd3edf1c181b79bc3
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 qmake Makefile generator tool — binary file
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -60961,22 +60961,22 @@ Commands: qmake6
 
 Package: qmake6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: devel
 Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 1082
-Depends: qmake6-bin (= 6.11.2+dfsg-8), qtpaths6 (= 6.11.2+dfsg-8), python3:any
+Depends: qmake6-bin (= 6.11.2+dfsg-10), qtpaths6 (= 6.11.2+dfsg-10), python3:any
 Breaks: qt6-base-dev (<< 6.6.0+dfsg~)
 Replaces: qt6-base-dev (<< 6.6.0+dfsg~)
-Filename: ./qmake6_6.11.2+dfsg-8_amd64.deb
-Size: 146476
-MD5sum: 640bd618715c724221f78b81a03b13e1
-SHA1: 0bce8417a6c22ad3e7a2aa70abef2b0b539248de
-SHA256: 18355aab4ad364b0c8970fac75fe3e8080d12382f707d545793d5423387c65ce
-SHA512: 67b1b376b8169d4fb0f81316a53dbc10a1ab1efc0d9eb440c939fc53e0295705963f728bef55f2023ec6e57fce5e2a1e7fa60aa7e40bae7845966e0bddbdc9c2
+Filename: ./qmake6_6.11.2+dfsg-10_amd64.deb
+Size: 146540
+MD5sum: 094b20de5f0ced541dfab1abef508ec5
+SHA1: 0e70082996b8cad507d8c61d63b10850b7f1e93c
+SHA256: 78de85c567044a742d8942f875dd352ea474c3d0a98f18157b47d67eeb973437
+SHA512: 26dd380e3e96eceb00ef8180a20c395b22223b949ccc2f50876b2aa423a64acc17cbeaf51d7447f4a97bfc7cb21ed10caefb35c1ab6dd478b9e56997ab75b697
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 qmake Makefile generator tool
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -63278,24 +63278,24 @@ Description: Qt 6 Qt5Compat - development files
 
 Package: qt6-base-dev-tools
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: foreign
 Priority: optional
 Section: devel
 Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 4933
-Provides: qt6-wayland-dev-tools (= 6.11.2+dfsg-8)
+Installed-Size: 4937
+Provides: qt6-wayland-dev-tools (= 6.11.2+dfsg-10)
 Depends: python3:any, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libpcre2-16-0 (>= 10.47), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.7.2), libstdc++6 (>= 13.1), libzstd1 (>= 1.5.5)
 Suggests: cmake
 Breaks: qt6-wayland-dev-tools (<< 6.10.2~)
 Replaces: qt6-wayland-dev-tools (<< 6.10.2~)
-Filename: ./qt6-base-dev-tools_6.11.2+dfsg-8_amd64.deb
-Size: 1157556
-MD5sum: b3ddd647eef2649436939b947385f7df
-SHA1: c1dc37e524c7cd2c0278a85f968c5786adffe675
-SHA256: eb8c27b2d1182156572f123a3e1a42c7f31d64870f7c157a7648d3175d7a837b
-SHA512: da36ef618b157de36ffc263876d21813e6822b7131acba784cde33df406c8d9921deae9d53820ebf1fc5ffc07c5643f84cb2e75e31164109151c2a836bb59a73
+Filename: ./qt6-base-dev-tools_6.11.2+dfsg-10_amd64.deb
+Size: 1159040
+MD5sum: 119923f6da5c071fb0ddb2df1dce8735
+SHA1: 157d6c08ef75b012e9135b3c7e04ba92b91ea6c2
+SHA256: 44735eb97ca0ed9df13a50047b854addccd3579f4da7f44f156db23cec690ce1
+SHA512: 36aade4380c4a15a6d7a79ebfd37ef081ae21a5689167b7eef021c3bdc478074fcc1beb18cd8f82cfb37aa3dcb842d406c0d35b7b7aafe9a4540a832c38c4fde
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 base development programs
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -63311,23 +63311,23 @@ Commands: androiddeployqt6, wasmdeployqt6
 
 Package: qt6-base-dev
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 21641
-Provides: libqt6opengl6-dev (= 6.11.2+dfsg-8)
-Depends: libgl-dev, libglx-dev, libopengl-dev, libqt6concurrent6 (= 6.11.2+dfsg-8), libqt6core6t64 (= 6.11.2+dfsg-8), libqt6dbus6 (= 6.11.2+dfsg-8), libqt6gui6 (= 6.11.2+dfsg-8), libqt6network6 (= 6.11.2+dfsg-8), libqt6opengl6 (= 6.11.2+dfsg-8), libqt6openglwidgets6 (= 6.11.2+dfsg-8), libqt6printsupport6 (= 6.11.2+dfsg-8), libqt6sql6 (= 6.11.2+dfsg-8), libqt6test6 (= 6.11.2+dfsg-8), libqt6waylandclient6 (= 6.11.2+dfsg-8), libqt6widgets6 (= 6.11.2+dfsg-8), libqt6wlshellintegration6 (= 6.11.2+dfsg-8), libqt6xml6 (= 6.11.2+dfsg-8), libvulkan-dev, qmake6 (= 6.11.2+dfsg-8), qt6-base-dev-tools (= 6.11.2+dfsg-8), qt6-qpa-plugins (= 6.11.2+dfsg-8), qtpaths6 (= 6.11.2+dfsg-8)
+Provides: libqt6opengl6-dev (= 6.11.2+dfsg-10)
+Depends: libgl-dev, libglx-dev, libopengl-dev, libqt6concurrent6 (= 6.11.2+dfsg-10), libqt6core6t64 (= 6.11.2+dfsg-10), libqt6dbus6 (= 6.11.2+dfsg-10), libqt6gui6 (= 6.11.2+dfsg-10), libqt6network6 (= 6.11.2+dfsg-10), libqt6opengl6 (= 6.11.2+dfsg-10), libqt6openglwidgets6 (= 6.11.2+dfsg-10), libqt6printsupport6 (= 6.11.2+dfsg-10), libqt6sql6 (= 6.11.2+dfsg-10), libqt6test6 (= 6.11.2+dfsg-10), libqt6waylandclient6 (= 6.11.2+dfsg-10), libqt6widgets6 (= 6.11.2+dfsg-10), libqt6wlshellintegration6 (= 6.11.2+dfsg-10), libqt6xml6 (= 6.11.2+dfsg-10), libvulkan-dev, qmake6 (= 6.11.2+dfsg-10), qt6-base-dev-tools (= 6.11.2+dfsg-10), qt6-qpa-plugins (= 6.11.2+dfsg-10), qtpaths6 (= 6.11.2+dfsg-10)
 Breaks: libqt6opengl6-dev (<< 6.4.2+dfsg-12~), qt6-base-private-dev (<< 6.10.2+dfsg-6~), qt6-wayland-dev (<< 6.10.2~), qt6-wayland-private-dev (<< 6.10.2~)
 Replaces: libqt6opengl6-dev (<< 6.4.2+dfsg-12~), qt6-base-private-dev (<< 6.10.2+dfsg-6~), qt6-wayland-dev (<< 6.10.2~), qt6-wayland-private-dev (<< 6.10.2~)
-Filename: ./qt6-base-dev_6.11.2+dfsg-8_amd64.deb
-Size: 2039752
-MD5sum: dbeaad7d3694991c703ada4184af0e87
-SHA1: d9fcce4f46c2b1d81f7bc0d31decc2a509f4d2de
-SHA256: a3dbc1e98602c6adc0fef5f43697947a9d36efa41b7e129cace77492705ea8e2
-SHA512: 37731cc24c173d90a1df03ad0591e84233ce77e49d67eeeb16599c6c691e0549917e311dc67f97a85ddd9c449c21883c8aa7d0244f4c36dbbd2455c0f97f12c2
+Filename: ./qt6-base-dev_6.11.2+dfsg-10_amd64.deb
+Size: 2040144
+MD5sum: 01e247c3e12f0da182372a4dca8e069c
+SHA1: ffde744132a20627c32e7afd581d2ce73e3f5b7a
+SHA256: 514e38a82c8c2db4b31299bb548100ae2442d81963a06fdfb8f7c15d86b20527
+SHA512: 604f663b83fe864f2c4ef0f1c734b0076fb591936e221e6554da5bac3b5faacc1434db0018f10eee432ecdbd09455b82cad102272628154505501f5d9b6b9524
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 base development files
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -63341,22 +63341,22 @@ Description: Qt 6 base development files
 
 Package: qt6-base-private-dev
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 6609
-Depends: libfontconfig-dev, libinput-dev, libxkbcommon-dev, qt6-base-dev (= 6.11.2+dfsg-8)
+Installed-Size: 6610
+Depends: libfontconfig-dev, libinput-dev, libxkbcommon-dev, qt6-base-dev (= 6.11.2+dfsg-10)
 Breaks: qt6-base-dev (<< 6.10.2+dfsg-1~), qt6-wayland-private-dev (<< 6.10.2~)
 Replaces: qt6-base-dev (<< 6.10.2+dfsg-1~), qt6-wayland-private-dev (<< 6.10.2~)
-Filename: ./qt6-base-private-dev_6.11.2+dfsg-8_amd64.deb
-Size: 910752
-MD5sum: e7824b014d6e1eaea1d98953e0239010
-SHA1: 7d7212c322b9421bf96f5e0f750d726eab1b4c8d
-SHA256: eb826b99c4b14b2f1c83c7faca3d3bb5632e4726e4f2a278930d96815af60879
-SHA512: 7c5716829ba21e7e27187205c5cc41a87fc9074a0bb9c207de0af7d7effe4c190d7fa68c9396587880a943233df8c7971e240d577843f3b4b490660a148ea99c
+Filename: ./qt6-base-private-dev_6.11.2+dfsg-10_amd64.deb
+Size: 910768
+MD5sum: 2f51af2232c436a6ff7b063f2bca5687
+SHA1: 875c58aed75d52098b6afd747a7fe8951a73dc4b
+SHA256: d681c4f83cfb644b03001d27a0d2be3d61bba028069335fcebf7ef64afa54bfe
+SHA512: a734878a5c9469f0013b791f8e8b06f5b5c708165f33e7420f78afbe2bcb1c2c2d027c38af9d25b88cf8b516310dab25032f26c638c9834fb7f37a28db2ad89e
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 base private development files
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -63369,7 +63369,7 @@ Description: Qt 6 base private development files
 
 Package: qt6-gtk-platformtheme
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -63377,12 +63377,12 @@ Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 367
 Depends: gnome-themes-extra-data, libc6 (>= 2.14), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.34.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.4.0), libstdc++6 (>= 12), libx11-6, qt6-base-private-abi (= 6.11.2)
-Filename: ./qt6-gtk-platformtheme_6.11.2+dfsg-8_amd64.deb
-Size: 101144
-MD5sum: e03c8a4e77b493cde0f10fe24fca3d32
-SHA1: 6991bd2442c196a2a2dcf91070e823cff107239a
-SHA256: 510aabdb7838f778b2968390493a99ffd735697fc62cdc10fa09ad18a1931c51
-SHA512: de2e16aca937f13d059b02be1e48fa1589a8869be1188a6a04973522367306c4067a021b8878c57afd12d5539e2785b2ca60705f72ace1f7e2ad370b42c5d86e
+Filename: ./qt6-gtk-platformtheme_6.11.2+dfsg-10_amd64.deb
+Size: 101160
+MD5sum: d40b74867cf10e3f48bf324a694af4f9
+SHA1: a211919a4d6e28fc43b00b4eceb57072d06245d1
+SHA256: 1298f9cb79f236cca1d04a59615ca0c6927e83a1741776753600aa7f69aa1ea4
+SHA512: dfa1aa1b7f58bc972eabb4bb934e8ed9adac8aed1d52b9d91daf20a18e51c0c08d5cf3bb35a583c52c62a789f2578cc16f848773776cef2c398ff51f614f07a6
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 GTK+ 3 platform theme
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -63416,7 +63416,7 @@ Description: Qt 6 Location plugins
 
 Package: qt6-qpa-plugins
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -63424,12 +63424,12 @@ Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 351
 Depends: fontconfig, libc6 (>= 2.14), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.3.1), libqt6network6 (>= 6.1.2), libstdc++6 (>= 5), qt6-base-private-abi (= 6.11.2)
-Filename: ./qt6-qpa-plugins_6.11.2+dfsg-8_amd64.deb
-Size: 94664
-MD5sum: e9be827c3d3cdca85d7e96501842b847
-SHA1: 9a79f0129258f8fd5015adabd66746f1e1ee5082
-SHA256: a4ba0f5cd93c734b0482bd4e8b368c7d84c51821dfe470bf93c12e7b2ec4980d
-SHA512: a26fc3286ab8315733adbf4395923b8feef0db5b9d82de360845c5ab597f132cbdba3a496bb5505ef3195fe1d7a30199ea4316ad92f309cb1e72fb2518be6f7c
+Filename: ./qt6-qpa-plugins_6.11.2+dfsg-10_amd64.deb
+Size: 94568
+MD5sum: 0ddad715bea705aa8720c8f0c62cb71c
+SHA1: b817935e106e60b093f22df4a59ad2e2d6a79924
+SHA256: 5659e0ac9c2cfc3d32b1ffdf0b209ff9fe24b79966232527c75c1ade9b2dc79d
+SHA512: fc2862ff811d60fd120552ed8fd011f2f3c872b4f607a5724dd37cb9b4a0f111a8f0f530c4f68b0d132df87a07f6fe76494bf6238c75d1bebb3d71b21d480af8
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 QPA plugins
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -63639,7 +63639,7 @@ Description: Terminal emulator widget for Qt 6 (data files)
 
 Package: qtpaths6-bin
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: foreign
 Priority: optional
 Section: devel
@@ -63649,12 +63649,12 @@ Installed-Size: 228
 Depends: libc6 (>= 2.34), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 13.1), qt6-base-private-abi (= 6.11.2)
 Breaks: qt6-base-dev-tools (<< 6.10.2+dfsg-8~)
 Replaces: qt6-base-dev-tools (<< 6.10.2+dfsg-8~)
-Filename: ./qtpaths6-bin_6.11.2+dfsg-8_amd64.deb
-Size: 59196
-MD5sum: ef906ad21a3144f6a67bd5813c7a8b24
-SHA1: 3923fdeca151f5fbc828a6e6fdabee5b110074cb
-SHA256: 4dc8d2a351a48ba9b98101ab3e1327cef2f92336ec80e92126f66d14016db0f6
-SHA512: a1c1aaddb2d003debb109dbe2e8ed5b0fcd55902d17771bd5abd7c31592508f2871ec3e8e975b210f283651d9b6a3e48c18554fee3e7be994799126eff039728
+Filename: ./qtpaths6-bin_6.11.2+dfsg-10_amd64.deb
+Size: 59304
+MD5sum: 543fffa1dcee60f5268bc942dc5dbdae
+SHA1: 448830b72f3e5717e5384bdd6df6735d451b9d69
+SHA256: f5828120d35a924b0ed1af6ce7368cb768fb030585a2353d4756038513644441
+SHA512: fdbdc5e7d90259bbaed819fb7c748814a206d31cb438a852c559a2101ef75eb588583b2355fe299f7c6a4f822b082dd32394cbb9eba255117c3e59f103fe0cbb
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 qtpaths quetioning tool — binary file
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -63665,22 +63665,22 @@ Description: Qt 6 qtpaths quetioning tool — binary file
 
 Package: qtpaths6
 Architecture: amd64
-Version: 6.11.2+dfsg-8
+Version: 6.11.2+dfsg-10
 Multi-Arch: same
 Priority: optional
 Section: devel
 Source: qt6-base
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 151
-Depends: qtpaths6-bin (= 6.11.2+dfsg-8)
+Depends: qtpaths6-bin (= 6.11.2+dfsg-10)
 Breaks: qmake6 (<< 6.10.2+dfsg-8~), qt6-base-dev (<< 6.10.2+dfsg-8~), qt6-base-dev-tools (<< 6.10.2+dfsg-8~)
 Replaces: qmake6 (<< 6.10.2+dfsg-8~), qt6-base-dev (<< 6.10.2+dfsg-8~), qt6-base-dev-tools (<< 6.10.2+dfsg-8~)
-Filename: ./qtpaths6_6.11.2+dfsg-8_amd64.deb
-Size: 32188
-MD5sum: 29d2759dcb41d860a165d1e08079e1ca
-SHA1: b3ed61e0504f20fb0b17ad7a443a8976f73a1ab7
-SHA256: dbe105291b8d260b8a5db3e602a54a56b9f477f1ee58d75911700f1f2b23b71b
-SHA512: c7c380aa65137bbafc024beed3266b03ddc5cd733659dfaeb5915c315fab125487462557007a98f1eaf62e25e0efb47fa0f3c9807ef46d7150b68c8288ae625a
+Filename: ./qtpaths6_6.11.2+dfsg-10_amd64.deb
+Size: 32256
+MD5sum: 654180fbfaa63bb82e2c421b37a9a7c8
+SHA1: ecbfd20b0fb836cd2c18224b92cd42d47554cf6d
+SHA256: 822633ed4361b420d5c863b49ecbe4c5fd911fb3f5c8c76319388c20f3917f5c
+SHA512: ccfbfb583d3c90df9299b3997ae95c01de113cb646a478f9ccdd66da0f791f74cbe49a8ef8133e385f6bfe1e38ba0ffab62ff07de0879ee2cba4ab3801ce3960
 Homepage: https://www.qt.io/developers/
 Description: Qt 6 qtpaths quetioning tool
  Qt is a cross-platform C++ application framework. Qt's primary feature
