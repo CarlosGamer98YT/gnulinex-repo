@@ -9232,7 +9232,7 @@ Description: REST service access library (introspection files)
 
 Package: gir1.2-rsvg-2.0
 Architecture: amd64
-Version: 2.63.4+dfsg-4
+Version: 2.63.5-1
 Multi-Arch: same
 Priority: optional
 Section: introspection
@@ -9240,12 +9240,12 @@ Source: librsvg
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
 Installed-Size: 43
 Depends: gir1.2-cairo-1.0, gir1.2-gdkpixbuf-2.0, gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gobject-2.0, librsvg2-2 (>= 2.58.93)
-Filename: ./gir1.2-rsvg-2.0_2.63.4+dfsg-4_amd64.deb
-Size: 14932
-MD5sum: d3504eb8044af2357e0c504c5e426d60
-SHA1: c8eac2a970f8d38421d556afdf25f428ffc53e3c
-SHA256: 24d1586d796055c2a1eabac151c3cfc7d4e54d6159f12b1c2fd60f0248fc037c
-SHA512: 1c1026dea102b101b617a77bc8e3d3df936a6888eb1ead267981a0dce112fd4a798bb5dee77231bcc9d3ec75d601c6b0827474964f81ccbde955068773fbd0ad
+Filename: ./gir1.2-rsvg-2.0_2.63.5-1_amd64.deb
+Size: 15040
+MD5sum: aee6c09e5b363db200cf0dacb5c5a844
+SHA1: cf76859764e37d551202816bf26d5a1ff75d4b77
+SHA256: 11c0c58bec6dab59ec8f873ad50e2df18283b94c8c9d808b9fbd07cb07bfa1fb
+SHA512: 1f8a7eeb4fa3f504781ad5473c85a0762f3640b56e46d79e0672374866cf561a74cec8ae3f856f63957667a8ce25dadd906c7f0d6f79b3e82b2232d4ba620512
 Homepage: https://gnome.pages.gitlab.gnome.org/librsvg/
 Description: gir files for renderer library for SVG files
  The rsvg library is an efficient renderer for Scalable Vector Graphics
@@ -33915,23 +33915,23 @@ Description: Java database driver for MariaDB and MySQL
 
 Package: libmariadb3
 Architecture: amd64
-Version: 1:11.8.10+ds-1
+Version: 1:11.8.10+ds-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: mariadb
 Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>
-Installed-Size: 588
+Installed-Size: 589
 Depends: mariadb-common, libc6 (>= 2.34), libssl3t64 (>= 3.0.0), zlib1g (>= 1:1.1.4)
 Conflicts: mariadb-galera-server-10.0, mariadb-galera-server-5.5, mariadb-server-10.0, mariadb-server-5.1, mariadb-server-5.2, mariadb-server-5.3, mariadb-server-5.5
 Breaks: libmariadbclient18
 Replaces: libmariadbclient18
-Filename: ./libmariadb3_1%3a11.8.10+ds-1_amd64.deb
-Size: 187264
-MD5sum: bd5c57eb6845dd616216041d5bf60571
-SHA1: 0e9967b46539a0c36987795778db98551190a9dd
-SHA256: a74cd5bf55dfe6984db86813391f0c83c8fb7ace8d3d8601edbc0bb10cc5e6b9
-SHA512: 86844931f9b6bd49efec8fd0855e29b2354af65bd88258f2b13542e88b94804cd2ce274f01d276dbf01355b5164588685f1de53dc6be1459bb60d3aeaa6f7317
+Filename: ./libmariadb3_1%3a11.8.10+ds-2_amd64.deb
+Size: 187000
+MD5sum: fce870249018b1701792dbf7db80439b
+SHA1: 45cc579f8723dc9dff7279100b4d409da6ffe7e2
+SHA256: 30d3c68808a56075175160a807f39090603a5d542ab2829cacf2e01f6a948e8b
+SHA512: 85b2a7b238dc807ec5fa8bb65ec9a6851bf6c772d77a4f41621218668864b754f2418fdeb998dd1a5947d9ca83fe60eef2a004962dbddd4d4bbe2569954ceab7
 Homepage: https://mariadb.org/
 Description: MariaDB database client library
  MariaDB is a fast, stable and true multi-user, multi-threaded SQL database
@@ -40002,21 +40002,21 @@ Description: Qt 6 XML module
 
 Package: libqtermwidget6-2
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtermwidget
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 667
-Depends: qtermwidget-data (= 2.4.0-1), libc6 (>= 2.38), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.4.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 13.1), libutf8proc3 (>= 2.9.0)
+Installed-Size: 764
+Depends: qtermwidget-data (= 2.5.0-1), libc6 (>= 2.38), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.11.2), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 13.1), libutf8proc3 (>= 2.9.0)
 Recommends: fonts-hack
-Filename: ./libqtermwidget6-2_2.4.0-1_amd64.deb
-Size: 215576
-MD5sum: 788dacecdf60574416ce2716a89e42af
-SHA1: 6eb7777a0a05371568ddf5187a751940bbe52409
-SHA256: 6b6b572cc496a2e63f9efada97676602a8200afcabf32148977e87e2f001a28c
-SHA512: 89cafdd916d3b2c465c49db710a623cc4c6faae1c42de247ec0303e081670e77999f48df6c04a772121dd9bbe1672e5d30d44554b47c3aa0da276426d1129745
+Filename: ./libqtermwidget6-2_2.5.0-1_amd64.deb
+Size: 245284
+MD5sum: 88928ce5b0dfc58c2f98c14825d4929e
+SHA1: 419597f7b5c6a7b56a41906e08a22d3a82271925
+SHA256: c4c894c19d7a6494539d55984f7bf123d5476d38d39a1a50eac060338ed61fba
+SHA512: fda3e89ee20787817fca7599084f30030b32a3f5583a93b8a1b79d8d8b08b5137b394e3e06ea8690f86b4c6f28c4252c6c6f8c2b35b781569c2f6eebdd72d08b
 Homepage: https://github.com/lxqt/qtermwidget
 Description: Terminal emulator widget for Qt 6 (shared libraries)
  QTermWidget is a Unicode-enabled, embeddable Qt widget that can be used as
@@ -46996,22 +46996,22 @@ Description: Cross-platform OpenPGP (RFC4880) tools (library)
 
 Package: librsvg2-2
 Architecture: amd64
-Version: 2.63.4+dfsg-4
+Version: 2.63.5-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: librsvg
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 6178
+Installed-Size: 6150
 Depends: libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.15.8), libdav1d7 (>= 0.1.0), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.54.0), libpango-1.0-0 (>= 1.58.2), libpangocairo-1.0-0 (>= 1.58.2), libxml2-16 (>= 2.14.1)
 Recommends: librsvg2-common
 Suggests: librsvg2-bin
-Filename: ./librsvg2-2_2.63.4+dfsg-4_amd64.deb
-Size: 1849184
-MD5sum: c408bb18b114f034310f4e1eda3e1634
-SHA1: 28a82884d8e2a4bced00d6f3d4f046988fa7f065
-SHA256: b43ddf780ed9488bef94a246ae1d6110dfc31bc55c5307e480ab690fdfea8c7f
-SHA512: 5fe1982f0b80e6d39fabc9b2204ed57734995650744b3847577ad4317fcbe8a532a3cf2c5bdb97b66a35310e5da9ec065441001701a30e23bddf4f4e1a22d576
+Filename: ./librsvg2-2_2.63.5-1_amd64.deb
+Size: 1838324
+MD5sum: df1bda68f829561cf5645479519fa024
+SHA1: f19edc32f31d080b84857b7c056761ddac315b1d
+SHA256: 60a397214f4d8bd269998a0eafa76d0795d59ac9a6e69653cc9cac01c06b9e6e
+SHA512: 4f8f91a6d18d49481e27e6aa4935e283438d6796ede95f06cfe07817aca02768c2e4953ffbdb19dd6ae9983ab086dd0bb01bb9f9d316438d375605f278306cde
 Homepage: https://gnome.pages.gitlab.gnome.org/librsvg/
 Description: SAX-based renderer library for SVG files (runtime)
  The rsvg library is an efficient renderer for Scalable Vector Graphics
@@ -47022,20 +47022,20 @@ Description: SAX-based renderer library for SVG files (runtime)
 
 Package: librsvg2-common
 Architecture: amd64
-Version: 2.63.4+dfsg-4
+Version: 2.63.5-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: librsvg
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 352
-Depends: librsvg2-2 (= 2.63.4+dfsg-4), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.34.0)
-Filename: ./librsvg2-common_2.63.4+dfsg-4_amd64.deb
-Size: 142540
-MD5sum: 721440ff1412bdbacbcead80be599e06
-SHA1: 0d3785c9cc089d9ea2f75adb0c066bbb1ae7cdcf
-SHA256: 2b714dbae05a8dea35967e3ef659a891b145d01a1960af5aa816bfa375e6ebf6
-SHA512: 595fba339bc0eec148752eb514f65e1d0bfc3f153c31d174522df06ded8025f3121065e0be1fe9b489957ec473805ea0c6bfa8aff6258adfeee1f858da6ce10c
+Installed-Size: 356
+Depends: librsvg2-2 (= 2.63.5-1), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.34.0)
+Filename: ./librsvg2-common_2.63.5-1_amd64.deb
+Size: 143208
+MD5sum: 94525cd0f047175175f231b1e1f02894
+SHA1: 4249718759c416127271f8d15edbde7e02a5ec62
+SHA256: 34e2e8b48eaa3573af53c346b458d27660d5f739ed2670aac0e12078b5b692a1
+SHA512: 56af8d8fe18dcc6f370c280d89aced0d708de648261a4aa47c58fc021a637922ae04c706f717f48d4e7378331f45c4244dd5743178b8c26abe80d0c3d8358663
 Homepage: https://gnome.pages.gitlab.gnome.org/librsvg/
 Description: SAX-based renderer library for SVG files (extra runtime)
  The rsvg library is an efficient renderer for Scalable Vector Graphics
@@ -53542,20 +53542,20 @@ Commands: lxpolkit
 
 Package: lxqt-about-l10n
 Architecture: all
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: localization
 Source: lxqt-about
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 175
+Installed-Size: 181
 Depends: qt6-translations-l10n
-Filename: ./lxqt-about-l10n_2.4.0-1_all.deb
-Size: 31244
-MD5sum: 318ced3ef1a050947e02088f3d293b51
-SHA1: 0785239c9a49a6ce94782ce8c65f260fe77c62ca
-SHA256: 1d2434c7461783fe3f050655829ba5ea84db411b1f2a9166513d04ad0dedb695
-SHA512: 883bebb1f53b0629e8a5f365a6ac33dee954dbbbf94e4d8e21459da8defd20703e15cdd01bb5a5aaec2e84d19b1204e9408f8f57afeb00e1a829628797f9f2ca
+Filename: ./lxqt-about-l10n_2.5.0-1_all.deb
+Size: 32724
+MD5sum: 717304b99afa18e36158a60ca04cdeda
+SHA1: 75d09da117042b450a733deed870dd21a0e23a64
+SHA256: 7d62c3d2799ea4d9273dceaa08bd294feae708e8af10a04624a543e092a5f10b
+SHA512: 658d7e2ef8ab7cdc7075e570a67b7bf4e0ba80a92373274239654e334e9c284670fa9b9657dd3dda90aa640c2611a577f8d6a5db7fb89f4f177adca46a945a59
 Homepage: https://github.com/lxqt/lxqt-about
 Description: Language package for lxqt-about
  The about screen for LXQt
@@ -53564,41 +53564,42 @@ Description: Language package for lxqt-about
 
 Package: lxqt-about
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.0-1
 Priority: optional
 Section: x11
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 176
-Depends: libc6 (>= 2.34), liblxqt2 (>= 2.4.0~), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libqt6xdg4 (>= 4.4.0~), libstdc++6 (>= 5)
-Recommends: lxqt-about-l10n, lxqt-qtplugin (>= 2.3.0~)
-Filename: ./lxqt-about_2.4.0-1_amd64.deb
-Size: 47576
-MD5sum: da9b9d1c175eec4987eaea580a12c374
-SHA1: d9d32662e8e9d5767de7de2c7986ea264c050589
-SHA256: 53cea440429e7b341f139059672f48c28d315385153fb6f459fdaa9592841b09
-SHA512: 47b6ce0d02c5592aec77f4998aa388dff9a7f704444e6f464ff327a9e78bc36d0d7e8406bcffadc1937f858b5ea3ebbe8b2a147d12b5d5a459a0fbd7b38e4cbf
+Installed-Size: 200
+Depends: libc6 (>= 2.34), liblxqt2 (>= 2.4.0~), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libqt6xdg4 (>= 4.4.0~), libstdc++6 (>= 5)
+Recommends: lxqt-about-l10n, lxqt-qtplugin (>= 2.5.0~)
+Filename: ./lxqt-about_2.5.0-1_amd64.deb
+Size: 51828
+MD5sum: 4b69e3ae9bc2d27b6e7c82a0f878a581
+SHA1: 2b88d56b0b3705d8221f86ae8abeb328343d7518
+SHA256: 61c895d6d26e14f6fd64e301adbd956a465dceccb44d5abe1304fe3ea1c1efc9
+SHA512: 659943689962c72ebb5aa9dd6900ed6a29610fe21a943b5535f2b06e8197d9e54ddabb741122a1cc696327a73bf97761f50dbf868089ae6f967ab866a70b31c6
 Homepage: https://github.com/lxqt/lxqt-about
 Description: About screen for LXQt
  The about screen for LXQt
  .
  This package contain the LXQt about screen.
+Commands: lxqt-about
 
 Package: lxqt-admin-l10n
 Architecture: all
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: localization
 Source: lxqt-admin
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 312
+Installed-Size: 316
 Depends: qt6-translations-l10n
-Filename: ./lxqt-admin-l10n_2.4.0-1_all.deb
-Size: 46412
-MD5sum: 373ac96bef8ba9e1017a63495b20a6b4
-SHA1: 5adfd1dee38ffac7b30de626c76e0f649ea0876b
-SHA256: c3e3341cd658fa2615e98f832feca5190f9f323bc45e748d5f828b100a909081
-SHA512: c7a386561bd1a9f959aaf5f20aee2b3fe3a4acc8bbd527f2bee08780c4f053b46de5bb57f52167e457cf7c8553db869bf01b2f901f4890c27bcc9350be550189
+Filename: ./lxqt-admin-l10n_2.5.0-1_all.deb
+Size: 47160
+MD5sum: 070014735e095b5519a14c3ee050e59f
+SHA1: 2c5911a748efe9cfb8a0ee6f159bf119264098df
+SHA256: f235fd18746b9f251a45e20a5b59b5822706042f6af125a1bf1f404d266f80aa
+SHA512: f6d42f645f0bdfcaf469e4a33ebbddd51b539f089635c6bce8be60e307496f88011a7a8bcf4a3baa688e427988c287d901cce566cdbc9c10ed561d5f76cfe7df
 Homepage: https://github.com/lxqt/lxqt-admin
 Description: Language package for lxqt-admin
  The l10n files for lxqt-admin.
@@ -53607,19 +53608,19 @@ Description: Language package for lxqt-admin
 
 Package: lxqt-admin
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.0-1
 Priority: optional
 Section: x11
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 270
-Depends: libc6 (>= 2.34), liblxqt2 (>= 2.4.0~), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.7.2), libstdc++6 (>= 5)
+Installed-Size: 273
+Depends: libc6 (>= 2.34), liblxqt2 (>= 2.4.0~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.1.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.7.2), libstdc++6 (>= 5)
 Recommends: lxqt-admin-l10n, lxqt-policykit, lxqt-qtplugin
-Filename: ./lxqt-admin_2.4.0-1_amd64.deb
-Size: 66524
-MD5sum: 030550a4d8a1c04e0f4743e6e1998bfa
-SHA1: e1803d2fe48efc31f174ae67fb1af48efb1621b9
-SHA256: 270da2827d762f2d6f11081457794bf1795034868f6c2e9c7e590b81a7378219
-SHA512: 4d4fd2f8898857346a3207f8f5bf28c53fdf29742dc45674d682aada8130dacc85277a4205fa4c16d92ef3873a70878d370923e6edaa564a3e8b19da83f3f42b
+Filename: ./lxqt-admin_2.5.0-1_amd64.deb
+Size: 68544
+MD5sum: 98ea9431223334929f784e4571f990d5
+SHA1: 2896e181169a854d1b2835406e2e09db7a3a2d0a
+SHA256: 299a1cc708e5cf479fda1056a31f5f46bcb0769143f99bb1d7236cc3f3a546d4
+SHA512: 5af81375b74f646251e96c9a457783af115afb719e3099326542ab8c943591b8e8e96ecae7c4bc574a3a02595b030ec7bbb8552f7c808d22aff55735ee8486fa
 Homepage: https://github.com/lxqt/lxqt-admin
 Description: Admin tools for LXQt
  Admin tools for LXQt, as of now:
@@ -53627,6 +53628,7 @@ Description: Admin tools for LXQt
   * lxqt-admin-user
  .
  This package contain the LXQt Admin Tools.
+Commands: lxqt-admin-time, lxqt-admin-user, lxqt-admin-user-helper
 
 Package: lxqt-branding-debian
 Architecture: all
@@ -53799,20 +53801,20 @@ Description: menu files for LXQt Panel, Configuration Center and PCManFM-Qt/libf
 
 Package: lxqt-notificationd-l10n
 Architecture: all
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: localization
 Source: lxqt-notificationd
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 245
+Installed-Size: 248
 Depends: qt6-translations-l10n
-Filename: ./lxqt-notificationd-l10n_2.4.0-1_all.deb
-Size: 40956
-MD5sum: b4ace999ae6170e48b9d98f30dd9be8d
-SHA1: bf56069aac7236f5754e971e83799732a64d6a5b
-SHA256: bceade1209cc083165fcbdabdfe52a710231424328469d53ee8370f1af269281
-SHA512: 4177b56ecf83e263f61e488d3c735645a5cda701dd39c3d34fb64fbf5f9ebb13956dcf9b1c4458e905c52da2df1d0d82110a60f3443d2e878ea879ddc28ed36f
+Filename: ./lxqt-notificationd-l10n_2.5.0-1_all.deb
+Size: 41312
+MD5sum: ab4bf3dea1403737191564bbd14b4fb9
+SHA1: 6013f0e4b82791519c0661ee70c4a6347612934f
+SHA256: 72fce596152360a21a3a7b6ddcbfba008db4f4e4e033f0a70c3a488159b41020
+SHA512: 6ab104b10b92a05e8a505fedab84def60a636f4331908a62926f4eb99689877089df3613f0fc7539d12e8fd15d95586da4ad54f3744480b13249593a00f5ea5f
 Homepage: https://github.com/lxqt/lxqt-notificationd
 Description: Language package for lxqt-notificationd
  The l10n files for lxqt-notificationd.
@@ -53821,29 +53823,30 @@ Description: Language package for lxqt-notificationd
 
 Package: lxqt-notificationd
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.0-1
 Priority: optional
 Section: x11
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 290
+Installed-Size: 286
 Provides: notification-daemon
-Depends: libc6 (>= 2.34), libkf6windowsystem6 (>= 6.0.0), liblayershellqtinterface6 (>= 6.2.4~), liblxqt2 (>= 2.4.0~), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libqt6xdg4 (>= 4.4.0~), libstdc++6 (>= 5)
+Depends: libc6 (>= 2.34), libkf6windowsystem6 (>= 6.0.0), liblayershellqtinterface6 (>= 6.6.1), liblxqt2 (>= 2.4.0~), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.3.0), libqt6xdg4 (>= 4.4.0~), libstdc++6 (>= 5)
 Recommends: lxqt-notificationd-l10n, lxqt-qtplugin
-Filename: ./lxqt-notificationd_2.4.0-1_amd64.deb
-Size: 76524
-MD5sum: c03b56e4b907222b06205a516100f44d
-SHA1: 787d30d6c4c2923f08a1c7ac01f23e757bc7ebc1
-SHA256: 7b843c2179796e8b817ed9a39c91adb6af33e90f5aab005060da99c6a9d84d70
-SHA512: d13dcca2fdca0a55a9183567647df81bf15287637468f46303050dd7c08b05da070f8fec2baf3330495de1489df62d42f0776b1a9eb6708c12677fb9b52c79cf
+Filename: ./lxqt-notificationd_2.5.0-1_amd64.deb
+Size: 77212
+MD5sum: 48673f3c7ff61f316e815254abd003a8
+SHA1: b4d0366a0ab28a8c290c1cc41330957c452b73bd
+SHA256: 7cc973e1539bd47e471d2347d61a9055ebe7e5d22bbae8107efeadd0ab8e1389
+SHA512: d08601d2134b6151e0bbcad785eab4b3f3e9fd3a24661a6e0e8f410e2da17359864b6117a9f9dec55a252449e0efd6b29127c06c7777b2f27d7e406f481167e0
 Homepage: https://github.com/lxqt/lxqt-notificationd
 Description: LXQt notification daemon
  The LXQt notification daemon.
  .
  This package contain the LXQt notification daemon.
+Commands: lxqt-config-notificationd, lxqt-notificationd
 
 Package: lxqt-openssh-askpass-l10n
 Architecture: all
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: localization
@@ -53851,12 +53854,12 @@ Source: lxqt-openssh-askpass
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
 Installed-Size: 60
 Depends: qt6-translations-l10n
-Filename: ./lxqt-openssh-askpass-l10n_2.4.0-1_all.deb
-Size: 10124
-MD5sum: 5183cf58071598e0797b0a9652617598
-SHA1: 89f6079936a52116299ba1911c76e0aea8940bda
-SHA256: 838c7de34d81a2f422581e3afa408e50352b8d77a6f1ff4fdcaa836c12611e79
-SHA512: aa44fb66e3d1175490aafc99ff9b6118412acbbf0a142d2be763a5a635ed06c572eab76e93940107309d1bfb98b1439f44d26a0c04d7c0fc25f105fd649f0a37
+Filename: ./lxqt-openssh-askpass-l10n_2.5.0-1_all.deb
+Size: 10368
+MD5sum: 2e7c7779194eb82189f309c72febca4a
+SHA1: 697ec7dad7a416e0a6a682da544e1c5283ab2f07
+SHA256: 3085efe48b4a8677c977468b5cbbeaa1ce365f92744f2a6b6179aa7be83bd7dc
+SHA512: 125ed0247e593164d6d71b5e37dabe15ef5c1ed787dc7d9c89b78e0ecb762ad7bb6a6f56a1429144972e902697e99621ee79afb715943ee976cef03041e7d591
 Homepage: https://github.com/lxqt/lxqt-openssh-askpass
 Description: Language package for lxqt-openssh-askpass
  The l10n files for lxqt-openssh-askpass.
@@ -53865,21 +53868,21 @@ Description: Language package for lxqt-openssh-askpass
 
 Package: lxqt-openssh-askpass
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.0-1
 Priority: optional
 Section: x11
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
 Installed-Size: 55
 Provides: ssh-askpass
-Depends: libc6 (>= 2.34), liblxqt2 (>= 2.4.0~), libqt6core6t64 (>= 6.10.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5)
-Recommends: lxqt-openssh-askpass-l10n, lxqt-qtplugin (>= 2.4.0~), lxqt-session
+Depends: libc6 (>= 2.34), liblxqt2 (>= 2.4.0~), libqt6core6t64 (>= 6.11.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5)
+Recommends: lxqt-openssh-askpass-l10n, lxqt-qtplugin (>= 2.5.0~), lxqt-session
 Suggests: lxqt | lxqt-core
-Filename: ./lxqt-openssh-askpass_2.4.0-1_amd64.deb
-Size: 15720
-MD5sum: 30105fa70a9836c2d2c7444bdb8d37d3
-SHA1: 41571632408ab2a1ccf80fc04a1fe9b454ec06d4
-SHA256: ee34aa36a0de9aa9a87e050cae60bf54feb9b06323261e692ca352b6a5480cea
-SHA512: d48be70e4972c4dc8a48d4799c55d49add6ba53179c08c9d2bcfa89836eb7c3974872b8defaa9d52d90a0b4f09ed53a0b3b422b508271f14bdfc3cf5e18783a9
+Filename: ./lxqt-openssh-askpass_2.5.0-1_amd64.deb
+Size: 16564
+MD5sum: 6b4262b5e7e42ccd3d3690bef8f9110b
+SHA1: d51c79a7b0d9cfa24533ed0385b32341c891314a
+SHA256: 4d7258c5c4b414ee0cd6fb8d2ba1ac019253ee863ea03dc40b698a1b7c28d6ea
+SHA512: 9a8e0a94aff0ac06dc23b2da504267d22725c927dd4699d6e9f8f81002ee64c6ead6c5771d1104d1e91ae563cc981e1662b6040e95581c80ee1351e4d56def77
 Homepage: https://github.com/lxqt/lxqt-openssh-askpass
 Description: OpenSSH user/password GUI dialog for LXQt
  This module handles openssh security password access for LXQt. The openssh
@@ -53905,23 +53908,24 @@ Description: OpenSSH user/password GUI dialog for LXQt
  desktop environments, and their names are self-descriptive. They are usually
  not launched by hand but automatically, when choosing a LXQt session in the
  Display Manager.
+Commands: lxqt-openssh-askpass
 
 Package: lxqt-panel-l10n
 Architecture: all
-Version: 2.3.2-4
+Version: 2.5.1-1
 Multi-Arch: foreign
 Priority: optional
 Section: localization
 Source: lxqt-panel
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 3475
+Installed-Size: 3673
 Depends: qt6-translations-l10n
-Filename: ./lxqt-panel-l10n_2.3.2-4_all.deb
-Size: 417536
-MD5sum: 4186b2dc375e7c9a345dc136900f8925
-SHA1: 38528360b8e455edfc7ff3ece3f7d4b67ded9556
-SHA256: 750e162068c5fa8ebfb0f325b1a88994646de766bd0756684f6becddad16e6df
-SHA512: b2c60c504c1efaa7e4a31ef4f57305403862a4c06ef8b010db0f9aa4b1e6c8b2982571dc2a13561fa910ef9359305a9a1d8f4fbf3b3ed8da9a62f1eb0b332041
+Filename: ./lxqt-panel-l10n_2.5.1-1_all.deb
+Size: 443456
+MD5sum: 18023ec5736f76dec69b630f9e369b58
+SHA1: 58bdc9ee4cb6884dcdbfe63b09781a3d93db86e6
+SHA256: 999cd52aad81f02b93fcff320254c1d1859e9d13cd27a422bdeef198a43ba6f2
+SHA512: d444d78b0b59d58f600df8f019122d1cacca00438f099f23aeba2e74426313b8dfc66f16c8574bc16b838ed5261bc8936506aa01f420073f60a0a740da98208a
 Homepage: https://github.com/lxqt/lxqt-panel
 Description: Language package for lxqt-panel
  This package contains the localization files required for the LXQt
@@ -53929,28 +53933,28 @@ Description: Language package for lxqt-panel
 
 Package: lxqt-panel
 Architecture: amd64
-Version: 2.3.2-4+b1
+Version: 2.5.1-1
 Priority: optional
 Section: x11
-Source: lxqt-panel (2.3.2-4)
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 3642
-Depends: lxqt-menu-data, lxqt-policykit, lxqt-theme-debian, libasound2t64 (>= 1.0.16), libc6 (>= 2.43), libdbusmenu-lxqt0 (>= 0.4.0~), libkf6solid6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), liblayershellqtinterface6 (>= 6.2.4~), liblxqt-globalkeys-ui2 (>= 2.0.0~), liblxqt-globalkeys2 (>= 2.0.0~), liblxqt2 (>= 2.4.0~), libpulse0 (>= 0.99.1), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.7.2), libqt6xdg4 (>= 4.4.0~), libqt6xml6 (>= 6.6.0), libsensors5 (>= 1:3.5.0), libstatgrab10t64 (>= 0.92.1), libstdc++6 (>= 13.1), libsysstat-qt6-1 (>= 1.1.0), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-composite0, libxcb-damage0, libxcb-image0 (>= 0.2), libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb-xkb1, libxcb1 (>= 1.6), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), libxtst6 (>= 2:1.2.5), qt6-base-private-abi (= 6.11.2)
-Recommends: lxqt-about, lxqt-config, lxqt-notificationd, lxqt-panel-l10n, lxqt-qtplugin, lxqt-runner, lxqt-session, pavucontrol-qt | pavucontrol, qlipper
+Installed-Size: 3691
+Depends: lxqt-menu-data, lxqt-policykit, libasound2t64 (>= 1.0.16), libc6 (>= 2.43), libdbusmenu-lxqt0 (>= 0.4.0~), libkf6solid6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), liblayershellqtinterface6 (>= 6.2.4~), liblxqt-globalkeys-ui2 (>= 2.0.0~), liblxqt-globalkeys2 (>= 2.0.0~), liblxqt2 (>= 2.4.0~), libpulse0 (>= 0.99.1), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.11.2), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.10.2), libqt6widgets6 (>= 6.7.2), libqt6xdg4 (>= 4.4.0~), libqt6xml6 (>= 6.6.0), libsensors5 (>= 1:3.5.0), libstatgrab10t64 (>= 0.92.1), libstdc++6 (>= 13.1), libsysstat-qt6-1 (>= 1.2.0), libwayland-client0 (>= 1.20.0), libx11-6, libxcb-composite0, libxcb-damage0, libxcb-image0 (>= 0.2), libxcb-shape0, libxcb-util1 (>= 0.4.0), libxcb-xkb1, libxcb1 (>= 1.6), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), libxtst6 (>= 2:1.2.6), qt6-base-private-abi (= 6.11.2)
+Recommends: lxqt-about, lxqt-config, lxqt-notificationd, lxqt-panel-l10n, lxqt-qtplugin, lxqt-runner, lxqt-session, lxqt-theme-debian, pavucontrol-qt | pavucontrol, qlipper
 Suggests: lxqt | lxqt-core, qtxdg-tools
 Breaks: lxqt-branding-debian (<< 0.14.0.8)
 Replaces: lxqt-branding-debian (<< 0.14.0.8)
-Filename: ./lxqt-panel_2.3.2-4+b1_amd64.deb
-Size: 897700
-MD5sum: c4e08162177830f4627ba7c2705ecfea
-SHA1: 6410e3d1a92506d4897f1e5d2d5af101e18c270e
-SHA256: d3ed39c58c57bc7bbd2d0054b84c7ff65bb046deea138498602c14d0c614a738
-SHA512: 2eb6ecae032bc04365aa2f98434ad80a04fc0d6de88d26fc911da57aa6115da91d00ce69f20f39cf24134a955d2412a796bd74db7165d80418bf85636e357f80
+Filename: ./lxqt-panel_2.5.1-1_amd64.deb
+Size: 912800
+MD5sum: bc56ed1987e3ce89ffc49d1a0dd79032
+SHA1: c300699a41e8179870c48719579b47efb8823f22
+SHA256: f6e9b27b8d5b274fa28ee185daaa1649895e8755f3f648fa9183ed0cb21470b7
+SHA512: 750b4b31e698b594d28640c7c8e21e4ecf34dc94b72cbd5cd67e4d20bb420755fcfd81405a82dad4194b5d622ed318feef3e751ff9ca4ac2e05754cc0df07e7a
 Homepage: https://github.com/lxqt/lxqt-panel
 Description: LXQt desktop panel
  This package includes the LXQt panel, which serves as the desktop panel
  for the LXQt desktop environment. It provides a user-friendly interface
  and quick access to applications and system functions.
+Commands: lxqt-panel
 
 Package: lxqt-policykit-l10n
 Architecture: all
@@ -54065,20 +54069,20 @@ Description: LXQt system integration plugin for Qt
 
 Package: lxqt-runner-l10n
 Architecture: all
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: localization
 Source: lxqt-runner
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 189
+Installed-Size: 191
 Depends: qt6-translations-l10n
-Filename: ./lxqt-runner-l10n_2.4.0-1_all.deb
-Size: 34976
-MD5sum: 3998938ad64f79c62b6f3d4a1a61a492
-SHA1: 48dfc457261ada2ef619771f3a457ee693ef0156
-SHA256: cc9263ef1196cae8254a34ba65ef2e7852d095f90579b2d95885a871021e8514
-SHA512: 6ea0d3978bc9c27e3d19d8955bf07f8312b3129c0794009ed8aa6358dcbc22e9b35f3e738261a010436d541b886e4d8a700716e959f1f0486fb0f604f302b9d2
+Filename: ./lxqt-runner-l10n_2.5.0-1_all.deb
+Size: 35360
+MD5sum: d049274eb5ae4fd9c4da85a58bdda8a9
+SHA1: b469cf48da5afe333e6741bbc01d257e0a458a21
+SHA256: d4db9cc481b12e64e85547b798a4f2b5f45fb090cbf77c2047e124f0e1cbeee8
+SHA512: 25618e8fd129634902ea764f2ff949b0ab1611da82b95a2a603aecdaf3d7b80e0c87b9af342cc084d93bcaf3a6d4ef5ffae628e860b55e3a967c7302673f8e95
 Homepage: https://github.com/lxqt/lxqt-runner
 Description: Language package for lxqt-runner
  The LXQt runner provides a GUI that comes up on the desktop and allows for
@@ -54088,26 +54092,27 @@ Description: Language package for lxqt-runner
 
 Package: lxqt-runner
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.0-1
 Priority: optional
 Section: x11
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 484
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), liblayershellqtinterface6 (>= 6.6.0~), liblxqt-globalkeys-ui2 (>= 2.0.0~), liblxqt-globalkeys2 (>= 2.0.0~), liblxqt2 (>= 2.4.0~), libmuparser2v5 (>= 2.3.4), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libqt6xdg4 (>= 4.4.0~), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 13.1)
+Installed-Size: 492
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libkf6windowsystem6 (>= 6.0.0), liblayershellqtinterface6 (>= 6.6.1), liblxqt-globalkeys-ui2 (>= 2.0.0~), liblxqt-globalkeys2 (>= 2.0.0~), liblxqt2 (>= 2.4.0~), libmuparser2v5 (>= 2.3.4), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libqt6xdg4 (>= 4.4.0~), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 13.1)
 Recommends: lxqt-policykit, lxqt-qtplugin, lxqt-runner-l10n, lxqt-session
 Suggests: lxqt | lxqt-core
-Filename: ./lxqt-runner_2.4.0-1_amd64.deb
-Size: 219568
-MD5sum: 247e066497335eac14d52430a8e04fd0
-SHA1: 7d8b96bfefa221fabd2bf1c837fd9c426c338465
-SHA256: 03d9efdf23712c5ccff324722275f683e6a8d88def1bea00662eedf5cbe5ed7e
-SHA512: 66bf2e7b1dea9062a47e6775a33028deb4eb28b79a3e67730b42a8a8f971dd53cd3b4ca4c29a0313ec302841f11a8eebb1a8959ddb280e2f62a3975c8177e7c3
+Filename: ./lxqt-runner_2.5.0-1_amd64.deb
+Size: 222836
+MD5sum: 651d2c00dc3d7a65f0f902f1843ab6f8
+SHA1: 40fafd4a1ac53b0ae9891bada2f067c01b7ff14c
+SHA256: 867c4bbaef52fb763175842012274b147c04850f91c06ff73310bb6d13890d61
+SHA512: fcba90eee05f0b974fff70f0a486f39fc9070dfb22046ef7000acc6d128cefb886c08af73bde8a8d580f8964d9e19f3de8d4184050d39fb1ea8d33e89ff1ca77
 Homepage: https://github.com/lxqt/lxqt-runner
 Description: LXQt program launcher
  The LXQt runner provides a GUI that comes up on the desktop and allows for
  launching applications, doing some math or shutting down the system.
  .
  This package contain LXQt runner.
+Commands: lxqt-runner
 
 Package: lxqt-session-l10n
 Architecture: all
@@ -54160,20 +54165,20 @@ Description: session manager component for LXQt
 
 Package: lxqt-sudo-l10n
 Architecture: all
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: localization
 Source: lxqt-sudo
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 187
+Installed-Size: 192
 Depends: qt6-translations-l10n
-Filename: ./lxqt-sudo-l10n_2.4.0-1_all.deb
-Size: 30332
-MD5sum: 8a3a109ac416c2ed790aae4db86b734e
-SHA1: 842dfb6009d4c79f9ef39a5fa7a692cfc4aae665
-SHA256: 4df759971c8fa5b4a7fdde4632a5cd942035a9168e3ffd6514e08423ea3a86e4
-SHA512: e0dafbf40602912332a1ff8173a1ebfbd0040282560ae6c3bcd29e2585defca91c85d28e3aeafc45bce8e8c418750468225f0469439636fbd14dac77f3885a47
+Filename: ./lxqt-sudo-l10n_2.5.0-1_all.deb
+Size: 30832
+MD5sum: c9ae0d4bdb08ed0001dd6d36b34ffbaf
+SHA1: cecbab8ac3914273b2763fb8e842064244f12110
+SHA256: bed8f92d931818f376e164c519b2bafd3a9eb3226f546330f8f885dba81b174a
+SHA512: ab2063ce8fca9d6298b3efccfca6c58676da03b10fe46711b1fdb0efc2dea33caffbc3b45be134927830f8cc49cbb6d79ea396a52bce270d7f777fd2741fc64a
 Homepage: https://github.com/lxqt/lxqt-sudo
 Description: Language package for lxqt-sudo
  The l10n files for lxqt-sudo.
@@ -54182,19 +54187,19 @@ Description: Language package for lxqt-sudo
 
 Package: lxqt-sudo
 Architecture: amd64
-Version: 2.4.0-1
+Version: 2.5.0-1
 Priority: optional
 Section: x11
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 94
-Depends: libc6 (>= 2.34), liblxqt2 (>= 2.4.0~), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 13.1)
-Recommends: lxqt-qtplugin (>= 2.4.0~), lxqt-sudo-l10n
-Filename: ./lxqt-sudo_2.4.0-1_amd64.deb
-Size: 27816
-MD5sum: cc1bccda7673874d781bb3ffe6dd1fbd
-SHA1: 7b0572ade00ffee204721634acde8f5087cd9277
-SHA256: c51df87f29c15c09465962b9c9c99a276977f284ffdf185c4f47467fca188037
-SHA512: a06e5f962221f89b679ce098d1dceab6b300393fc77847301ab905d48746b8aed3adb7b1f45b1750afc21f0ecc0281de408c6163e9f9650e05b483def18d1647
+Installed-Size: 98
+Depends: libc6 (>= 2.34), liblxqt2 (>= 2.4.0~), libqt6core6t64 (>= 6.11.2), libqt6gui6 (>= 6.1.2), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 13.1)
+Recommends: lxqt-qtplugin (>= 2.5.0~), lxqt-sudo-l10n
+Filename: ./lxqt-sudo_2.5.0-1_amd64.deb
+Size: 29188
+MD5sum: aeebb24ba63a9ce78fcda03d69841a67
+SHA1: f1ba37647de69e09359d0dd67b60534faf3a91f6
+SHA256: 7d489165505e430e97a44768995a6b7d5be4e7bf7dffcc3a6b65364fd676da08
+SHA512: 9eb812ffb99d990228a0870c8f56914a914ff83aa5547a1574ba30427c266884f7027bf5b4b20bd3058a801c01e5801334cc05b5ea36de8b0f773cba2613ac51
 Homepage: https://github.com/lxqt/lxqt-sudo
 Description: Graphical Qt frontend for plain sudo
  lxqt-sudo is a graphical Qt frontend for plain sudo(8) (for requesting
@@ -54202,6 +54207,7 @@ Description: Graphical Qt frontend for plain sudo
  process with requested command (and arguments). If sudo requests user's
  password, the GUI password dialog is shown and (after submit) the password is
  provided to sudo.
+Commands: lxdoas, lxqt-sudo, lxsu, lxsudo
 
 Package: lxqt-system-theme
 Architecture: all
@@ -54626,23 +54632,23 @@ Description: lightweight GTK+ window manager for MATE
 
 Package: mariadb-client-core
 Architecture: amd64
-Version: 1:11.8.10+ds-1
+Version: 1:11.8.10+ds-2
 Priority: optional
 Section: database
 Source: mariadb
 Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>
-Installed-Size: 19817
+Installed-Size: 19818
 Provides: virtual-mysql-client-core
-Depends: libmariadb3 (>= 10.5.4), mariadb-common (>= 1:11.8.10+ds-1), libc6 (>= 2.38), libedit2 (>= 2.11-20080614-0), libgcc-s1 (>= 3.0), libncurses6 (>= 6), libssl3t64 (>= 3.0.0), libstdc++6 (>= 4.1.1), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)
+Depends: libmariadb3 (>= 10.5.4), mariadb-common (>= 1:11.8.10+ds-2), libc6 (>= 2.38), libedit2 (>= 2.11-20080614-0), libgcc-s1 (>= 3.0), libncurses6 (>= 6), libssl3t64 (>= 3.0.0), libstdc++6 (>= 4.1.1), libtinfo6 (>= 6), zlib1g (>= 1:1.1.4)
 Conflicts: mysql-client-5.5, mysql-client-5.6, mysql-client-5.7, mysql-client-8.0, virtual-mysql-client-core
-Breaks: mariadb-client-10.0, mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-client-core-5.5, mariadb-server-10.0, mariadb-server-10.1, mariadb-server-core (<< 1:11.8.10+ds-1), mariadb-server-core-10.3, mariadb-server-core-10.4, mariadb-server-core-10.5, mariadb-server-core-10.6, mysql-client-core (<< 9.9~), mysql-client-core-5.5, mysql-client-core-5.6, mysql-client-core-5.7, mysql-client-core-8.0, mysql-cluster-community-client-plugins, mysql-server-core (<< 9.9~), mysql-server-core-5.5, mysql-server-core-5.6, mysql-server-core-5.7, mysql-server-core-8.0, percona-server-server-5.6, percona-server-server-5.7, percona-server-server-8.0, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7, percona-xtradb-cluster-server-8.0
-Replaces: mariadb-client-10.0, mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-client-core-5.5, mariadb-server-10.0, mariadb-server-10.1, mariadb-server-core (<< 1:11.8.10+ds-1), mariadb-server-core-10.3, mariadb-server-core-10.4, mariadb-server-core-10.5, mariadb-server-core-10.6, mysql-client-core (<< 9.9~), mysql-client-core-5.5, mysql-client-core-5.6, mysql-client-core-5.7, mysql-client-core-8.0, mysql-cluster-community-client-plugins, mysql-server-core (<< 9.9~), mysql-server-core-5.5, mysql-server-core-5.6, mysql-server-core-5.7, mysql-server-core-8.0, percona-server-server-5.6, percona-server-server-5.7, percona-server-server-8.0, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7, percona-xtradb-cluster-server-8.0, virtual-mysql-client-core
-Filename: ./mariadb-client-core_1%3a11.8.10+ds-1_amd64.deb
-Size: 997652
-MD5sum: 62803e9f817cdf314e059ba250f26279
-SHA1: d2a7d8b0eec07d13b2772022b0783edd7499a55d
-SHA256: 851eedf5a673e6c0a754a4cceb4c046aaf35646eedfde8b0a1edf59a323e3172
-SHA512: 0529ed240cbd1f5156e48204d73af8991b3bba2592a1432e33d648f06939be2487f20129cb598a80dbb96c955e0a3a308d140eac1d2b2c92e5f97405c9fcc63b
+Breaks: mariadb-client-10.0, mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-client-core-5.5, mariadb-server-10.0, mariadb-server-10.1, mariadb-server-core (<< 1:11.8.10+ds-2), mariadb-server-core-10.3, mariadb-server-core-10.4, mariadb-server-core-10.5, mariadb-server-core-10.6, mysql-client-core (<< 9.9~), mysql-client-core-5.5, mysql-client-core-5.6, mysql-client-core-5.7, mysql-client-core-8.0, mysql-cluster-community-client-plugins, mysql-server-core (<< 9.9~), mysql-server-core-5.5, mysql-server-core-5.6, mysql-server-core-5.7, mysql-server-core-8.0, percona-server-server-5.6, percona-server-server-5.7, percona-server-server-8.0, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7, percona-xtradb-cluster-server-8.0
+Replaces: mariadb-client-10.0, mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-client-core-5.5, mariadb-server-10.0, mariadb-server-10.1, mariadb-server-core (<< 1:11.8.10+ds-2), mariadb-server-core-10.3, mariadb-server-core-10.4, mariadb-server-core-10.5, mariadb-server-core-10.6, mysql-client-core (<< 9.9~), mysql-client-core-5.5, mysql-client-core-5.6, mysql-client-core-5.7, mysql-client-core-8.0, mysql-cluster-community-client-plugins, mysql-server-core (<< 9.9~), mysql-server-core-5.5, mysql-server-core-5.6, mysql-server-core-5.7, mysql-server-core-8.0, percona-server-server-5.6, percona-server-server-5.7, percona-server-server-8.0, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7, percona-xtradb-cluster-server-8.0, virtual-mysql-client-core
+Filename: ./mariadb-client-core_1%3a11.8.10+ds-2_amd64.deb
+Size: 997988
+MD5sum: 09cb9be071233cd670bead50b416ceef
+SHA1: e29bca216f3e12087b4ac01e8b45cda20c2548d8
+SHA256: ebaebb6d561d80a2762be669f441f260d21bffca9e78d484839e944a5921d24a
+SHA512: 2feee8203229b519af7ee0817aa77cd7017c5ad62733d3a5a0606dcf17d05f2ef3af5337a2255ddc759236679bc852e3694661236548addf44722604d72d50ba
 Homepage: https://mariadb.org/
 Description: MariaDB database core client binaries
  MariaDB is a fast, stable and true multi-user, multi-threaded SQL database
@@ -54655,24 +54661,24 @@ Commands: mariadb, mariadb-check, mariadb-migrate-config-file, my_print_defaults
 
 Package: mariadb-client
 Architecture: amd64
-Version: 1:11.8.10+ds-1
+Version: 1:11.8.10+ds-2
 Priority: optional
 Section: database
 Source: mariadb
 Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>
-Installed-Size: 64340
+Installed-Size: 64341
 Provides: virtual-mysql-client
-Depends: debianutils (>= 1.6), mariadb-client-core (>= 1:11.8.10+ds-1), perl:any, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpcre2-posix3 (>= 10.47), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), zlib1g (>= 1:1.2.0)
+Depends: debianutils (>= 1.6), mariadb-client-core (>= 1:11.8.10+ds-2), perl:any, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpcre2-posix3 (>= 10.47), libssl3t64 (>= 3.0.0), libstdc++6 (>= 14), zlib1g (>= 1:1.2.0)
 Suggests: libdbd-mariadb-perl | libdbd-mysql-perl, libdbi-perl, libterm-readkey-perl
 Conflicts: mysql-client-core-5.5, mysql-client-core-5.6, mysql-client-core-5.7, mysql-client-core-8.0, mytop, virtual-mysql-client
-Breaks: mariadb-client-10.0, mariadb-client-10.1, mariadb-client-10.2, mariadb-client-10.3, mariadb-client-10.4, mariadb-client-10.5, mariadb-client-10.6, mariadb-client-5.5, mariadb-client-compat (<< 1:11.8.10+ds-1), mariadb-client-core (<< 1:11.8.10+ds-1), mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-server (<< 1:11.8.10+ds-1), mariadb-server-10.0, mariadb-server-10.1, mariadb-server-10.2, mariadb-server-10.3, mariadb-server-10.4, mariadb-server-10.5 (<< 1:10.11), mariadb-server-10.6, mysql-client-5.5, mysql-client-5.6, mysql-client-5.7, mysql-client-8.0, mysql-client-core (<< 9.9~), mysql-server-5.5, mysql-server-5.7, mysql-server-core (<< 9.9~), mysql-server-core-8.0, percona-server-server-5.6, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7
-Replaces: mariadb-client-10.0, mariadb-client-10.1, mariadb-client-10.2, mariadb-client-10.3, mariadb-client-10.4, mariadb-client-10.5, mariadb-client-10.6, mariadb-client-5.5, mariadb-client-compat (<< 1:11.8.10+ds-1), mariadb-client-core (<< 1:11.8.10+ds-1), mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-server (<< 1:11.8.10+ds-1), mariadb-server-10.0, mariadb-server-10.1, mariadb-server-10.2, mariadb-server-10.3, mariadb-server-10.4, mariadb-server-10.5 (<< 1:10.11), mariadb-server-10.6, mysql-client-5.5, mysql-client-5.6, mysql-client-5.7, mysql-client-8.0, mysql-client-core (<< 9.9~), mysql-server-5.5, mysql-server-5.7, mysql-server-core (<< 9.9~), mysql-server-core-8.0, mytop, percona-server-server-5.6, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7, virtual-mysql-client
-Filename: ./mariadb-client_1%3a11.8.10+ds-1_amd64.deb
-Size: 3154420
-MD5sum: 4f29cb1a119afd5fab51f17554c17ce0
-SHA1: bf469fcf8dab3792c5caab3e3e03096a0c7ca460
-SHA256: bc18cd9bdbba66dec65011ccb9aaf588755f43cfb476ba5c9e44ff6b0144a603
-SHA512: db46a060b6bd696a279921d2c290c3324ab06aeab74d719454e829c09f8a76f63211e8f7ad2896ee52c2e1a75747a46c8cfdf056a04e1d448bcbc42fa32a3747
+Breaks: mariadb-client-10.0, mariadb-client-10.1, mariadb-client-10.2, mariadb-client-10.3, mariadb-client-10.4, mariadb-client-10.5, mariadb-client-10.6, mariadb-client-5.5, mariadb-client-compat (<< 1:11.8.10+ds-2), mariadb-client-core (<< 1:11.8.10+ds-2), mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-server (<< 1:11.8.10+ds-2), mariadb-server-10.0, mariadb-server-10.1, mariadb-server-10.2, mariadb-server-10.3, mariadb-server-10.4, mariadb-server-10.5 (<< 1:10.11), mariadb-server-10.6, mysql-client-5.5, mysql-client-5.6, mysql-client-5.7, mysql-client-8.0, mysql-client-core (<< 9.9~), mysql-server-5.5, mysql-server-5.7, mysql-server-core (<< 9.9~), mysql-server-core-8.0, percona-server-server-5.6, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7
+Replaces: mariadb-client-10.0, mariadb-client-10.1, mariadb-client-10.2, mariadb-client-10.3, mariadb-client-10.4, mariadb-client-10.5, mariadb-client-10.6, mariadb-client-5.5, mariadb-client-compat (<< 1:11.8.10+ds-2), mariadb-client-core (<< 1:11.8.10+ds-2), mariadb-client-core-10.0, mariadb-client-core-10.1, mariadb-client-core-10.2, mariadb-client-core-10.3, mariadb-client-core-10.4, mariadb-client-core-10.5, mariadb-client-core-10.6, mariadb-server (<< 1:11.8.10+ds-2), mariadb-server-10.0, mariadb-server-10.1, mariadb-server-10.2, mariadb-server-10.3, mariadb-server-10.4, mariadb-server-10.5 (<< 1:10.11), mariadb-server-10.6, mysql-client-5.5, mysql-client-5.6, mysql-client-5.7, mysql-client-8.0, mysql-client-core (<< 9.9~), mysql-server-5.5, mysql-server-5.7, mysql-server-core (<< 9.9~), mysql-server-core-8.0, mytop, percona-server-server-5.6, percona-xtradb-cluster-server-5.6, percona-xtradb-cluster-server-5.7, virtual-mysql-client
+Filename: ./mariadb-client_1%3a11.8.10+ds-2_amd64.deb
+Size: 3157640
+MD5sum: 137a16dd53a643913b7fdfadeb257038
+SHA1: b4a9edb2596320be1d11d608cdbf22cdb8179006
+SHA256: 5bed0f89a8df6a135aeb59891e2ac7517c103e9d742537cd7748fe2136b64ad6
+SHA512: 3c93193a38daf5f8187b9a729833b733cdee13dfbda02c9d25382a7d8178b487d45fc4c26807933fafb7e4eb145ba48e7b9a8c1591f57293d1a50f7021475e04
 Homepage: https://mariadb.org/
 Description: MariaDB database client binaries
  MariaDB is a fast, stable and true multi-user, multi-threaded SQL database
@@ -54686,20 +54692,20 @@ Commands: innotop, mariadb-access, mariadb-admin, mariadb-analyze, mariadb-binlo
 
 Package: mariadb-common
 Architecture: all
-Version: 1:11.8.10+ds-1
+Version: 1:11.8.10+ds-2
 Multi-Arch: foreign
 Priority: optional
 Section: database
 Source: mariadb
 Maintainer: Debian MySQL Maintainers <pkg-mysql-maint@lists.alioth.debian.org>
-Installed-Size: 66
+Installed-Size: 67
 Depends: mysql-common (>= 5.6.25)
-Filename: ./mariadb-common_1%3a11.8.10+ds-1_all.deb
-Size: 25228
-MD5sum: c3fde721960faa0bd895d33c74c54353
-SHA1: 05adca7467753944bcac48fc7a26215879a07706
-SHA256: 17ed19ca53e04c20ae334bc0399b39f333fcc09eb79b0810cba62fd4058271c1
-SHA512: 686625700e2543a494caf0d75caad7f6f43c8d134b64c0a239da023922953092ca4c1bf10568345c690bbe0cbeef0d05419e1f12dc6cfb267b4232b142eb0cf7
+Filename: ./mariadb-common_1%3a11.8.10+ds-2_all.deb
+Size: 25524
+MD5sum: 93fa8723898ff0503d431c72a063cd9e
+SHA1: a93837ce6a5fe3871f296aab32f8cca3356f3758
+SHA256: b7756dee792910542d0867497c719940d473f448ab723b0fe43c8c1b870c48d8
+SHA512: 0f52cf4e6386779f2b2311c7771bf4237647337563f8ebac4aa5ddf33e20d1dd372bd87b457094406a1ec66367d65b87e8c0d1e5d9926488234fb3919754756f
 Homepage: https://mariadb.org/
 Description: MariaDB database common files (/etc/mysql/mariadb.conf.d/)
  MariaDB is a fast, stable and true multi-user, multi-threaded SQL database
@@ -60464,7 +60470,7 @@ Description: Run-time type checker for Python
 
 Package: python3-typing-extensions
 Architecture: all
-Version: 4.16.0-5
+Version: 4.16.0-6
 Multi-Arch: foreign
 Priority: optional
 Section: python
@@ -60472,13 +60478,13 @@ Source: python-typing-extensions
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
 Installed-Size: 540
 Depends: python3:any
-Suggests: python-typing-extensions-doc (= 4.16.0-5)
-Filename: ./python3-typing-extensions_4.16.0-5_all.deb
-Size: 95200
-MD5sum: a0d20777c60b68a2058c967f02359bee
-SHA1: b02298624857b1019846211d9a1697d3b066e975
-SHA256: 8c2d6b5c174b030ff4fb666eacff5907692961a760a00ce704d59e015c0e52a3
-SHA512: d7ebdcdeda5674c300e40c1c2c4a6a4018932ce54fb2dc10a1ea62355648b7a5992e48e8cb50114f8cc83f70fd00737b2d2e9c1e913063b939b11afbb49585b4
+Suggests: python-typing-extensions-doc (= 4.16.0-6)
+Filename: ./python3-typing-extensions_4.16.0-6_all.deb
+Size: 95316
+MD5sum: 1e2537579e55f9260b32b125b09b1e04
+SHA1: 3c82b1f3a36aa8c864049417175fa11f3959079d
+SHA256: 66c03639f9b856524c58ff2dae03cfddd45c3fd58aabf822e7c37cd306170c4e
+SHA512: ae0661e075e9901105b743415662071c845e677fca9314a395f66f6c3b94ae2339d6d49fa44bb1b619b8ed1fdcfb000265d2a1616d3744529fc03840a16c805f
 Homepage: https://typing-extensions.readthedocs.io/en/latest/
 Description: Backported and Experimental Type Hints for Python (Python3 version)
  The "typing_extensions" module serves two related purposes:
@@ -63201,27 +63207,27 @@ Description: Qt 5 GTK+ 3 platform theme
 
 Package: qt5-image-formats-plugins
 Architecture: amd64
-Version: 5.15.19-2
+Version: 5.15.19-3
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtimageformats-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 208
+Installed-Size: 186
 Pre-Depends: dpkg (>= 1.15.6~)
-Depends: libc6 (>= 2.14), libmng2 (>= 2.0.2), libqt5core5t64 (>= 5.15.19+dfsg~), libqt5gui5t64 (>= 5.15.19+dfsg~) | libqt5gui5-gles (>= 5.15.19+dfsg~), libstdc++6 (>= 5), libtiff6 (>= 4.0.3), libwebp7 (>= 1.5.0), libwebpdemux2 (>= 1.5.0), libwebpmux3 (>= 1.5.0)
-Filename: ./qt5-image-formats-plugins_5.15.19-2_amd64.deb
-Size: 46220
-MD5sum: bbc07e609068a1c6307d4f1b22cce300
-SHA1: d0e00fcb93d324644ae0f34d386ae51db12f470a
-SHA256: e12422dec0c28ef957fa8e641ff9d27a5fff0be6985d664dd29ad9d91e1492a9
-SHA512: 5707ecc7ef218e86cfc8e9946031ea760eac66a3e9d252f4952906b7773ab814da29612117f6b628b88e5ed7aedbbde12f3473a14f8151a49b36537c082bf676
+Depends: libc6 (>= 2.14), libqt5core5t64 (>= 5.15.19+dfsg~), libqt5gui5t64 (>= 5.15.19+dfsg~) | libqt5gui5-gles (>= 5.15.19+dfsg~), libstdc++6 (>= 5), libtiff6 (>= 4.0.3), libwebp7 (>= 1.6.0), libwebpdemux2 (>= 1.6.0), libwebpmux3 (>= 1.6.0)
+Filename: ./qt5-image-formats-plugins_5.15.19-3_amd64.deb
+Size: 43440
+MD5sum: 0ab68f752259ca0b98b1a9fdf6e935e3
+SHA1: 690aa4d62092720dfa338744730b85b7833ffe40
+SHA256: 688003d9042b2419fe60a3d9316d8b8df5395e589172ad8e1f56175753f54b3a
+SHA512: 19851c9780598da58cde4df577b04497180eefcd44f3b62fba37eaf69cab2373ae2006ab220a3d30e405b440f5383a40f3b59f0e32330c09394fe47828530b53
 Homepage: https://doc.qt.io/qt-5/qtimageformats-index.html
 Description: Qt 5 Image Formats module
  Qt is a cross-platform C++ application framework. Qt's primary feature
  is its rich set of widgets that provide standard GUI functionality.
  .
- This package contains plugins for adding support for ICNS, MNG, TGA, TIFF,
+ This package contains plugins for adding support for ICNS, TGA, TIFF,
  WBMP and WEBP image formats.
 
 Package: qt5ct
@@ -63614,21 +63620,21 @@ Description: Lightweight Qt terminal emulator
 
 Package: qtermwidget-data
 Architecture: all
-Version: 2.4.0-1
+Version: 2.5.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: libs
 Source: qtermwidget
 Maintainer: LXQt Packaging Team <team+lxqt@tracker.debian.org>
-Installed-Size: 248
+Installed-Size: 263
 Conflicts: qtermwidget5-data
 Replaces: qtermwidget5-data
-Filename: ./qtermwidget-data_2.4.0-1_all.deb
-Size: 44084
-MD5sum: b885fdf6dd713f04ad8de238f205b258
-SHA1: a55d3933a145d69627018cb61c6bbe745a89800d
-SHA256: 599725c41b26fc2c7f28b2a5f0c9a90bfe88799b8a505fd2cd5ec80d0cf9ec71
-SHA512: 052b5341604842203560ba4f34bb4a5ba436889205105510558d1ee3840002c66f669738c1e612c4c88558c9468bd5448495b38f1c856a45d6d88ff7d2ff56ab
+Filename: ./qtermwidget-data_2.5.0-1_all.deb
+Size: 46848
+MD5sum: 745bda368bdecbfdb86048ca6fb865fa
+SHA1: 3cf678201ac39c49866eff2718ce202d1ba97268
+SHA256: 9031114dc234741d7590eb07ef5b9680a863092162d2e909b06c5da1aa433926
+SHA512: adc0e00a9355d9636a975229c7bf552060bb24840af715f0f8bf57001d383bdd1e972e2778388ba98e8b2a3a0661ca35ed805cd028a2ea7408d2955a306180ac
 Homepage: https://github.com/lxqt/qtermwidget
 Description: Terminal emulator widget for Qt 6 (data files)
  QTermWidget is a Unicode-enabled, embeddable Qt widget that can be used as
@@ -74747,20 +74753,21 @@ Description: architecture independent files for Zsh
 
 Package: zsh
 Architecture: amd64
-Version: 5.9.2-2
+Version: 5.9.2-2+b1
 Priority: optional
 Section: shells
+Source: zsh (5.9.2-2)
 Maintainer: Debian Zsh Maintainers <pkg-zsh-devel@lists.alioth.debian.org>
-Installed-Size: 2570
+Installed-Size: 2615
 Depends: zsh-common (= 5.9.2-2), libc6 (>= 2.38), libcap2 (>= 1:2.10), libtinfo6 (>= 6), debianutils (>= 5.3-1~)
-Recommends: libgdbm6t64 (>= 1.16), libncursesw6 (>= 6), libpcre2-8-0 (>= 10.47)
+Recommends: libc6 (>= 2.44), libgdbm6t64 (>= 1.16), libncursesw6 (>= 6), libpcre2-8-0 (>= 10.47)
 Suggests: zsh-doc
-Filename: ./zsh_5.9.2-2_amd64.deb
-Size: 966492
-MD5sum: 0ed0248feb58982f38ad8031fc281e11
-SHA1: ef72aa833e0fb41a67a4e912cd3f89c92609b5fe
-SHA256: 6ee2b3a73ed8a32ad808c7b8fc568c4413608579625cc91d79e125327edce11d
-SHA512: d3e7831745713ab460b987f1b6f60699c79ab07f71eaa044d72728aee8901825032abf95ba72b5e5bd74a688d26b311f75f30e29590361774d9c9f173cdf184a
+Filename: ./zsh_5.9.2-2+b1_amd64.deb
+Size: 966292
+MD5sum: 49246acc7f4a8b6fd5ed42509d552295
+SHA1: 1051e803c89fd797121f71ad845ebfbd81b0387b
+SHA256: 9700dd127f50990e610880091d40cb1bf33d0d2610da1efbffc800a75c6a4f8e
+SHA512: 67c9b1f6d5bf8a7b733f01f6b06abbffb3d208e042311896c6b2a9743a7726e5c98e89f7afc7d6dd502104d2600b2fa526dd00b1ebcf735acfd90ca1a5f153b8
 Homepage: https://www.zsh.org/
 Description: shell with lots of features
  Zsh is a UNIX command interpreter (shell) usable as an
