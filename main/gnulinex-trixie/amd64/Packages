@@ -12904,20 +12904,20 @@ Commands: gwenview, gwenview_importer
 
 Package: heif-gdk-pixbuf
 Architecture: amd64
-Version: 1.23.7-2+b1
+Version: 1.23.7-2+b2
 Multi-Arch: same
 Priority: optional
 Section: graphics
 Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 44
-Depends: libheif1 (= 1.23.7-2+b1), libc6 (>= 2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.12.0)
-Filename: ./heif-gdk-pixbuf_1.23.7-2+b1_amd64.deb
-Size: 13880
-MD5sum: baa5c8e94d5d2e0a2df35910da958da7
-SHA1: 851db3b7e1bf516f8f44aaa936cb2d2f207006d7
-SHA256: e081b3b1cea6a8e4c5f74dae82a75c510d73459b6f6ab891ebeff01a5d67aa53
-SHA512: 9eff45523174ab757ce8cdbdf24b92cc481c031adbec0c64faeb8010e005848637d48afb13c22a89941397409dbe324793ee4b2344f4ae3619e973181bbeeb9a
+Depends: libheif1 (= 1.23.7-2+b2), libc6 (>= 2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.12.0)
+Filename: ./heif-gdk-pixbuf_1.23.7-2+b2_amd64.deb
+Size: 13872
+MD5sum: bf9efcd434fec1fe22579147cce153dd
+SHA1: 7a41883a786a3964dcecb91ba7b80c8fd1611f45
+SHA256: becfdee25f061f4002a754bdbba8806587fc15347f78c9ea4bb4606865557252
+SHA512: 1b354db29181fcf245435b24684951d26aa489fb024ef98cf9f7365fc9d473d25cf29ce5aef60c49e14613bd61331896d062e6554aee43d2622f0be4979e04ba
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - gdk-pixbuf loader
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -12935,20 +12935,20 @@ Description: HEIF and AVIF file format decoder and encoder - gdk-pixbuf loader
 
 Package: heif-thumbnailer
 Architecture: amd64
-Version: 1.23.7-2+b1
+Version: 1.23.7-2+b2
 Multi-Arch: foreign
 Priority: optional
 Section: graphics
 Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 69
-Depends: libheif1 (= 1.23.7-2+b1), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 13.1)
-Filename: ./heif-thumbnailer_1.23.7-2+b1_amd64.deb
-Size: 23472
-MD5sum: e1b281468d9a38f374c288fb63806059
-SHA1: 32bdce7e0b6d2baa9d3fd1f6b7c599f012d625d2
-SHA256: 91eafffd0b9845db42d7e214a68ab69166f408c47b499a80e5ce1c72b0336f14
-SHA512: a11cb425e60e1632dc7d33815ca4041c5461e551119d453038af3047e7e9e1346a416841874784696a208bd23743870a0de2bbea2cc4872e91259e141325be1b
+Depends: libheif1 (= 1.23.7-2+b2), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 13.1)
+Filename: ./heif-thumbnailer_1.23.7-2+b2_amd64.deb
+Size: 23476
+MD5sum: 7be0ea12f9343c6e30c1e6f79781b4ec
+SHA1: dd252202cc16fe2dd4fa364f51f864ffcd3851f1
+SHA256: 931684d909973dc0f1109107e58ef2744a866726ed6de7478eaeaa86eb5e1a1e
+SHA512: eaf5123c64f8d6e5dd50664807fc7c1bf1a02cb9cd8f190858fd43dc09773c4e940385b0349599f6024def068c8a21d14e94434ce340f6c8843824f295964fe9
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - thumbnailer
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -13579,7 +13579,7 @@ Description: IIO sensors to D-Bus proxy
 
 Package: im-config
 Architecture: all
-Version: 1.1
+Version: 1.2
 Multi-Arch: foreign
 Priority: optional
 Section: utils
@@ -13589,12 +13589,12 @@ Provides: im-switch
 Depends: gettext-base
 Recommends: x11-common, zenity | kdialog | kde-baseapps-bin (<< 4:16.08.3-2~) | whiptail
 Conflicts: im-switch
-Filename: ./im-config_1.1_all.deb
-Size: 28928
-MD5sum: 9c19c9d3e98bb224cf285d5fe61303f5
-SHA1: 8aa3de374fa4de988ea155c480c38fc242c70dc3
-SHA256: be4c1489f08839b37c2871754161b81884ee6aca2c935e929e802e6c96ae3838
-SHA512: 46e09232f266d900d30271dd3293bf72159f483ad28db2d54f308a3a7d55c6a6bdd50cc97da8c84c2d6997ceb78d473ec36e9695f3d8449c65a533390cd5af31
+Filename: ./im-config_1.2_all.deb
+Size: 29220
+MD5sum: 937d7c487bdbce9011bec45a8502015f
+SHA1: c24f911ddeb2fbd461de5bddcb970f8775b9a7a6
+SHA256: 1c1dfd01372a6a319cc283a82cb692a2a68f76322e5b63a7efc1d927a2885791
+SHA512: 1eee7e4d1b2be91c7fd423047a1c08dcae5548b15f1e5d784ae562af1cfa0e433f82c6dc344b3ca8386f374c662ecffd52097c3a168e01217afe8d6caddfa47a
 Homepage: https://salsa.debian.org/input-method-team/im-config
 Description: Input method configuration framework
  For older X11 based GUI desktop environments, this im-config package provides
@@ -25228,20 +25228,20 @@ Description: OpenType text shaping engine (shared library)
 
 Package: libheif-plugin-aomenc
 Architecture: amd64
-Version: 1.23.7-2+b1
+Version: 1.23.7-2+b2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 91
-Depends: libheif1 (= 1.23.7-2+b1), libaom3 (>= 3.2.0), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
-Filename: ./libheif-plugin-aomenc_1.23.7-2+b1_amd64.deb
-Size: 32924
-MD5sum: c5b75f8df0e009779f754200c906a0cf
-SHA1: 8219fd6330fb6f3f09fab136c01495d319174d98
-SHA256: f641d68bfd9e6ff0303426da981f5a3134330de54c6b3f51ff2c424c3b68f5d8
-SHA512: d908f3406a562baf440b61ee785713ccfe127ec9ceb33fd08d005028ab1fa9721d3a651055c1e642c388cb44e8ffde584847714838996ec040dfdf53add2bf08
+Depends: libheif1 (= 1.23.7-2+b2), libaom3 (>= 3.2.0), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Filename: ./libheif-plugin-aomenc_1.23.7-2+b2_amd64.deb
+Size: 32820
+MD5sum: 80a6676b57118c73215a29af66895921
+SHA1: a9a1b5c94a5a74710b9a5931b3416a4dab2cf71e
+SHA256: 59147016195d3fc07a4af59f0fa844365c1199a14ea354404c56a2fcd4039784
+SHA512: d659ed248ae7d0d46b3a013c9b7a47b3edb7bf2baa77dc259b09c2b2e0b0dc0ae7bd072b08a5ea3c6880435596e2b560494d2eb5611ae93293435a9d650a1ea7
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - aomenc plugin
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -25260,20 +25260,20 @@ Description: HEIF and AVIF file format decoder and encoder - aomenc plugin
 
 Package: libheif-plugin-dav1d
 Architecture: amd64
-Version: 1.23.7-2+b1
+Version: 1.23.7-2+b2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 63
-Depends: libheif1 (= 1.23.7-2+b1), libc6 (>= 2.14), libdav1d7 (>= 0.1.0), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
-Filename: ./libheif-plugin-dav1d_1.23.7-2+b1_amd64.deb
+Depends: libheif1 (= 1.23.7-2+b2), libc6 (>= 2.14), libdav1d7 (>= 0.1.0), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Filename: ./libheif-plugin-dav1d_1.23.7-2+b2_amd64.deb
 Size: 23168
-MD5sum: 4bd1d7d84dc00bf2ff933b6a4c5a75e9
-SHA1: b2abfdaf28fe934366e61458b682f492cfbc23d9
-SHA256: f640eba20a86593fd5cdb197ae54ceb545dcf209d8b15ff2a89949e0057599c3
-SHA512: 102ca5e4c76b2e08faef4b3de8c6f6c56c7b57beef1238b339f69275efa26ec5fb92e19dcc3cc7fe5f18901d93ecceec9f605132de998ca233a1f3537f1e9b94
+MD5sum: d0ac10e1ea8fcfe0918ecde943d3ca91
+SHA1: 9581cdb894ad0e377bc7e1539cf79a56429ba1ac
+SHA256: ee8e36d643929ddcc842b85bc9308eb8195d621cddad403a8af7888dec6792e8
+SHA512: 8ff69974c45d33fbed579237f39a4721ed101fc69e7179be7a98612dfb2cf7b66c9499cf0b646d4661d88fe96c6c82a04d637c71f42e92d0c4cbf802d00acbf1
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - dav1d plugin
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -25292,20 +25292,20 @@ Description: HEIF and AVIF file format decoder and encoder - dav1d plugin
 
 Package: libheif-plugin-j2kdec
 Architecture: amd64
-Version: 1.23.7-2+b1
+Version: 1.23.7-2+b2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 71
-Depends: libheif1 (= 1.23.7-2+b1), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libopenjp2-7 (>= 2.0.0), libstdc++6 (>= 13)
-Filename: ./libheif-plugin-j2kdec_1.23.7-2+b1_amd64.deb
-Size: 24072
-MD5sum: 5619232d1e978e3987fa0958e035a0a8
-SHA1: 7092ef11d08d0594f5397742a08d39f8de0e07a9
-SHA256: 2d545fa029ab588c7d63c75c07056f04969ad13141b536e50b2221bca84b8f6a
-SHA512: 48d6b9835a399d23421cc2644a57a22247df144d1fa742e967c8f671da160a1b6e3403f08f842f02e2f31b4125c3a666997a39da24991d7ef9ecc87fa2922aa3
+Depends: libheif1 (= 1.23.7-2+b2), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libopenjp2-7 (>= 2.0.0), libstdc++6 (>= 13)
+Filename: ./libheif-plugin-j2kdec_1.23.7-2+b2_amd64.deb
+Size: 24080
+MD5sum: 948b55614af06a41024f5b64ae068650
+SHA1: 436f064917081c84a6f29c361a3c8555279c3121
+SHA256: be09f143e77c70f773a063f8b176f6836155f4ff010207978aa64a4fce325765
+SHA512: 1f3dc0de9b361eeb0c2ac5ce0d416ce3e92c20fd055c04fe25f3b8162c6bc5c9830afa7a1eb0471043d24bb7afc12445707a04048e4c2b9637ff2e447d7adad5
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - j2kdec plugin
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -25325,20 +25325,20 @@ Description: HEIF and AVIF file format decoder and encoder - j2kdec plugin
 
 Package: libheif-plugin-libde265
 Architecture: amd64
-Version: 1.23.7-2+b1
+Version: 1.23.7-2+b2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 59
-Depends: libheif1 (= 1.23.7-2+b1), libc6 (>= 2.14), libde265-0 (>= 1.1.1), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
-Filename: ./libheif-plugin-libde265_1.23.7-2+b1_amd64.deb
-Size: 20820
-MD5sum: 156cf799daa8a6a3f9d40931e5f49732
-SHA1: 80e527debca8e6d1dc383aa7f8375aacc8ac961b
-SHA256: bce14c7f98c31e18bd2136d31d201e7657595cff89adcaf2e6b73bbf6466a4a1
-SHA512: bc71d751c9df16c63f659bea556c05beca9f04451f7e7a9df868ad3202485f29286dd87e8374f03a12b6ba3f67aa62eb2d602c4e8fee8e35b173eb0bea4a5b11
+Depends: libheif1 (= 1.23.7-2+b2), libc6 (>= 2.14), libde265-0 (>= 1.1.1), libgcc-s1 (>= 3.0), libstdc++6 (>= 13)
+Filename: ./libheif-plugin-libde265_1.23.7-2+b2_amd64.deb
+Size: 20812
+MD5sum: 215fa79f89aba64ab114b8efac37ced4
+SHA1: c85c231f856a9f3e69f1bc09efd6b2818b313d87
+SHA256: ade1ff9235a2090e50cc89cad427ea0146e6753ff2e1828e87fac32a0fade77d
+SHA512: 9504970ea9ec43c2fcecda7c6e528290d850b28c30023dd97cd2e0ae58beb46d3c56e75698d5035eecbc133f7d53c800f7d2c2bfb3c95089054d4aea45c88e94
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - libde265 plugin
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -25358,20 +25358,20 @@ Description: HEIF and AVIF file format decoder and encoder - libde265 plugin
 
 Package: libheif-plugin-x265
 Architecture: amd64
-Version: 1.23.7-2+b1
+Version: 1.23.7-2+b2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 79
-Depends: libheif1 (= 1.23.7-2+b1), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13), libx265-217 (>= 4.3)
-Filename: ./libheif-plugin-x265_1.23.7-2+b1_amd64.deb
-Size: 29156
-MD5sum: 89a5eec157ecd51803f6ae480fa19d7c
-SHA1: 13b055304cda0472b511137d104ccf04b0173b55
-SHA256: 52fc7a5fd7c9d450913e5abd45b196f0e9d3927ddba16114deddd2fab7cf273b
-SHA512: 3a8b4e8c71cb08078fc951cedd950b36287e5f3847b4fa63cda8e56399db480b3bfe48f11cead0340244dec34c160685889145a0bf2430b401916822e66d2932
+Depends: libheif1 (= 1.23.7-2+b2), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13), libx265-224 (>= 4.4)
+Filename: ./libheif-plugin-x265_1.23.7-2+b2_amd64.deb
+Size: 29172
+MD5sum: ddb585b1fa43d5d5e2af1b47e93444ea
+SHA1: e76c565d825cf44533ef6ccb1818e04c2e21fdca
+SHA256: b175eece52c57470cf7d972c67e0e621fd551df8787c9226d1dff9e9a07fdefe
+SHA512: ee85e4747b1636e953128ead2620210edcb3346cbc012c640b8e8d8bed7e2d62aede7bcf410cc04ab8c215cfea22e484233b6991941d1451aab4ae3d934db279
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - x265 plugin
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -25390,22 +25390,22 @@ Description: HEIF and AVIF file format decoder and encoder - x265 plugin
 
 Package: libheif1
 Architecture: amd64
-Version: 1.23.7-2+b1
+Version: 1.23.7-2+b2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libheif (1.23.7-2)
 Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Installed-Size: 2902
-Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsharpyuv0 (>= 1.6.0), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4), libheif-plugin-libde265 (= 1.23.7-2+b1), libheif-plugin-dav1d (= 1.23.7-2+b1) | libheif-plugin-aomdec (= 1.23.7-2+b1)
-Recommends: libheif-plugin-x265 (= 1.23.7-2+b1), libheif-plugin-aomenc (= 1.23.7-2+b1)
-Suggests: libheif-plugin-ffmpegdec (= 1.23.7-2+b1), libheif-plugin-jpegdec (= 1.23.7-2+b1), libheif-plugin-jpegenc (= 1.23.7-2+b1), libheif-plugin-j2kdec (= 1.23.7-2+b1), libheif-plugin-j2kenc (= 1.23.7-2+b1), libheif-plugin-kvazaar (= 1.23.7-2+b1), libheif-plugin-rav1e (= 1.23.7-2+b1), libheif-plugin-svtenc (= 1.23.7-2+b1)
-Filename: ./libheif1_1.23.7-2+b1_amd64.deb
+Depends: libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libsharpyuv0 (>= 1.6.0), libstdc++6 (>= 13.1), zlib1g (>= 1:1.1.4), libheif-plugin-libde265 (= 1.23.7-2+b2), libheif-plugin-dav1d (= 1.23.7-2+b2) | libheif-plugin-aomdec (= 1.23.7-2+b2)
+Recommends: libheif-plugin-x265 (= 1.23.7-2+b2), libheif-plugin-aomenc (= 1.23.7-2+b2)
+Suggests: libheif-plugin-ffmpegdec (= 1.23.7-2+b2), libheif-plugin-jpegdec (= 1.23.7-2+b2), libheif-plugin-jpegenc (= 1.23.7-2+b2), libheif-plugin-j2kdec (= 1.23.7-2+b2), libheif-plugin-j2kenc (= 1.23.7-2+b2), libheif-plugin-kvazaar (= 1.23.7-2+b2), libheif-plugin-rav1e (= 1.23.7-2+b2), libheif-plugin-svtenc (= 1.23.7-2+b2)
+Filename: ./libheif1_1.23.7-2+b2_amd64.deb
 Size: 903024
-MD5sum: ce42ed2a54da73d52ddb9d3cdca47f98
-SHA1: 969cabdef34ac633c62e8906c09ed9fb00e59b74
-SHA256: 0e7a8b07552214ce6a7d9180c17a9c0edbfa89e1b931759a8631a4d8d677bfb0
-SHA512: cfc899550e0d6655fabcb78e1427390586f2b4fd1f2f058308af019aae47a8f67dfb103f50479a76d3f91a1f0500f4dc16d42f0253db32550d57dc93c3d228e3
+MD5sum: f1af5e0b1b884ffe452517840cc3c114
+SHA1: fd0572c4d4fdb9908ae3cdbe61bb6db688545eb9
+SHA256: e091e35cdacbb97a8218f04fb88d69b5b0e723c395e6ad971527a14e666133c4
+SHA512: ec9892428d9142f9bda5d65bb44b0277a5cc319359a21dc6ec09dddcaaa7299a6550065199c0e6b8cc82f451462482df939332f2d6158cbaa8e841c5d5f13870
 Homepage: http://www.libheif.org
 Description: HEIF and AVIF file format decoder and encoder - shared library
  libheif is an ISO/IEC 23008-12:2017 HEIF and AVIF (AV1 Image File Format) file
@@ -71878,22 +71878,22 @@ Description: Graphical tools for certain user account management tasks
 
 Package: vim-common
 Architecture: all
-Version: 2:9.2.0858-1
+Version: 2:9.2.1479-2
 Multi-Arch: foreign
 Priority: important
 Section: editors
 Source: vim
 Maintainer: Debian Vim Maintainers <team+vim@tracker.debian.org>
-Installed-Size: 2242
+Installed-Size: 2244
 Recommends: xxd, vim | vim-gtk3 | vim-motif | vim-nox | vim-tiny
 Breaks: vim-runtime (<< 2:9.0.1658-1~)
 Replaces: vim-runtime (<< 2:9.0.1658-1~)
-Filename: ./vim-common_2%3a9.2.0858-1_all.deb
-Size: 485096
-MD5sum: f3133c4e6715fd6f7af6811f4b3dda5d
-SHA1: 5e552af36913d2fdaa784ad7f59b7f93589439a5
-SHA256: c21aad77632ef790d2352f1c38e688069980bbd530034248dd5e1158da9c9fe3
-SHA512: c98e02e371771a9db8605270a720213f8480bbe8ca2fb2a6dc0a0960c60164b292a424e28ff470f45dbafb535006081b65f01679a2a2509c3208640b4e0e9513
+Filename: ./vim-common_2%3a9.2.1479-2_all.deb
+Size: 486908
+MD5sum: c3190a555bb77d1467ac5037a310afc3
+SHA1: cec56d578ee0fced11727f82c5376af8fac2c723
+SHA256: 1fa3ebd006b39a2d159e9ff4ee85b9f0bb096762ce9487c592a091f49a18ef26
+SHA512: 7cc1e8c2dd6a35dc5a6607399e5f0be72fe820b325315c404a36ff26517ad8e94b5a2f913cd5e613afdc298c5887c0cf939b6056da0385ba728c23d488c382d1
 Homepage: https://www.vim.org/
 Description: Vi IMproved - Common files
  Vim is an almost compatible version of the UNIX editor Vi.
@@ -71904,22 +71904,22 @@ Description: Vi IMproved - Common files
 
 Package: vim-runtime
 Architecture: all
-Version: 2:9.2.0858-1
+Version: 2:9.2.1479-2
 Multi-Arch: foreign
 Priority: optional
 Section: editors
 Source: vim
 Maintainer: Debian Vim Maintainers <team+vim@tracker.debian.org>
-Installed-Size: 38849
+Installed-Size: 39480
 Recommends: vim | vim-gtk3 | vim-motif | vim-nox | vim-tiny
-Breaks: vim-tiny (<< 2:9.2.0858-1)
+Breaks: vim-tiny (<< 2:9.2.1479-2)
 Enhances: vim-tiny
-Filename: ./vim-runtime_2%3a9.2.0858-1_all.deb
-Size: 7157864
-MD5sum: 5cd523222254112cd9d18fb2b8b55d31
-SHA1: 6082df800b7fcc278a3af028d27987126aa04e7b
-SHA256: 1421e29be1730c7aebd055b52d22d86b0305785d155006a9a30e156558774e77
-SHA512: 69adb4eb753e189df98339d036e920f3b6aec89e72188e71cff6679f960945322e235a0c807a9f8b88cbde439fcaa3a30f2a309c8a42be803c6536165eaccd55
+Filename: ./vim-runtime_2%3a9.2.1479-2_all.deb
+Size: 7334004
+MD5sum: 473a0a6d8df20bd0ce8066b02b42f3f8
+SHA1: 120030d57e7af067dcee71402333ad81ac470844
+SHA256: 3749b8d3b9617f3dfefdf6809dce15e90fa94e3921c9fc63be9e72571e19ed20
+SHA512: f6b9848040cf4f8cac9cfc1469de5086942c55ca3bc635f906f8bb3782844a293729ef086ea0aad3c953a450633bef4eb4a345a6f63ad49757879606e3d70c58
 Homepage: https://www.vim.org/
 Description: Vi IMproved - Runtime files
  Vim is an almost compatible version of the UNIX editor Vi.
@@ -71932,21 +71932,21 @@ Description: Vi IMproved - Runtime files
 
 Package: vim-tiny
 Architecture: amd64
-Version: 2:9.2.0858-1+b1
+Version: 2:9.2.1479-2
 Priority: important
 Section: editors
-Source: vim (2:9.2.0858-1)
+Source: vim
 Maintainer: Debian Vim Maintainers <team+vim@tracker.debian.org>
-Installed-Size: 1916
+Installed-Size: 1931
 Provides: editor
-Depends: vim-common (= 2:9.2.0858-1), libacl1 (>= 2.2.23), libc6 (>= 2.38), libselinux1 (>= 3.1~), libtinfo6 (>= 6)
+Depends: vim-common (= 2:9.2.1479-2), libacl1 (>= 2.2.23), libc6 (>= 2.38), libselinux1 (>= 3.1~), libtinfo6 (>= 6)
 Suggests: indent
-Filename: ./vim-tiny_2%3a9.2.0858-1+b1_amd64.deb
-Size: 804648
-MD5sum: cb15e4d83ad23007c36e9d8457436b03
-SHA1: a630aa296b4f8a893f3e93f2645cfcc0b7a7c1f8
-SHA256: 143018526343e3b4acca0cd9978e221f49aed3447ca37575196f521fdb9ab10e
-SHA512: dc42316d6c693cad63d0d291f938e190cccdd915a84fb235d2b7642243e7c6437169fd35ff21b13f748c0569b415276c8fa16c9e832925c2c4b582924c80aec6
+Filename: ./vim-tiny_2%3a9.2.1479-2_amd64.deb
+Size: 810640
+MD5sum: 6558d567f082a887a6f4e61f4cc5c595
+SHA1: 35086a6dfcf2ba9980338433759562e127837c8b
+SHA256: c97e2c4c261a7a77bc1dbe4eaa7d2a6f2decd634e73261816aa4839fbcd93ff1
+SHA512: 842d907a7698ff74c40cd4362793ec85847f463b781f92142a30a0582adbca4022c7301e78a70bb21932b187c220c09344a4e20056efa44908a13e5b3d9535f5
 Homepage: https://www.vim.org/
 Description: Vi IMproved - enhanced vi editor - compact version
  Vim is an almost compatible version of the UNIX editor Vi.
@@ -71960,21 +71960,20 @@ Description: Vi IMproved - enhanced vi editor - compact version
 
 Package: vim
 Architecture: amd64
-Version: 2:9.2.0858-1+b1
+Version: 2:9.2.1479-2
 Priority: optional
 Section: editors
-Source: vim (2:9.2.0858-1)
 Maintainer: Debian Vim Maintainers <team+vim@tracker.debian.org>
-Installed-Size: 4321
+Installed-Size: 4419
 Provides: editor
-Depends: vim-common (= 2:9.2.0858-1), vim-runtime (= 2:9.2.0858-1), libacl1 (>= 2.2.23), libc6 (>= 2.38), libgpm2 (>= 1.20.7), libselinux1 (>= 3.1~), libsodium26 (>= 1.0.14), libtinfo6 (>= 6)
+Depends: vim-common (= 2:9.2.1479-2), vim-runtime (= 2:9.2.1479-2), libacl1 (>= 2.2.23), libc6 (>= 2.38), libgpm2 (>= 1.20.7), libpixman-1-0 (>= 0.25.2), libselinux1 (>= 3.1~), libsodium26 (>= 1.0.14), libtinfo6 (>= 6)
 Suggests: ctags, vim-doc, vim-scripts
-Filename: ./vim_2%3a9.2.0858-1+b1_amd64.deb
-Size: 1853200
-MD5sum: a289c0bfe43438772b342be35511a802
-SHA1: e90814baae77188a1eb989e6805d05e4e1083cc3
-SHA256: 3b6553808d46e84edff83971fa4037e119f457c23958a44878199ced31a17755
-SHA512: 49a8fe54455b4acae72e78d6129cbe303ae7ecd6a4af6f93542da9c91aa840beb0638bd54b9bd18c1766b8743a8a736eac884c9611e82177a6956bf460791931
+Filename: ./vim_2%3a9.2.1479-2_amd64.deb
+Size: 1890944
+MD5sum: a93a1246c807f25ce0414567d56dc30e
+SHA1: 77f8f0b065d680df41f2d2e48760b602c5c8c1bb
+SHA256: ce46a4f2dd6c30d3f6cdc215f52e3ef06204d83d5e8d95203e64157235b1cb97
+SHA512: 2cbee0a1f0a647b77ac6f9b94ee4cbadb2dd1583616faaf8f6936c15a855987c2b58308ab72e962329c05ecea5c43eedb7040cbb0abbc0798069bb0db85b81f7
 Homepage: https://www.vim.org/
 Description: Vi IMproved - enhanced vi editor
  Vim is an almost compatible version of the UNIX editor Vi.
