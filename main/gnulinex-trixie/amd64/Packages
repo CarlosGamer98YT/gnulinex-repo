@@ -1722,21 +1722,21 @@ Description: configuration applets for the Cinnamon desktop
 
 Package: cinnamon-core
 Architecture: amd64
-Version: 6.6.1
+Version: 6.8.0
 Priority: optional
 Section: metapackages
 Source: cinnamon-desktop-environment
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
 Installed-Size: 13
-Depends: cinnamon (>= 6.6), cinnamon-control-center (>= 6.6), cinnamon-screensaver (>= 6.6), cinnamon-session (>= 6.6), cinnamon-settings-daemon (>= 6.6), desktop-base, gnome-terminal | x-terminal-emulator, slick-greeter | lightdm | x-display-manager, muffin (>= 6.6), nemo (>= 6.6), xserver-xorg, dconf-gsettings-backend | gsettings-backend
-Recommends: alsa-utils, anacron, cinnamon-l10n (>= 6.6), gstreamer1.0-plugins-good, gvfs-fuse, sudo
+Depends: cinnamon (>= 6.8), cinnamon-control-center (>= 6.8), cinnamon-screensaver (>= 6.8), cinnamon-session (>= 6.8), cinnamon-settings-daemon (>= 6.8), desktop-base, gnome-terminal | x-terminal-emulator, slick-greeter | lightdm | x-display-manager, muffin (>= 6.8), nemo (>= 6.8), xserver-xorg, dconf-gsettings-backend | gsettings-backend
+Recommends: alsa-utils, anacron, cinnamon-l10n (>= 6.8), gstreamer1.0-plugins-good, gvfs-fuse, sudo
 Suggests: cinnamon-desktop-environment
-Filename: ./cinnamon-core_6.6.1_amd64.deb
-Size: 3440
-MD5sum: 97526f6ad5438a848675015469cf0835
-SHA1: 63b24a8e9401e7a7b1e4d7cdcd8970f3abcd0d65
-SHA256: cd7cb897a7b123d1203ddd4d1ac674f43e36ff0daf6a3456b3b16f5934035b66
-SHA512: d69c40c55f3c1d87b583283d39cb9f588938e2ffe8d6d921c3adf708edbf01a65005683cf26c7688a23e195cec84101e53ea0e036d5f3e67a0501d5bb6469b4c
+Filename: ./cinnamon-core_6.8.0_amd64.deb
+Size: 3560
+MD5sum: 884c1ecbff1054196e98c8b7cbf7c028
+SHA1: c12210eb838f52f599b0a35f3bc93517d8c7fb66
+SHA256: 4f17e33a3c07d16cb9b78aaa4745e1599b34b3607a0928d23c95dd5243fa9506
+SHA512: 112c6a0a5092e8a47151ffb99d186741bf3a965ad5016c38aff76c26c2ef056797cd0f4e14f4e14cfed3322d2154affea4ccb77a182e7d92e1761459b83d49f6
 Homepage: https://projects.linuxmint.com/cinnamon/
 Description: Cinnamon desktop environment - essential components
  These are the core components of Cinnamon, a desktop environment which
@@ -1769,20 +1769,20 @@ Description: Common files for Cinnamon desktop apps
 
 Package: cinnamon-desktop-environment
 Architecture: amd64
-Version: 6.6.1
+Version: 6.8.0
 Priority: optional
 Section: metapackages
 Maintainer: Debian Cinnamon Team <debian-cinnamon@lists.debian.org>
 Installed-Size: 10
-Depends: atril | papers | pdf-viewer, cinnamon-core (>= 6.6.1), eog | loupe, fonts-liberation, gedit | gnome-text-editor, gnome-calculator | galculator, gnome-screenshot, xdg-user-dirs-gtk
-Recommends: blueman, brasero | k3b, cups, deja-dup | backintime-qt, firefox-esr | firefox | chromium | gnome-www-browser, fonts-noto-core, gdebi, gnome-characters, gnome-disk-utility, gnome-font-viewer, gnome-games, gnome-logs, gnome-snapshot, gnome-software, gnome-sound-recorder, gnome-system-monitor, gnote, gstreamer1.0-libav, gstreamer1.0-plugins-ugly, hexchat | zoitechat, libreoffice-calc, libreoffice-gnome, libreoffice-impress, libreoffice-writer, mate-themes, orca, pidgin, remmina | gnome-connections, rhythmbox, rhythmbox-plugin-cdrecorder, rhythmbox-plugins, seahorse, shotwell, simple-scan, sound-juicer, sound-theme-freedesktop, synaptic, system-config-printer, thunderbird | evolution | geary | mail-reader, totem | vlc | mpv | mplayer-gui | smplayer | showtime, transmission-gtk | deluge | qbittorrent, x11vnc | x2goserver | xrdp, yelp, zenity
+Depends: atril | papers | pdf-viewer, cinnamon-core (>= 6.8.0), eog | loupe, fonts-liberation, gedit | gnome-text-editor, gnome-calculator | galculator, xdg-user-dirs-gtk
+Recommends: blueman, brasero | k3b, cups, deja-dup | backintime-qt, firefox-esr | firefox | chromium | gnome-www-browser, fonts-noto-core, gdebi, gnome-characters, gnome-disk-utility, gnome-font-viewer, gnome-games, gnome-logs, gnome-snapshot, gnome-software, gnome-sound-recorder, gnome-system-monitor, gnote, gstreamer1.0-libav, gstreamer1.0-plugins-ugly, libreoffice-calc, libreoffice-gnome, libreoffice-impress, libreoffice-writer, mate-themes, orca, pidgin, remmina | gnome-connections, rhythmbox, rhythmbox-plugin-cdrecorder, rhythmbox-plugins, seahorse, shotwell, simple-scan, sound-juicer, sound-theme-freedesktop, synaptic, system-config-printer, thunderbird | evolution | geary | mail-reader, totem | vlc | mpv | smplayer | showtime, transmission-gtk | deluge | qbittorrent, x11vnc | x2goserver | xrdp, yelp, zoitechat
 Suggests: gedit-plugins, gimp, inkscape, low-memory-monitor
-Filename: ./cinnamon-desktop-environment_6.6.1_amd64.deb
-Size: 3696
-MD5sum: 2a746fa36328ec0b5906393e0031d3bd
-SHA1: 8b3ebf803dc95d61bd9be4ff8457dafa0b44d717
-SHA256: 35750edf03d4c8eed64c7f80558141f7158ae16860713969e305ae1149d8163a
-SHA512: 4a12fa0bb882533f5e62bc2091f9b37ef8b09ee92126d1936cd41698ab71e38f52df8a424b02d2380fe052680a3061bfa68db83e0fe38e1ae5d3f4fd2aa75ee6
+Filename: ./cinnamon-desktop-environment_6.8.0_amd64.deb
+Size: 3796
+MD5sum: 461462ac9fb295874324ea95af16706a
+SHA1: 5ed026a3f7098ff1dcf9ee70f48aaa24a3cf9758
+SHA256: bbfa8960e32ac86da04e9fb9d2abffb00c7ae220b2e612a060b21df34fe387de
+SHA512: e1e1d7b35c7ddb138241095eb82f69b48b922a9dbbb9410c8ffd068e2e5a4ee6f245f82d7af32ff68ab42b9f523c400aeb7562a76e87b456e33257e4f7cb4654
 Homepage: https://projects.linuxmint.com/cinnamon/
 Description: Cinnamon desktop environment - full desktop with extra components
  These are the extended components of Cinnamon, a desktop environment which
@@ -38106,25 +38106,25 @@ Description: tool for generating and solving Sudoku puzzles (library)
 
 Package: libqt5core5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-9
+Version: 5.15.19+dfsg-12
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 6350
-Provides: libqt5core5a (= 5.15.19+dfsg-9), qtbase-abi-5-15-19
-Depends: shared-mime-info, libc6 (>= 2.35), libdouble-conversion3 (>= 2.0.0), libgcc-s1 (>= 3.4), libglib2.0-0t64 (>= 2.22.0), libicu78 (>= 78.1-1~), libpcre2-16-0 (>= 10.47), libstdc++6 (>= 14), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.1.4)
+Installed-Size: 6354
+Provides: libqt5core5a (= 5.15.19+dfsg-12), qtbase-abi-5-15-19
+Depends: shared-mime-info, libc6 (>= 2.35), libdouble-conversion3 (>= 2.0.0), libgcc-s1 (>= 3.4), libglib2.0-0t64 (>= 2.22.0), libicu78 (>= 78.1-1~), libpcre2-16-0 (>= 10.47), libstdc++6 (>= 14), libzstd1 (>= 1.5.4), zlib1g (>= 1:1.1.4)
 Recommends: qttranslations5-l10n
 Suggests: libthai0
-Breaks: libqt5core5a (<< 5.15.19+dfsg-9)
+Breaks: libqt5core5a (<< 5.15.19+dfsg-12)
 Replaces: libqt5core5a
-Filename: ./libqt5core5t64_5.15.19+dfsg-9_amd64.deb
-Size: 1972700
-MD5sum: 1ba3155bfc074808d119dc21cc729d54
-SHA1: a57abb37a41ed1c56c941173d294bc5f8d59dfc1
-SHA256: 1943a231cc4d8c754a558ea3060cdc3619e9805a69e339621571891396b3c004
-SHA512: 263ca998ef1ebb28f2d5cc223ca20404e490b40289e00e0aacfd9c26537600c3fc7bbf894978f67ba2b743e6863480d02d308658cde7bcf759f69e7b634fc7c5
+Filename: ./libqt5core5t64_5.15.19+dfsg-12_amd64.deb
+Size: 1979168
+MD5sum: 78069755232b0ac850d959b1a3b898e7
+SHA1: b1b2d677635f79a616b221d283c6d1d40f063662
+SHA256: 786a0d9a141efdf46d3ae395179b8a0f823d0ef8a57738345724f9cc2ea1bd37
+SHA512: df2be41027e1f6dd9c9416d35dad265ef7bcb32ad2ad81598fc52a122f5138068d50891389a2e67a624d2a15ed07116f76edbbf5a76fe976c8e200a7e15b10e8
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 core module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38134,23 +38134,23 @@ Description: Qt 5 core module
 
 Package: libqt5dbus5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-9
+Version: 5.15.19+dfsg-12
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 766
-Provides: libqt5dbus5 (= 5.15.19+dfsg-9)
+Provides: libqt5dbus5 (= 5.15.19+dfsg-12)
 Depends: libc6 (>= 2.14), libdbus-1-3 (>= 1.10), libqt5core5t64 (>= 5.15.1), libstdc++6 (>= 5), qtbase-abi-5-15-19
-Breaks: libqt5dbus5 (<< 5.15.19+dfsg-9)
+Breaks: libqt5dbus5 (<< 5.15.19+dfsg-12)
 Replaces: libqt5dbus5
-Filename: ./libqt5dbus5t64_5.15.19+dfsg-9_amd64.deb
-Size: 217416
-MD5sum: 52fe37bb324e40ee2ed755abed0d15bb
-SHA1: 22061f3b9ae9b4d17457a67ec1935cff8b1a021e
-SHA256: 9e7aefc79b8ff828276f7b169540675ba096b92abf08c168929f23417a754dcd
-SHA512: 2c8100988b7a603b1b666f466c614e5282ac11bc14b059e55b189ba7339277114a83d8b48e31f67b3c34681e1e961396c59ff73ac1e5fb1ed71334a241148653
+Filename: ./libqt5dbus5t64_5.15.19+dfsg-12_amd64.deb
+Size: 218284
+MD5sum: 09b96e3c70c14b84da244557c5527dd4
+SHA1: 1417dac1820655c4239ef2c17c37a865f5cca40b
+SHA256: 893d89ba663c28f21d6761dd790974df1f9d08554732bd60d6716e5101a896c8
+SHA512: 592d16de6c16100d82275cd16b6c5f79e1fe0905287c6f7bfcf60456c57b7e7103d7cd41cbe295bd176f0823f6fc345dfce4c51c01f2f8cc477bea5b0fd4f169
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 D-Bus module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38165,26 +38165,26 @@ Description: Qt 5 D-Bus module
 
 Package: libqt5gui5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-9
+Version: 5.15.19+dfsg-12
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 13255
-Provides: libqt5gui5 (= 5.15.19+dfsg-9)
+Provides: libqt5gui5 (= 5.15.19+dfsg-12)
 Depends: fontconfig, libc6 (>= 2.43), libdrm2 (>= 2.4.62), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.6), libgbm1 (>= 8.1~0), libgcc-s1 (>= 3.4), libgl1, libglib2.0-0t64 (>= 2.12.0), libharfbuzz0b (>= 1.6.0), libice6 (>= 1:1.0.0), libinput10 (>= 0.15.0), libjpeg62-turbo (>= 1.3.1), libmd4c0 (>= 0.2.7), libmtdev1t64 (>= 1.0.8), libpng16-16t64 (>= 1.6.46), libqt5core5t64 (>= 5.15.15), libqt5dbus5t64 (>= 5.14.1), libqt5network5t64 (>= 5.0.2), libsm6 (>= 2:1.2.6), libstdc++6 (>= 11), libudev1 (>= 183), libx11-6, libx11-xcb1, libxcb-glx0, libxcb-icccm4 (>= 0.4.2), libxcb-image0 (>= 0.2.1), libxcb-keysyms1 (>= 0.4.1), libxcb-randr0 (>= 1.3), libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0 (>= 1.10), libxcb-sync1, libxcb-xfixes0, libxcb-xinerama0, libxcb-xinput0 (>= 1.17.0), libxcb-xkb1, libxcb1 (>= 1.8), libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0), libxrender1 (>= 1:0.9.13), qtbase-abi-5-15-19, zlib1g (>= 1:1.1.4)
 Recommends: libqt5svg5, qt5-gtk-platformtheme, qtwayland5
 Suggests: qgnomeplatform-qt5, qt5-image-formats-plugins
 Conflicts: libqt5gui5-gles
-Breaks: libqt5gui5 (<< 5.15.19+dfsg-9)
+Breaks: libqt5gui5 (<< 5.15.19+dfsg-12)
 Replaces: libqt5gui5
-Filename: ./libqt5gui5t64_5.15.19+dfsg-9_amd64.deb
-Size: 3653892
-MD5sum: 313d78100efddb2349e36ccab914bc7e
-SHA1: b7210a62cc8aff2d297307b9be1ebb41790b4a3e
-SHA256: f57a7318d177f0b505bc7c2b4a8de0cbde9a10746195202ac6c3c324a1a24f9a
-SHA512: 652916b36276c8da5daa5c03d768dbba57800be614b11ce81a0dfae8aab03d0a63881200ab600bec88b01d07ef698846e8a1daff6d668b582b9bb71aaac80084
+Filename: ./libqt5gui5t64_5.15.19+dfsg-12_amd64.deb
+Size: 3657076
+MD5sum: 0492bcc7ca4c5002388b93f76f692908
+SHA1: 0db2fbfea6c446f329e638e140a9a6832c6b3d2a
+SHA256: fe40c27d7712181f95659a42ef0093a1323a3c23d5f8ba81dfac27a5ec1f5e63
+SHA512: 9469611421ba897625d77d5bbefb309fd0eb11ab5ed24f937a551782e830a212d92ac92113eae5c4ac126d9e2b3130bc669891df09a787c1d1d64337840edcbc
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 GUI module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38194,23 +38194,23 @@ Description: Qt 5 GUI module
 
 Package: libqt5network5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-9
+Version: 5.15.19+dfsg-12
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 2555
-Provides: libqt5network5 (= 5.15.19+dfsg-9)
+Provides: libqt5network5 (= 5.15.19+dfsg-12)
 Depends: libssl3t64, libc6 (>= 2.38), libgssapi-krb5-2 (>= 1.17), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libstdc++6 (>= 11), qtbase-abi-5-15-19, zlib1g (>= 1:1.1.4)
-Breaks: libqt5network5 (<< 5.15.19+dfsg-9)
+Breaks: libqt5network5 (<< 5.15.19+dfsg-12)
 Replaces: libqt5network5
-Filename: ./libqt5network5t64_5.15.19+dfsg-9_amd64.deb
-Size: 703396
-MD5sum: cbd7abd95e369ac0e9d11c872cd0849c
-SHA1: a20125cc7a9ac872b975d6fd24de2c034fe90e7c
-SHA256: b8b00535ff905553518e705e91f2e82baedcd8afad35dbba32d5914d464ae25c
-SHA512: 080d7beef3eb7a95a525a3214c9ca8f06327a30ee0b92a406ba96d9f54b0188c861b252b3e5024929a7fb419da26c818a4cded02f97e1062df47d53cd630faed
+Filename: ./libqt5network5t64_5.15.19+dfsg-12_amd64.deb
+Size: 704012
+MD5sum: 65a4b452a68d369a60944dcf38307c45
+SHA1: 2bd57bfb07473e44204a1a22a38c82d484ef3513
+SHA256: c73a77e8d54a050a97a5ac7a1e33c74f637dabd74730a283bddf162fc86503f2
+SHA512: c6ae8b434b21fedaa116f937e321aa7a02149cf58a3bb37cfb206df069f3fb382526e66bd4015d64e1937b7b2d7226819100272aa8e4eadf60dc03dafc3506f4
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 network module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38221,24 +38221,24 @@ Description: Qt 5 network module
 
 Package: libqt5printsupport5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-9
+Version: 5.15.19+dfsg-12
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 742
-Provides: libqt5printsupport5 (= 5.15.19+dfsg-9)
+Provides: libqt5printsupport5 (= 5.15.19+dfsg-12)
 Depends: libc6 (>= 2.14), libcups2t64 (>= 1.4.0), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libqt5widgets5t64 (>= 5.2.0), libstdc++6 (>= 5), qtbase-abi-5-15-19
 Recommends: libcups2
-Breaks: libqt5printsupport5 (<< 5.15.19+dfsg-9)
+Breaks: libqt5printsupport5 (<< 5.15.19+dfsg-12)
 Replaces: libqt5printsupport5
-Filename: ./libqt5printsupport5t64_5.15.19+dfsg-9_amd64.deb
-Size: 204256
-MD5sum: 2fc72dce3b64bbd538c95294e3c0d9a2
-SHA1: a4f50a70c5476694eaef7aaa2e084ce8474ae782
-SHA256: 021bb3afce2382c85b7ba28ef1ae71c9194e5431ec0e2565faa53e8a18bbb9c6
-SHA512: 3fdd6aef9ddcdd88d84eed39e7d33509c8c57a010be7df786e067f65b14fa372aa4249eafe8445318cb4cd40b437684c107cfdca2bcbdf9c978a2100d3c16d6d
+Filename: ./libqt5printsupport5t64_5.15.19+dfsg-12_amd64.deb
+Size: 205388
+MD5sum: 85eaf68d45e6ac0175b80b5d39ec8e17
+SHA1: 9d7ab0cb480438d3557a54c38f66a601f05c9153
+SHA256: 552996d9bdda295d94d32d37e31030e42cd95f17e1508a5dd1dda5765cb11a23
+SHA512: 9a534eee5eb82743a7c68e81e2abb01f09ef9e1559e2fbc9f3cfce626b728019c8365f6cd123ad4131e21f384fe47290ce2803fab696f15f3018d8cab050e2ff
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 print support module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38494,23 +38494,23 @@ Description: QtWayland compositor library
 
 Package: libqt5widgets5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-9
+Version: 5.15.19+dfsg-12
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 7702
-Provides: libqt5widgets5 (= 5.15.19+dfsg-9)
+Provides: libqt5widgets5 (= 5.15.19+dfsg-12)
 Depends: libc6 (>= 2.29), libqt5core5t64 (>= 5.15.1), libqt5gui5t64 (>= 5.15.1) | libqt5gui5-gles (>= 5.15.1), libstdc++6 (>= 11), qtbase-abi-5-15-19
-Breaks: libqt5widgets5 (<< 5.15.19+dfsg-9)
+Breaks: libqt5widgets5 (<< 5.15.19+dfsg-12)
 Replaces: libqt5widgets5
-Filename: ./libqt5widgets5t64_5.15.19+dfsg-9_amd64.deb
-Size: 2504308
-MD5sum: e17ad96327db7aeaa6aa01c7bd3dc708
-SHA1: fe153c0e6a104289ffa89589d9c76dbdf25b0880
-SHA256: 4bbace244886a1af86854325dad2ebf2acb29277fa788814865486c1e8b0829c
-SHA512: 3430743ba445207127615abca2e11a5c49a8f94a0e1327052ebf35fce193d633023fc14748a4df18ca87357edbcd197a6a1a639dcf02c17d3012978000a1b48e
+Filename: ./libqt5widgets5t64_5.15.19+dfsg-12_amd64.deb
+Size: 2497872
+MD5sum: 95fb4f44b266a7a65092c3480d5d5641
+SHA1: 424e3a9c6e257b107091c2157b8aa1b8569d1d03
+SHA256: 71a836859830d57fc4a39faf3d33aa5e287bc4868f1715d9ed536e99701b7cc7
+SHA512: 9ff51e59f7e508222533b9aaab585349d93dfb0a8b91823adb8422ac4e0177d946314de2c334352c7679c7ad6f593704650604203ed28a57bd5af3db003de356
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 widgets module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -38520,23 +38520,23 @@ Description: Qt 5 widgets module
 
 Package: libqt5xml5t64
 Architecture: amd64
-Version: 5.15.19+dfsg-9
+Version: 5.15.19+dfsg-12
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
-Installed-Size: 461
-Provides: libqt5xml5 (= 5.15.19+dfsg-9)
+Installed-Size: 453
+Provides: libqt5xml5 (= 5.15.19+dfsg-12)
 Depends: libc6 (>= 2.14), libqt5core5t64 (>= 5.15.1), libstdc++6 (>= 11), qtbase-abi-5-15-19
-Breaks: libqt5xml5 (<< 5.15.19+dfsg-9)
+Breaks: libqt5xml5 (<< 5.15.19+dfsg-12)
 Replaces: libqt5xml5
-Filename: ./libqt5xml5t64_5.15.19+dfsg-9_amd64.deb
-Size: 126508
-MD5sum: 0419e629e0740cbb2400413464895aa4
-SHA1: 3e9b6881dd18029382105d1324ea5d1964ac714f
-SHA256: 2231bd3c85aec2264ad4e29e506e796ecec58b6d4a830fa363f09f7e76f53285
-SHA512: 62be416933eb85e96f6807fdd56d6626d2c85f1d92c66f059959f9fea7737be621430653d443cd22f08a002e0dce781614934d2193eccd8d5fb6aaa4b405d65f
+Filename: ./libqt5xml5t64_5.15.19+dfsg-12_amd64.deb
+Size: 124224
+MD5sum: c57d2eb0d156fe82752189766621c335
+SHA1: bc3b00f885669e45f5c781e2e6ffb8db77d33190
+SHA256: b371b0432b5c079e13c3f2207de0be8a6dccf4aecc0a216adfff2d6732557587
+SHA512: 0426f970bc925e3a7005fa9125ef2ec71189638d01ccbc214c5e7c548856512e96ab4f586c32e07a1e1d8a341fdbd796f29d8a5ca9dfb1d80b082e1c61066fe1
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 XML module
  Qt is a cross-platform C++ application framework. Qt's primary feature
@@ -63188,7 +63188,7 @@ Commands: kvantummanager, kvantumpreview
 
 Package: qt5-gtk-platformtheme
 Architecture: amd64
-Version: 5.15.19+dfsg-9
+Version: 5.15.19+dfsg-12
 Multi-Arch: same
 Priority: optional
 Section: libs
@@ -63196,12 +63196,12 @@ Source: qtbase-opensource-src
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 479
 Depends: libc6 (>= 2.14), libglib2.0-0t64 (>= 2.34.0), libgtk-3-0t64 (>= 3.9.10), libpango-1.0-0 (>= 1.14.0), libqt5core5t64 (>= 5.15.1), libqt5dbus5t64 (>= 5.14.1), libqt5gui5t64 (>= 5.14.1) | libqt5gui5-gles (>= 5.14.1), libstdc++6 (>= 5), libx11-6, qtbase-abi-5-15-19
-Filename: ./qt5-gtk-platformtheme_5.15.19+dfsg-9_amd64.deb
-Size: 126644
-MD5sum: 454e154ffe13a7cf6394f7963c8bf410
-SHA1: 9835ff902a53a6f4bfea9371de5e5a1847405990
-SHA256: 1e48d5f0bd784321b7a733ebf2b522b33b4809ce491c6379ada6d450842f7e72
-SHA512: ac2138c8dc4c3feeed9f8ca0c3af3cde5703a867711e64f78ef556f78f4bc4136a1626f6600da17a4fa564eb5ab794e4cf2ae97a8d972a68af8f76b3e927c8a7
+Filename: ./qt5-gtk-platformtheme_5.15.19+dfsg-12_amd64.deb
+Size: 127548
+MD5sum: 16c24339a618d698f0bda3e2a7c8e470
+SHA1: fa8da123d2925cfbfda3958c73802039e0e63ae8
+SHA256: 85e0834fe441a2408221b68eeacc7e3377dbe71d8e2b6610626a8b604f733e28
+SHA512: 461a790a061010de970dfd3352dbf8faa4ee29dca24e88145a6acc1f0c50877091cd19f13cd207676cf6e2e1fee32d4fbdf86aa28ea8f36b39b1d745d4534bd2
 Homepage: https://www.qt.io/developers/
 Description: Qt 5 GTK+ 3 platform theme
  Qt is a cross-platform C++ application framework. Qt's primary feature
