@@ -59042,8 +59042,8 @@ Description: tools for internationalizing Python applications - Python 3.x
 
 Package: python3-bcrypt
 Architecture: amd64
-Version: 5.0.0-9
-Static-Built-Using: rust-base64 (= 0.22.1-3), rust-bcrypt (= 0.19.2-1), rust-bcrypt-pbkdf (= 0.11.0-1), rust-getrandom (= 0.4.2-3), rust-subtle (= 2.6.1-1)
+Version: 5.0.0-10
+Static-Built-Using: rust-base64 (= 0.23.1-4), rust-bcrypt (= 0.19.2-1), rust-bcrypt-pbkdf (= 0.11.0-1), rust-getrandom (= 0.4.2-3), rust-subtle (= 2.6.1-1)
 Priority: optional
 Section: python
 Source: python-bcrypt
@@ -59051,12 +59051,12 @@ Maintainer: Debian Python Team <team+python@tracker.debian.org>
 Installed-Size: 955
 Depends: python3 (<< 3.16), python3 (>= 3.14~), python3:any, libc6 (>= 2.34), libgcc-s1 (>= 4.2)
 Breaks: python3-passlib (<< 1.9.3-1~)
-Filename: ./python3-bcrypt_5.0.0-9_amd64.deb
-Size: 200004
-MD5sum: 8be5f91cb60d21bd2c2b986c6e7194ee
-SHA1: 464c1a9f9b3833e879087c921b2a5e85d0bd26f5
-SHA256: e84107a412c1c31fd0d1c0e45ccbb087504902ca2a1a6c9cd355ea8f5269f015
-SHA512: a7516d042be9ae90159b96700d69ae830bb09aa8e8713fea97e8136d8eac0b45a27305c0597b355f8431f48c2903635d1a6e4999026217440cf8e7e2b5457cb4
+Filename: ./python3-bcrypt_5.0.0-10_amd64.deb
+Size: 198544
+MD5sum: e5820e3feccabd9440d0f49c85e2db94
+SHA1: 083ad1ee2ef4f7ca359b47492fc6899559a9a6e0
+SHA256: 0bfa0c894a65560f2d09773bd6faf7fefa900543aeef3d2bfa72ddc631a28ac0
+SHA512: 70c43337d878bbd8a076d0c3f9dcf5e3b44db5975fbd172ab6a4ac6ccb932c8609a8ed6bedf68877c47b56bc0630bbd99ae49840bc044fe98cff0083dc47fbee
 Homepage: https://github.com/pyca/bcrypt
 Description: password hashing library for Python 3
  bcrypt is a Python module which provides a password hashing method based on
