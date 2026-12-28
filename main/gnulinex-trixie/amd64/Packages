@@ -2489,23 +2489,23 @@ Commands: deja-dup
 
 Package: dictionaries-common
 Architecture: all
-Version: 1.31.4
+Version: 1.31.5
 Multi-Arch: foreign
 Priority: optional
 Section: text
 Maintainer: Agustin Martin Domingo <agmartin@debian.org>
-Installed-Size: 717
+Installed-Size: 718
 Provides: openoffice.org-updatedicts
 Depends: debconf (>= 0.5) | debconf-2.0, libtext-iconv-perl, emacsen-common
 Suggests: ispell | aspell | hunspell, wordlist
 Breaks: myspell-ca (<= 0.6-10), myspell-cs-cz (<= 20040229-5), myspell-de-de-oldspell (<= 1:2-27), myspell-eu-es (<= 0.4.20081029-4), myspell-fi (<= 0.7-17.3), myspell-gl-es (<= 2.2a-8), myspell-ku (<= 0.20.0-1.1), myspell-nl (<= 1:2.0-1), myspell-nr (<< 20070206-4ubuntu1), myspell-ns (<< 20070206-4ubuntu1), myspell-sl (<< 1.0-3ubuntu1), myspell-ss (<< 20070206-4ubuntu1), myspell-tn (<< 20070206-4ubuntu1), myspell-ts (<< 20070207-4ubuntu1), myspell-ve (<< 20070206-3ubuntu1), myspell-xh (<< 20070206-4ubuntu1), myspell-zu (<< 20070207-5ubuntu1), openoffice.org-thesaurus-it (<< 2.0.7.gh.deb1-1.1ubuntu3)
 Replaces: openoffice.org-updatedicts
-Filename: ./dictionaries-common_1.31.4_all.deb
-Size: 172432
-MD5sum: 769c3bd9a72b83970df3607b366f3afb
-SHA1: 1b747b4dab91215b858b7020fff621d909172434
-SHA256: cfb7797446de8fadc08d734a6aa68b4f454a113e54db804f9b57a1348c77968a
-SHA512: b2d9eeee1d881065f5a0ecc7875b254de386b1c5e2cb343cf5420c05d6ba718988bc01ae48b0e06f7e9adbdc12f1c061a33d4766076416c738cc2ace49dffc88
+Filename: ./dictionaries-common_1.31.5_all.deb
+Size: 172772
+MD5sum: 5f6e0d1eb71e1a77032581c69cf2c43b
+SHA1: 3a8df79b4235abe5cf793bffbaa59be0e837d939
+SHA256: 7302ef7c3bd7b037c2e5be4481845e6633f53d4c72e54437cab991e6e1975068
+SHA512: fdb801cdb97ca9cbbec96a9f999e6191b434eb0bc015c9ddd2b6fbd48a0c85a8bc4bb2ed8a1c62899d6b053f31f94926d45cb515e4e17b7cf4288d0b6fbf62f2
 Homepage: https://salsa.debian.org/debian/dictionaries-common
 Description: spelling dictionaries - common utilities
  This package provides utilities shared between all wordlists and spelling
@@ -2515,6 +2515,7 @@ Description: spelling dictionaries - common utilities
  .
  More information about the availability of these dictionaries and their
  naming conventions is available in the README.Debian file.
+Commands: aspell-autobuildhash, ispell-autobuildhash, ispell-wrapper, remove-default-ispell, remove-default-wordlist, select-default-ispell, select-default-iwrap, select-default-wordlist, update-default-aspell, update-default-ispell, update-default-wordlist, update-dictcommon-aspell, update-dictcommon-hunspell
 
 Package: diodon
 Architecture: amd64
@@ -4082,20 +4083,20 @@ Description: free TrueType fonts for Persian language
 
 Package: fonts-font-awesome-legacy
 Architecture: all
-Version: 6-4
+Version: 6-6
 Multi-Arch: foreign
 Priority: optional
 Section: fonts
 Maintainer: Debian Font Task Force <debian-fonts@lists.debian.org>
-Installed-Size: 4175
+Installed-Size: 4237
 Breaks: fonts-font-awesome (<< 7)
 Replaces: fonts-font-awesome (<< 7)
-Filename: ./fonts-font-awesome-legacy_6-4_all.deb
-Size: 1547168
-MD5sum: c03214c1445fafec5f7cbfa825d92010
-SHA1: a3fcd9f889d25cd9004f9e764219f1de5a3213b9
-SHA256: 5cce07ad7e6e24c605f6d3510f86c80792b31e9f7132941b4623461810b94cc6
-SHA512: b9d9bb9adb0599636a811b7f8fdb229f710b226288affb76f63f1a24ef090da6b312988af5cd8b43fafa397b51570c7fe62090a3408a694e2610e4993cde36ad
+Filename: ./fonts-font-awesome-legacy_6-6_all.deb
+Size: 1553388
+MD5sum: 767f847db064808dd11a2764632b85a1
+SHA1: f65165e2be6ea6a2b1cf3157326b3b1b505bed95
+SHA256: 456b6d9412493b17e14fd4aceae921563cd407d500e16ae300e1536c913df8f0
+SHA512: 43ba8502f90773134b0aaf14c6272b79d5a6a204dd67328ea755679e6a7ea99195568acc7295e8b3c172b73bf73092ff2e3f1c8b69ed49ddf0e09711ff033523
 Homepage: https://github.com/FortAwesome/Font-Awesome
 Description: FontAwesome free icon webfonts (legacy versions 4, 5 and 6)
  Font Awesome is the Internet's icon library and toolkit, used by
@@ -4119,20 +4120,20 @@ Description: FontAwesome free icon webfonts (legacy versions 4, 5 and 6)
 
 Package: fonts-font-awesome
 Architecture: all
-Version: 7.3.0+dfsg-1
+Version: 7.3.1+dfsg-1
 Multi-Arch: foreign
 Priority: optional
 Section: fonts
 Maintainer: Debian Fonts Task Force <debian-fonts@lists.debian.org>
-Installed-Size: 1798
+Installed-Size: 1802
 Depends: fonts-font-awesome-legacy (>= 6)
 Suggests: node-fortawesome-fontawesome-free
-Filename: ./fonts-font-awesome_7.3.0+dfsg-1_all.deb
-Size: 677140
-MD5sum: 5bfe36d7edc53200bb28b18826f08364
-SHA1: 4771a7743ee81377d8a989c662ee9e0fa5aa7cd7
-SHA256: 0798845e7ac5a8b9c946732df33adc1a39b3de285bdfa034288907e64426e644
-SHA512: 2217cfc716f55f40da96d4c39dbf261b9e9bb044ae8076d749bec866d0be866560316b8d98709d1f8b3929306f1072244ef0c7211c76f6e9e8c3041a20f62ca0
+Filename: ./fonts-font-awesome_7.3.1+dfsg-1_all.deb
+Size: 679108
+MD5sum: ebcb63378b347eba2b59f2172ce3ae6f
+SHA1: f3545735d37df7c6d56b06fcd6f3631dfab9ce79
+SHA256: dfc58f47412b76324ab568bdb91b52571b485a69ffe2fdbd71eb4d151ec96a27
+SHA512: cb3d3bee08c35f74df2f7caf8b9b42e74239871e0fcc5159e6959ca371e89d47958d787009697a785133150363d6100c7c8277fcffb069726c738834a6d8a802
 Homepage: http://fontawesome.io/
 Description: FontAwesome free icon webfonts (current version)
  Font Awesome is the Internet's icon library and toolkit, used by
@@ -7531,21 +7532,21 @@ Description: GObject introspection data for the eom library
 
 Package: gir1.2-evince-3.0
 Architecture: amd64
-Version: 48.6+dfsg-1
+Version: 48.7+dfsg-1
 Multi-Arch: same
 Priority: optional
 Section: introspection
 Source: evince-gtk3
 Maintainer: Debian GNOME Extras Maintainers <pkg-gnome-extras-maintainers@lists.alioth.debian.org>
 Installed-Size: 170
-Provides: gir1.2-evincedocument-3.0 (= 48.6+dfsg-1), gir1.2-evinceview-3.0 (= 48.6+dfsg-1)
+Provides: gir1.2-evincedocument-3.0 (= 48.7+dfsg-1), gir1.2-evinceview-3.0 (= 48.7+dfsg-1)
 Depends: gir1.2-gdk-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gobject-2.0, gir1.2-gtk-3.0, libevdocument3-4t64 (>= 48.6), libevview3-3t64 (>= 43~alpha)
-Filename: ./gir1.2-evince-3.0_48.6+dfsg-1_amd64.deb
-Size: 46680
-MD5sum: 89464770457478f1e7b3f7385251bcb6
-SHA1: 19ab8fe0dee64833afbc1d1cb91ce908cc1245c2
-SHA256: f5abde9f560283d74bf04ce9de30ec324b6e28f3d8f2b1018e2362c6597be7dd
-SHA512: 078b1627329b896c662791cb98c6bae02e8c4a18bc2e3cdf3134a6281967d128bee5826f2b3acee3a7fdc0742bf4fcaf7724bef7484ca84865c94229b9ada0d7
+Filename: ./gir1.2-evince-3.0_48.7+dfsg-1_amd64.deb
+Size: 46712
+MD5sum: eed8ee8588bae52354cef88a6a05df09
+SHA1: c8b5c9ea7e2676eea8874d56b9ac688822ef0bde
+SHA256: 5d8a1abd8d8f66ee044207348498be0747116483ba03a62323abd2ca2f09e72c
+SHA512: 4581a35418dafad7dd23e698d6117d6cab9edc917da27642431b2e1202daeba44bf9c8be1b9b0f87fd2462cf750ee4d11617f5be205666b080afe54cff028246
 Homepage: https://apps.gnome.org/Evince/
 Description: GObject introspection data for the evince libraries
  This package contains introspection data for the libevview and
@@ -8226,21 +8227,21 @@ Description: small library for playing system sounds (gir bindings)
 
 Package: gir1.2-gst-plugins-bad-1.0
 Architecture: amd64
-Version: 1.28.10-3
+Version: 1.28.10-3+b1
 Multi-Arch: same
 Priority: optional
 Section: introspection
-Source: gst-plugins-bad1.0
+Source: gst-plugins-bad1.0 (1.28.10-3)
 Maintainer: Maintainers of GStreamer packages <gst-plugins-bad1.0@packages.debian.org>
-Installed-Size: 760
-Provides: gir1.2-cudagst-1.0 (= 1.28.10-3), gir1.2-gstanalytics-1.0 (= 1.28.10-3), gir1.2-gstbadaudio-1.0 (= 1.28.10-3), gir1.2-gstcodecparsers-1.0 (= 1.28.10-3), gir1.2-gstcodecs-1.0 (= 1.28.10-3), gir1.2-gstcuda-1.0 (= 1.28.10-3), gir1.2-gstdxva-1.0 (= 1.28.10-3), gir1.2-gsthip-1.0 (= 1.28.10-3), gir1.2-gsthipgl-1.0 (= 1.28.10-3), gir1.2-gstinsertbin-1.0 (= 1.28.10-3), gir1.2-gstmpegts-1.0 (= 1.28.10-3), gir1.2-gstmse-1.0 (= 1.28.10-3), gir1.2-gstplay-1.0 (= 1.28.10-3), gir1.2-gstplayer-1.0 (= 1.28.10-3), gir1.2-gsttranscoder-1.0 (= 1.28.10-3), gir1.2-gstva-1.0 (= 1.28.10-3), gir1.2-gstvulkan-1.0 (= 1.28.10-3), gir1.2-gstvulkanwayland-1.0 (= 1.28.10-3), gir1.2-gstvulkanxcb-1.0 (= 1.28.10-3), gir1.2-gstwebrtc-1.0 (= 1.28.10-3)
+Installed-Size: 761
+Provides: gir1.2-cudagst-1.0 (= 1.28.10-3+b1), gir1.2-gstanalytics-1.0 (= 1.28.10-3+b1), gir1.2-gstbadaudio-1.0 (= 1.28.10-3+b1), gir1.2-gstcodecparsers-1.0 (= 1.28.10-3+b1), gir1.2-gstcodecs-1.0 (= 1.28.10-3+b1), gir1.2-gstcuda-1.0 (= 1.28.10-3+b1), gir1.2-gstdxva-1.0 (= 1.28.10-3+b1), gir1.2-gsthip-1.0 (= 1.28.10-3+b1), gir1.2-gsthipgl-1.0 (= 1.28.10-3+b1), gir1.2-gstinsertbin-1.0 (= 1.28.10-3+b1), gir1.2-gstmpegts-1.0 (= 1.28.10-3+b1), gir1.2-gstmse-1.0 (= 1.28.10-3+b1), gir1.2-gstplay-1.0 (= 1.28.10-3+b1), gir1.2-gstplayer-1.0 (= 1.28.10-3+b1), gir1.2-gsttranscoder-1.0 (= 1.28.10-3+b1), gir1.2-gstva-1.0 (= 1.28.10-3+b1), gir1.2-gstvulkan-1.0 (= 1.28.10-3+b1), gir1.2-gstvulkanwayland-1.0 (= 1.28.10-3+b1), gir1.2-gstvulkanxcb-1.0 (= 1.28.10-3+b1), gir1.2-gstwebrtc-1.0 (= 1.28.10-3+b1)
 Depends: gir1.2-gobject-2.0, gir1.2-gst-1.0 (>= 1.28.3), gir1.2-gstaudio-1.0 (>= 1.28.0), gir1.2-gstbase-1.0 (>= 1.28.3), gir1.2-gstgl-1.0 (>= 1.28.0), gir1.2-gstpbutils-1.0 (>= 1.28.0), gir1.2-gstsdp-1.0 (>= 1.28.0), gir1.2-gsttag-1.0 (>= 1.28.0), gir1.2-gstvideo-1.0 (>= 1.28.0), gir1.2-vulkan-1.0, libgstreamer-plugins-bad1.0-0 (>= 1.28.10)
-Filename: ./gir1.2-gst-plugins-bad-1.0_1.28.10-3_amd64.deb
-Size: 315404
-MD5sum: 66425496cbd74db8880555cab42974ab
-SHA1: 2c140ac5ef36a17b6457e0582e6aeaa5e91778d5
-SHA256: 3050dd2c5530bfcf6182ea0e288a6d04a8a0bd9cf59f6e28dc5e3a1ba8bdf131
-SHA512: 18a90f1ef0c7fb2d6eeda462e8cbf4880111d250422b94f599568d62a2b3abd475c728dbd15f498575a5668ab237a96618c31cd9b232b17f74a80cc483703be2
+Filename: ./gir1.2-gst-plugins-bad-1.0_1.28.10-3+b1_amd64.deb
+Size: 315688
+MD5sum: 492d3c71f7a47ed925ba0daf6c18a92d
+SHA1: 13f475c7c3fdb9a2bb20b393bec26a5a00634f23
+SHA256: 2a9c93d6494edbaec54ed206e2ec3c77303dd74f14ee01fae09530ad49d3192b
+SHA512: ab13bd5a9ff1ef04440a3575352a75e12b2ae3cd9db1a58fc65a3f29e9fb9e0885717dd7d2fbd098c7a0c15c255b27ef5c2ec06dc23a0b84ad26095b9ebb438d
 Homepage: https://gstreamer.freedesktop.org
 Description: GObject introspection data for the GStreamer libraries from the "bad" set
  GStreamer is a streaming media framework, based on graphs of filters
@@ -8645,19 +8646,19 @@ Description: registers global key bindings for applications - Gtk+3 - typelib
 
 Package: gir1.2-lokdocview-0.1
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: introspection
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 64
-Depends: liblibreofficekitgtk (= 4:26.8.4.1-1), gir1.2-gdk-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gobject-2.0, gir1.2-gtk-3.0
-Filename: ./gir1.2-lokdocview-0.1_4%3a26.8.4.1-1_amd64.deb
-Size: 31220
-MD5sum: 066eb6236557cec5263bfbf9f6af295c
-SHA1: d7b74e1b21abbd644b72c598902781d5b7b633be
-SHA256: 2b3bc5273f299a0df6e6ec466e970f4cbdf5915d886cdae4e60e8346e3c38b77
-SHA512: df00710ccb7d322ec0ef7a91cd1136ab9fce967ff6c3638aec400db960fad53ae08e791b96669b7e687eca7fff2cc5c3137638e6747216083eee8da6ee4cd3b0
+Installed-Size: 65
+Depends: liblibreofficekitgtk (= 4:26.8.4.1-1+b1), gir1.2-gdk-3.0, gir1.2-gdkpixbuf-2.0, gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gobject-2.0, gir1.2-gtk-3.0
+Filename: ./gir1.2-lokdocview-0.1_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 31496
+MD5sum: 19f05c339e418405583f541b73939857
+SHA1: 7a1726229565b3d75c533ef30766ff8e16c1f0f8
+SHA256: df92f88be529b8160407caf23203a34990f42d960c5c12b621d53e183a31391c
+SHA512: 4561f6617e82791808c975b20bc210ce419c9df3bbd7d8abd40f2beb0a6497f7f5cc70d91dd8af00491128896a6e2735e02582a06330efc4537e1505ef1963a9
 Homepage: http://www.libreoffice.org
 Description: GTK+ 3 widget wrapping LibreOffice functionality - introspection
  LOKDocView is the GTK+ 3 widget that wraps the libreoffice functionality and
@@ -11527,18 +11528,18 @@ Description: GNOME Help
 
 Package: gnome-user-share
 Architecture: amd64
-Version: 48.3-2
+Version: 48.3-3
 Priority: optional
 Section: gnome
 Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
-Installed-Size: 1359
+Installed-Size: 1331
 Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.74.0), libselinux1 (>= 3.1~), dconf-gsettings-backend | gsettings-backend, apache2-bin (>= 2.4), libapache2-mod-dnssd (>= 0.6-3.1~)
-Filename: ./gnome-user-share_48.3-2_amd64.deb
-Size: 331352
-MD5sum: 08d2952dfe3f9a9e34ec3b5bd2805025
-SHA1: 978b058a1dcf16d26120f765a78eb2fc57537af3
-SHA256: 177f9277fb7282783842c681bdcfbf901e34fcf76e438a554b3357c820d4b1cc
-SHA512: aacd7e4ea4710aa857509bf5d9c988d1da5c20d8699caf62a880cde993b060978bf041992b5b3727e1be18bb52c42ccebeafcac7616bc39164246f36e16b017d
+Filename: ./gnome-user-share_48.3-3_amd64.deb
+Size: 324364
+MD5sum: 5bbe1b598febe3f7aa657d2afec3fdf6
+SHA1: 3e8b8bcc5353f55e0c059d403a3a6af2a1c6b4a1
+SHA256: cc6a89745fad25e405383fbd25d127d3b442f6f6e225e6820eb35075b0c015d1
+SHA512: f090bbd35aff0df10041eb75cf14d4a09011f2d182f67053fc682858aebdeca15af575ba510d93e173c8bb519f104152dcd82914ccafa8059a01670355ac1dac
 Description: User level public file sharing via WebDAV
  gnome-user-share is a small package that allows easy user-level file sharing
  via WebDAV. The shared files are announced on the network by Avahi.
@@ -12413,20 +12414,20 @@ Description: GStreamer plugin to install codecs using PackageKit
 
 Package: gstreamer1.0-pipewire
 Architecture: amd64
-Version: 1.6.12-1+b1
+Version: 1.6.12-1+b2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 275
-Depends: pipewire (= 1.6.12-1+b1), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.23.1), libgstreamer1.0-0 (>= 1.16.0), libpipewire-0.3-0t64 (= 1.6.12-1+b1)
-Filename: ./gstreamer1.0-pipewire_1.6.12-1+b1_amd64.deb
-Size: 94156
-MD5sum: e5ee945c9bafe3b9cf6d20c7c3f3095c
-SHA1: 57d43e5f2648e529d5b36a02076dff496918cd3f
-SHA256: d6a683511e58309bb4f9947892403ca768db7fa7cfd689aa58e75f98be0fbab0
-SHA512: 45a057e3ce410bc6236cf605270f47e34bf3e52b63f042d64119ba48b565d0b0c771ed7f9c7355df50eed34f317c8d343047e7c2a2df0dd85cfe24df89284fe9
+Installed-Size: 279
+Depends: pipewire (= 1.6.12-1+b2), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libgstreamer-plugins-base1.0-0 (>= 1.23.1), libgstreamer1.0-0 (>= 1.16.0), libpipewire-0.3-0t64 (= 1.6.12-1+b2)
+Filename: ./gstreamer1.0-pipewire_1.6.12-1+b2_amd64.deb
+Size: 94476
+MD5sum: b84504d6b56fd2f3085c3d74fb674b72
+SHA1: fdcb65e57c53a85a6207cc9d7c7be74d33558f7f
+SHA256: b42e8242a24d0821f5a2e099087c488f95fa4770a2851f23d7ef3f465ccfaa39
+SHA512: b46f3a08952403623626d29b5c39d7681f4148ea90b7484308bdf501058e3cc5e8c57f33dee0c9ce96fdac9ce289908436a91fc11608a9fbad42971fc28cc926
 Homepage: https://pipewire.org/
 Description: GStreamer 1.0 plugin for the PipeWire multimedia server
  PipeWire is a server and user space API to deal with multimedia
@@ -12442,25 +12443,25 @@ Description: GStreamer 1.0 plugin for the PipeWire multimedia server
 
 Package: gstreamer1.0-plugins-bad
 Architecture: amd64
-Version: 1.28.10-3
+Version: 1.28.10-3+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gst-plugins-bad1.0
+Source: gst-plugins-bad1.0 (1.28.10-3)
 Maintainer: Maintainers of GStreamer packages <gst-plugins-bad1.0@packages.debian.org>
-Installed-Size: 13023
+Installed-Size: 13375
 Provides: gstreamer1.0-audiosink, gstreamer1.0-audiosource, gstreamer1.0-plugins-bad-faad, gstreamer1.0-plugins-bad-videoparsers, gstreamer1.0-videosink, gstreamer1.0-videosource, gstreamer1.0-visualization
-Depends: gstreamer1.0-plugins-base (>= 1.28.0), gstreamer1.0-plugins-good (>= 1.28.0), libgstreamer-plugins-bad1.0-0 (= 1.28.10-3), libaom3 (>= 3.2.0), libass9 (>= 1:0.13.6), libavtp0 (>= 0.2.0), libbs2b0 (>= 3.1.0+dfsg), libbz2-1.0, libc6 (>= 2.43), libcairo2 (>= 1.6.0), libchromaprint1 (>= 1.3.2), libcurl4-gnutls (>= 8.20.0-3~), libdc1394-25 (>= 2.2.6), libde265-0 (>= 1.0.2), libdrm2 (>= 2.4.108), libdvdnav4 (>= 4.1.3), libdvdread8t64 (>= 4.1.3), libfaad2 (>= 2.7), libflite1 (>= 1.4-release-9~), libfluidsynth3 (>= 2.2.0), libfreeaptx0 (>= 0.1.1), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.83.0), libgme0 (>= 0.6.0), libgsm1 (>= 1.0.18), libgstreamer-gl1.0-0 (>= 1.28.0), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.3), libgtk-3-0t64 (>= 3.15.0), libgudev-1.0-0 (>= 165), libimath-3-2-30 (>= 3.2.3), libjson-glib-1.0-0 (>= 1.5.2), liblc3-1 (>= 1.0.1), liblcms2-2 (>= 2.7), libldacbt-enc2 (>= 2.0.2), liblilv-0-0 (>= 0.22), liblrdf0 (>= 0.4.0-1.2), libltc11 (>= 1.2.0), libmjpegutils-2.2-0 (>= 1:2.2.1), libmodplug1 (>= 1:0.8.8.5), libmpcdec6 (>= 1:0.1~r435), libmpeg2encpp-2.2-0 (>= 1:2.2.1), libmplex2-2.2-0 (>= 1:2.2.1), libneon27t64, libnettle8t64 (>= 3), libonnxruntime1.23 (>= 1.23.1), libopenal1 (>= 1:1.14), libopenexr-3-4-33-imath-3-2, libopenh264-8 (>= 2.6.0+dfsg), libopenjp2-7 (>= 2.2.0), libopenmpt0t64 (>= 0.5.10), libopenni2-0 (>= 2.2.0.33+dfsg), libopus0 (>= 1.1), liborc-0.4-0t64 (>= 1:0.4.34), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.22), libqrencode4 (>= 3.2.0), librsvg2-2 (>= 2.36.2), librtmp1 (>= 2.3), libsbc1 (>= 2.1), libsndfile1 (>= 1.0.20), libsoundtouch1 (>= 2.0.0), libspandsp2t64 (>= 0.0.6~pre18), libsrt1.5-gnutls (>= 1.5.7), libsrtp2-1 (>= 2.0.0+20170516), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), libsvtav1enc4 (>= 4.0.1), libtensorflow-lite2.14.1 (>= 2.14.1), libusb-1.0-0 (>= 2:1.0.8), libva2 (>= 2.2.0), libvo-aacenc0 (>= 0.1.3), libvo-amrwbenc0 (>= 0.1.3), libvpl2 (>= 1:2.17.0), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.20.0), libwebp7 (>= 1.6.0), libwebpmux3 (>= 1.6.0), libwebrtc-audio-processing-1-3 (>= 1.3), libwildmidi2 (>= 0.4.2), libx11-6, libx265-217 (>= 4.3), libxml2-16 (>= 2.14.1), libzbar0t64 (>= 0.10), libzvbi0t64 (>= 0.2.35), libzxing4 (>= 3.2.0)
+Depends: gstreamer1.0-plugins-base (>= 1.28.0), gstreamer1.0-plugins-good (>= 1.28.0), libgstreamer-plugins-bad1.0-0 (= 1.28.10-3+b1), libaom3 (>= 3.2.0), libass9 (>= 1:0.13.6), libavtp0 (>= 0.2.0), libbs2b0 (>= 3.1.0+dfsg), libbz2-1.0, libc6 (>= 2.44), libcairo2 (>= 1.6.0), libchromaprint1 (>= 1.3.2), libcurl4-gnutls (>= 8.20.0-3~), libdc1394-25 (>= 2.2.6), libde265-0 (>= 1.0.2), libdrm2 (>= 2.4.108), libdvdnav4 (>= 4.1.3), libdvdread8t64 (>= 4.1.3), libfaad2 (>= 2.7), libflite1 (>= 1.4-release-9~), libfluidsynth3 (>= 2.2.0), libfreeaptx0 (>= 0.1.1), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.83.0), libgme0 (>= 0.6.0), libgsm1 (>= 1.0.18), libgstreamer-gl1.0-0 (>= 1.28.0), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.3), libgtk-3-0t64 (>= 3.15.0), libgudev-1.0-0 (>= 165), libimath-3-2-30 (>= 3.2.3), libjson-glib-1.0-0 (>= 1.5.2), liblc3-1 (>= 1.0.1), liblcms2-2 (>= 2.7), libldacbt-enc2 (>= 2.0.2), liblilv-0-0 (>= 0.22), liblrdf0 (>= 0.4.0-1.2), libltc11 (>= 1.2.0), libmjpegutils-2.2-0 (>= 1:2.2.1), libmodplug1 (>= 1:0.8.8.5), libmpcdec6 (>= 1:0.1~r435), libmpeg2encpp-2.2-0 (>= 1:2.2.1), libmplex2-2.2-0 (>= 1:2.2.1), libneon27t64, libnettle8t64 (>= 3), libonnxruntime1.32 (>= 1.32.0), libopenal1 (>= 1:1.14), libopenexr-3-4-33-imath-3-2, libopenh264-8 (>= 2.7.0+dfsg), libopenjp2-7 (>= 2.2.0), libopenmpt0t64 (>= 0.5.10), libopenni2-0 (>= 2.2.0.33+dfsg), libopus0 (>= 1.1), liborc-0.4-0t64 (>= 1:0.4.34), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.22), libqrencode4 (>= 3.2.0), librsvg2-2 (>= 2.36.2), librtmp1 (>= 2.3), libsbc1 (>= 2.1), libsndfile1 (>= 1.0.20), libsoundtouch1 (>= 2.0.0), libspandsp2t64 (>= 0.0.6~pre18), libsrt1.5-gnutls (>= 1.5.7), libsrtp2-1 (>= 2.0.0+20170516), libssl3t64 (>= 3.0.0), libstdc++6 (>= 13.1), libsvtav1enc4 (>= 4.0.1), libtensorflow-lite2.14.1 (>= 2.14.1), libusb-1.0-0 (>= 2:1.0.8), libva2 (>= 2.2.0), libvo-aacenc0 (>= 0.1.3), libvo-amrwbenc0 (>= 0.1.3), libvpl2 (>= 1:2.17.0), libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.20.0), libwebp7 (>= 1.6.0), libwebpmux3 (>= 1.6.0), libwebrtc-audio-processing-1-3 (>= 1.3), libwildmidi2 (>= 0.4.2), libx11-6, libx265-224 (>= 4.4), libxml2-16 (>= 2.14.1), libzbar0t64 (>= 0.10), libzvbi0t64 (>= 0.2.35), libzxing4 (>= 3.2.0)
 Suggests: frei0r-plugins
 Conflicts: gstreamer1.0-plugins-bad-faad (<< 1.11.91-1ubuntu1), gstreamer1.0-plugins-bad-videoparsers (<< 1.11.91-1ubuntu1)
 Breaks: gstreamer1.0-plugins-base (<< 0.11.94), gstreamer1.0-plugins-good (<< 1.1.2)
 Replaces: gstreamer1.0-plugins-bad-faad (<< 1.11.91-1ubuntu1), gstreamer1.0-plugins-bad-videoparsers (<< 1.11.91-1ubuntu1), gstreamer1.0-plugins-base (<< 0.11.94), gstreamer1.0-plugins-good (<< 1.1.2)
-Filename: ./gstreamer1.0-plugins-bad_1.28.10-3_amd64.deb
-Size: 3758104
-MD5sum: 050861fb25ef39866bd7401251f13637
-SHA1: 6770653c8d0013d6133f88c2c500c3dfe5324342
-SHA256: 1325f74516def58b64f91d73fd43206a906d0d6facafb05515dee858e88484c4
-SHA512: 70f030ab6a5b6f2eeccb6db6fc436512df74e5e88559c4462a89fb5824424c1dd4e8c3afc56b4ba7ec205e17068679f32525ac7524e9bb7f7dff80abb21ef1a3
+Filename: ./gstreamer1.0-plugins-bad_1.28.10-3+b1_amd64.deb
+Size: 3749700
+MD5sum: cbed1a2795604ed8de3de1655af2fe6b
+SHA1: 229f9126e844edd66033a05ec26e2f5955088962
+SHA256: 660fbd58a8a4d9c149f185886f65e53dd2cec9676d92e3bc8962e4d60484324e
+SHA512: 4247050b0a248d66579080ab47b70d865a1c16200c7a364437a335ddf66b8a4c3d42760e2d1586fa63a4096157aeee032a1dd7ba3ef211b57d396af7a91a4778
 Homepage: https://gstreamer.freedesktop.org
 Description: GStreamer plugins from the "bad" set
  GStreamer is a streaming media framework, based on graphs of filters
@@ -13948,20 +13949,20 @@ Commands: kate
 
 Package: kde-baseapps
 Architecture: amd64
-Version: 4:26.04.0+5.174
+Version: 4:26.04.0+5.175
 Priority: optional
 Section: metapackages
-Source: meta-kde (5:174)
+Source: meta-kde (5:175)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 10
 Depends: dolphin (>= 4:26.04.0), kdialog (>= 4:26.04.0)
 Recommends: keditbookmarks (>= 26.04.0), kfind (>= 4:26.04.0), konqueror (>= 4:26.04.0), konsole (>= 4:26.04.0), kwrite (>= 4:26.04.0)
-Filename: ./kde-baseapps_4%3a26.04.0+5.174_amd64.deb
-Size: 4200
-MD5sum: 57612a91b937a687da62bb00dc96ee2e
-SHA1: f4d285023d51f5f34f9847963de06ef4a7b6bbce
-SHA256: b67004a5295a512149f9ebdc33b064ad7220824663b4ef4a9c5b76d740e68270
-SHA512: 40523387520c96a2efb300415d2ec108615deab877621c8935e9428bfc7c4930add2f26df302fd7f7fd1686809cc475261867739035bd650f9b3b8907f395543
+Filename: ./kde-baseapps_4%3a26.04.0+5.175_amd64.deb
+Size: 4240
+MD5sum: c3baaa4a45fea4ed985fd435c0f30a9b
+SHA1: a6b21cdf096beecceaf178e409f90b8e4e07d39f
+SHA256: 7e795547f475fa75e465a429e75a0a0e1e3d68719f46108e9f475fb20b232666
+SHA512: f70ef1b6ee16c876731a9764b33e32916e30f016a83304e2b9b52dfa7eb2716a15aac44a767ac82c394069b39849b977a354aae4d1478a19bff50578acce00c0
 Homepage: https://www.kde.org
 Description: base applications from the official KDE release (metapackage)
  KDE is produced by an international technology team that creates free and open
@@ -14078,7 +14079,7 @@ Description: Unattended updates configuration
 
 Package: kde-plasma-desktop
 Architecture: amd64
-Version: 5:174
+Version: 5:175
 Priority: optional
 Section: metapackages
 Source: meta-kde
@@ -14087,12 +14088,12 @@ Installed-Size: 10
 Depends: kde-baseapps (>= 4:26.04.0), plasma-desktop (>= 4:6.7.4), plasma-workspace (>= 4:6.7.4), udisks2, upower
 Recommends: kde-inotify-survey, kwin-x11 (>= 4:6.7.4), libpam-fprintd, sddm (>= 0.11), webext-plasma-browser-integration (>= 6.7.4), xserver-xorg
 Suggests: kdeconnect
-Filename: ./kde-plasma-desktop_5%3a174_amd64.deb
-Size: 4188
-MD5sum: 98c8758afe52a80216bd089ca8eb778b
-SHA1: 8ae718231ec90744acfff6f3e73e96d2d1ca7e58
-SHA256: 94efe14db950fd11124b1e09bd41cfc147c52e5249c2e9d150c1656e0abcbf12
-SHA512: e40eb8dfa9df0488c463f11819c59823316d7b72a91ce0e6222e17509ad5f2b55f4db318f2166ae27ce3151937ead15845b405aecb411f6b6fe05c0e00afda26
+Filename: ./kde-plasma-desktop_5%3a175_amd64.deb
+Size: 4228
+MD5sum: 82301021aed93aaf94cd2bb65fb16d35
+SHA1: 95cbccde1062a09e2e3b256edf5de86b52cf0cf1
+SHA256: ada27f15be1ab0ab67d304bca01fbc2b46d011a9fa947594a58aa56683c13c7a
+SHA512: 1f136927a6897c017c384309c5d90ca929faf38a308b3e1af17da70f3a85705e784b37cc31572874fa82769f334e792be0e69f918ed6d8392f6caaf38b25a75e
 Homepage: https://www.kde.org
 Description: KDE Plasma Desktop and minimal set of applications
  KDE is the powerful, integrated, and easy-to-use Free Software desktop
@@ -14125,21 +14126,21 @@ Description: Screenshot capture utility
 
 Package: kde-standard
 Architecture: amd64
-Version: 5:174
+Version: 5:175
 Priority: optional
 Section: metapackages
 Source: meta-kde
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 10
-Depends: kde-plasma-desktop (>= 5:174), kwalletmanager (>= 4:26.04.0), plasma-dataengines-addons (>= 4:6.7.4), plasma-pa (>= 6.7.4) | kmix (>= 4:26.04.0), plasma-runners-addons (>= 4:6.7.4), plasma-wallpapers-addons (>= 4:6.7.4), plasma-widgets-addons (>= 4:6.7.4), polkit-kde-agent-1 (>= 4:6.7.4)
+Depends: kde-plasma-desktop (>= 5:175), kwalletmanager (>= 4:26.04.0), plasma-dataengines-addons (>= 4:6.7.4), plasma-pa (>= 6.7.4) | kmix (>= 4:26.04.0), plasma-runners-addons (>= 4:6.7.4), plasma-wallpapers-addons (>= 4:6.7.4), plasma-widgets-addons (>= 4:6.7.4), polkit-kde-agent-1 (>= 4:6.7.4)
 Recommends: akregator (>= 4:26.08.2), ark (>= 4:26.04.0), dragonplayer (>= 4:26.04.0), juk (>= 4:26.04.0), gwenview (>= 4:26.04.0), kaddressbook (>= 4:26.08.2), kate (>= 4:26.04.0), kcalc (>= 4:26.04.0), khelpcenter (>= 4:26.04.0), kmail (>= 4:26.08.2), konq-plugins (>= 4:26.04.0), korganizer (>= 4:26.08.2), okular (>= 4:26.04.0), plasma-nm (>= 4:6.7.4), sweeper (>= 4:26.04.0)
 Suggests: skanlite
-Filename: ./kde-standard_5%3a174_amd64.deb
-Size: 4208
-MD5sum: 7a0f2e50ccb277e6db912ab4a8ec7c34
-SHA1: bb9f0d71118072192e1e2e855489751691f65321
-SHA256: 79d58960903d4e311dabc3e3d4ed11025cfdcb95bc8e090a7c4c316dae4e1e1a
-SHA512: 6f20d99ff8e83f174fe86509c34d35b7d98035ad943e3480aacfcd9b0c2f5cb796b094e993e88d4d273cb02da6f47f10379864539b468fba39cae647b4f29e41
+Filename: ./kde-standard_5%3a175_amd64.deb
+Size: 4240
+MD5sum: d4c767d141bde4c5e204150381eec84b
+SHA1: 1e22be6c39dc9a020b9a7cfbf2ef086b5432aab9
+SHA256: 4271990532b1500916d393616a7d628f8550d6b852a2f133bfb292785396fc67
+SHA512: e9d11b3afbac591fc7292b616df9f39b91f68be6c93c9c50155910074b943ef1243f49e8f0f424b7bc89de4a28d662c25b100f83c4a28a2b1fb890df4225ba95
 Homepage: https://www.kde.org
 Description: KDE Plasma Desktop and standard set of applications
  The KDE Software Compilation is the powerful, integrated, and easy-to-use Free
@@ -14150,19 +14151,19 @@ Description: KDE Plasma Desktop and standard set of applications
 
 Package: kdeaccessibility
 Architecture: amd64
-Version: 4:26.04.0+5.174
+Version: 4:26.04.0+5.175
 Priority: optional
 Section: metapackages
-Source: meta-kde (5:174)
+Source: meta-kde (5:175)
 Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
 Installed-Size: 10
 Depends: kmag (>= 4:26.04.0), kmousetool (>= 4:26.04.0), kmouth (>= 4:26.04.0), kontrast (>= 26.04.0)
-Filename: ./kdeaccessibility_4%3a26.04.0+5.174_amd64.deb
-Size: 4204
-MD5sum: 2664a638e4311ebc7ed81860af9e8f89
-SHA1: 00592c9e3763c0e073a66120af52b70d4ff5ebc1
-SHA256: e960a643f631fad0691dfa5e145b080d1133386a3cfcaae3c75abc8d8601f7f1
-SHA512: 4cacac9e65c7d140e2a3ea61abae1f6d98b907ae9aed33d53e3a187be4c899e0e94bb1145cddb2cb99054e9a7a4d4aacce7a9306ac6658aa3eaec1c416bebc44
+Filename: ./kdeaccessibility_4%3a26.04.0+5.175_amd64.deb
+Size: 4244
+MD5sum: 23f9aeb0a5ac6788264407808e476ed4
+SHA1: 93aa8ed8a38551865f28f21db6ddd049f4659db2
+SHA256: 7c65fe755864bce59534bc3a41b541c91dfdc177fda64710e7c91be5838df4ca
+SHA512: 75103909a1aa779bd5814f24150ce651fa774db264e2c83549689981d30863ad3ed66862ce71cc52b888d89c43a57ce1d89785d0bfb2f63041adc9cf7339682f
 Homepage: https://www.kde.org
 Description: accessibility packages from the official KDE release
  KDE is produced by an international technology team that creates free and open
@@ -19908,7 +19909,7 @@ Description: EFL freedesktop.org spec implementations
 
 Package: libegl1-mesa-dev
 Architecture: amd64
-Version: 26.3.2-2
+Version: 26.3.3-1
 Multi-Arch: same
 Priority: optional
 Section: libdevel
@@ -19916,12 +19917,12 @@ Source: mesa
 Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
 Installed-Size: 61
 Depends: libegl-dev, libglvnd-dev
-Filename: ./libegl1-mesa-dev_26.3.2-2_amd64.deb
-Size: 20404
-MD5sum: a785ed074c0370e83e94bee759b1b1c4
-SHA1: d5f77edcb36ce5a876f077286d2f30aabfe223e8
-SHA256: 31edd5193580794d0c5155107cab6b868cca21edb81dff0f01caef22556270b8
-SHA512: a1ec2c17ff918e88f57e5268efc8be51ff9b0f05dcdcfa6046463d32ab0b6f5cd2d69b11e24045ca289903cd727d5cc6d526bf7dda6e0cbc394f02e00431e707
+Filename: ./libegl1-mesa-dev_26.3.3-1_amd64.deb
+Size: 20416
+MD5sum: 09038a523423bf343ae3cd73d4bec0dc
+SHA1: 38e1488b849eba8ac8f61dbc7e7a5c50ca56b0e5
+SHA256: 01c1317d9332d1095c6aeeaa383a454574d6041adadb14710f7a2e67fb245066
+SHA512: b70226ccc6abc1928c3275463f973c7985f7caf20fcb3f382d8d710f5a6b2d1eb08944d66b0978e9e41281b0f9c779c4dc976b2f6a629f83244defb551605fa5
 Homepage: https://mesa3d.org/
 Description: free implementation of the EGL API -- development files
  This package contains the development environment required for compiling
@@ -20790,23 +20791,23 @@ Description: Document (PostScript, PDF) rendering library
 
 Package: libevdocument3-4t64
 Architecture: amd64
-Version: 48.6+dfsg-1
+Version: 48.7+dfsg-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: evince-gtk3
 Maintainer: Debian GNOME Extras Maintainers <pkg-gnome-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 706
-Provides: libevdocument3-4 (= 48.6+dfsg-1)
+Installed-Size: 732
+Provides: libevdocument3-4 (= 48.7+dfsg-1)
 Depends: libarchive13t64 (>= 3.4.0), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libdjvulibre21 (>= 3.5.30.1), libgdk-pixbuf-2.0-0 (>= 2.39.2), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), libgxps2t64 (>= 0.2.1), libkpathsea6 (>= 2026.20260303.78225+ds), libpango-1.0-0 (>= 1.18.0), libpoppler-glib8t64 (>= 22.02.0), libspectre1 (>= 0.2.3), libsynctex2 (>= 2026.20260303.78225+ds), libtiff6 (>= 4.0.3), libxml2-16 (>= 2.14.1)
-Breaks: libevdocument3-4 (<< 48.6+dfsg-1)
+Breaks: libevdocument3-4 (<< 48.7+dfsg-1)
 Replaces: libevdocument3-4
-Filename: ./libevdocument3-4t64_48.6+dfsg-1_amd64.deb
-Size: 198432
-MD5sum: 7b743db683e0481c015e169f9affb13a
-SHA1: 49faf3cee38b29f7f6f8c185db5a9d23cab7e8bb
-SHA256: acc7cc24c3414bf0c0594a8951946c6b3cee01ef89a5664ac634b5ed485c7028
-SHA512: eff917755747471b77267e9ab444ae30177189187669eec59c0851ba8fa9291d45afd0be6fc4e615ed15c12a46c12991081525078a2d9ae3f46f183ddf144075
+Filename: ./libevdocument3-4t64_48.7+dfsg-1_amd64.deb
+Size: 198484
+MD5sum: 94949af88d9231aaa06f538171d4916f
+SHA1: 16dfd0052b6beaa8b7d1ea7bee597c2ede7e43f9
+SHA256: 4e042e82c6e61d0982ed8322bebfa84d3ba4dfd8c093d5fec1eec7bf1825390c
+SHA512: 60405d5619395cf439882f1fff7406e290b01ee458f28943c817d4c5856cea81a8087c84e3b42dffe14712c7eef62bf041515c9ed66ca2dd0567929c9872889d
 Homepage: https://apps.gnome.org/Evince/
 Description: Document (PostScript, PDF) rendering library
  This package contains libevdocument, which performs the rendering of the
@@ -20928,23 +20929,23 @@ Description: Document (PostScript, PDF) rendering library - Gtk+ widgets
 
 Package: libevview3-3t64
 Architecture: amd64
-Version: 48.6+dfsg-1
+Version: 48.7+dfsg-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: evince-gtk3
 Maintainer: Debian GNOME Extras Maintainers <pkg-gnome-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 502
-Provides: libevview3-3 (= 48.6+dfsg-1)
+Installed-Size: 519
+Provides: libevview3-3 (= 48.7+dfsg-1)
 Depends: gstreamer1.0-plugins-base, libatk1.0-0t64 (>= 2.10.0), libc6 (>= 2.38), libcairo2 (>= 1.14.0), libevdocument3-4t64 (>= 48.6), libglib2.0-0t64 (>= 2.80.0), libgspell-1-3 (>= 1.8.2), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.18.0)
-Breaks: libevview3-3 (<< 48.6+dfsg-1)
+Breaks: libevview3-3 (<< 48.7+dfsg-1)
 Replaces: libevview3-3
-Filename: ./libevview3-3t64_48.6+dfsg-1_amd64.deb
-Size: 164780
-MD5sum: 061c2c4e9786def84988a16dc0e4f072
-SHA1: e1f9ebfe75cd50b5794411a4327651f74a1e72d1
-SHA256: 7bf5e29e73e50afe7235da339d13492e17bec79bf3b7a2a674f03f929373e37e
-SHA512: bf745ccfd647f98cefe5603fe8ea460b42bb95616c55569defb7fe1477ec6006279896aab86f1465234bd35d16218f5e1ca154f2e3cc3fc1fdea6c1fc76b0c8c
+Filename: ./libevview3-3t64_48.7+dfsg-1_amd64.deb
+Size: 163840
+MD5sum: 726296a19da27e7a926e1f877fffef98
+SHA1: 4a00eca417a9b91e846de663eeb77eea5067538e
+SHA256: 7f8b3c99a5826bd2c7affe9b43af6c88041c297c888f29b850e497f932ec58c9
+SHA512: c0c648c0ecebdf588a138e4412b291b02df8b9a42f63d5987c99c42945822110f58974ac3431c0e74b56c1f123415005c0cabe8a8c93ed243c75c12f55c82d66
 Homepage: https://apps.gnome.org/Evince/
 Description: Document (PostScript, PDF) rendering library - Gtk+ widgets
  This package contains libevview, which provides GTK+ widgets for displaying
@@ -24267,21 +24268,21 @@ Description: GStreamer GL libraries
 
 Package: libgstreamer-plugins-bad1.0-0
 Architecture: amd64
-Version: 1.28.10-3
+Version: 1.28.10-3+b1
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: gst-plugins-bad1.0
+Source: gst-plugins-bad1.0 (1.28.10-3)
 Maintainer: Maintainers of GStreamer packages <gst-plugins-bad1.0@packages.debian.org>
-Installed-Size: 3655
+Installed-Size: 3708
 Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.98), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.81.1), libgstreamer-gl1.0-0 (>= 1.28.0), libgstreamer-plugins-base1.0-0 (>= 1.28.0), libgstreamer1.0-0 (>= 1.28.3), libnice10 (>= 0.1.21), libstdc++6 (>= 14), libva-drm2 (>= 1.8), libva2 (>= 2.21.0), libvulkan1 (>= 1.3.204.0), libwayland-client0 (>= 1.23.0), libxcb1, libxkbcommon-x11-0 (>= 0.5.0), libxkbcommon0 (>= 0.5.0)
 Conflicts: pitivi (<< 0.9999)
-Filename: ./libgstreamer-plugins-bad1.0-0_1.28.10-3_amd64.deb
-Size: 1215868
-MD5sum: ae63492f9239d25e7a752712cd0d163c
-SHA1: 28c718fe9d890a91393def683f65326db09d1464
-SHA256: e06fedc2e808ccdf1d3135ed6dcb7fbc532ced299e999cfc38f821e5f277eb63
-SHA512: 9e846eceb6ef93f7643dbf859548139fd80b7371c6183ccec80cb2b91736c9302b4e7de797e5eb1135e8fc723e1935c56d9349d70a0551de84b7b55dfd30ffbf
+Filename: ./libgstreamer-plugins-bad1.0-0_1.28.10-3+b1_amd64.deb
+Size: 1215924
+MD5sum: 868c3704ec5311b6c6babd665ea4c9cd
+SHA1: d52362ffdf4e6f8f2784cb3ba5412476ef9cc98d
+SHA256: 3ecacd4afd455331b095c83a94977e56aea922355e71c1bf5f65c8f11ae6c6c4
+SHA512: 0e6f7cc167070f9183fb2b64bf0dcdaeeb2a73504fe59faf2ef1b9ea4868ae2b5e7b84194f0391190afb229f48417ed485db65c71024e240209f013a0427d9b6
 Homepage: https://gstreamer.freedesktop.org
 Description: GStreamer libraries from the "bad" set
  GStreamer is a streaming media framework, based on graphs of filters
@@ -33266,22 +33267,22 @@ Description: LibreOffice UNO runtime environment -- Java library
 
 Package: liblibreofficekitgtk
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: gnome
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 287
+Installed-Size: 288
 Depends: libreofficekit-data, libc6 (>= 2.38), libcairo2 (>= 1.10.0), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.9.10), libstdc++6 (>= 13)
 Recommends: libreoffice-gtk3
 Breaks: libreoffice-gtk3 (<< 1:5.2.0~)
 Replaces: libreoffice-gtk3 (<< 1:5.2.0~)
-Filename: ./liblibreofficekitgtk_4%3a26.8.4.1-1_amd64.deb
-Size: 105960
-MD5sum: cbd4ed07c3581634499479238de8afbb
-SHA1: 64e250d3685d9a4151bcfc0cff7aaca3c22ca55b
-SHA256: fa8f93afb48eb2c24fcc046255c7b3a9cb03f2588e95c8fc6f4022a8f9c7a814
-SHA512: e631e10abbf84a9cc388b3c0eecbf102a911cc6317ea492ab4bbc3a008d4f77d89619376e7b6cdbc99bb4f55aa93bdffee74fd4100c9c36f955f4df71e91c6e5
+Filename: ./liblibreofficekitgtk_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 106264
+MD5sum: a481fd245f253e276ebf87f2d02f7bd0
+SHA1: a01f4c32c86481655cce19eed1a07e9f44560062
+SHA256: 059026500162d4d75b2fbceeda6b6effc6232dfcd54908f0dcde36d69800575a
+SHA512: fb175b6c0a71af7cac5c98e2d766a6481e46ace859d0e212ad7ea5e0db059a741955186d9fa17eff1d03cea9d4feb01f43657cb1308f2fcd38279d865706e1cc
 Homepage: http://www.libreoffice.org
 Description: GTK+ 3 widget wrapping LibreOffice functionality
  This package contains a (basic) GTK+ document viewer widget (used
@@ -33312,20 +33313,20 @@ Description: lightweight KMS plane library
 
 Package: liblightdm-gobject-1-0
 Architecture: amd64
-Version: 1.33.1-5
+Version: 1.33.1-6
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: lightdm
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 169
+Installed-Size: 174
 Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0), libx11-6, libxklavier16 (>= 5.0)
-Filename: ./liblightdm-gobject-1-0_1.33.1-5_amd64.deb
-Size: 60996
-MD5sum: 35eae82018d0f9ab074d9966e05214ba
-SHA1: b405dd6107f0728c1426922a4ea1b43329460487
-SHA256: bb77d48e2f0652aa597e1e8d038d3bcd73e126c36a1139b215d89e394ddb5c2b
-SHA512: 5a578877d073b73a2c558ccbe93abde34072d0b0505385f9962601d7d3de1afca1bee1184c336d35ca71a0d671a5be4dd3970aaf562ee033ff29973c47a01d48
+Filename: ./liblightdm-gobject-1-0_1.33.1-6_amd64.deb
+Size: 61340
+MD5sum: cb55fcaec443a057a3db7423c512d3c4
+SHA1: 7e0165136b72ec3e970c961c903c5819e82237c9
+SHA256: 48b048faec032574f212d6fcabe2521149918c00d8aecad7748ac0c44a86da4f
+SHA512: 4fe98e5e8660c107d2437241f41f9807039d74c14f9d7bdd32fb7ee3f4d46795dcf87f0d9ea53219806c188d6ae6ab0813efa4a1e2caaf4ea8343f45437cdf90
 Homepage: https://github.com/ubuntu/lightdm
 Description: simple display manager (GObject library)
  This package contains the GObject library for lightdm, used by the GTK+
@@ -34417,22 +34418,22 @@ Description: library for the Metacity window manager
 
 Package: libmimalloc3
 Architecture: amd64
-Version: 3.7.2+ds-1
+Version: 3.7.3+ds-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: mimalloc
 Maintainer: Alex Myczko <tar@debian.org>
-Installed-Size: 323
+Installed-Size: 363
 Depends: libc6 (>= 2.34)
 Breaks: libmimalloc2.0 (<< 3.0.1+ds-2)
 Replaces: libmimalloc2.0 (<< 3.0.1+ds-2)
-Filename: ./libmimalloc3_3.7.2+ds-1_amd64.deb
-Size: 122732
-MD5sum: d895ed6cf165ad02a8b9b77cad646f83
-SHA1: 6e9ce528592469dc1ac9a3099c4ad346ccc56501
-SHA256: 24bc8f88994d050c7ee64e039f57addc07aaeb58c84e79126ee5d19688c52c35
-SHA512: a9ae4fc3f040d95cf80e9fa66b4094e9dd9434883a4b9b0f7e68363cce0cd7bf624820fa0c063ec0f7e9542ec9a85c6031c83175c67b6859750067135c6d7999
+Filename: ./libmimalloc3_3.7.3+ds-1_amd64.deb
+Size: 138960
+MD5sum: cf5bf11cb862c5f9475007c6075f5a37
+SHA1: d87324eb61e077b72f2ab094be1f3d28ee41dcd7
+SHA256: 74e869cdf445eb7d4f1a2ea68f0582ab43e5030c0202a81c93f45b1bbd00566e
+SHA512: 63d77765aa33d061e5783d5d526082ac8e6c2721067861f73867ca25eabdd002c876ec81f3bee97fc68c9b7058188bed2729d35366bbd195858b3e1947658b68
 Homepage: https://github.com/microsoft/mimalloc
 Description: compact general purpose allocator with excellent performance
  This is a general purpose allocator with excellent performance characteristics.
@@ -34528,20 +34529,20 @@ Description: Multiple-image Network Graphics library
 
 Package: libmousepad0
 Architecture: amd64
-Version: 0.7.0-1
+Version: 0.7.1-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: mousepad
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 504
+Installed-Size: 533
 Depends: libc6 (>= 2.14), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.21.5), libgtksourceview-4-0 (>= 3.23.90), libpango-1.0-0 (>= 1.14.0)
-Filename: ./libmousepad0_0.7.0-1_amd64.deb
-Size: 123332
-MD5sum: e52a9030b0092ca2a17908b2be7fedeb
-SHA1: 50d368d9f2d77952433962e5baf68d04d776756f
-SHA256: ec02528e39d2c0302cc93176c3b9b346c5afd5fef9d44c203ef8c891d4593d53
-SHA512: a579b987b9c6a751c3ff36a0399e08ac6e14e62c3f306fdca6be3835b15819da693cb5b5e60ea971b75525c71b62269c4bdf7dc8dd7039f9cf11ae5aca4b91ac
+Filename: ./libmousepad0_0.7.1-1_amd64.deb
+Size: 128704
+MD5sum: 7c42a1a32a696259d4e7998a794f8310
+SHA1: 40c6b9b623effd452acd4ab4fe258bbf168cf1ce
+SHA256: 5424d74255d91bd98ff8967ff326634da970e9a1a2417ebcdd34358b13a95808
+SHA512: 1f1809b7d7df8fe3f32551e45362409138f66f2e5efe7dcf7c8fd7d4e49d3c8e099c6217fc2b991be18dacb7f10f354d70e7bdd780b914dfc61dda51e9a22d25
 Homepage: https://docs.xfce.org/apps/mousepad/start
 Description: mousepad plugins library
  Mousepad is a graphical text editor for Xfce based on Leafpad.
@@ -35892,22 +35893,22 @@ Description: Open Neural Network Exchange (ONNX) (libs)
 
 Package: libonnxruntime-providers
 Architecture: amd64
-Version: 1.23.2+dfsg-6.1+b1
+Version: 1.32.0+dfsg-2
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: onnxruntime (1.23.2+dfsg-6.1)
+Source: onnxruntime
 Maintainer: Debian Deep Learning Team <debian-ai@lists.debian.org>
-Installed-Size: 926
-Depends: libc6 (>= 2.38), libdnnl3.6 (>= 3.5.3), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Installed-Size: 966
+Depends: libabsl20260817 (>= 20260817.0-0~), libc6 (>= 2.38), libdnnl3.6 (>= 3.5.3), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Breaks: libonnxruntime1.21 (<< 1.21.0+dfsg-2~)
 Replaces: libonnxruntime1.21 (<< 1.21.0+dfsg-2~)
-Filename: ./libonnxruntime-providers_1.23.2+dfsg-6.1+b1_amd64.deb
-Size: 316312
-MD5sum: e008409bc18b02adc3301853e0aef3c5
-SHA1: fccace8ef2ad698e80363c603d650886679ffdc0
-SHA256: 2e7e8be68f365609bfbe37d988c840801c139fc77e335c78328c63b896b493e6
-SHA512: 780f6c725c7d02b0dd1d65de686d1ef7da4d16b1ab02dfd7c2b4b17f654055017abcfd17f2d011eed1392fe3aa60443647f0b198e568da135e3e63415449664f
+Filename: ./libonnxruntime-providers_1.32.0+dfsg-2_amd64.deb
+Size: 327468
+MD5sum: be364607787c4da0fdbe06c46f85f89c
+SHA1: 4237141d294d2db9ec5b6328053d9a0a87c941f1
+SHA256: 7a83ce352945037c206e69c879028f99475e8f31472807523c24a08d4e18cca5
+SHA512: 138248b469c0f6b3a375bcc152893b87c65157cfea74eb07ec04c9ff4544fe96a232fbf7f8da1790fbc182c282dce62b84aa16ae9b499933102f4156fe4a2e02
 Homepage: https://github.com/microsoft/onnxruntime
 Description: cross-platform inference and training ML accelerator (providers)
  ONNX Runtime is a performance-focused complete scoring engine for Open Neural
@@ -37068,25 +37069,25 @@ Description: Common library for KDE PIM - data files
 
 Package: libpipewire-0.3-0t64
 Architecture: amd64
-Version: 1.6.12-1+b1
+Version: 1.6.12-1+b2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 1105
-Provides: libpipewire-0.3-0 (= 1.6.12-1+b1)
-Depends: libspa-0.2-modules (= 1.6.12-1+b1), libc6 (>= 2.38)
+Installed-Size: 1109
+Provides: libpipewire-0.3-0 (= 1.6.12-1+b2)
+Depends: libspa-0.2-modules (= 1.6.12-1+b2), libc6 (>= 2.38)
 Recommends: libpipewire-0.3-common
-Suggests: pipewire (= 1.6.12-1+b1)
+Suggests: pipewire (= 1.6.12-1+b2)
 Breaks: libpipewire-0.3-0 (<< 1.6.12-1)
 Replaces: libpipewire-0.3-0
-Filename: ./libpipewire-0.3-0t64_1.6.12-1+b1_amd64.deb
-Size: 327652
-MD5sum: ba61693fc146ab056aa43bb78891b147
-SHA1: 0c2b4c732711ee712e21546d5c98abe17b38b99a
-SHA256: c4db62c85f57c0fea1e67d6c7c091489cc34c36ff20f1aabd3d1a5f3149b0add
-SHA512: 3e0aa49b78b465bc296e96e9f392668d01f7fb3eb500920ff72ba418f0f0b6d057bf28f18c23ac3283c1be3eb2d3f75cb8e3799785265eb5ee0d9ed720ccac9a
+Filename: ./libpipewire-0.3-0t64_1.6.12-1+b2_amd64.deb
+Size: 326980
+MD5sum: a0bd54699172a29e53da307563f42b9d
+SHA1: 6a4263ec2e816453206c5c66bccee37486ee14c5
+SHA256: 85227cf5685600ee13c21fcd1b8f491c5a8c1bd507129c18b99d1815a8bcf5ac
+SHA512: b4084c4eebe814544a1672d4425db02e7fe7617934a00041566599487b5b6ee7cd050d9b349e556f59a7e82e3e8b09f329a6716aeb3af4e17811a05736a7992a
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server
  PipeWire is a server and user space API to deal with multimedia
@@ -37127,23 +37128,23 @@ Description: libraries for the PipeWire multimedia server - common files
 
 Package: libpipewire-0.3-modules
 Architecture: amd64
-Version: 1.6.12-1+b1
+Version: 1.6.12-1+b2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 4683
-Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libglib2.0-0t64 (>= 2.32.0), libopus0 (>= 1.3.1-2~), libpipewire-0.3-0t64 (= 1.6.12-1+b1), libpulse0 (>= 0.99.1), libroc0.4 (>= 0.4.0), libselinux1 (>= 3.1~), libssl3t64 (>= 3.0.0)
+Installed-Size: 4728
+Depends: libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libglib2.0-0t64 (>= 2.32.0), libopus0 (>= 1.3.1-2~), libpipewire-0.3-0t64 (= 1.6.12-1+b2), libpulse0 (>= 0.99.1), libroc0.4 (>= 0.4.0), libselinux1 (>= 3.1~), libssl3t64 (>= 3.0.0)
 Suggests: libpipewire-0.3-modules-extra
 Breaks: pipewire (<< 0.3.5)
 Replaces: pipewire (<< 0.3.5)
-Filename: ./libpipewire-0.3-modules_1.6.12-1+b1_amd64.deb
-Size: 859956
-MD5sum: 9fad945ca1a35408ba8b3c86e2fe515b
-SHA1: 69b0287a54bead302d7d7f932c6662faee5e711f
-SHA256: af2036f1f458a02882c0f1b673b357596402b7fb375872a563cfc9bd144d86d3
-SHA512: 20021ed1f633611374cb2eab2db0979848c9a26b2cdcb4ea11033dd3f2099aa6ab5e5ed9f7f13f019fceb8313522d9ec198f00cc491da2dd9f4fa242324f12ae
+Filename: ./libpipewire-0.3-modules_1.6.12-1+b2_amd64.deb
+Size: 861012
+MD5sum: 5eed4e3987e14702ff1572e16c088dd3
+SHA1: 101ad257a00e5b466b0cd1e9a493626612f1a67f
+SHA256: 0909ea4bf8a27826b2d362d7d936d0cc794c041e0466b18d21f343917169754c
+SHA512: 0d02251baaab7dd0fe7c4196148cda9dd11d4c719c8b3340b8d9b2f3c38c93501f5a1bfbfd96ad10b04d560f5c7507cd9f7d44bbe827f88f26ec23859809445b
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server - modules
  PipeWire is a server and user space API to deal with multimedia
@@ -40293,21 +40294,21 @@ Description: efficient, principled regular expression library
 
 Package: libreoffice-base-core
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 2878
-Depends: libreoffice-core-nogui (= 4:26.8.4.1-1) | libreoffice-core (= 4:26.8.4.1-1), libc6 (>= 2.32), libgcc-s1 (>= 3.4), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
+Installed-Size: 2879
+Depends: libreoffice-core-nogui (= 4:26.8.4.1-1+b1) | libreoffice-core (= 4:26.8.4.1-1+b1), libc6 (>= 2.32), libgcc-s1 (>= 3.4), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Suggests: libreoffice-base
 Replaces: libreoffice-base-drivers (<< 1:6.1.1~rc1-2)
-Filename: ./libreoffice-base-core_4%3a26.8.4.1-1_amd64.deb
-Size: 831320
-MD5sum: 2125fb867f65e2820fce7e67ae8740ff
-SHA1: e8f6e86de25347be1f99d86e5668d993cfa55d44
-SHA256: 7f4835ab21acad892e4206218c15cf9555aed8d727e0aba101e5a2a6211474b3
-SHA512: c9f234d81043b52736d7e2470681c90d10d2a7bcb21ff3aa4251319bfcdf31a380b5c13caf57ff0751589ebbbfe234572b83d302bd857a413f48f26a83dd8565
+Filename: ./libreoffice-base-core_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 830920
+MD5sum: b16adda7fe80291c46b206ae6e924dc9
+SHA1: 7d07adc6e8585e90a66aaeb2de44ce48f6aa4831
+SHA256: 6f5ca16d079ef4aebfb8434f5b8b5f9bc4df0b3ba32c4cfc2b23a1a5b52716d1
+SHA512: 27790253816fe18b6c271a10342baf95d30fb4f025b877296b8f65fbaacc7e38979d88638baf8703a6f5a7480c379f89356f6d9a09fff142b5dda9398db09324
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- shared library
  LibreOffice is a full-featured office productivity suite that provides
@@ -40322,23 +40323,23 @@ Description: office productivity suite -- shared library
 
 Package: libreoffice-base-drivers
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: database
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 2473
+Installed-Size: 2474
 Depends: libreoffice-core-nogui | libreoffice-core, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Recommends: libreoffice-sdbc-hsqldb, libreoffice-sdbc-firebird
 Suggests: libjtds-java, libreoffice-sdbc-mysql | libmyodbc | libmariadb-java, libreoffice-sdbc-postgresql | odbc-postgresql | libpg-java, libsqliteodbc | tdsodbc | odbc-mdbtools
 Breaks: libreoffice-base (<< 1:4.3.0-3)
 Replaces: libreoffice-base (<< 1:4.3.0-3), libreoffice-core (<< 1:6.2.0~beta1~)
-Filename: ./libreoffice-base-drivers_4%3a26.8.4.1-1_amd64.deb
-Size: 557040
-MD5sum: 2b2984272a772fca30f5ed971b46e94e
-SHA1: 2f8b1c1ac314aa56b0b08b8c70de97290a9ba80c
-SHA256: 8ddef4ac2ef1844db2eff6f092866a7e173284968dafa983e62b398f61213c07
-SHA512: 5392c63229000267c3a22980c212eb1ab61426006fb69a2f64cbef1588bb81d20924267c4240079c76891a3009d8e4fbd92377d00a9f617a9bdc475df806d53c
+Filename: ./libreoffice-base-drivers_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 556904
+MD5sum: 723f272594c1644fa2fdafea4e4b81dd
+SHA1: ec2cccb905adcd0c1502ec1677738840d30ebdc1
+SHA256: a4adbd2bc5ee0e65beff85cd42dc3085c21f4779672547683a8f0dd4e75ebc9d
+SHA512: fb5bc985092c679e10bc9c89f9bc35cac7175c687a79bcb5457463858c9ba93948538e9b5ddc79317a2758384ba310588820fadbf873eea36f1afe507ebaecd3
 Homepage: http://www.libreoffice.org
 Description: Database connectivity drivers for LibreOffice
  LibreOffice is a full-featured office productivity suite that provides
@@ -40374,24 +40375,24 @@ Description: Database connectivity drivers for LibreOffice
 
 Package: libreoffice-base-nogui
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: database
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 928
-Depends: libreoffice-base-core (= 4:26.8.4.1-1), libreoffice-base-drivers (= 4:26.8.4.1-1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1) | libreoffice-core (= 4:26.8.4.1-1), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 5.3.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
+Installed-Size: 929
+Depends: libreoffice-base-core (= 4:26.8.4.1-1+b1), libreoffice-base-drivers (= 4:26.8.4.1-1+b1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1+b1) | libreoffice-core (= 4:26.8.4.1-1+b1), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 5.3.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Recommends: libreoffice-writer, libreoffice-java-common (>= 4:26.8.4.1~), default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre
 Suggests: libreoffice-report-builder, python3-uno, unixodbc
 Conflicts: libreoffice-base
 Breaks: libreoffice-common (<< 1:6.4.2~rc1~)
 Replaces: libreoffice-base, libreoffice-common (<< 1:6.4.2~rc1~)
-Filename: ./libreoffice-base-nogui_4%3a26.8.4.1-1_amd64.deb
-Size: 265920
-MD5sum: 44140328d7c50efcf353fb9a7fbb4252
-SHA1: 3e5163b0516871aded329cafd7bea56dacad1f31
-SHA256: fc9f3f13c75d3543d6c8cda9470d6d7cd9fe5327fc1cad1b07bfb9292d8e82f5
-SHA512: 7e0696d834d34e6a07e9f4d0444c48054be536700aa2e3b483471a50b943dc8eeaf78cae1f6ba384dacbc5a18803a4a3b021a3d12214cb9aea4244418ed9bf7f
+Filename: ./libreoffice-base-nogui_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 266104
+MD5sum: 0f35794710d1c0f7eb2acff4884b62fd
+SHA1: f9b973146518168b4acd8fed27ce306cc2dba056
+SHA256: 7beded1230ec74f7446ca1d87198b4aac66b68dd00c22ebf3b16e424465f3f5b
+SHA512: 4095cfdc185ea8e5a797d0314cb581876b7a8583859338c095feb006106f87c1e286b52af5bcfb94e1fd6cdb1c85d53c441a6439bb1e5c248283de61ad1262bf
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- database (no GUI variant)
  LibreOffice is a full-featured office productivity suite that provides
@@ -40401,23 +40402,23 @@ Description: office productivity suite -- database (no GUI variant)
 
 Package: libreoffice-base
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: database
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 5172
-Depends: libreoffice-base-core (= 4:26.8.4.1-1), libreoffice-base-drivers (= 4:26.8.4.1-1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1), libreoffice-uiconfig-base (= 4:26.8.4.1-1), libc6 (>= 2.35), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 5.3.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
+Installed-Size: 5173
+Depends: libreoffice-base-core (= 4:26.8.4.1-1+b1), libreoffice-base-drivers (= 4:26.8.4.1-1+b1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-uiconfig-base (= 4:26.8.4.1-1), libc6 (>= 2.35), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 5.3.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Recommends: libreoffice-writer, libreoffice-java-common (>= 4:26.8.4.1~), default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre
 Suggests: access2base-doc, libreoffice-report-builder, python3-access2base, unixodbc
 Breaks: libreoffice-common (<< 1:6.4.2~rc1~)
 Replaces: libreoffice-common (<< 1:6.4.2~rc1~)
-Filename: ./libreoffice-base_4%3a26.8.4.1-1_amd64.deb
-Size: 1461048
-MD5sum: 21d7efcba85f224951abffe2526fea45
-SHA1: 5fba77954262b65b50e7c03cf6fa63376bbfdb3f
-SHA256: 9ac54330b7a6a464fb9327d70f21d5af54515e28f4b6513ceae970deed1a247a
-SHA512: ba25a01b7f3769cd60b9893fc08d710b17fa03834546535478726f8b99fdfe409f0e99d2d30503c56e5fb4660d46c34a770e57b137922f9b8956afbf0ff753cd
+Filename: ./libreoffice-base_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 1459700
+MD5sum: 63e64c651f188ba0caeb18cad5d2a848
+SHA1: 63411f2187ed0837e24f69c878aa4f93dbe0635b
+SHA256: d60d982f57c851a6b6817bd1c498f97daf15e29368e4e4ae4c8dede1d0e2cb3f
+SHA512: 1bb972dbe3b95022a436af912fc966187621be4d96d79b23665a895b2c6401c292c12490ae366a16d8abb0e78e6ea04be448370043f6a6dcffc0e0a1744342cb
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- database
  LibreOffice is a full-featured office productivity suite that provides
@@ -40427,22 +40428,22 @@ Description: office productivity suite -- database
 
 Package: libreoffice-calc-nogui
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 28730
-Depends: libreoffice-base-core (= 4:26.8.4.1-1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1) | libreoffice-core (= 4:26.8.4.1-1), libreoffice-uiconfig-calc (= 4:26.8.4.1-1), coinor-libcoinmp0, libc6 (>= 2.44), libcolamd3 (>= 1:7.0.1), libetonyek-0.1-1 (>= 0.1.15), libgcc-s1 (>= 4.0), libicu78 (>= 78.1-1~), libmd4c-html0 (>= 0.4.4), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), liborcus-0.22-0 (>= 0.22.0), liborcus-parser-0.22-0 (>= 0.22.0), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 4:26.8.0.0.alpha0~), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), libwps-0.4-4, libxml2-16 (>= 2.14.3+dfsg-0exp3), uno-libs-private
+Installed-Size: 28731
+Depends: libreoffice-base-core (= 4:26.8.4.1-1+b1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1+b1) | libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-uiconfig-calc (= 4:26.8.4.1-1), coinor-libcoinmp0, libc6 (>= 2.44), libcolamd3 (>= 1:7.0.1), libetonyek-0.1-1 (>= 0.1.15), libgcc-s1 (>= 4.0), libicu78 (>= 78.1-1~), libmd4c-html0 (>= 0.4.4), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), liborcus-0.22-0 (>= 0.22.0), liborcus-parser-0.22-0 (>= 0.22.0), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 4:26.8.0.0.alpha0~), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), libwps-0.4-4, libxml2-16 (>= 2.14.3+dfsg-0exp3), uno-libs-private
 Conflicts: libreoffice-calc
 Breaks: libreoffice-common (<< 1:6.4.2~rc1~)
 Replaces: libreoffice-calc, libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-core (<< 4:25.2.1-3~), libreoffice-core-nogui (<< 4:25.2.1-3~)
-Filename: ./libreoffice-calc-nogui_4%3a26.8.4.1-1_amd64.deb
-Size: 8579188
-MD5sum: 407c0f755a41d88f050261a7ca6e026e
-SHA1: fd9b4239fb2bbe062a140d4398b8c963f7e33602
-SHA256: 79ed988142a87601438e5088d4243a9a94513b1e26feed00c9606473607f75b9
-SHA512: 90314b3135518e931f0979b0a8e56cafb8911f159b5a81dfc5963465bc26fd28a4b198c4e79db32e5ba0c0ea1a9abf2204685d6c332ee3ba50aa0446c1830c1d
+Filename: ./libreoffice-calc-nogui_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 8576816
+MD5sum: c238b01551b39c5ff42696655bb5b02b
+SHA1: 0ccbd79c52adeb18b49020e37600baf4b71417f6
+SHA256: 80f5861f78fe7cf466a646de60a9dc9ae1c1dccdae38171488bca478788176b0
+SHA512: 4d95f1a6f05e0d7d648bbccb20611844c26c08dca4e24c7ee0bece1f87692cae110f1d4bd9a48e9f11b19a558dce01ca9b724629809731ce87cdc5155ca0a92a
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- spreadsheet (no GUI variant)
  LibreOffice is a full-featured office productivity suite that provides
@@ -40453,22 +40454,22 @@ Description: office productivity suite -- spreadsheet (no GUI variant)
 
 Package: libreoffice-calc
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 29761
-Depends: libreoffice-base-core (= 4:26.8.4.1-1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1), libreoffice-uiconfig-calc (= 4:26.8.4.1-1), debconf (>= 0.5) | debconf-2.0, coinor-libcoinmp0, libc6 (>= 2.44), libcolamd3 (>= 1:7.0.1), libetonyek-0.1-1 (>= 0.1.15), libgcc-s1 (>= 4.0), libicu78 (>= 78.1-1~), libmd4c-html0 (>= 0.4.4), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), liborcus-0.22-0 (>= 0.22.0), liborcus-parser-0.22-0 (>= 0.22.0), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 4:26.8.0.0.alpha0~), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), libwps-0.4-4, libxml2-16 (>= 2.14.3+dfsg-0exp3), uno-libs-private
+Installed-Size: 29762
+Depends: libreoffice-base-core (= 4:26.8.4.1-1+b1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-uiconfig-calc (= 4:26.8.4.1-1), debconf (>= 0.5) | debconf-2.0, coinor-libcoinmp0, libc6 (>= 2.44), libcolamd3 (>= 1:7.0.1), libetonyek-0.1-1 (>= 0.1.15), libgcc-s1 (>= 4.0), libicu78 (>= 78.1-1~), libmd4c-html0 (>= 0.4.4), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), liborcus-0.22-0 (>= 0.22.0), liborcus-parser-0.22-0 (>= 0.22.0), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 4:26.8.0.0.alpha0~), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), libwps-0.4-4, libxml2-16 (>= 2.14.3+dfsg-0exp3), uno-libs-private
 Suggests: ocl-icd-libopencl1 | mesa-opencl-icd | beignet-opencl-icd
 Breaks: libreoffice-common (<< 1:6.4.2~rc1~)
 Replaces: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-core (<< 4:25.2.1-3~), libreoffice-core-nogui (<< 4:25.2.1-3~)
-Filename: ./libreoffice-calc_4%3a26.8.4.1-1_amd64.deb
-Size: 8822804
-MD5sum: be4dddb7bae3d7df07e43469385e467f
-SHA1: 4eeed650179c7ef09b85b5c237e08623a42406a2
-SHA256: a72d8c3e3b629b3941f64f5d429551c749d6080a728cd905d6a7c4f55869726f
-SHA512: 3b93bdd8cae4756af115c103b9ce4e35c1bb250b54c54ec4551e089c37a9fab67eb6bf4a51c433f645f50cf43d39a890648d90ee04b8b598c828c453ce0e28ce
+Filename: ./libreoffice-calc_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 8824768
+MD5sum: 025108b4559b6cb6562868e89accdc0a
+SHA1: 581ce352e6fec1b20140409951e686aa9f33fe12
+SHA256: 8788a46bd7b777664da452daa2b52a04953dc86738b9a4baf7a831af06c49f21
+SHA512: 3fd0c10b7bdaa2074ee1bf029fad139f00f516716525e8c29649dff1bfefd4576c411c628c0025a04f7b43983cc6465a2c04a67edf6f9959c6cb49fa41804751
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- spreadsheet
  LibreOffice is a full-featured office productivity suite that provides
@@ -40536,26 +40537,26 @@ Description: office productivity suite -- arch-independent files
 
 Package: libreoffice-core-nogui
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Built-Using: rustc (= 1.99.1+dfsg1-1)
 Static-Built-Using: rustc (= 1.99.1+dfsg1-1)
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 117176
+Installed-Size: 117173
 Provides: libreoffice-bundled
-Depends: fontconfig, fonts-opensymbol (>= 2:102.12), libreoffice-common (>> 4:26.8.4.1), uno-libs-private (>= 4:7.5.0~), ure (>= 1:7.4.0~), libabsl20260817 (>= 20260817.0-0~), libargon2-1 (>= 0~20171227), libboost-locale1.92.0 (>= 1.92.0), libc6 (>= 2.43), libcairo2 (>= 1.17.8), libclucene-contribs1t64 (>= 2.3.3.4+dfsg), libclucene-core1t64 (>= 2.3.3.4+dfsg), libcmis-0.6-6t64 (>= 0.6.1), libcurl4t64 (>= 7.68.0), libdconf1 (>= 0.40), libeot0, libexpat1 (>= 2.9.0), libexttextcat-2.0-1 (>= 3.4.9), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.9.1), libgcc-s1 (>= 3.4), libglib2.0-0t64 (>= 2.32.0), libgpgmepp7 (>= 2.2.0), libgraphite2-3 (>= 1.2.2), libharfbuzz-icu0 (>= 8.3.0), libharfbuzz-subset0 (>= 9.0.0), libharfbuzz0b (>= 8.3.0), libhunspell-1.7-0 (>= 1.7.4), libhyphen0 (>= 2.7.1), libicu78 (>= 78.1-1~), libjpeg62-turbo (>= 1.3.1), liblcms2-2 (>= 2.2+git20110628), libldap2 (>= 2.6.2), libmythes-1.2-0 (>= 2:1.2.7), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.16), libnumbertext-1.0-0, libopenjp2-7 (>= 2.5.0), libpng16-16t64 (>= 1.6.46), libpoppler166 (>= 26.11.0), libraptor2-0 (>= 2.0.15), librdf0t64 (>= 1.0.17), libreoffice-sal-private-abi (= 26.8.4), libreoffice-salhelper-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstdc++6 (>= 13.1), libtiff6 (>= 4.0.3), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 4:25.8.0~), libwebp7 (>= 1.6.0), libxml2-16 (>= 2.14.3+dfsg-0exp3), libxmlsec1-10312 (>= 1.2.35), libxmlsec1-nss10312 (>= 1.2.31), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.5.4), libzxcvbn0 (>= 0.20150103), zlib1g (>= 1:1.2.0)
+Depends: fontconfig, fonts-opensymbol (>= 2:102.12), libreoffice-common (>> 4:26.8.4.1), uno-libs-private (>= 4:7.5.0~), ure (>= 1:7.4.0~), libabsl20260817 (>= 20260817.0-0~), libargon2-1 (>= 0~20171227), libboost-locale1.93.0 (>= 1.93.0), libc6 (>= 2.43), libcairo2 (>= 1.17.8), libclucene-contribs1t64 (>= 2.3.3.4+dfsg), libclucene-core1t64 (>= 2.3.3.4+dfsg), libcmis-0.6-6t64 (>= 0.6.1), libcurl4t64 (>= 7.68.0), libdconf1 (>= 0.40), libeot0, libexpat1 (>= 2.9.0), libexttextcat-2.0-1 (>= 3.4.9), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.9.1), libgcc-s1 (>= 3.4), libglib2.0-0t64 (>= 2.32.0), libgpgmepp7 (>= 2.2.0), libgraphite2-3 (>= 1.2.2), libharfbuzz-icu0 (>= 8.3.0), libharfbuzz-subset0 (>= 9.0.0), libharfbuzz0b (>= 8.3.0), libhunspell-1.7-0 (>= 1.7.4), libhyphen0 (>= 2.7.1), libicu78 (>= 78.1-1~), libjpeg62-turbo (>= 1.3.1), liblcms2-2 (>= 2.2+git20110628), libldap2 (>= 2.6.2), libmythes-1.2-0 (>= 2:1.2.7), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.16), libnumbertext-1.0-0, libopenjp2-7 (>= 2.5.0), libpng16-16t64 (>= 1.6.46), libpoppler166 (>= 26.11.0), libraptor2-0 (>= 2.0.15), librdf0t64 (>= 1.0.17), libreoffice-sal-private-abi (= 26.8.4), libreoffice-salhelper-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstdc++6 (>= 13.1), libtiff6 (>= 4.0.3), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 4:25.8.0~), libwebp7 (>= 1.6.0), libxml2-16 (>= 2.14.3+dfsg-0exp3), libxmlsec1-10312 (>= 1.2.35), libxmlsec1-nss10312 (>= 1.2.31), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.5.4), libzxcvbn0 (>= 0.20150103), zlib1g (>= 1:1.2.0)
 Recommends: libpaper-utils
 Conflicts: libreoffice-avmedia-backend-vlc, libreoffice-core, libreoffice-filter-binfilter, libreoffice-mysql-connector (<< 1:6.2.0~)
-Breaks: browser-plugin-libreoffice, libreoffice-avmedia-backend-gstreamer (<< 4:26.8.4.1-1), libreoffice-base (<< 4:26.8.4.1-1), libreoffice-calc, libreoffice-common (<< 1:5.4.1), libreoffice-dev (<< 4:26.8.4.1-1), libreoffice-draw (<< 4:26.8.4.1-1), libreoffice-evolution (<< 4:26.8.4.1-1), libreoffice-gnome (<< 4:26.8.4.1-1), libreoffice-gtk2, libreoffice-gtk3, libreoffice-impress (<< 4:26.8.4.1-1), libreoffice-kde4, libreoffice-kde5, libreoffice-kf5, libreoffice-officebean (<< 4:26.8.4.1-1), libreoffice-pdfimport (<< 1:5.4~), libreoffice-qt5, libreoffice-writer (<< 4:26.8.4.1-1)
+Breaks: browser-plugin-libreoffice, libreoffice-avmedia-backend-gstreamer (<< 4:26.8.4.1-1+b1), libreoffice-base (<< 4:26.8.4.1-1+b1), libreoffice-calc, libreoffice-common (<< 1:5.4.1), libreoffice-dev (<< 4:26.8.4.1-1+b1), libreoffice-draw (<< 4:26.8.4.1-1+b1), libreoffice-evolution (<< 4:26.8.4.1-1+b1), libreoffice-gnome (<< 4:26.8.4.1-1+b1), libreoffice-gtk2, libreoffice-gtk3, libreoffice-impress (<< 4:26.8.4.1-1+b1), libreoffice-kde4, libreoffice-kde5, libreoffice-kf5, libreoffice-officebean (<< 4:26.8.4.1-1+b1), libreoffice-pdfimport (<< 1:5.4~), libreoffice-qt5, libreoffice-writer (<< 4:26.8.4.1-1+b1)
 Replaces: libreoffice-avmedia-backend-gstreamer, libreoffice-common (<< 1:6.3.0~rc1~), libreoffice-core, libreoffice-pdfimport (<< 1:5.4~)
-Filename: ./libreoffice-core-nogui_4%3a26.8.4.1-1_amd64.deb
-Size: 31446736
-MD5sum: f104ed62fce49656f93fda964623d175
-SHA1: 2c0e364c87b47a68ee5311a6fdd91c8665ac2eac
-SHA256: d9c5c9713a3a1989b5ab666a4da647da4131662bcdb4a88d5ccd82fac9289ec3
-SHA512: f278c8cc4f6b50232f0b34155a79009268876641bf160be9f9716cc7192d1a2c0bd6e2b3f7fd40ad3554193dfa75baa528776ad0f8cbe8a16c8c3cfcb6a68a55
+Filename: ./libreoffice-core-nogui_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 31470752
+MD5sum: 2ef16b6f0d95903bb22f6f660e82229f
+SHA1: 08a0ca9dda55375e0586ad6b4cb9e2dc9f9a34ed
+SHA256: b35c7f1a9ac3b285bf343e2f3df5ef763100ca5b43752d1bb501e98582e1ca94
+SHA512: 7d5b56f339117dbde06add6b5af2d77b818d3687e36c9e075a1c8f2ebcada7762344bd1f16233d4553d139ca1cf171eac0eb5e5a40d224b226285fa7d3f94b36
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- arch-dependent files (no GUI variant)
  LibreOffice is a full-featured office productivity suite that provides
@@ -40567,25 +40568,25 @@ Description: office productivity suite -- arch-dependent files (no GUI variant)
 
 Package: libreoffice-core
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Built-Using: rustc (= 1.99.1+dfsg1-1)
 Static-Built-Using: rustc (= 1.99.1+dfsg1-1)
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 130027
-Depends: fontconfig, fonts-opensymbol (>= 2:102.12), libreoffice-common (>> 4:26.8.4.1), uno-libs-private (>= 4:7.5.0~), ure (>= 1:7.4.0~), libabsl20260817 (>= 20260817.0-0~), libargon2-1 (>= 0~20171227), libboost-locale1.92.0 (>= 1.92.0), libc6 (>= 2.44), libcairo2 (>= 1.17.8), libclucene-contribs1t64 (>= 2.3.3.4+dfsg), libclucene-core1t64 (>= 2.3.3.4+dfsg), libcmis-0.6-6t64 (>= 0.6.1), libcups2t64 (>= 1.7.0), libcurl4t64 (>= 7.68.0), libdbus-1-3 (>= 1.10), libdconf1 (>= 0.40), libeot0, libepoxy0 (>= 1.0), libexpat1 (>= 2.9.0), libexttextcat-2.0-1 (>= 3.4.9), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libgcc-s1 (>= 3.4), libglib2.0-0t64 (>= 2.32.0), libgpgmepp7 (>= 2.2.0), libgraphite2-3 (>= 1.2.2), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0), libharfbuzz-icu0 (>= 8.3.0), libharfbuzz-subset0 (>= 9.0.0), libharfbuzz0b (>= 8.3.0), libhunspell-1.7-0 (>= 1.7.4), libhyphen0 (>= 2.7.1), libice6 (>= 1:1.0.0), libicu78 (>= 78.1-1~), libjpeg62-turbo (>= 1.3.1), liblcms2-2 (>= 2.2+git20110628), libldap2 (>= 2.6.2), libmythes-1.2-0 (>= 2:1.2.7), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.16), libnumbertext-1.0-0, libopenjp2-7 (>= 2.5.0), liborcus-0.22-0 (>= 0.22.0), liborcus-parser-0.22-0 (>= 0.22.0), libpng16-16t64 (>= 1.6.46), libpoppler166 (>= 26.11.0), libraptor2-0 (>= 2.0.15), librdf0t64 (>= 1.0.17), libreoffice-sal-private-abi (= 26.8.4), libreoffice-salhelper-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libsm6 (>= 2:1.2.6), libstdc++6 (>= 13.1), libtiff6 (>= 4.0.3), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 4:25.8.0~), libwebp7 (>= 1.6.0), libx11-6, libx11-xcb1, libxext6, libxinerama1 (>= 2:1.1.4), libxml2-16 (>= 2.14.3+dfsg-0exp3), libxmlsec1-10312 (>= 1.2.35), libxmlsec1-nss10312 (>= 1.2.31), libxrandr2, libxrender1 (>= 1:0.9.13), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.5.4), libzxcvbn0 (>= 0.20150103), libzxing4 (>= 3.2.0), zlib1g (>= 1:1.2.0)
+Installed-Size: 130028
+Depends: fontconfig, fonts-opensymbol (>= 2:102.12), libreoffice-common (>> 4:26.8.4.1), uno-libs-private (>= 4:7.5.0~), ure (>= 1:7.4.0~), libabsl20260817 (>= 20260817.0-0~), libargon2-1 (>= 0~20171227), libboost-locale1.93.0 (>= 1.93.0), libc6 (>= 2.44), libcairo2 (>= 1.17.8), libclucene-contribs1t64 (>= 2.3.3.4+dfsg), libclucene-core1t64 (>= 2.3.3.4+dfsg), libcmis-0.6-6t64 (>= 0.6.1), libcups2t64 (>= 1.7.0), libcurl4t64 (>= 7.68.0), libdbus-1-3 (>= 1.10), libdconf1 (>= 0.40), libeot0, libepoxy0 (>= 1.0), libexpat1 (>= 2.9.0), libexttextcat-2.0-1 (>= 3.4.9), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.11.1), libgcc-s1 (>= 3.4), libglib2.0-0t64 (>= 2.32.0), libgpgmepp7 (>= 2.2.0), libgraphite2-3 (>= 1.2.2), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.4.0), libharfbuzz-icu0 (>= 8.3.0), libharfbuzz-subset0 (>= 9.0.0), libharfbuzz0b (>= 8.3.0), libhunspell-1.7-0 (>= 1.7.4), libhyphen0 (>= 2.7.1), libice6 (>= 1:1.0.0), libicu78 (>= 78.1-1~), libjpeg62-turbo (>= 1.3.1), liblcms2-2 (>= 2.2+git20110628), libldap2 (>= 2.6.2), libmythes-1.2-0 (>= 2:1.2.7), libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.16), libnumbertext-1.0-0, libopenjp2-7 (>= 2.5.0), liborcus-0.22-0 (>= 0.22.0), liborcus-parser-0.22-0 (>= 0.22.0), libpng16-16t64 (>= 1.6.46), libpoppler166 (>= 26.11.0), libraptor2-0 (>= 2.0.15), librdf0t64 (>= 1.0.17), libreoffice-sal-private-abi (= 26.8.4), libreoffice-salhelper-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libsm6 (>= 2:1.2.6), libstdc++6 (>= 13.1), libtiff6 (>= 4.0.3), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 4:25.8.0~), libwebp7 (>= 1.6.0), libx11-6, libx11-xcb1, libxext6, libxinerama1 (>= 2:1.1.4), libxml2-16 (>= 2.14.3+dfsg-0exp3), libxmlsec1-10312 (>= 1.2.35), libxmlsec1-nss10312 (>= 1.2.31), libxrandr2, libxrender1 (>= 1:0.9.13), libxslt1.1 (>= 1.1.25), libzstd1 (>= 1.5.4), libzxcvbn0 (>= 0.20150103), libzxing4 (>= 3.2.0), zlib1g (>= 1:1.2.0)
 Recommends: libpaper-utils, afdko-bin, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, gstreamer1.0-plugins-bad, gstreamer1.0-libav
 Conflicts: libreoffice-avmedia-backend-vlc, libreoffice-base (<< 4:25.2.1~rc1-3~), libreoffice-calc (<< 4:25.2.1~rc1-3~), libreoffice-core-nogui, libreoffice-draw (<< 4:25.2.1~rc1-3~), libreoffice-filter-binfilter, libreoffice-impress (<< 4:25.2.1~rc1-3~), libreoffice-math (<< 4:25.2.1~rc1-3~), libreoffice-mysql-connector (<< 1:6.2.0~), libreoffice-report-builder (<< 4:25.2.1~rc1-3~), libreoffice-writer (<< 4:25.2.1~rc1-3~)
-Breaks: browser-plugin-libreoffice, libreoffice-avmedia-backend-gstreamer (<< 4:26.8.4.1-1), libreoffice-base (<< 4:26.8.4.1-1), libreoffice-calc (<< 4:26.8.4.1-1), libreoffice-common (<< 1:5.4.1), libreoffice-dev (<< 4:26.8.4.1-1), libreoffice-draw (<< 4:26.8.4.1-1), libreoffice-evolution (<< 4:26.8.4.1-1), libreoffice-gnome (<< 4:26.8.4.1-1), libreoffice-gtk2 (<< 4:26.8.4.1-1), libreoffice-gtk3 (<< 4:26.8.4.1-1), libreoffice-impress (<< 4:26.8.4.1-1), libreoffice-kde4 (<< 4:26.8.4.1-1), libreoffice-kde5 (<< 4:26.8.4.1-1), libreoffice-kf5 (<< 4:26.8.4.1-1), libreoffice-officebean (<< 4:26.8.4.1-1), libreoffice-pdfimport (<< 1:5.4~), libreoffice-qt5 (<< 4:26.8.4.1-1), libreoffice-writer (<< 4:26.8.4.1-1)
+Breaks: browser-plugin-libreoffice, libreoffice-avmedia-backend-gstreamer (<< 4:26.8.4.1-1+b1), libreoffice-base (<< 4:26.8.4.1-1+b1), libreoffice-calc (<< 4:26.8.4.1-1+b1), libreoffice-common (<< 1:5.4.1), libreoffice-dev (<< 4:26.8.4.1-1+b1), libreoffice-draw (<< 4:26.8.4.1-1+b1), libreoffice-evolution (<< 4:26.8.4.1-1+b1), libreoffice-gnome (<< 4:26.8.4.1-1+b1), libreoffice-gtk2 (<< 4:26.8.4.1-1+b1), libreoffice-gtk3 (<< 4:26.8.4.1-1+b1), libreoffice-impress (<< 4:26.8.4.1-1+b1), libreoffice-kde4 (<< 4:26.8.4.1-1+b1), libreoffice-kde5 (<< 4:26.8.4.1-1+b1), libreoffice-kf5 (<< 4:26.8.4.1-1+b1), libreoffice-officebean (<< 4:26.8.4.1-1+b1), libreoffice-pdfimport (<< 1:5.4~), libreoffice-qt5 (<< 4:26.8.4.1-1+b1), libreoffice-writer (<< 4:26.8.4.1-1+b1)
 Replaces: libreoffice-avmedia-backend-gstreamer, libreoffice-common (<< 1:6.3.0~rc1~), libreoffice-core-nogui, libreoffice-pdfimport (<< 1:5.4~)
-Filename: ./libreoffice-core_4%3a26.8.4.1-1_amd64.deb
-Size: 35593124
-MD5sum: 4eb448519119ca4538a3625bf3933b2f
-SHA1: 324cd0ebc0adbcd8800f2f234e2bd4aa1b09ca37
-SHA256: 0ed329fdb0e1e44c377a846fb9f855fa51779eb765f0cc93ac9b30ab4dab012c
-SHA512: f8666aaf11980596d7c136ef5274fa94f6bcca5fbf17defe11fc5d1bdf541eec78167e37014323a9457eb8fc27427dbb4ed5d6f7eb570c2e66f7b058f4883d4a
+Filename: ./libreoffice-core_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 35586976
+MD5sum: 5c26a94cbbf7fb9af8515db1035e64d3
+SHA1: 3ac16a90fd987a6ddce7e0d4b62ec6e90cb648f8
+SHA256: 8494299fbe735cb68b720ecaf5975e5c2fa414e59a37cc8031f0a06efa87df53
+SHA512: ebebc42081e86ef3153ae537fe8c9674aea434a73305cda5eea30b035c0732a38d178a91aa7bbc54037836db5d3b2dd1ceef62fc1d2fff6ae80726ecb2b45561
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- arch-dependent files
  LibreOffice is a full-featured office productivity suite that provides
@@ -40622,21 +40623,21 @@ Description: office productivity suite -- SDK -- architecture-independent parts
 
 Package: libreoffice-dev-gui
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: devel
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 105
-Depends: libreoffice-core (= 4:26.8.4.1-1), libreoffice-dev (= 4:26.8.4.1-1), libreoffice-dev-common (= 4:26.8.4.1-1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 5), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1.4.0), libuno-sal3t64 (>= 4.2.0~rc1), uno-libs-private
+Installed-Size: 106
+Depends: libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-dev (= 4:26.8.4.1-1+b1), libreoffice-dev-common (= 4:26.8.4.1-1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 5), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1.4.0), libuno-sal3t64 (>= 4.2.0~rc1), uno-libs-private
 Breaks: libreoffice-dev (<< 1:7.0.0~)
 Replaces: libreoffice-dev (<< 1:7.0.0~)
-Filename: ./libreoffice-dev-gui_4%3a26.8.4.1-1_amd64.deb
-Size: 45028
-MD5sum: 2470dca100f02f0e9d94cf4450c50ec9
-SHA1: c09ade556d86d4341d5f8dff74533bf5e3ecca87
-SHA256: 52085a1a24143c33576dcbe499ca04b8ff8b164226ddd012275c902d84aaea2d
-SHA512: f7d18c30e58af239ef477d5d3adca948f97178da032228b6c5fb825bbd7a44bdd8c33bbe1da346ea3809b2d84641741b001ab4cdd6c8b45bf7f0aa62cf4e774b
+Filename: ./libreoffice-dev-gui_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 45336
+MD5sum: bf001eebd0c30385db4598747c4e576a
+SHA1: 274c418315020bfcc68a74800bdcb7c20760ff16
+SHA256: 2993bd7d904c83253943f8c7241026456366dfd4767bef121593738e56015d0c
+SHA512: 9952625cd7117883d22e8a6c59f60500b25f7131db12dcdcdb9bb88ce470bf2f783968fb1d70c423771b8b0d4c47eed484d14df85b1f6e81863ad97b77ba6f78
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- "GUI" development stuff
  LibreOffice is a full-featured office productivity suite that provides
@@ -40647,24 +40648,24 @@ Description: office productivity suite -- "GUI" development stuff
 
 Package: libreoffice-dev
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: devel
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 1353
-Depends: libreoffice-core-nogui (= 4:26.8.4.1-1) | libreoffice-core (= 4:26.8.4.1-1), libreoffice-dev-common (= 4:26.8.4.1-1), libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 13.1), libuno-sal3t64 (>= 4.1.0~alpha), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta)
+Installed-Size: 1354
+Depends: libreoffice-core-nogui (= 4:26.8.4.1-1+b1) | libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-dev-common (= 4:26.8.4.1-1), libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 13.1), libuno-sal3t64 (>= 4.1.0~alpha), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta)
 Recommends: g++, libreofficekit-dev, libreoffice-java-common (>= 4:26.8.4.1~), default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre
 Suggests: libmythes-dev, libreoffice-dev-doc, libreofficekit-dev-gtk
 Conflicts: libreoffice (<< 1:5.2.5-2~), libreoffice-dev-doc (<< 1:5.2.5-2~)
 Breaks: libreoffice-dev-common (<< 1:5.4.1~)
 Replaces: libreoffice-dev-common (<< 1:5.4.1~)
-Filename: ./libreoffice-dev_4%3a26.8.4.1-1_amd64.deb
-Size: 423052
-MD5sum: 5d6770f966fe0ac5de3808e9342c2100
-SHA1: 1831f1c998d33df6fca0d6b82ca5015dc9273457
-SHA256: 805cfaad511b05728cb97a6803c336a1c4f5c9c825fe4747e49fe5ac6e890375
-SHA512: eea1f891d226daa3f15acda8cbaba9fdb40a06b40d304b138107a8e0c566eb548ea1b472b383938a2aaf875d7d0af911889ebcfd48b2064430b27b7b2eb4d9fa
+Filename: ./libreoffice-dev_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 423204
+MD5sum: bf7c9f897677c01adbc1940f6dd91477
+SHA1: 8476301e9d958042aa40887a3aea9238bf0db381
+SHA256: daa0301693aba104c6ea9f3024aaefc1e7895ee14014d05e4ba4424534a2e1d0
+SHA512: ac3ab0f61e515cb32e3b5286227dc5347163732d754317be7d0a7b5d285c9aa1c9ae24eb238d39070d9b7cb279f810829fd61a4d8844a4d4edaf7ab9fc4909b7
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- SDK -- architecture-dependent parts
  LibreOffice is a full-featured office productivity suite that provides
@@ -40698,22 +40699,22 @@ Description: Formula editing plug-in for LibreOffice Writer
 
 Package: libreoffice-draw-nogui
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 9955
-Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1) | libreoffice-core (= 4:26.8.4.1-1), libreoffice-uiconfig-draw (= 4:26.8.4.1-1), libreoffice-uiconfig-impress (= 4:26.8.4.1-1), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libcdr-0.1-1 (>= 0.1.11), libfreehand-0.1-1 (>= 0.1.4), libgcc-s1 (>= 3.3.1), libmspub-0.1-1 (>= 0.1.6), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), libpagemaker-0.0-0 (>= 0.0.5), libqxp-0.0-0 (>= 0.0.3), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), libvisio-0.1-1 (>= 0.1.12), libwpg-0.3-3 (>= 0.3.5), libxml2-16 (>= 2.14.3+dfsg-0exp3), libzmf-0.0-0 (>= 0.0.3), uno-libs-private
+Installed-Size: 9956
+Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1+b1) | libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-uiconfig-draw (= 4:26.8.4.1-1), libreoffice-uiconfig-impress (= 4:26.8.4.1-1), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libcdr-0.1-1 (>= 0.1.11), libfreehand-0.1-1 (>= 0.1.4), libgcc-s1 (>= 3.3.1), libmspub-0.1-1 (>= 0.1.6), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), libpagemaker-0.0-0 (>= 0.0.5), libqxp-0.0-0 (>= 0.0.3), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), libvisio-0.1-1 (>= 0.1.12), libwpg-0.3-3 (>= 0.3.5), libxml2-16 (>= 2.14.3+dfsg-0exp3), libzmf-0.0-0 (>= 0.0.3), uno-libs-private
 Conflicts: libreoffice-draw
 Breaks: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-impress (<< 1:5.2.0-2)
 Replaces: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-draw, libreoffice-impress (<< 4:7.5.4~rc1-1), libreoffice-impress-nogui (<< 4:7.5.4~rc1-1)
-Filename: ./libreoffice-draw-nogui_4%3a26.8.4.1-1_amd64.deb
-Size: 2827120
-MD5sum: 791392077a6172cb101b832563a05baf
-SHA1: 47005956402aaa637682faab866f6f07ab9dd494
-SHA256: b267cabcd15786e6b50fab330eea77e2a9be29418cb350515178cc798fd3601b
-SHA512: b4225042f9626cb509be06177d04d8e48a86bee84d5e325026ebc313c84774a3191bd638da214d9a3571694a65319a5e19aea80c743441c265553a5fd033d830
+Filename: ./libreoffice-draw-nogui_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 2830188
+MD5sum: cda5a2ab06855a363dd73fe3f1f23e92
+SHA1: e7f53ba4aa69dac4f87fecda5ac18e05a26550fa
+SHA256: 7e9d6b3ebd47fa6baf97d2369b72a5247b38ce8f8fe4e2b67bd513d1dfa0599b
+SHA512: f1f689e6853dc9c68203a3e810a97276bf3949487f5c3181bb6dd7acd8a366b30347d7a4f69c6f931d634db17c041525776fe5e1072cfdcdb4148c40c2329fd2
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- drawing (no GUI variant)
  LibreOffice is a full-featured office productivity suite that provides
@@ -40723,21 +40724,21 @@ Description: office productivity suite -- drawing (no GUI variant)
 
 Package: libreoffice-draw
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 11509
-Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1), libreoffice-uiconfig-draw (= 4:26.8.4.1-1), libreoffice-uiconfig-impress (= 4:26.8.4.1-1), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libcdr-0.1-1 (>= 0.1.11), libdbus-1-3 (>= 1.10), libfreehand-0.1-1 (>= 0.1.4), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.12.0), libmspub-0.1-1 (>= 0.1.6), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), libpagemaker-0.0-0 (>= 0.0.5), libqxp-0.0-0 (>= 0.0.3), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), libvisio-0.1-1 (>= 0.1.12), libwpg-0.3-3 (>= 0.3.5), libxml2-16 (>= 2.14.3+dfsg-0exp3), libzmf-0.0-0 (>= 0.0.3), uno-libs-private
+Installed-Size: 11510
+Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-uiconfig-draw (= 4:26.8.4.1-1), libreoffice-uiconfig-impress (= 4:26.8.4.1-1), libavahi-client3 (>= 0.6.16), libavahi-common3 (>= 0.6.16), libc6 (>= 2.38), libcdr-0.1-1 (>= 0.1.11), libdbus-1-3 (>= 1.10), libfreehand-0.1-1 (>= 0.1.4), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.12.0), libmspub-0.1-1 (>= 0.1.6), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), libpagemaker-0.0-0 (>= 0.0.5), libqxp-0.0-0 (>= 0.0.3), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), libvisio-0.1-1 (>= 0.1.12), libwpg-0.3-3 (>= 0.3.5), libxml2-16 (>= 2.14.3+dfsg-0exp3), libzmf-0.0-0 (>= 0.0.3), uno-libs-private
 Breaks: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-core (<< 1:6.4.1~rc1-3), libreoffice-impress (<< 4:7.5.3~rc2-2), libreoffice-texmaths (<< 0.52.6~)
 Replaces: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-core (<< 1:6.4.1~rc1-3), libreoffice-impress (<< 4:7.5.4~rc1-1), libreoffice-impress-nogui (<< 4:7.5.4~rc1-1)
-Filename: ./libreoffice-draw_4%3a26.8.4.1-1_amd64.deb
-Size: 3230208
-MD5sum: 40c6c217596269d67a903fa00040d217
-SHA1: 932349a90a45c85a96912774592d02d516bafd1d
-SHA256: d1f3367ad64aac245f658f452510c8769d5879faecc3cf10ca175f3c5c2fda07
-SHA512: dad12a3c3f32ffa0759313e25f253c5d50e8b15fc62096608ac028527fda03cc5f8e165776c83d667317b9bbb5ca33fb0b4cefad3bcb2bf43c2ef71ad20fc336
+Filename: ./libreoffice-draw_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 3232292
+MD5sum: 52aceb3965e30931788f4ab279cb006e
+SHA1: 99ad8293a43f9e505d9be7719c9decb029cbae55
+SHA256: 7d65715ee737954650b81b78969d16588cf905d5aefcbd7158ad26609f9d1f13
+SHA512: c829ab9adb1a989333d1295dd45d35367883929d18901c1001a4a33eb74f47c2684c02983c0fb734ecb32c270d211aa4bf7246a8ab56ddd5470525c993ac19e8
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- drawing
  LibreOffice is a full-featured office productivity suite that provides
@@ -40747,21 +40748,21 @@ Description: office productivity suite -- drawing
 
 Package: libreoffice-evolution
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: gnome
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 417
-Depends: libreoffice-base, libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1), libebook-1.2-21t64, libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.24.0), libstdc++6 (>= 5), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 4.1.0~alpha), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
+Installed-Size: 418
+Depends: libreoffice-base, libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1+b1), libebook-1.2-21t64, libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.24.0), libstdc++6 (>= 5), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 4.1.0~alpha), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Recommends: gnome-contacts | evolution
 Replaces: libreoffice-common (= 4:24.2.1-3)
-Filename: ./libreoffice-evolution_4%3a26.8.4.1-1_amd64.deb
-Size: 111248
-MD5sum: 727a66b83b6fbc946b336a81f9ee28fb
-SHA1: 578805501bf1fe0e8329ce66e43312baa17b490f
-SHA256: 749d40f7b7863bfb85101767a57d7b73c2cca4acf7e177f7c22d24c045da112a
-SHA512: ca650a948f256f86f79494e3eb46bb52659cd3ebd26f16e373f165035cabb689a85f2ef15d6f85d824fac642616d62221af23bd441522f24de5b4b3c2a8080e8
+Filename: ./libreoffice-evolution_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 111816
+MD5sum: 38ab86335c586e4b4199df7e7562f553
+SHA1: cc2ad2a9376421b8d55d3f15fce2fe8cbb8f0507
+SHA256: 305c2793b3a6eb62534659d9e7e540832f5360ffb93bf16763c5ec8b9efb5027
+SHA512: 45d9cfb28340dd9a0f22a26935fbd1eb7f941b20ed46f164bc0d218a3f174bc893cb4efa3532f896c0041c7ddfecec34f0380c75d60187c76d920dc557b2f0ec
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- Evolution addressbook support
  LibreOffice is a full-featured office productivity suite that provides
@@ -40772,25 +40773,25 @@ Description: office productivity suite -- Evolution addressbook support
 
 Package: libreoffice-gnome
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: gnome
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 272
+Installed-Size: 273
 Provides: libreoffice-gtk-gnome
-Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.80.0), libstdc++6 (>= 5), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha), libuno-sal3t64 (>= 5.1.0~alpha), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
+Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1+b1), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.80.0), libstdc++6 (>= 5), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha), libuno-sal3t64 (>= 5.1.0~alpha), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Recommends: libreoffice-style-elementary, libreoffice-gtk3
 Suggests: libreoffice-evolution, seahorse
 Conflicts: libreoffice-gtk3 (<< 1:7.2.0~)
 Replaces: libreoffice-gtk (<< 1:5.0.0~rc2-1), libreoffice-gtk3 (<< 1:7.2.0~)
 Enhances: libreoffice
-Filename: ./libreoffice-gnome_4%3a26.8.4.1-1_amd64.deb
-Size: 87980
-MD5sum: e85d85dc8b35da7ef58775b4dbf84546
-SHA1: 37cecd1dbdf601e4e5f09ac60e3d499ef4b7f508
-SHA256: 73314b199242b1d7f867c2d31ed99c68fc16e11b1d51dd1947472a11cc8a54b2
-SHA512: b5d461f06a0a5988f1db2075072b40f0924a2e64c70e262c93874b0ac2db5194ab338d610f6f452b41720334606b206fbf1fcde0ce37e2f06966afdc17105056
+Filename: ./libreoffice-gnome_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 88104
+MD5sum: b7ea4a825f437eb5490108d2a6cd29e2
+SHA1: 65305e9a87f40031836f28d5fe43619861b106f6
+SHA256: dbe1cfd0d5c12f11645ef7f24bb3ccc22d1094bd8d8b18e985019ed9a495978f
+SHA512: ffc44cd2fda9d30a0ba35e17640510d9dfb74050c7c67f1eccfbb888bde64dee6a50ac7268748eb2b230bb86c595f7f10cab9ad8c0d0a9da6b16dfa70805f508
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- GNOME integration
  LibreOffice is a full-featured office productivity suite that provides
@@ -40831,22 +40832,22 @@ Description: French spellchecker and grammar checker (LibreOffice extension)
 
 Package: libreoffice-gtk3
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: gnome
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 2313
-Depends: libreoffice-core (= 4:26.8.4.1-1), libatk1.0-0t64 (>= 2.33.1), libc6 (>= 2.38), libcairo2 (>= 1.12.0), libepoxy0 (>= 1.0), libgcc-s1 (>= 3.3.1), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.23.0), libpango-1.0-0 (>= 1.14.0), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libx11-6, uno-libs-private
+Installed-Size: 2314
+Depends: libreoffice-core (= 4:26.8.4.1-1+b1), libatk1.0-0t64 (>= 2.33.1), libc6 (>= 2.38), libcairo2 (>= 1.12.0), libepoxy0 (>= 1.0), libgcc-s1 (>= 3.3.1), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.23.0), libpango-1.0-0 (>= 1.14.0), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libx11-6, uno-libs-private
 Recommends: gstreamer1.0-gtk3
 Suggests: libreofficekit-data
 Enhances: libreoffice
-Filename: ./libreoffice-gtk3_4%3a26.8.4.1-1_amd64.deb
-Size: 500160
-MD5sum: c8c3de6913d3407894680c551b77e052
-SHA1: 761c882119c5d36a4d29c4580c6d7b3fa779d310
-SHA256: 6bfc35bb84b6ac5c783ea87b7a717e58812f4c3923ee2f5bf444ecfade7d7eac
-SHA512: cd6eb5439d83f36c2c225b2edfb38e669fb9e2371d4f16606deb3f39e17d3f66733bd313598629014f8b4df9f08945bde1ecceab69e756aca4652630211b933e
+Filename: ./libreoffice-gtk3_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 502332
+MD5sum: c5a9105c29bd1ca4e8f4e468e4c36e64
+SHA1: 8bccf45892bc3ffc22afb46a30399ce45958d4d8
+SHA256: bcdec5c53b329514e3b6d128da4590eb879fa074480f8b8dc97c67f2eab2c069
+SHA512: ac16758faf5929323a9ea292e6d28954b9f2bb766e05df8197f57080bc7f4756b3ef549f77d11c3ee731239830e976662a8000c9bbf55c066eefa0d3afe48832
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- GTK+ 3 integration
  LibreOffice is a full-featured office productivity suite that provides
@@ -40857,22 +40858,22 @@ Description: office productivity suite -- GTK+ 3 integration
 
 Package: libreoffice-gtk4
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: gnome
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 2230
-Depends: libreoffice-core (= 4:26.8.4.1-1), libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.12.0), libepoxy0 (>= 1.0), libgcc-s1 (>= 3.3.1), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-4-1 (>= 4.21.5), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), libx11-6, uno-libs-private
+Installed-Size: 2231
+Depends: libreoffice-core (= 4:26.8.4.1-1+b1), libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.12.0), libepoxy0 (>= 1.0), libgcc-s1 (>= 3.3.1), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-4-1 (>= 4.21.5), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), libx11-6, uno-libs-private
 Suggests: libreofficekit-data
 Replaces: libreoffice-core (<< 4:7.6.0~rc2)
 Enhances: libreoffice
-Filename: ./libreoffice-gtk4_4%3a26.8.4.1-1_amd64.deb
-Size: 464964
-MD5sum: 8ac70afb2feec3dc9c8c9c2d0449b5dc
-SHA1: 95a2f0cb670e9f7019b6cc0ba21a8e1abc65dcba
-SHA256: e44788c2df53219cb22218a243bdcf4b90901f9374c64e284cc97d6bae8bdb91
-SHA512: a041a94649e2dd3bd9f0fa339349e32a7a6d942c270476bd55bef2f245bf1eee37cc225945ad9ab9346036d03b9eaf9f7f1d483fcb4c53e6a8f7f91ad910fad8
+Filename: ./libreoffice-gtk4_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 464528
+MD5sum: f72ec23c557f183a4af266c739fa7751
+SHA1: 27c0072c7b21e85e23e75ec13c1ee68b152ff8c8
+SHA256: afc813b0f6a4116117aff0bc38b60b3f4d3b70dbcfed1d29a0db9c1ed64010a7
+SHA512: fdee43b2a959db4d7705f89fe8bf1457f5cdb37454dbd353c700df3bda30a2bbd68656b2a5be347b84ae73bcea67d5c9ca8b9b1b1a06e31a0bc41fba47a74a00
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- GTK 4 integration
  LibreOffice is a full-featured office productivity suite that provides
@@ -41820,23 +41821,23 @@ Description: office productivity suite -- Chinese_traditional help
 
 Package: libreoffice-impress-nogui
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 2237
-Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1) | libreoffice-core (= 4:26.8.4.1-1), libreoffice-draw-nogui (= 4:26.8.4.1-1) | libreoffice-draw (= 4:26.8.4.1-1), libreoffice-uiconfig-impress (= 4:26.8.4.1-1), libbox2d2 (>= 2.4.1), libc6 (>= 2.38), libetonyek-0.1-1 (>= 0.1.15), libgcc-s1 (>= 3.3.1), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
+Installed-Size: 2238
+Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1+b1) | libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-draw-nogui (= 4:26.8.4.1-1+b1) | libreoffice-draw (= 4:26.8.4.1-1+b1), libreoffice-uiconfig-impress (= 4:26.8.4.1-1), libbox2d2 (>= 2.4.1), libc6 (>= 2.38), libetonyek-0.1-1 (>= 0.1.15), libgcc-s1 (>= 3.3.1), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Suggests: bluez
 Conflicts: libreoffice-impress, libreoffice-ogltrans (<< 1:6.1.4-2~)
 Breaks: libreoffice-common (<< 1:6.4.2~rc1~)
 Replaces: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-impress
-Filename: ./libreoffice-impress-nogui_4%3a26.8.4.1-1_amd64.deb
-Size: 626204
-MD5sum: 2327d871cdb50c1bc54c87c852385ae3
-SHA1: 9c375a760e4600bd252746b6126ec229696c7a75
-SHA256: 2be50e19c66da9aef68136696aee53bb5fdfa9017412399ca306e2c3fd57b917
-SHA512: f57ae758d00e9e37ee772d6d63fbe662f5376d1067b67350d3741a65cdaf991a440e7458096562030f4c5b41d5ffe05ae21e6e991d3caf42e366a592401a6775
+Filename: ./libreoffice-impress-nogui_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 625048
+MD5sum: 0a0cc6661c8f8babb6364461084fd2a9
+SHA1: 7636f825d25dc55a0f0404e860f08d83696032cc
+SHA256: cd6f6ce9ef37ccd6f6e5f5b2edb2156d9a27679cbb9cf788200bfa4f1acd919e
+SHA512: 536356f3b4c6345e756c495fdcab55cfab2cc0e42ac14fa8f7324066001fff3167cc3a51a20cdc382b30b8f1cdb5254dfd1841ebeff2e14cbed34bc6300bacec
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- presentation (no GUI variant)
  LibreOffice is a full-featured office productivity suite that provides
@@ -41846,24 +41847,24 @@ Description: office productivity suite -- presentation (no GUI variant)
 
 Package: libreoffice-impress
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 2517
+Installed-Size: 2518
 Provides: libreoffice-ogltrans
-Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1), libreoffice-draw (= 4:26.8.4.1-1), libreoffice-uiconfig-impress (= 4:26.8.4.1-1), libbox2d2 (>= 2.4.1), libc6 (>= 2.38), libepoxy0 (>= 1.0), libetonyek-0.1-1 (>= 0.1.15), libgcc-s1 (>= 3.3.1), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
+Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-draw (= 4:26.8.4.1-1+b1), libreoffice-uiconfig-impress (= 4:26.8.4.1-1), libbox2d2 (>= 2.4.1), libc6 (>= 2.38), libepoxy0 (>= 1.0), libetonyek-0.1-1 (>= 0.1.15), libgcc-s1 (>= 3.3.1), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Suggests: bluez
 Conflicts: libreoffice-ogltrans (<< 1:6.1.4-2~)
 Breaks: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-texmaths (<< 0.52.6~)
 Replaces: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-ogltrans (<< 1:6.1.4-2~)
-Filename: ./libreoffice-impress_4%3a26.8.4.1-1_amd64.deb
-Size: 747512
-MD5sum: fc52f13e4f8d06d70eb706f70ff7ee9f
-SHA1: 7eb640044f44a43a38fc41d1f5f881fd78f808bc
-SHA256: c85bbd8df3a114bbd55db3a889c6e8654cd85c22518990d4bd567059c022b7bf
-SHA512: 3d89496b9d034380e77f050d60566af382a2097eac3bdea3a8cd514d58cadf3becc46ed0dd0ef2bd5632fd3d91bad8d57b45e8af5d542c2f2ef27cef2450ab71
+Filename: ./libreoffice-impress_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 747360
+MD5sum: 9be524b5f41310069ecc4d55210174f2
+SHA1: 506d17f5dc90ec9e8a4f1e4af01f5614f0d4bd11
+SHA256: fde5341b4b37e289458605c2cdcff04b13bb2f68dfc58cd725e9d6d7b7f92c45
+SHA512: 43dd3e82ff14b69779687359c7e718488d3ca4864aaaef03d0c5c11c422b74c95e20ae2a5f757754909c5e4e5954949cc00ac97d1d3a0385c6ea28f56c4f1314
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- presentation
  LibreOffice is a full-featured office productivity suite that provides
@@ -41898,21 +41899,21 @@ Description: office productivity suite -- arch-independent Java support files
 
 Package: libreoffice-kf6
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: kde
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 138
-Depends: libreoffice-core (= 4:26.8.4.1-1), libreoffice-qt6 (= 4:26.8.4.1-1), kio6, libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libkf6configcore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libqt6core6t64 (>= 6.7.2), libqt6widgets6 (>= 6.5.0), libstdc++6 (>= 5), libuno-cppu3t64 (>= 1.4.0), libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha), libuno-sal3t64 (>= 4.1.0~alpha), uno-libs-private
+Installed-Size: 139
+Depends: libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-qt6 (= 4:26.8.4.1-1+b1), kio6, libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libkf6configcore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libqt6core6t64 (>= 6.7.2), libqt6widgets6 (>= 6.5.0), libstdc++6 (>= 5), libuno-cppu3t64 (>= 1.4.0), libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha), libuno-sal3t64 (>= 4.1.0~alpha), uno-libs-private
 Recommends: libreoffice-style-breeze
 Enhances: libreoffice
-Filename: ./libreoffice-kf6_4%3a26.8.4.1-1_amd64.deb
-Size: 47016
-MD5sum: 4ef7a75e6ab4270b07f5ffd285b81089
-SHA1: 3d8a3f7264f5b476c203297c23d48e919dfe0123
-SHA256: e6c7c1e84b8417a6f0719458da0f6a5ec40835b3784607a52576ff3820c52aa8
-SHA512: 559a664cc8fe91870cc9633b2efc5fd77c4fa843f66467a568c1d523b4139c04b639212e7552f95eaf74c95ef59719b37b058c5161c2efbfa837679218fb151e
+Filename: ./libreoffice-kf6_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 47248
+MD5sum: 7d2e1ed897f141d87b4951021bf57246
+SHA1: 651d0e8b61d27ea06f7473074c2cb83109cfc19e
+SHA256: ded69ff977a956642bcd47132c38afeab2be6de907888c58ca5293a9763ae220
+SHA512: c26752557d0b2043e397016dd7016e862c452bf1db35cab042fc64b58f8c554582bc7f0d800f544b0acff5db95830c1974622151f1e09c9aa626d72087ecbfa6
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- KDE Frameworks 6 integration
  LibreOffice is a full-featured office productivity suite that provides
@@ -45536,21 +45537,21 @@ Description: Lightproof grammar checker for LibreOffice (Russian)
 
 Package: libreoffice-math-nogui
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 1988
-Depends: fonts-opensymbol (>= 2:102.11), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1) | libreoffice-core (= 4:26.8.4.1-1), libreoffice-uiconfig-math (= 4:26.8.4.1-1), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
+Installed-Size: 1989
+Depends: fonts-opensymbol (>= 2:102.11), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1+b1) | libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-uiconfig-math (= 4:26.8.4.1-1), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Conflicts: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-math
 Replaces: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-math
-Filename: ./libreoffice-math-nogui_4%3a26.8.4.1-1_amd64.deb
-Size: 548344
-MD5sum: 7616ed845fda87964617112eb2a10744
-SHA1: 8aafba6796f193f2d191a38f8d08b42f38f43d97
-SHA256: 2cca0f9ba53c2e7d6c0f2ddd3374f1733bcae185725a0c7a4b32814f38d29cfe
-SHA512: f90555ed75d72c615904285598886fd60e738bfc6048a545e51ee082779b49305aae5ffbba6f4f95102c0e42005c0f30ba40c36033ee67f5cfbeb41aae87ac40
+Filename: ./libreoffice-math-nogui_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 548588
+MD5sum: ebd1ea401c40920e599da53d92f07341
+SHA1: 573c440b9476bb937cdd0199c6facb8ba7d59d94
+SHA256: 9d42577af221236340348cc2d98b338e4a31ab87c25283bb008c12238c098c46
+SHA512: 651cea2ce5303d031e807f31aa857c74098614c7289c286f19f74cb3ba06834fe65545212f75f2af9ae88fef59d946d8df79e59bc90342e2850c10561b004bc3
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- equation editor (no GUI variant)
  LibreOffice is a full-featured office productivity suite that provides
@@ -45560,21 +45561,21 @@ Description: office productivity suite -- equation editor (no GUI variant)
 
 Package: libreoffice-math
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 1995
-Depends: fonts-opensymbol (>= 2:102.11), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1), libreoffice-uiconfig-math (= 4:26.8.4.1-1), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
+Installed-Size: 1996
+Depends: fonts-opensymbol (>= 2:102.11), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-uiconfig-math (= 4:26.8.4.1-1), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Breaks: libreoffice-common (<< 1:6.4.2~rc1~)
 Replaces: libreoffice-common (<< 1:6.4.2~rc1~)
-Filename: ./libreoffice-math_4%3a26.8.4.1-1_amd64.deb
-Size: 549488
-MD5sum: ef0c732a807131d25316afca6f630119
-SHA1: 408868bd6a9831e9e6e7068d18865e13df5653a5
-SHA256: ae767265c25e2846e541e3fb70dda4fbe3dcd2e3036ef7d062402c8077f99cd6
-SHA512: 23441ba4b789843dcd2981b8a9a8d6034692d550eeaeac885de09e073cce3170c0f31358c395ba2972174f81403acf28118d83659ad42a93197d63a4efa7f358
+Filename: ./libreoffice-math_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 549492
+MD5sum: 96a21ada3a069b9c6a878972cda2824e
+SHA1: 9d25c0339bbea5613cffa1ee4cdc226c71b71681
+SHA256: 2252a439942970c9f631f80c88eb9f4a90b3fc9357237e8053be3b7b3bb6f597
+SHA512: 295deedb1257335bb424ad788998a078aedd756238977b19f679ebe8e08ae98d43c0c7a9c4d6987a4a02db7c14c9d4a08d36c311d89392235a2f81a82f32cf44
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- equation editor
  LibreOffice is a full-featured office productivity suite that provides
@@ -45611,21 +45612,21 @@ Description: "Solver for Nonlinear Programming" extension for LibreOffice
 
 Package: libreoffice-nogui
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: metapackages
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 55
-Depends: libreoffice-base-nogui, libreoffice-calc-nogui, libreoffice-core-nogui (= 4:26.8.4.1-1), libreoffice-draw-nogui, libreoffice-impress-nogui, libreoffice-math-nogui, libreoffice-report-builder-bin-nogui, libreoffice-writer-nogui, python3-uno
+Installed-Size: 56
+Depends: libreoffice-base-nogui, libreoffice-calc-nogui, libreoffice-core-nogui (= 4:26.8.4.1-1+b1), libreoffice-draw-nogui, libreoffice-impress-nogui, libreoffice-math-nogui, libreoffice-report-builder-bin-nogui, libreoffice-writer-nogui, python3-uno
 Recommends: libreoffice-script-provider-bsh, libreoffice-script-provider-js, libreoffice-script-provider-python, libreoffice-sdbc-mysql, libreoffice-sdbc-postgresql, python3-pip, python3-setuptools, python3-venv, libreoffice-java-common (>= 4:26.8.4.1~)
 Suggests: ghostscript, gnupg, gpa, hunspell-dictionary, hyphen-hyphenation-patterns, imagemagick, libreoffice-grammarcheck, myspell-dictionary, mythes-thesaurus, pstoedit, unixodbc, afdko-bin, default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre
-Filename: ./libreoffice-nogui_4%3a26.8.4.1-1_amd64.deb
-Size: 29748
-MD5sum: 0afe7e0db3f8f2897f973780b08cfea5
-SHA1: 5fd8ffb0567f130196296a4333b9628a09a07dec
-SHA256: 0454c39d3c90be3ce88d3d95688713ce256d9022b65a290f5336c4f40055f0b1
-SHA512: 0d5035b07a5860dc454713f5adc2dc5c5afa9ae9496f8919e945112474f3875920bfea9b85668ba78b60ec95a08499f0019e892c890c373736330d66876ba791
+Filename: ./libreoffice-nogui_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 30020
+MD5sum: f540949b13f5ea7321405dfc6b587656
+SHA1: 4aa03b963cdaf86f4723bb18d04806952fe886a0
+SHA256: bd0275236709486dd009317eae291d5392ec2661fb9eb9a73612dac6a7663010
+SHA512: e1bb1c3410c6de6dd942a12662fdd8c811ce862a430688477eb94e9fed87e8c570b863ff18a9bd2ae631e29dc41db832ba3556e0872b260282fcefc1b436a8c9
 Homepage: http://www.libreoffice.org
 Description: office productivity suite (metapackage, no GUI)
  LibreOffice is a full-featured office productivity suite that provides
@@ -45748,20 +45749,20 @@ Description: office productivity suite -- Qt 5 integration
 
 Package: libreoffice-qt6
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 2749
-Depends: libreoffice-core (= 4:26.8.4.1-1), libc6 (>= 2.32), libcairo2 (>= 1.10.0), libepoxy0 (>= 1.0), libgcc-s1 (>= 3.3.1), libharfbuzz0b (>= 8.3.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.11.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6widgets6 (>= 6.9.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 16), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha), libuno-sal3t64 (>= 6.4.0~beta), libuno-salhelpergcc3-3t64 (>= 1.4.0), libxcb1, uno-libs-private
+Installed-Size: 2750
+Depends: libreoffice-core (= 4:26.8.4.1-1+b1), libc6 (>= 2.32), libcairo2 (>= 1.10.0), libepoxy0 (>= 1.0), libgcc-s1 (>= 3.3.1), libharfbuzz0b (>= 8.3.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.11.2), libqt6multimedia6 (>= 6.6.1), libqt6multimediawidgets6 (>= 6.6.1), libqt6widgets6 (>= 6.9.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 16), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha), libuno-sal3t64 (>= 6.4.0~beta), libuno-salhelpergcc3-3t64 (>= 1.4.0), libxcb1, uno-libs-private
 Enhances: libreoffice
-Filename: ./libreoffice-qt6_4%3a26.8.4.1-1_amd64.deb
-Size: 550780
-MD5sum: 8f971b449aae226399499fb32cbfee49
-SHA1: b2e668cc3cd0bc47eb9615264b164b36670c9596
-SHA256: 76601c1784772cd4aaffafe502f13bd46dab9bbaaea29695e98f9c453efb6a0a
-SHA512: 49b6a5da0e0cd4a3331bb501e796f275d2efe628dde95db11d6a4e649f0eb9f8487f72c1ef5858c8b86c425de2ef5de0f8638705392f291e28f515034671e5ca
+Filename: ./libreoffice-qt6_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 549836
+MD5sum: 362d155c58618c29bcb66b4f2407b006
+SHA1: 23a5195885ddcd763b55a6869f00e3f712289540
+SHA256: 0fc16ac801997c27acc4fc550ef065644a27dacced136b7cbf22e08917fea1c3
+SHA512: 10548d867d67e713eecd5eae47d4d38918fd4e4d4b9acb7f3e081663198151152ac08611c40e9e3e215ef3091545a3fbd33b466535966ee848493f5b71ddfabb
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- Qt 6 integration
  LibreOffice is a full-featured office productivity suite that provides
@@ -45774,21 +45775,21 @@ Description: office productivity suite -- Qt 6 integration
 
 Package: libreoffice-report-builder-bin-nogui
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: misc
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 1824
+Installed-Size: 1825
 Depends: libreoffice-base-nogui | libreoffice-base, libreoffice-core-nogui | libreoffice-core, libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Conflicts: libreoffice-report-builder-bin
 Replaces: libreoffice-report-builder-bin
-Filename: ./libreoffice-report-builder-bin-nogui_4%3a26.8.4.1-1_amd64.deb
-Size: 463532
-MD5sum: cccf0052c7a70f6c6c6422dbdfaef84a
-SHA1: 9ac6da66d5ce353bded176167da9fa36d6d9ef07
-SHA256: 99a912b6ec309e4f174c175f5e5316524aed24dd42ed82f4ee86ab45c5fbad76
-SHA512: 4d959bc7ee8d5d447267db79eaeea5d69976b626c313113bbbb9bb7f585eb8a0b165a44871557206d62cd288974904104d3ff33bd6be3e7f9781f7b005e11905
+Filename: ./libreoffice-report-builder-bin-nogui_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 464080
+MD5sum: 65b13c8ff86ceba05cc0978342db8038
+SHA1: 1e0a00e3bafb0c2149316beff398d1beeb9e4d89
+SHA256: 71058eda32f999846e83385eb304509acd2bf8b677fbbad9064e74d95234a27b
+SHA512: 2ed2b8572b11db4c1740747de69ec59b1d939e45b079fe42f7ecc912798e5f5e8b165f814e0d2e371f9f1a92d26e14d2bd82fa5a33ceef3f0348018fb9b60cfe
 Homepage: http://www.libreoffice.org
 Description: LibreOffice component for building database reports -- libraries (no GUI variant)
  LibreOffice is a full-featured office productivity suite that provides
@@ -45799,19 +45800,19 @@ Description: LibreOffice component for building database reports -- libraries (n
 
 Package: libreoffice-report-builder-bin
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: misc
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 3090
+Installed-Size: 3091
 Depends: libreoffice-base, libreoffice-core, libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
-Filename: ./libreoffice-report-builder-bin_4%3a26.8.4.1-1_amd64.deb
-Size: 832540
-MD5sum: de385ffc18f1fda0f23ceee0434cfeae
-SHA1: c0dd06e19c6b7fd48b28abf863996f891fa5d78e
-SHA256: 2573b246fb319fab9fb3bcecf9160414e5e2f7832aafa60acadc02f5776916ee
-SHA512: 13a1ca66c45c7c53c692d4b5c277683ee8cbdb16bc2cf526c94b71770bfbbe4db367622833198351dd34396c00f25919c3a83eaae44c83312797b1d84ea82254
+Filename: ./libreoffice-report-builder-bin_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 832736
+MD5sum: cc95d6fe921c70c72397d6231fea0428
+SHA1: f04e9f8441d9e5e4345213fc077ad7c04d5905b0
+SHA256: cb57d4fc8ee778e10681b259150878fa9f8d801d105c87f44c7c968239119b89
+SHA512: 051123451ae767d9fe952e1680cb632ccb7d43cd87f30d277c7136afcadb58c20dc7887b3d576e7b7bfd4530ba0369bf66001187625ccb91ecad16053e53c4df
 Homepage: http://www.libreoffice.org
 Description: LibreOffice component for building database reports -- libraries
  LibreOffice is a full-featured office productivity suite that provides
@@ -45852,22 +45853,22 @@ Description: LibreOffice component for building database reports
 
 Package: libreoffice-rust-uno-example
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Built-Using: rustc (= 1.99.1+dfsg1-1)
 Static-Built-Using: rustc (= 1.99.1+dfsg1-1)
 Priority: optional
 Section: rust
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 447
+Installed-Size: 448
 Depends: libreoffice-writer (>= 4:26.2.0~alpha0~) | libreoffice-writer-nogui (>= 4:26.2.0~alpha0~), libc6 (>= 2.34), libgcc-s1 (>= 4.2), libstdc++6 (>= 4.1.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha), libuno-sal3t64 (>= 1.4.0), uno-libs-private
 Suggests: librust-rust-uno-dev
-Filename: ./libreoffice-rust-uno-example_4%3a26.8.4.1-1_amd64.deb
-Size: 175776
-MD5sum: f5c375a1e8eb27b75844ec838ba8f72d
-SHA1: cf465b3c67e6d98d7b10e9c5b0f744047856b3b0
-SHA256: 5aecf996f3ebc00c5a31b3ef7877dd859861d1f36a5cc2d22431dfa68fb1595a
-SHA512: e26e5174d8fb491a76b5fed56372fffa0f2aba847d4832c56b00a08b6a6d5ce6ed06dde3eb7497e5d9e3fe34f1eb43d0e62ef7cef633af99ea8be1ee0f3a4826
+Filename: ./libreoffice-rust-uno-example_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 176220
+MD5sum: 9e4a9b295f4cbc1b6f965c3a23f4aabd
+SHA1: 6f1ee6b69ab5b40b0dc07b8b81447abb776f353a
+SHA256: 85d16026435ce61cbbb1e0270286b1480c08b3c274bd166b5ebd8bbe2bd1592e
+SHA512: f78b962bef08fcb60bee8a6f60b1d1df9073faf8f1607f3dbe578eff881b17cd78271ba700fd06cc036e57d3a1e81252099e72654fcb802591c84355d8cc6755
 Homepage: http://www.libreoffice.org
 Description: Example extension for LibreOffices Rust-UNO binding
  This package contains a example extension testing the Libreoffice
@@ -45906,19 +45907,19 @@ Description: BeanShell script support provider for LibreOffice scripting framewo
 
 Package: libreoffice-script-provider-js
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: web
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 136
-Depends: liblibreoffice-java, libreoffice-common, libreoffice-core-nogui (>= 4:26.8.0.0.alpha0~) | libreoffice-core (>= 4:26.8.0.0.alpha0~), libreoffice-jsuno (= 4:26.8.4.1-1), libreoffice-java-common (>= 4:26.8.4.1~), default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre, librhino-java, libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 5), libuno-cppu3t64 (>= 3.6), libuno-cppuhelpergcc3-3t64 (>= 1.4.0), libuno-sal3t64 (>= 1.4.0), uno-libs-private
-Filename: ./libreoffice-script-provider-js_4%3a26.8.4.1-1_amd64.deb
-Size: 48552
-MD5sum: 14b3a4b384d41dda1841544b38586e3f
-SHA1: cef5499cd50528aac0584958120dfbe2b378c18f
-SHA256: 192ae948d84f728cc9f576d38812b27b102e59ce0200883341da97fd6785e32b
-SHA512: 3ff02676aa882058980187f781a1f36324707cf4ad26a371da8d622b131ca87841452f94ed2353b9ca1623f8534d2f2d05ccb8c57608eabaec88d792b0b7c73a
+Installed-Size: 137
+Depends: liblibreoffice-java, libreoffice-common, libreoffice-core-nogui (>= 4:26.8.0.0.alpha0~) | libreoffice-core (>= 4:26.8.0.0.alpha0~), libreoffice-jsuno (= 4:26.8.4.1-1+b1), libreoffice-java-common (>= 4:26.8.4.1~), default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre, librhino-java, libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 5), libuno-cppu3t64 (>= 3.6), libuno-cppuhelpergcc3-3t64 (>= 1.4.0), libuno-sal3t64 (>= 1.4.0), uno-libs-private
+Filename: ./libreoffice-script-provider-js_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 48844
+MD5sum: 221313407a69312af4d03214cbff0fbf
+SHA1: 33c037d812b56610567377f05264c6f29379dee7
+SHA256: d0c085498778535c969cb2f7f6b0d6f29c3c657350293d586711e47c5c994a08
+SHA512: 27b95fb7ed0855d7fe1acf2c470c90176895f28c7e14078194f08a457d58f6b3954d12091217891a508b987af3577ca4b74cd6263b44f000f9e6a8e81e929776
 Homepage: http://www.libreoffice.org
 Description: JavaScript script support provider for LibreOffice scripting framework
  LibreOffice is a full-featured office productivity suite that provides
@@ -45961,20 +45962,20 @@ Description: Python script support provider for LibreOffice scripting framework
 
 Package: libreoffice-sdbc-firebird
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: database
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 671
+Installed-Size: 672
 Depends: libreoffice-core-nogui | libreoffice-core, firebird4.0-server-core, libc6 (>= 2.14), libfbclient2 (>= 4.0.7~), libfbclient2 (<< 5.0~), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 5.3.0~alpha), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Enhances: libreoffice-base-drivers
-Filename: ./libreoffice-sdbc-firebird_4%3a26.8.4.1-1_amd64.deb
-Size: 184376
-MD5sum: 5861b94c10802892e75ede767a27ac9d
-SHA1: a6d0a3beab029476700cc4b1bdb6e38bef92514b
-SHA256: 514ca1e993f8079c256491bfc3ed7f9eef710bbce405f78187c72040cff99e66
-SHA512: a0dc4f43b88f1b3f2c06c8449a8745b95bb67ddb3c4d15e427353931f399dac6cab9d496c8e856e44866354086361ed825c804cbcbc6036778650e6b60b98985
+Filename: ./libreoffice-sdbc-firebird_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 185140
+MD5sum: 3ae6c50cc9b02c59e2c8766586ba7255
+SHA1: 3a39604eb10abf8bb3c837334dd3ddfdd550c9fe
+SHA256: 0264e685fe2497300827865053006746448708518057674de5889c0c593a8dc2
+SHA512: 62aee0837c866a310b37b00a2510aac147b5587ccbdaa3b7342ec8d2853c05b7e53655b70800008d26aae8ed423474a1466029ffd9e174adc9c80c6fd948fda1
 Homepage: http://www.libreoffice.org
 Description: (embedded) Firebird SDBC driver for LibreOffice
  LibreOffice is a full-featured office productivity suite that provides
@@ -45985,21 +45986,21 @@ Description: (embedded) Firebird SDBC driver for LibreOffice
 
 Package: libreoffice-sdbc-hsqldb
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: database
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 451
+Installed-Size: 452
 Depends: libreoffice-core-nogui | libreoffice-core, libreoffice-java-common (>= 4:26.8.4.1~), default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre, libhsqldb1.8.0-java, libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Replaces: libreoffice-common (= 4:24.8.5-1)
 Enhances: libreoffice-base-drivers
-Filename: ./libreoffice-sdbc-hsqldb_4%3a26.8.4.1-1_amd64.deb
-Size: 143128
-MD5sum: 025f83b7f58648a84dbfe73a6c3a957a
-SHA1: 2bf7021a7478053bf0622a160854fd479c6a40d8
-SHA256: 79eaa9eb5f4427c0c7aee72b325e855c0791f709c872fe41054bc36df6f30e39
-SHA512: f0a569a401ab1cdb2b3b9e1ec53345e8f27b68e9d5d1a58b3cbbd7a5bfa7943d8363ef29e003dd82cf28457baf1faf4c68517966f65866efa5b31dcefb6e5ed1
+Filename: ./libreoffice-sdbc-hsqldb_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 143284
+MD5sum: 7e6ae55f9d798f6fdcaf7e2a83abf18b
+SHA1: 67fbfbd8350e672e956fb4b5b0d96f9b7d45387c
+SHA256: 1aef8f78797eab035d52676250391f2cf3083f79a9be85e3194eb65559db2c43
+SHA512: 4f7bde94290d63aeed57261366be15470707f5da6fe038b34b69b6008f3fe8f49f8eeee7c22de6cf53771cc70bbd74c061d220a1d099371fd5f69bb2233a480f
 Homepage: http://www.libreoffice.org
 Description: embedded HSQLDB SDBC driver for LibreOffice
  LibreOffice is a full-featured office productivity suite that provides
@@ -46010,20 +46011,20 @@ Description: embedded HSQLDB SDBC driver for LibreOffice
 
 Package: libreoffice-sdbc-mysql
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: database
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 650
+Installed-Size: 651
 Depends: libreoffice-core-nogui | libreoffice-core, libc6 (>= 2.14), libgcc-s1 (>= 3.3.1), libmariadb3 (>= 3.0.0), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.1.0~alpha1), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Suggests: default-mysql-server | virtual-mysql-server
-Filename: ./libreoffice-sdbc-mysql_4%3a26.8.4.1-1_amd64.deb
-Size: 171244
-MD5sum: 2989305b777ea10ff5b9da322f5338a8
-SHA1: ddcf647d5412f1070dbb023c6c42f4fab17d6fe4
-SHA256: c799a13985275be3b12e33bf9f08e4861956897ca44a8e193b98526a165a3ab9
-SHA512: c50c6c2f85dbbe5081f30fc9a0473b3a90d03ab5fa16084840c3f7c17ec69c6d88b37c765731cc105d62e7680d4745ae1825d688310037ca6e7d33fca1e15e69
+Filename: ./libreoffice-sdbc-mysql_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 171436
+MD5sum: 4b4b70901173c6befae46cc61cb425b9
+SHA1: 45cb885ea466d6f1548547b7103eb73c3a3ff08d
+SHA256: 0973881272d60f531e214589d112990604c3d9cb593be41cdeaad4a5e0a865da
+SHA512: bef09e61fb73158a3dc7077fe0a42adfd7b11a1b6a6dae16654392411b346c27344d9bd1b197f3dac2a062ab4d4aa2792449ea288d0f1c0563ae355bc37771bf
 Homepage: http://www.libreoffice.org
 Description: MariaDB/MySQL SDBC driver for LibreOffice
  LibreOffice is a full-featured office productivity suite that provides
@@ -46034,21 +46035,21 @@ Description: MariaDB/MySQL SDBC driver for LibreOffice
 
 Package: libreoffice-sdbc-postgresql
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: misc
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 1026
+Installed-Size: 1027
 Depends: libreoffice-common (>= 1:7.0.0~alpha), libreoffice-core-nogui | libreoffice-core, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libpq5 (>= 9.0~), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha), libuno-sal3t64 (>= 6.4.0~beta), libuno-salhelpergcc3-3t64 (>= 1.4.0), uno-libs-private
 Suggests: postgresql (>= 8.4)
 Enhances: libreoffice-base-drivers
-Filename: ./libreoffice-sdbc-postgresql_4%3a26.8.4.1-1_amd64.deb
-Size: 263308
-MD5sum: 035dca05622a2ee66a65d7aa59fe70cd
-SHA1: cf3a8344961ea100e9013633f9184ce48be5cfe0
-SHA256: e7d0ab6dfe230a80126ec516c1e7b4952c02cd9cc95480a3233a2992f08da451
-SHA512: d156eb0760adc8c084eb53373154f3421783d867740a5d3b16ee13bd4ff6c7269ba946a05de3955069eaabf6b358a95e85865fa473313aa6537f3cfdbcd1b37e
+Filename: ./libreoffice-sdbc-postgresql_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 263700
+MD5sum: 6beccd931c80a4fd52bb620ac8c43bc9
+SHA1: f4b3589e032a21026706f46e1f4cf3f5d9be2112
+SHA256: f36eb5fdcf908bef78df670ff18c6129647475a5e2d419a52002b0fd6e75694a
+SHA512: 78a9de4b1bb4db9d45b034e995528fc2bb8d23304a3fa19c830fdd5855113c3f3d78d33c719c4f8e023ec289c66898c22aece377406082bf7e14cd0f5f041587
 Homepage: http://wiki.documentfoundation.org/PostgreSQL-SDBC
 Description: PostgreSQL SDBC driver for LibreOffice
  LibreOffice is a full-featured office productivity suite that provides
@@ -46559,24 +46560,24 @@ Description: LibreOffice extension for working with MediaWiki articles
 
 Package: libreoffice-writer-nogui
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 31741
-Depends: libreoffice-base-core (= 4:26.8.4.1-1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1) | libreoffice-core (= 4:26.8.4.1-1), libabw-0.1-1 (>= 0.1.4), libc6 (>= 2.38), libe-book-0.1-1 (>= 0.1.5), libepubgen-0.1-1 (>= 0.1.2), libetonyek-0.1-1 (>= 0.1.15), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), libmd4c0 (>= 0.2.7), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), libwpd-0.10-10 (>= 0.10.3), libwpg-0.3-3 (>= 0.3.5), libwps-0.4-4, libxml2-16 (>= 2.14.3+dfsg-0exp3), uno-libs-private, zlib1g (>= 1:1.1.4)
+Installed-Size: 31742
+Depends: libreoffice-base-core (= 4:26.8.4.1-1+b1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1+b1) | libreoffice-core (= 4:26.8.4.1-1+b1), libabw-0.1-1 (>= 0.1.4), libc6 (>= 2.38), libe-book-0.1-1 (>= 0.1.5), libepubgen-0.1-1 (>= 0.1.2), libetonyek-0.1-1 (>= 0.1.15), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), libmd4c0 (>= 0.2.7), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), libwpd-0.10-10 (>= 0.10.3), libwpg-0.3-3 (>= 0.3.5), libwps-0.4-4, libxml2-16 (>= 2.14.3+dfsg-0exp3), uno-libs-private, zlib1g (>= 1:1.1.4)
 Recommends: libreoffice-math-nogui
 Suggests: fonts-crosextra-caladea, fonts-crosextra-carlito, libreoffice-base, libreoffice-java-common (>= 4:26.8.4.1~), default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre
 Conflicts: libreoffice-writer
 Breaks: libreoffice-common (<< 1:6.4.2~rc1~)
 Replaces: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-writer
-Filename: ./libreoffice-writer-nogui_4%3a26.8.4.1-1_amd64.deb
-Size: 9821968
-MD5sum: b93ecbaeb285269b8bddcac175f7cc9f
-SHA1: d4c321d2cae2b99f874944f603927914a93fff52
-SHA256: 3bfd381af0106c556c8d18c4f237294084fa12b37c0bcada678ff38d003520d1
-SHA512: 6d4039b4e7646ca19aaed756b3f514c71313f64baaceef9500e386685bec1de11f9a5e43123c549dcc004804b1edd6f91d038374cf4ca55f61bf8597ec8fdb84
+Filename: ./libreoffice-writer-nogui_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 9828724
+MD5sum: 74536fd1cb8371f015fe61b8ee677ea7
+SHA1: 8f69f9eb0be101e00a60db1169addce7290f9fd9
+SHA256: 28048ba8e8f542cbba3fbe4ba17f02c13516f0d0b6cdfd7d9f5b7bfd753be653
+SHA512: 0665ea1a9e2b78f2b3476c75b2b9930aba0c957cae422c4eb6a9a7e3c6ac0b424b4d434ab028b0fbe161e76192cfb2a4e69b198e8e3c310c9d5db88bfe856b03
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- word processor (no GUI variant)
  LibreOffice is a full-featured office productivity suite that provides
@@ -46639,23 +46640,23 @@ Description: Writer/Calc to XHTML converter extension for LibreOffice
 
 Package: libreoffice-writer
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: editors
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 34403
-Depends: libreoffice-base-core (= 4:26.8.4.1-1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1), libreoffice-uiconfig-writer (= 4:26.8.4.1-1), libabw-0.1-1 (>= 0.1.4), libc6 (>= 2.38), libe-book-0.1-1 (>= 0.1.5), libepubgen-0.1-1 (>= 0.1.2), libetonyek-0.1-1 (>= 0.1.15), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), libmd4c0 (>= 0.2.7), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), libwpd-0.10-10 (>= 0.10.3), libwpg-0.3-3 (>= 0.3.5), libwps-0.4-4, libxml2-16 (>= 2.14.3+dfsg-0exp3), uno-libs-private, zlib1g (>= 1:1.1.4)
+Installed-Size: 34404
+Depends: libreoffice-base-core (= 4:26.8.4.1-1+b1), libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-uiconfig-writer (= 4:26.8.4.1-1), libabw-0.1-1 (>= 0.1.4), libc6 (>= 2.38), libe-book-0.1-1 (>= 0.1.5), libepubgen-0.1-1 (>= 0.1.2), libetonyek-0.1-1 (>= 0.1.15), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), libmd4c0 (>= 0.2.7), libmwaw-0.3-3 (>= 0.3.23), libodfgen-0.1-1 (>= 0.1.9), libreoffice-sal-private-abi (= 26.8.4), librevenge-0.0-0 (>= 0.0.7), libstaroffice-0.0-0 (>= 0.0.8), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha), libuno-sal3t64 (>= 1:7.3.0~beta1), libuno-salhelpergcc3-3t64 (>= 1.4.0), libwpd-0.10-10 (>= 0.10.3), libwpg-0.3-3 (>= 0.3.5), libwps-0.4-4, libxml2-16 (>= 2.14.3+dfsg-0exp3), uno-libs-private, zlib1g (>= 1:1.1.4)
 Recommends: libreoffice-math
 Suggests: fonts-crosextra-caladea, fonts-crosextra-carlito, libreoffice-base, libreoffice-java-common (>= 4:26.8.4.1~), default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre
 Breaks: libreoffice-common (<< 1:6.4.2~rc1~), libreoffice-texmaths (<< 0.52.5~)
 Replaces: libreoffice-common (<< 1:6.4.2~rc1~)
-Filename: ./libreoffice-writer_4%3a26.8.4.1-1_amd64.deb
-Size: 10563168
-MD5sum: 9f44f71a027af4b9885db1d6d537f527
-SHA1: c4173bf60f8d86122ff61d4ae7d9533bdb0a6566
-SHA256: 61b2e42d8c5fc8cb75f370c7fc6c700bc52345873a2d2241a62d20d71952a8c5
-SHA512: ed59509b718835c9a37a7624ada34caecd13a33336474b59e6200a26a1052bc0127fd5075f58d7f05ff164ae1af6688bb8431e24ff7e35fe80bf806ddcf98555
+Filename: ./libreoffice-writer_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 10556980
+MD5sum: 2491943137bcd01aaaa1f8beb7839384
+SHA1: 6a3c2b5b6383948669fa906dd819f0b5a817ffce
+SHA256: 972b94a9aede863b1bf8048359441788764bed70026ea8885a7963efb55a251b
+SHA512: a4246d90ba0cca734e1162d67ce7aa673dea2af243c37ad877190b7724a05da6930e85bb7617c185693981f8e5c51fa3516ca1aa14278a8d3dff12cf3e480c63
 Homepage: http://www.libreoffice.org
 Description: office productivity suite -- word processor
  LibreOffice is a full-featured office productivity suite that provides
@@ -46690,21 +46691,22 @@ Description: Turkish spell checker extension for LibreOffice
 
 Package: libreoffice
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: metapackages
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 62
-Depends: libreoffice-base, libreoffice-calc, libreoffice-core (= 4:26.8.4.1-1), libreoffice-draw, libreoffice-impress, libreoffice-math, libreoffice-report-builder-bin, libreoffice-writer, python3-uno
+Installed-Size: 63
+Depends: libreoffice-base, libreoffice-calc, libreoffice-core (= 4:26.8.4.1-1+b1), libreoffice-draw, libreoffice-impress, libreoffice-math, libreoffice-report-builder-bin, libreoffice-writer, python3-uno
 Recommends: fonts-crosextra-caladea, fonts-crosextra-carlito, fonts-dejavu, fonts-linuxlibertine, fonts-noto-core, fonts-noto-extra, fonts-noto-mono, fonts-noto-ui-core, fonts-sil-gentium-basic, libreoffice-nlpsolver, libreoffice-report-builder, libreoffice-script-provider-bsh, libreoffice-script-provider-js, libreoffice-script-provider-python, libreoffice-sdbc-mysql, libreoffice-sdbc-postgresql, libreoffice-wiki-publisher, python3-pip, python3-setuptools, python3-venv, afdko-bin, libreoffice-java-common (>= 4:26.8.4.1~), fonts-liberation (>= 1:2), fonts-liberation-sans-narrow
 Suggests: cups-bsd, firefox-esr | thunderbird | firefox, ghostscript, gnupg, gpa, hunspell-dictionary, hyphen-hyphenation-patterns, imagemagick, libgl1, libreoffice-gnome | libreoffice-plasma, libreoffice-grammarcheck, libreoffice-help (= 26.8), libreoffice-l10n (= 26.8), libreoffice-librelogo, libxrender1, myspell-dictionary, mythes-thesaurus, openclipart-libreoffice, pstoedit, unixodbc, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-ugly, gstreamer1.0-plugins-bad, gstreamer1.0-libav, default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre, libsane1, libofficebean-java
 Conflicts: libreoffice-dev (<= 1:5.0.3~rc1-2), libreoffice-dev-doc (<= 1:5.0.3~rc1-2)
-Filename: ./libreoffice_4%3a26.8.4.1-1_amd64.deb
-Size: 35728
-MD5sum: 960f372f58dc1384ff969fbdc5bcc4f1
-SHA1: 7b514ddecda06829161084d7c5fcb44ae1d997ea
-SHA256: c1aad7d58d09fe5d143cd9c07a94f3c461ea3634ce8e3bf18cb3be08ecf39ecb
-SHA512: 6bb16e9ed28b67c915f9ba19cc23f406ef1e6207383037ecb97c112e639b10694e62fb6a4e3db56c36e42e9c3dee33933a17bc69ebd289715f6dad5463e8d069
+Filename: ./libreoffice_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 36020
+MD5sum: f856427366af62d97dc2339b6f450c6f
+SHA1: 7d0956d09cd64ef9f88e9122f53c9963c84c539a
+SHA256: 11072e948c85c41e92c6a7d962652d37f2e1472bc409ac48eb499184b2de4308
+SHA512: 5b093886a2ad8424814a2b1f2e0065e1d56f7539d167a1c10f3a3d4c5cc5a4daaa4864384f58a67ed2edb6928cb4e860c5614aedb131c853b4a933192b7d798c
 Homepage: http://www.libreoffice.org
 Description: office productivity suite (metapackage)
  LibreOffice is a full-featured office productivity suite that provides
@@ -46774,21 +46776,21 @@ Description: common data for LOKDocView
 
 Package: libreofficekit-dev-gtk
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: libdevel
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 138
-Provides: gir1.2-lokdocview-0.1-dev (= 4:26.8.4.1-1)
-Depends: gir1.2-lokdocview-0.1 (= 4:26.8.4.1-1), libgtk-3-dev, liblibreofficekitgtk, libreofficekit-dev, gir1.2-gdk-3.0-dev, gir1.2-gdkpixbuf-2.0-dev, gir1.2-gio-2.0-dev, gir1.2-glib-2.0-dev, gir1.2-gobject-2.0-dev, gir1.2-gtk-3.0-dev
+Installed-Size: 139
+Provides: gir1.2-lokdocview-0.1-dev (= 4:26.8.4.1-1+b1)
+Depends: gir1.2-lokdocview-0.1 (= 4:26.8.4.1-1+b1), libgtk-3-dev, liblibreofficekitgtk, libreofficekit-dev, gir1.2-gdk-3.0-dev, gir1.2-gdkpixbuf-2.0-dev, gir1.2-gio-2.0-dev, gir1.2-glib-2.0-dev, gir1.2-gobject-2.0-dev, gir1.2-gtk-3.0-dev
 Replaces: gir1.2-lokdocview-0.1 (<< 1:5.4.0~rc1), libreofficekit-dev (<< 4:25.2~)
-Filename: ./libreofficekit-dev-gtk_4%3a26.8.4.1-1_amd64.deb
-Size: 37604
-MD5sum: 9eeef0a058a94ffce3e6e88a85f22fd6
-SHA1: 78258d722aeb0c47b379bea63366c70d3474a8f9
-SHA256: d30d450c9fef3b025b2e8d38619edadd1c8642d87bbc7985cdb441f2866e4965
-SHA512: 36a262acde09637e76b2651cc8550195d0811f270c722a44cde4162be3e97014834735913e957d767490cb088c42e41c43e5eec709f6de2d4bc88a8698dd43bb
+Filename: ./libreofficekit-dev-gtk_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 37884
+MD5sum: 803a51dd215d2c3bee8d7204a571f1e2
+SHA1: 7ee71faf15604940787dd7b8d75eaf515a63114c
+SHA256: 7d92da34b472340ab35c7f4b3dc0cfb180a1e5385539f16230b584d9a1736850
+SHA512: baf65af8a78af0f1ffbe4d9fb0827e3b1f45a8c80ad616810566ab185763030e4f7d72a9fcc73e17e26f488e2fc1ad12ea4005b8fb1f45c409b24b8dc89839c6
 Homepage: http://www.libreoffice.org
 Description: LibreOfficeKit -- Gtk header and introspection development
  LibreOfficeKit can be used for accessing LibreOffice functionality through
@@ -47843,20 +47845,20 @@ Description: HTTP library implementation in C -- Common files
 
 Package: libspa-0.2-bluetooth
 Architecture: amd64
-Version: 1.6.12-1+b1
+Version: 1.6.12-1+b2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 1729
-Depends: libspa-0.2-modules (= 1.6.12-1+b1), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libfreeaptx0 (>= 0.1.1), libglib2.0-0t64 (>= 2.83.0), liblc3-1 (>= 1.0.1), libldacbt-abr2 (>= 2.0.2), libldacbt-enc2 (>= 2.0.2), libopus0 (>= 1.1), libsbc1 (>= 2.1), libspandsp2t64 (>= 0.0.6~pre18), libusb-1.0-0 (>= 2:1.0.16)
-Filename: ./libspa-0.2-bluetooth_1.6.12-1+b1_amd64.deb
-Size: 482580
-MD5sum: a7e4a800e68d7892b6307156e097f3f0
-SHA1: a11cdd8bc41b4ff2fd1a5715647577af53b8caa5
-SHA256: 77d7004d2779d8ffb72daf66dfd7736037717cb89df95e2f5e938d5d0da15b69
-SHA512: e66cca1788b5536ce70549be078a6dca18dd779e4bc9203295dc9976e61b0233124ca391bf39ad9583f40d628e32de9f8a9264f33cadf0a812a3f31840354f8e
+Installed-Size: 1741
+Depends: libspa-0.2-modules (= 1.6.12-1+b2), libbluetooth3 (>= 4.91), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libfreeaptx0 (>= 0.1.1), libglib2.0-0t64 (>= 2.83.0), liblc3-1 (>= 1.0.1), libldacbt-abr2 (>= 2.0.2), libldacbt-enc2 (>= 2.0.2), libopus0 (>= 1.1), libsbc1 (>= 2.1), libspandsp2t64 (>= 0.0.6~pre18), libusb-1.0-0 (>= 2:1.0.16)
+Filename: ./libspa-0.2-bluetooth_1.6.12-1+b2_amd64.deb
+Size: 482816
+MD5sum: b668a350968727572cbb352ef1d3db91
+SHA1: 3688db56e0f39be6d1286dc35aa9b7655854f922
+SHA256: 46e342838437f14ed94f41fcb4d26472a8d0eb848439ff4727ab85f1713970a4
+SHA512: 7dbb7bf98751db4edcd178a683f1130c3c0bf8f05e5947715b6dda78bceff80b03bbf2a06b76a9309df5fe4ab9db4f82b27671556b29f3c29c67b4877ded6dbf
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server - bluetooth plugins
  PipeWire is a server and user space API to deal with multimedia
@@ -47872,23 +47874,23 @@ Description: libraries for the PipeWire multimedia server - bluetooth plugins
 
 Package: libspa-0.2-libcamera
 Architecture: amd64
-Version: 1.6.12-1+b1
+Version: 1.6.12-1+b2
 Multi-Arch: same
 Priority: optional
 Section: video
 Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 188
+Installed-Size: 192
 Provides: pipewire-libcamera
-Depends: libspa-0.2-modules (= 1.6.12-1+b1), libc6 (>= 2.32), libcamera0.8 (>= 0.8.0), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
+Depends: libspa-0.2-modules (= 1.6.12-1+b2), libc6 (>= 2.32), libcamera0.8 (>= 0.8.0), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
 Breaks: pipewire-libcamera (<< 0.3.72-1~)
 Replaces: pipewire-libcamera (<< 0.3.72-1~)
-Filename: ./libspa-0.2-libcamera_1.6.12-1+b1_amd64.deb
-Size: 74044
-MD5sum: 8a74474a8307da8241a724ae8b9309ae
-SHA1: 689d3806633d1da0010c7823b42234cd5cbb6dee
-SHA256: b701da722d9df07066168f0b618bff6c30724c9b96a1589dfd69961d310188bd
-SHA512: 84f784d65fe7358e239f62f90ea9c12c16ac2acd527c69814aa88f040778c8c8262f534ec7f93f239096152f9c963a23c3960c99a8f30256f4c654bd994c1e73
+Filename: ./libspa-0.2-libcamera_1.6.12-1+b2_amd64.deb
+Size: 74316
+MD5sum: 932bf420a081d5b18545cf205b092f64
+SHA1: 907eb13c268adb61ffa56e9104bc0b44e6f47e46
+SHA256: 1d791fbbce164c611cf18e4f6e93a763c443e0ff39a3debcd1341a2ad3583b17
+SHA512: aac62c03236ab3abf50ddec98e75f6f4f2982bf3b3dadfd8c51dad46cd994a2035c0b9c194d599eedbe8be6da8ef63d11e6983863ea002734d699a3af5218d8a
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server - libcamera plugin
  PipeWire is a server and user space API to deal with multimedia
@@ -47904,23 +47906,23 @@ Description: libraries for the PipeWire multimedia server - libcamera plugin
 
 Package: libspa-0.2-modules
 Architecture: amd64
-Version: 1.6.12-1+b1
+Version: 1.6.12-1+b2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 4676
+Installed-Size: 4694
 Depends: libasound2t64 (>= 1.2.10), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libfftw3-single3 (>= 3.3.11), libgcc-s1 (>= 3.0), libsndfile1 (>= 1.0.20), libstdc++6 (>= 12), libsystemd0, libudev1 (>= 183), libwebrtc-audio-processing-1-3 (>= 1.3)
 Suggests: libspa-0.2-modules-extra
 Breaks: pipewire (<< 0.3.5)
 Replaces: pipewire (<< 0.3.5)
-Filename: ./libspa-0.2-modules_1.6.12-1+b1_amd64.deb
-Size: 1135932
-MD5sum: 6aadcf8ec8a88706cddcfe3d81b3b5b4
-SHA1: d8b2c9fb763e4c1496c478230d6577368c49e40b
-SHA256: c10cebf6a61c45b55685a7ab51dafdef6ae763979062c32d81af5906fd7aaba5
-SHA512: 68135547a18fc7f93642d9127c3960676b45c9ef3e983e994b76403749aca53ae6f2a94afb70ffe781786d24c7def26bb65b1e2cf3e92a28dabaeecbb8c7a4cd
+Filename: ./libspa-0.2-modules_1.6.12-1+b2_amd64.deb
+Size: 1134456
+MD5sum: 671021af6a7f520ce7b599fba069885d
+SHA1: 9b9036e6a48201571e6cbf158c06bf86b0a6d08f
+SHA256: 17ed9db33ba1029d254b98dea2ae22cb5e7f1206102791976df76301b221ea34
+SHA512: c88b7e26553a22a3ce8ff4f50f2e7fe345a331d0fc37194d3d7feac31525cfb06d52c5cfec481a936f5c4ba447a2888454f8ac99ea399a54e232157fe4fb944e
 Homepage: https://pipewire.org/
 Description: libraries for the PipeWire multimedia server Simple Plugin API - modules
  PipeWire is a server and user space API to deal with multimedia
@@ -49791,22 +49793,22 @@ Description: Perl module for mapping charsets from and to UTF16 Unicode
 
 Package: libuno-cppuhelpergcc3-3t64
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: libs
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 1065
-Provides: libuno-cppuhelpergcc3-3 (= 4:26.8.4.1-1)
-Depends: uno-libs-private (= 4:26.8.4.1-1), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-sal3t64 (>= 5.1.0~alpha), libuno-salhelpergcc3-3t64 (>= 1.4.0)
+Installed-Size: 1066
+Provides: libuno-cppuhelpergcc3-3 (= 4:26.8.4.1-1+b1)
+Depends: uno-libs-private (= 4:26.8.4.1-1+b1), libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-sal3t64 (>= 5.1.0~alpha), libuno-salhelpergcc3-3t64 (>= 1.4.0)
 Breaks: libreoffice-core (<< 1:4.3.0~), libuno-cppuhelpergcc3-3 (<< 4:26.8.4.1-1), uno-libs3
 Replaces: libuno-cppuhelpergcc3-3, uno-libs3, ure (<< 5.0.0~rc2-1)
-Filename: ./libuno-cppuhelpergcc3-3t64_4%3a26.8.4.1-1_amd64.deb
-Size: 316920
-MD5sum: 52fde371188cb15f56cf968b4eb9ad9a
-SHA1: 7e1f2807b650295c6472b2f1cc8945315c00bfb6
-SHA256: 45cb5e1dcb233dfa53f0303928d11b4133c982d2e8c1886e0dc2c2f7cc02ff81
-SHA512: a58f96a4d5d4d4f204779563f9f2c2ee7b998890931cc450f78c6f6c1a3736477b983e6d831aac7f598e51cf5f49e067affbbcf31b99d4681b5018bd5a34bca6
+Filename: ./libuno-cppuhelpergcc3-3t64_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 316596
+MD5sum: 29c532fc46708645a73b7564b8166bca
+SHA1: c144d37e1d5e7572a93ec216595b724c86612dd8
+SHA256: 0e3977910068697c7667a979a65e9e54fd5e7d2365c40b1e024f8a83038face9
+SHA512: cf6761c28602b204cf6bf870fc1720b438724ca4683c215a6e228cb6eaf5ce77651f9a821fc380767cc25a30864e76b3b37f000c2df318bc300af319f942e619
 Homepage: http://www.libreoffice.org
 Description: LibreOffice UNO runtime environment -- CPPU helper library
  The Uno Runtime Environment (URE) is the well-known UNO component model
@@ -49823,22 +49825,22 @@ Description: LibreOffice UNO runtime environment -- CPPU helper library
 
 Package: libuno-sal3t64
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: libs
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 513
-Provides: libreoffice-sal-private-abi (= 26.8.4), libuno-sal3 (= 4:26.8.4.1-1)
+Installed-Size: 514
+Provides: libreoffice-sal-private-abi (= 26.8.4), libuno-sal3 (= 4:26.8.4.1-1+b1)
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13), zlib1g (>= 1:1.1.4)
 Breaks: libreoffice-core (<< 1:4.3.0~), libuno-sal3 (<< 4:26.8.4.1-1), uno-libs3
 Replaces: libuno-sal3, uno-libs3, ure (<< 5.0.0~rc2-1)
-Filename: ./libuno-sal3t64_4%3a26.8.4.1-1_amd64.deb
-Size: 206296
-MD5sum: 5c16366fdbf1fbd8c1e699121d60af09
-SHA1: f3628b4332500c3fcc82ad0296e2f5be3bab3470
-SHA256: 886c7b3bfa29acc16f3a84fed9521354916f5c4a8ea4ae439b61404fea15792b
-SHA512: ceead25fc4c32c0d9f68c89eb85a087587533b022d842eab95149a76b0091280175962a1e0282a8db794a504c821e976cad82f6907cf78ee6c8cee5304255691
+Filename: ./libuno-sal3t64_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 206452
+MD5sum: 0a138c39ba9cf542724e962c780c208e
+SHA1: ddf7e3e6477e918d4b5ae3c7276aafeec2cffa0e
+SHA256: 748aaded472c0db720100510d0cff1fb144e36ee98a21741eff9fe1b00d9af34
+SHA512: b472a885d2ac2c04a31f5920abfe55d390f71d5df8c1e0f7cd0e82bb44f85844ca3464bac531047ff654e8926a1b96dc21fd5c4b91189c4c0dced332ab121e92
 Homepage: http://www.libreoffice.org
 Description: LibreOffice UNO runtime environment -- SAL public library
  The Uno Runtime Environment (URE) is the well-known UNO component model
@@ -49854,22 +49856,22 @@ Description: LibreOffice UNO runtime environment -- SAL public library
 
 Package: libuno-salhelpergcc3-3t64
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: libs
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 108
-Provides: libreoffice-salhelper-private-abi (= 26.8.4), libuno-salhelpergcc3-3 (= 4:26.8.4.1-1)
+Installed-Size: 109
+Provides: libreoffice-salhelper-private-abi (= 26.8.4), libuno-salhelpergcc3-3 (= 4:26.8.4.1-1+b1)
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 12), libuno-sal3t64 (>= 1.8.0)
 Breaks: libreoffice-core (<< 1:4.3.0~), libuno-salhelpergcc3-3 (<< 4:26.8.4.1-1), uno-libs3
 Replaces: libuno-salhelpergcc3-3, uno-libs3, ure (<< 5.0.0~rc2-1)
-Filename: ./libuno-salhelpergcc3-3t64_4%3a26.8.4.1-1_amd64.deb
-Size: 41724
-MD5sum: c441a7b5376bf825e6e4c71e0fb985ac
-SHA1: ebf53da9e5f674408daefa3d4306a4cec541dce9
-SHA256: 0dd9a3e2f6066eaf3813387bec3b5d4315e9eaac2352de6a3df4b0822952796f
-SHA512: 8b6f31fb5d0d6bef1c3f22d991d59779f2cae1be05f4f9404d7dacc4979a0578d600470fc047afb6846ea5118741eae75f73406f31f3fbbc21fd2df2be84e787
+Filename: ./libuno-salhelpergcc3-3t64_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 42136
+MD5sum: 5e7f3df45eb4c365d5c7ec2971d054a6
+SHA1: a5bc4afd55a43e2a00f4de4b7f114ed20db7405f
+SHA256: f46832259b5b0fd705133952be0f06314710eeff0fc760446874ec49d2d66089
+SHA512: 8f5d984a95439132ba442bc929710ad92ef1afe806c667d1708ca4fe594202bb8fe066e8a517789555c0c5de2e43176e5ac7540858a828012b1ff9800e0cdb56
 Homepage: http://www.libreoffice.org
 Description: LibreOffice UNO runtime environment -- SAL helpers for C++ library
  The Uno Runtime Environment (URE) is the well-known UNO component model
@@ -52738,21 +52740,21 @@ Description: simple display manager (GTK+ greeter)
 
 Package: lightdm
 Architecture: amd64
-Version: 1.33.1-5
+Version: 1.33.1-6
 Priority: optional
 Section: x11
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 847
+Installed-Size: 852
 Provides: x-display-manager
 Depends: default-dbus-system-bus | dbus-system-bus, default-logind | logind, lightdm-gtk-greeter | lightdm-greeter, debconf (>= 0.5) | debconf-2.0, systemd | systemd-standalone-sysusers | systemd-sysusers, libaudit1 (>= 1:2.2.1), libc6 (>= 2.38), libgcrypt20 (>= 1.12.0), libglib2.0-0t64 (>= 2.80.0), libpam0g (>= 0.99.7.1), libxcb1, libxdmcp6 (>= 1:1.1.5)
 Recommends: xserver-xorg
 Suggests: accountsservice, upower, xserver-xephyr
-Filename: ./lightdm_1.33.1-5_amd64.deb
-Size: 173616
-MD5sum: 21200ce0a2c6bfa5b8c1b436649e76be
-SHA1: a7b47d9310f99bdf5be044916336e17d1492c334
-SHA256: 5243da96a98b3d197141c0c34d52474ffd88c12c681d82e44724c3106266a212
-SHA512: 63775bf1933d683168637ef8bee41775436d4fe8587e7469acd5f4ec2fc2c541ad453af37aa7a1839f5d106c84ac61424ef130f0ed70e38658f128d4b1f1508d
+Filename: ./lightdm_1.33.1-6_amd64.deb
+Size: 173548
+MD5sum: bd254b8f1fab69f4664eef096e4dd10c
+SHA1: ac0902ff47edec177e8e3c41fbb30bb5dd93cb46
+SHA256: f7ba837cf245cdadb4a6a379a1b4f9ad2afdb513a18abda5fc5ed8d6aab6a30e
+SHA512: e80089395e113af28dc0c68c2c329dee3924a6893abce4239d01e8e3c838bacf55a46e5dab752f6e7aa44b787f08354f5da930cb7c7efa2796348f6ca1b06d12
 Homepage: https://github.com/ubuntu/lightdm
 Description: simple display manager
  An X display manager that:
@@ -52767,6 +52769,7 @@ Description: simple display manager
    'dm-tool add-nested-seat`
   * upower can be used to suspend the computer from the display manager
   * accountsservice is used to populate a user list with addition information.
+Commands: dm-tool, lightdm
 
 Package: lightsoff
 Architecture: amd64
@@ -56218,18 +56221,18 @@ Description: Application to display weather information
 
 Package: mousepad
 Architecture: amd64
-Version: 0.7.0-1
+Version: 0.7.1-1
 Priority: optional
 Section: xfce
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 2052
+Installed-Size: 2217
 Depends: dconf-gsettings-backend | gsettings-backend, libc6 (>= 2.34), libglib2.0-0t64 (>= 2.38.0), libgspell-1-3 (>= 1.8.2), libgtk-3-0t64 (>= 3.13.7), libmousepad0 (>= 0.5.9), libxfce4ui-2-0 (>= 4.11.0)
-Filename: ./mousepad_0.7.0-1_amd64.deb
-Size: 334456
-MD5sum: d7ec2790010d00ca3ed5bf7a1bd3b7ff
-SHA1: 47daa1bf63ba03db002e58012d70fafec199e205
-SHA256: e0d1f2b622d49dd869d2c7a074d365d2480120bb110945a549004b5d9b1bb798
-SHA512: b10654e3786ad5a87682ff47f36877d58d6df68af69c18b67dfd7eb128fda35a3ae75f6d19f2d75b556f7221aef9988ec25e3933a7e8ad5cf0c3ac44a9bf5ab0
+Filename: ./mousepad_0.7.1-1_amd64.deb
+Size: 352700
+MD5sum: 82dc969bfbec2d1e1ba5f191143eaec8
+SHA1: 24631d28918602acfbf0cf4ad5dc4c20dab7fd7e
+SHA256: 0c2319abb30a3b844c814d83ffecdb76d960cb2e3f23048f7cd3802cdcc64758
+SHA512: 50b75a052ef6439da41abbb3edae1ef75a71b78c8d4d120e002241c55968b02e5698db5b8ec5ae8d5ffea4c8be4fc4a9bbc40e246c8e4eba0e25e48ab8ffde9f
 Homepage: https://docs.xfce.org/apps/mousepad/start
 Description: simple Xfce oriented text editor
  Mousepad is a graphical text editor for Xfce based on Leafpad.
@@ -56253,6 +56256,7 @@ Description: simple Xfce oriented text editor
    * Display line numbers
    * Drag and Drop
    * Printing
+Commands: mousepad
 
 Package: mozo
 Architecture: all
@@ -57490,20 +57494,19 @@ Description: Minimal audio player for manual speech transcription
 
 Package: parole
 Architecture: amd64
-Version: 4.20.0-1+b2
+Version: 4.20.1-1
 Priority: optional
 Section: xfce
-Source: parole (4.20.0-1)
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 1881
-Depends: gstreamer1.0-alsa | gstreamer1.0-audiosink, gstreamer1.0-libav, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-x, libc6 (>= 2.34), libcairo2 (>= 1.2.4), libdbus-1-3 (>= 1.10), libdbus-glib-1-2 (>= 0.88), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.38.0), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-3-0t64 (>= 3.21.5), libnotify4 (>= 0.7.0), libtag-c2 (>= 2.0), libx11-6, libxfce4ui-2-0 (>= 4.11.1), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.10)
+Installed-Size: 2031
+Depends: gstreamer1.0-alsa | gstreamer1.0-audiosink, gstreamer1.0-libav, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-x, libc6 (>= 2.34), libcairo2 (>= 1.2.4), libdbus-1-3 (>= 1.10), libdbus-glib-1-2 (>= 0.88), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.56.0), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.0.0), libgtk-3-0t64 (>= 3.21.5), libnotify4 (>= 0.7.0), libtag-c2 (>= 2.0), libx11-6, libxfce4ui-2-0 (>= 4.11.1), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0)
 Suggests: gstreamer1.0-plugins-bad, gstreamer1.0-plugins-ugly
-Filename: ./parole_4.20.0-1+b2_amd64.deb
-Size: 358320
-MD5sum: dd8dc6fd13a8de14bb7aaa7b12bd9058
-SHA1: 3c9cc0c8d40dc1e44b09a43cab8dbc0c521c9db6
-SHA256: b993958c710c11d8683af6e1475aa76d8adfb353031adec83ded2291035f3702
-SHA512: 6b500b270c4be085ecc415d322a72fc8f6b3c99fce8dcf492cb4ab441baded362c021802b447af66b34289333e0686ff969c16b83f1000007f528082ba3c1316
+Filename: ./parole_4.20.1-1_amd64.deb
+Size: 378912
+MD5sum: 4fd68b73ee1f9aaf0eebca45735856f2
+SHA1: 9fb8984ee22ef72f6b9e5b6324bcc9e403e06761
+SHA256: fd62ba5046a1b79169183b77113635e428029155666243ec048c749402f0ebb5
+SHA512: 1b90898da23e91c75a30461a3ff9f4848864bf0673496339bbaa27e96a70b0b39a9a116180968fd0fe33cff49ae775f34d15cbaf65c639c46cb8e15f867e6f59
 Homepage: https://goodies.xfce.org/projects/applications/parole
 Description: media player based on GStreamer framework
  Parole is a media player for the Xfce desktop environment, written using the
@@ -57513,6 +57516,7 @@ Description: media player based on GStreamer framework
  support, DVD/CD and live streams; it is also extensible via plugins.
  .
  This package contains Parole media player.
+Commands: parole
 
 Package: pavucontrol
 Architecture: amd64
@@ -57778,23 +57782,23 @@ Commands: sieveeditor
 
 Package: pipewire-alsa
 Architecture: amd64
-Version: 1.6.12-1+b1
+Version: 1.6.12-1+b2
 Multi-Arch: same
 Priority: optional
 Section: sound
 Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 198
-Depends: pipewire (= 1.6.12-1+b1), libasound2t64 (>= 1.2.15), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.12-1+b1)
+Depends: pipewire (= 1.6.12-1+b2), libasound2t64 (>= 1.2.15), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.12-1+b2)
 Conflicts: pulseaudio
 Breaks: pipewire-audio-client-libraries (<< 0.3.54-1~)
 Replaces: pipewire-audio-client-libraries (<< 0.3.54-1~)
-Filename: ./pipewire-alsa_1.6.12-1+b1_amd64.deb
-Size: 55256
-MD5sum: da1d57c04e9416627de48bc79a4207c1
-SHA1: 64f8a966fa3c23b736f50394d77fa63f7ed15007
-SHA256: 09ae858b1d3ad80e3a6c42deec3ab8e7e70bfcff2269f0ed61157c9462bfe3fa
-SHA512: bedf2bec30626b199b7f9c9b4a740314526de5c17399ec872f91372b49f24c74894f9252178463c07d98f7eab28969639d6cc040922828e340d9c03d2d9b04e6
+Filename: ./pipewire-alsa_1.6.12-1+b2_amd64.deb
+Size: 55480
+MD5sum: 7dffab51b05002388c76523c5598fb11
+SHA1: 5a5b1164bb32d34527cb6b853a6ab56de7ea8e4b
+SHA256: 7881ec36590a56e3d68b1da6cdca740ae32304f4a8d71ddc42de168798856f64
+SHA512: b38e142ae828716e917086566cd5faf0dd2f24d890d8cd68afb8a0385c97646b81b30c6c91d3c3b7db8b5dadfbdeddbb448380073c17af2f5630eaffc57cffc5
 Homepage: https://pipewire.org/
 Description: PipeWire ALSA plugin, for ALSA applications to output via PipeWire
  PipeWire is a server and user space API to deal with multimedia
@@ -57862,23 +57866,23 @@ Description: recommended set of PipeWire packages for a standard audio desktop u
 
 Package: pipewire-bin
 Architecture: amd64
-Version: 1.6.12-1+b1
+Version: 1.6.12-1+b2
 Multi-Arch: foreign
 Priority: optional
 Section: video
 Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 2255
-Depends: libpipewire-0.3-modules (= 1.6.12-1+b1), libasound2t64 (>= 1.2.6), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libncursesw6 (>= 6), libpipewire-0.3-0t64 (= 1.6.12-1+b1), libreadline8t64 (>= 6.0), libsndfile1 (>= 1.0.20), libtinfo6 (>= 6)
+Installed-Size: 2279
+Depends: libpipewire-0.3-modules (= 1.6.12-1+b2), libasound2t64 (>= 1.2.6), libc6 (>= 2.38), libdbus-1-3 (>= 1.10), libncursesw6 (>= 6), libpipewire-0.3-0t64 (= 1.6.12-1+b2), libreadline8t64 (>= 6.0), libsndfile1 (>= 1.0.20), libtinfo6 (>= 6)
 Recommends: dbus-user-session, rtkit, wireplumber
 Breaks: pipewire (<< 0.3.5)
 Replaces: pipewire (<< 0.3.5)
-Filename: ./pipewire-bin_1.6.12-1+b1_amd64.deb
-Size: 612572
-MD5sum: 46191c60e2ea9ba172e1db27f4d2316e
-SHA1: a43690603cc68eff904bdadf3fe54bffa7c4ffeb
-SHA256: 296e0c0a20ae5eb7ef47d6d7bd9d28d05c4aa45fa931f514308dabaf889b7184
-SHA512: 59ae062754f04a0ce7f26383d38b490350677dbb192792cedc1043f38f2e893f1dcfedc53c699e7126f3e1428520b514078081c7c2b7bc4b57378d233a317792
+Filename: ./pipewire-bin_1.6.12-1+b2_amd64.deb
+Size: 611332
+MD5sum: add6cfae2eb1d946dd6d4f43532c6438
+SHA1: 84d720a7b5c5b5c805c9a524764d07631110cee0
+SHA256: 4e37c06f2b5ea77325a3ac912fb3497a3b7752bfdf66e610c9de809acb3c5fe7
+SHA512: 6ab8ee9ba7e020baee0d816a675b07262f62a0f3f36efa48c38340daf5aad8802cc0462d3624789e228108c3af82e3ca0573cea96bb07b34f7cc16729830137c
 Homepage: https://pipewire.org/
 Description: PipeWire multimedia server - programs
  PipeWire is a server and user space API to deal with multimedia
@@ -57895,22 +57899,22 @@ Description: PipeWire multimedia server - programs
 
 Package: pipewire-jack
 Architecture: amd64
-Version: 1.6.12-1+b1
+Version: 1.6.12-1+b2
 Multi-Arch: same
 Priority: optional
 Section: sound
 Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
-Installed-Size: 572
-Depends: pipewire (= 1.6.12-1+b1), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.12-1+b1)
+Installed-Size: 576
+Depends: pipewire (= 1.6.12-1+b2), libc6 (>= 2.38), libpipewire-0.3-0t64 (= 1.6.12-1+b2)
 Breaks: pipewire-audio-client-libraries (<< 0.3.54-1~)
 Replaces: pipewire-audio-client-libraries (<< 0.3.54-1~)
-Filename: ./pipewire-jack_1.6.12-1+b1_amd64.deb
-Size: 132440
-MD5sum: 042ccea171501b6b58cfabe25a0db8ff
-SHA1: 81c7f8ca103782e4c9c06e97b5be0fe07571c881
-SHA256: 1aba55dee4a8e9e684e607219680dbe374eced3abb049263df5d4fd4c6b15307
-SHA512: 996a91844dffa85d4bbd9d8115a86c95e1c3ca168756f50c84309ad8c0c62bab146194b566acb58079ebc55f03cf363d6f3260ba1c517fee4839c8628827e2a0
+Filename: ./pipewire-jack_1.6.12-1+b2_amd64.deb
+Size: 133928
+MD5sum: c43e830eed5db69c5de9611a78b0ee43
+SHA1: 634f0c8fd80144995d52e608fca5482bc3399ad1
+SHA256: 5ae7be3f2199b6e6f00b38fde36649326887973cad9a7ceec29d2847daa8a390
+SHA512: 38d75e1f55310521aaf1ec632f33b613b5f4de01645f7e4313bc77f6ecb876a9f261a72212d8606bf1d0cca5985631a2393d20ac813755ff58ef8f29079db784
 Homepage: https://pipewire.org/
 Description: PipeWire JACK plugin, for JACK applications to output via PipeWire
  PipeWire is a server and user space API to deal with multimedia
@@ -57925,25 +57929,25 @@ Description: PipeWire JACK plugin, for JACK applications to output via PipeWire
 
 Package: pipewire-pulse
 Architecture: amd64
-Version: 1.6.12-1+b1
+Version: 1.6.12-1+b2
 Multi-Arch: foreign
 Priority: optional
 Section: sound
 Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 57
-Depends: pipewire (= 1.6.12-1+b1), dconf-gsettings-backend | gsettings-backend
+Depends: pipewire (= 1.6.12-1+b2), dconf-gsettings-backend | gsettings-backend
 Recommends: wireplumber
 Suggests: libspa-0.2-bluetooth, pulseaudio-utils
 Conflicts: pulseaudio-module-gsettings
 Breaks: pipewire-bin (<< 0.3.27-2)
 Replaces: pipewire-bin (<< 0.3.27-2)
-Filename: ./pipewire-pulse_1.6.12-1+b1_amd64.deb
-Size: 16468
-MD5sum: 8429342727baa9831593b2d1659eaf75
-SHA1: 71a2aab166f196d638ad428c168f29bd2eb06c74
-SHA256: 95a31d6cdb58014c936f36ab9e5f7fda2b095f6d032fd587a9aed5dad2f0c119
-SHA512: 2d69b23546f311ed1d316147d544dcc1f9b1b93993e32062a0348982270068a7da3bd6debe4a8176db543f4abec9c1666ff70d7a6d98a320ccf1db0166338c68
+Filename: ./pipewire-pulse_1.6.12-1+b2_amd64.deb
+Size: 16476
+MD5sum: f6967edae25138d3df4a1c911376ee23
+SHA1: 85a55c0a2504087ef339aa9e182a3485b81a3f7c
+SHA256: e82c059a6602e7c2e8a53585b7e2bb247078d1f72855e810cffdb6b9f401bba9
+SHA512: 1370059a574dca9319d36e0be54fc4092abc79cbe49bd9d3569236c62cbee58a9a28bb71944a351579961fb832345ca874b3da5acef38e233e42e49f118fa2ca
 Homepage: https://pipewire.org/
 Description: PipeWire PulseAudio daemon
  PipeWire is a server and user space API to deal with multimedia
@@ -57958,20 +57962,20 @@ Description: PipeWire PulseAudio daemon
 
 Package: pipewire
 Architecture: amd64
-Version: 1.6.12-1+b1
+Version: 1.6.12-1+b2
 Multi-Arch: same
 Priority: optional
 Section: video
 Source: pipewire (1.6.12-1)
 Maintainer: Utopia Maintenance Team <pkg-utopia-maintainers@alioth-lists.debian.net>
 Installed-Size: 141
-Depends: libpipewire-0.3-modules (= 1.6.12-1+b1), pipewire-bin (= 1.6.12-1+b1), systemd | systemd-standalone-sysusers | systemd-sysusers
-Filename: ./pipewire_1.6.12-1+b1_amd64.deb
-Size: 119548
-MD5sum: 1f09dcfa26779267f0c7255573907287
-SHA1: 37b4b304d2f03562483e571ae68f72d9e2adbd86
-SHA256: 96626a6991208f3c57d2fab4f2a01adbaf9d1b35ff7e202f6e63402314c3f649
-SHA512: 14c70838125efbd7ecc9ed8909fe9b0aa7447ff72325e1c4aadb27a001049a85cca248e04110d7e1e17db9edfc51ceccf98ab005675c03d0efe87d031db79eee
+Depends: libpipewire-0.3-modules (= 1.6.12-1+b2), pipewire-bin (= 1.6.12-1+b2), systemd | systemd-standalone-sysusers | systemd-sysusers
+Filename: ./pipewire_1.6.12-1+b2_amd64.deb
+Size: 119556
+MD5sum: bf3e862e32731e60d19a85f678605f7e
+SHA1: d0df9b22a5d94bf8d80f8607dd91deed0cef1135
+SHA256: 81d517bd18a06b1f4c5cd5fbd2a9a8d1e092d46b37f329e64906951a2c7e573f
+SHA512: 685511f65fd6e18d5b5a3f1e28a995bca80cdc18cf8f5a3c401e13f9b5864ac10104fc4f86f22efc467d3900fa177248e4037376ef658a0f7a849a24b483a8fc
 Homepage: https://pipewire.org/
 Description: audio and video processing engine multimedia server
  PipeWire is a server and user space API to deal with multimedia
@@ -60503,22 +60507,22 @@ Description: Backported and Experimental Type Hints for Python (Python3 version)
 
 Package: python3-uno
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: python
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 506
-Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1) | libreoffice-core (= 4:26.8.4.1-1), python3:any, python3 (<< 3.15), python3 (>= 3.14~), python3.14, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libpython3.14 (>= 3.14.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 5.3.0~alpha), libuno-sal3t64 (>= 5.4.0~alpha), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), uno-libs-private
+Installed-Size: 507
+Depends: libreoffice-common (>= 1:7.0.0~alpha~), libreoffice-core-nogui (= 4:26.8.4.1-1+b1) | libreoffice-core (= 4:26.8.4.1-1+b1), python3:any, python3 (<< 3.15), python3 (>= 3.14~), python3.14, libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libpython3.14 (>= 3.14.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 11), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 5.3.0~alpha), libuno-sal3t64 (>= 5.4.0~alpha), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), uno-libs-private
 Conflicts: python-uno
 Replaces: libreoffice-common (<< 1:4.4.0~beta2), libreoffice-core (= 1:4.3.0~beta1-1)
 Enhances: libreoffice
-Filename: ./python3-uno_4%3a26.8.4.1-1_amd64.deb
-Size: 165328
-MD5sum: 8073a2cff37aac74e95a6a74231b05bd
-SHA1: c7840fdf964590f58a8298c5eb9f7c54e44d143e
-SHA256: 382e82305a5eeb9c68ff376e628609c80ed2db26231ce0ddffddb4928d63f94d
-SHA512: 6192264d076452f9c11d18c670281a1fdb75494cbb523e584f309991b19d420c122c7083a05a46a43d766b9c0560d906a3dcb4a36d0a86b01d4302644ee47c28
+Filename: ./python3-uno_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 165644
+MD5sum: d23fdad032bbbf55c95fe52f645252dd
+SHA1: c97acaeccec3e50c677cd41f43ea50c09008217f
+SHA256: d07af7b706257ce34f531e0cc8db41892ae4d21ee4a72c577bffc1bcee0896c1
+SHA512: 9e016ae6b63e91d95f0bb028daeb95def55d6c628da4acc81d585f072cbdae1fb9ac0e836b2e76a7cf0daeac61d362c68ac9bb7fc02db4eca78b467068088539
 Homepage: http://udk.openoffice.org/python/python-bridge.html
 Description: Python-UNO bridge
  The Python-UNO bridge allows use of the standard LibreOffice API
@@ -71698,21 +71702,21 @@ Description: automounter for removable media for Python
 
 Package: uno-libs-private
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: libs
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 681
+Installed-Size: 682
 Depends: libc6 (>= 2.32), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), libuno-cppu3t64 (>= 3.6), libuno-sal3t64 (>= 5.3.0~alpha), libuno-salhelpergcc3-3t64 (>= 1.4.0)
 Breaks: libreoffice-core (<< 4:7.5.0~), libreoffice-core-nogui (<< 4:7.5.0~), libuno-cppuhelpergcc3-3 (<< 4:7.5.0~), uno-libs3
 Replaces: uno-libs3
-Filename: ./uno-libs-private_4%3a26.8.4.1-1_amd64.deb
-Size: 231936
-MD5sum: 9ae9d9bca992c68b2661a95c688864f6
-SHA1: acf7970d37aa20eed19d8df428789ac28ccdf960
-SHA256: 5cc4f7ac86e33638bfa98c2fd8826960ce4a9a3d21ddb79158a9a08957a0af60
-SHA512: 3b2896a89e417b138880e0e1decf9cdc3d028326d4db895b541865115291ed6b63bd81c74ada9e8e3053b5473d5443388fe3ff5a7dc76e092233ff6f5bd0fbdc
+Filename: ./uno-libs-private_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 232060
+MD5sum: 70f83d28a069051d26f14758cffc33de
+SHA1: 1ae013db81e83c52bb5c455ba4fc7868c07cf25f
+SHA256: a68a5d1c70a63c69d4f3a7f3c83618568f32f1d0f0c623b8f01e794ce3407fea
+SHA512: c86ad072cc54d89de1fedb9b11d99f1511a8bf026332d4f9822d6ae709f78ef56224c053bb0b131677319004d5ef4649fe13cdf9ce0241014c9ef54af4d14218
 Homepage: http://www.libreoffice.org
 Description: LibreOffice UNO runtime environment -- private libraries used by public ones
  The Uno Runtime Environment (URE) is the well-known UNO component model
@@ -71775,22 +71779,22 @@ Commands: upower
 
 Package: ure-java
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: java
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 317
-Depends: libunoloader-java, uno-libs-private (= 4:26.8.4.1-1), ure (= 4:26.8.4.1-1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1.7.0), libuno-sal3t64 (>= 5.1.0~alpha), libuno-salhelpergcc3-3t64 (>= 1.4.0)
+Installed-Size: 318
+Depends: libunoloader-java, uno-libs-private (= 4:26.8.4.1-1+b1), ure (= 4:26.8.4.1-1+b1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 13.1), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 1.7.0), libuno-sal3t64 (>= 5.1.0~alpha), libuno-salhelpergcc3-3t64 (>= 1.4.0)
 Recommends: liblibreoffice-java, default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre
 Breaks: ure (<< 4:24.2.0~rc1~)
 Replaces: ure (<< 4:24.2.0~rc1~)
-Filename: ./ure-java_4%3a26.8.4.1-1_amd64.deb
-Size: 104664
-MD5sum: 41cce8dc65e96fe7cbc0c94789fb7bb2
-SHA1: 051fe3b3ac04aac756b334ef020930da76697af6
-SHA256: 1cff8b8097727913d7a0f372c1e65c1fa82a0fb3b5fd74ef167356b86e609226
-SHA512: 4d2809b1f37afb5cf0ad5e27bddaea1b67788831a481f0e759a437c875f4e3c9c3ff6a89046bf195c18a1197323621600e2e735efb1be60e7f08b0aabc66dfbc
+Filename: ./ure-java_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 104972
+MD5sum: 6ee6723ebebca26e674decafeef41046
+SHA1: 44603df103010a7cc82625f74c5abd2516951ce7
+SHA256: 0a9c7b7c691349cfaaf0eb50c1e65884a71972f105a94f6dd3a5b1cfac1a4548
+SHA512: 7e2c01a8484bead8531f7f72cb53d4aeb6a529025e2c17853028ea12f94adcfbb19bb2d12fa3edc1a95b98b6e1bbe153cecb019a7c3d497f054a9f263ed2b6c2
 Homepage: http://www.libreoffice.org
 Description: LibreOffice UNO runtime environment -- Java support
  The Uno Runtime Environment (URE) is the well-known UNO component model
@@ -71806,21 +71810,21 @@ Description: LibreOffice UNO runtime environment -- Java support
 
 Package: ure
 Architecture: amd64
-Version: 4:26.8.4.1-1
+Version: 4:26.8.4.1-1+b1
 Priority: optional
 Section: libs
-Source: libreoffice
+Source: libreoffice (4:26.8.4.1-1)
 Maintainer: Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>
-Installed-Size: 4451
-Depends: uno-libs-private (= 4:26.8.4.1-1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), liblangtag1 (>= 0.4.0), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 14), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 5.3.0~alpha), libuno-purpenvhelpergcc3-3t64 (>= 3.6), libuno-sal3t64 (>= 6.4.0~beta), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), libxml2-16 (>= 2.14.3+dfsg-0exp3)
+Installed-Size: 4452
+Depends: uno-libs-private (= 4:26.8.4.1-1+b1), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), liblangtag1 (>= 0.4.0), libreoffice-sal-private-abi (= 26.8.4), libstdc++6 (>= 14), libuno-cppu3t64 (>= 4.4.0~alpha), libuno-cppuhelpergcc3-3t64 (>= 5.3.0~alpha), libuno-purpenvhelpergcc3-3t64 (>= 3.6), libuno-sal3t64 (>= 6.4.0~beta), libuno-salhelpergcc3-3t64 (>= 3.6.0~beta), libxml2-16 (>= 2.14.3+dfsg-0exp3)
 Breaks: libjuh-java (<< 1:6.4.0~rc1-6), libjurt-java (<< 1:6.4.0~rc1-6), libreoffice-common (<< 1:4.5.0), libreoffice-core (<< 1:7.4.0~), libreoffice-core-nogui (<< 1:7.4.0~), libridl-java (<< 1:6.4.0~rc1-6), libunoloader-java (<< 1:6.4.0~rc1-6), ure-java (<< 1:7.1.1~rc2-1)
 Replaces: libjuh-java (<< 1:6.4.0~rc1-6), libjurt-java (<< 1:6.4.0~rc1-6), libreoffice-common (<< 1:4.5.0), libreoffice-core (<< 1:5.3.0~beta1~), libridl-java (<< 1:6.4.0~rc1-6), libunoloader-java (<< 1:6.4.0~rc1-6), ure-java (<< 1:7.1.1~rc2-1)
-Filename: ./ure_4%3a26.8.4.1-1_amd64.deb
-Size: 1294436
-MD5sum: 7d0e225ff0692ea85aafd4f03759dc58
-SHA1: b44042952d0760c0289def946699452e251315ee
-SHA256: 59a219fa0887c98d98cecce980bc8fcd33bfeddc4ebbb4cc1345dde6a4728585
-SHA512: e351b9c4777f52abc6c3d396930311c104987e4ed88c6c41dc9ad4d3e5aeebc16258e22f0a8f7c1399189fc27b57ea5128282a2957d3f19de9e8ec503fd921f6
+Filename: ./ure_4%3a26.8.4.1-1+b1_amd64.deb
+Size: 1298660
+MD5sum: d60032beba45d82e56a43ad9356dd0b5
+SHA1: a8a924304ec8b6130a7dfd7f61f0df694315e7af
+SHA256: 5fc467f1bac303e72e082ba75135af6ad126c8b3b217dc738d764d6975ee607a
+SHA512: b50ffcfeb74dcdb218e0188ccf8791712eca4a833653274f7d9975e04c0b951e3945e0e2ff144377edc5fc58cda6f246870330e8eef4f12dda2a5756187d3efb
 Homepage: http://www.libreoffice.org
 Description: LibreOffice UNO runtime environment
  The Uno Runtime Environment (URE) is the well-known UNO component model
@@ -73143,20 +73147,19 @@ Description: Application finder for the Xfce4 desktop environment
 
 Package: xfce4-battery-plugin
 Architecture: amd64
-Version: 1.1.5-1+b4
+Version: 1.2.1-1
 Multi-Arch: same
 Priority: optional
 Section: xfce
-Source: xfce4-battery-plugin (1.1.5-1)
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 682
-Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.26.0), libgtk-3-0t64 (>= 3.16.2), libxfce4panel-2.0-4 (>= 4.13.0), libxfce4ui-2-0 (>= 4.13.0), libxfce4util7 (>= 4.9.0)
-Filename: ./xfce4-battery-plugin_1.1.5-1+b4_amd64.deb
-Size: 97828
-MD5sum: 3ef2483da393dc21e9b40bcdab80d710
-SHA1: eded36266a9c38347c4dff4c84332250eb78a699
-SHA256: 37dcc7df2d2d15fa8cc78b3fedcffdf68a5116c42acbff08c0dca521cf6a9f7c
-SHA512: c8ee13ecff62009fffde1bef78a4d9d73c304a8fd8e3eb15569528ec2e9b91ba10d9d0fb2fd10fc6a9b8e6416fbedb058345239915711f9002c2a6bed1462d6e
+Installed-Size: 716
+Depends: libc6 (>= 2.27), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.16.2), libxfce4panel-2.0-4 (>= 4.13.0), libxfce4ui-2-0 (>= 4.15.6), libxfce4util7 (>= 4.9.0)
+Filename: ./xfce4-battery-plugin_1.2.1-1_amd64.deb
+Size: 102624
+MD5sum: f411198720475052324f4b792d07ed9e
+SHA1: b9dca84d14391740c27c3babf71df8b3d9853730
+SHA256: d3ef9c8ddb4f926567bc07c76c3eaccf047bb5114c0df9712393cc869b1d9e12
+SHA512: 71dc008781c2059c0fa664b432faddf6e5050b98e775f27a1431a820c3fa1ce53afa99b24589cb6d93e378f2ab9a40a3401958941083ac502aca8b1895662a04
 Homepage: https://docs.xfce.org/panel-plugins/xfce4-battery-plugin/start
 Description: battery monitor plugin for the Xfce4 panel
  A battery monitor panel plugin for Xfce4, compatible with APM and ACPI, using
@@ -73167,18 +73170,18 @@ Description: battery monitor plugin for the Xfce4 panel
 
 Package: xfce4-clipman-plugin
 Architecture: amd64
-Version: 2:1.6.6-1
+Version: 2:1.7.1-1
 Priority: optional
 Section: xfce
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 119
-Depends: xfce4-clipman, libc6 (>= 2.4), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.23.0), libglib2.0-0t64 (>= 2.77.3), libgtk-3-0t64 (>= 3.21.5), libqrencode4 (>= 3.2.0), libwayland-client0 (>= 1.20.0), libx11-6, libxfce4panel-2.0-4 (>= 4.17.2), libxfce4ui-2-0 (>= 4.13.5), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxtst6
-Filename: ./xfce4-clipman-plugin_2%3a1.6.6-1_amd64.deb
-Size: 39272
-MD5sum: 2e21ba40a0efaf3501acdd4cdc5b0048
-SHA1: 001340c37dcb5a68d2da3c5876c862aff70a0016
-SHA256: 51ac43f3b624b3c032288d0817c6ec2d4134fbe896871c2cc3e76b9996c95994
-SHA512: d865538e99ae18d1ff91f6d9d6b07184cb3bc4473ade17caff30d7c4af4e37632805d5ae8855287f680e934ef10d3daa7075a7b74a3b279e232fc068e186e694
+Installed-Size: 125
+Depends: xfce4-clipman, libc6 (>= 2.4), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.78.0), libgtk-3-0t64 (>= 3.21.5), libqrencode4 (>= 3.2.0), libwayland-client0 (>= 1.20.0), libx11-6, libxfce4panel-2.0-4 (>= 4.17.2), libxfce4ui-2-0 (>= 4.19.5), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxtst6 (>= 2:1.2.6)
+Filename: ./xfce4-clipman-plugin_2%3a1.7.1-1_amd64.deb
+Size: 43264
+MD5sum: 0441acade2266e6935eb7b1267f29921
+SHA1: 264a8ee8b675389fedc5769037457104223ec4e6
+SHA256: b95a88f748f984479ce6cb8f61e5360a8f6c3dc781b6a33a7131785d5d75ddb6
+SHA512: 7d52ed86952003a198e09cd58fe2a0169879ed86b17e5fa321e2c672ac972a24f5e30b3d2da27cad9c7caa99e811f20d0a0700a1d4e3e6607c31384cb6e92412
 Homepage: https://docs.xfce.org/panel-plugins/xfce4-clipman-plugin
 Description: clipboard history plugin for Xfce panel
  Clipman enables you to store and recall X selections, as well as GTK+
@@ -73189,19 +73192,19 @@ Description: clipboard history plugin for Xfce panel
 
 Package: xfce4-clipman
 Architecture: amd64
-Version: 2:1.6.6-1
+Version: 2:1.7.1-1
 Priority: optional
 Section: xfce
 Source: xfce4-clipman-plugin
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 1017
-Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.23.0), libglib2.0-0t64 (>= 2.77.3), libgtk-3-0t64 (>= 3.22.29), libqrencode4 (>= 3.2.0), libwayland-client0 (>= 1.20.0), libx11-6, libxfce4ui-2-0 (>= 4.15.1), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxtst6
-Filename: ./xfce4-clipman_2%3a1.6.6-1_amd64.deb
-Size: 165436
-MD5sum: 402a6f6450f3aaab3b1ae5ff23c5abf2
-SHA1: 7c720f12f1788ba901d6775df5bcce0fe7879575
-SHA256: bd4f828a696a8dff7edbf94b1cac4690275da49d7bf75fd536b86040bc4fc21c
-SHA512: c3197082d918c38327945899fba592f641da1b96dd34919aafbe074e5057c7dbe34f5074b3052643e6768577fd645d76820627446b6db0ae85b344a46c2697da
+Installed-Size: 1147
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0t64 (>= 2.78.0), libgtk-3-0t64 (>= 3.22.29), libqrencode4 (>= 3.2.0), libwayland-client0 (>= 1.20.0), libx11-6, libxfce4ui-2-0 (>= 4.19.5), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxtst6 (>= 2:1.2.6)
+Filename: ./xfce4-clipman_2%3a1.7.1-1_amd64.deb
+Size: 178560
+MD5sum: c48a76a80a37eacdc6b4a19f11c3606f
+SHA1: 841cc771663ab5fa348d5f2b0f6b0b15cb859992
+SHA256: 3e94a2d23229e5871e63825180d8ae04ee4391e36310139a8ab014b4806c89c7
+SHA512: 70dd42266be42fefba329a7fb459252be9a47c068a50ef1e64ef7308b424176b42687bd83175d21b6178d72e190bc3186145c140b1301ffe58f35c5e84dd572e
 Homepage: https://docs.xfce.org/panel-plugins/xfce4-clipman-plugin
 Description: clipboard history utility
  Clipman enables you to store and recall X selections, as well as GTK+
@@ -73210,6 +73213,7 @@ Description: clipboard history utility
  .
  This package uses Xfce libraries but can be used without the Xfce panel
  and only requires a system tray (notification area).
+Commands: xfce4-clipman, xfce4-clipman-history, xfce4-clipman-settings, xfce4-popup-clipman, xfce4-popup-clipman-actions
 
 Package: xfce4-cpufreq-plugin
 Architecture: amd64
@@ -73859,18 +73863,18 @@ Description: system load monitor plugin for the Xfce4 panel
 
 Package: xfce4-taskmanager
 Architecture: amd64
-Version: 1.5.8-1
+Version: 1.6.1-1
 Priority: optional
 Section: xfce
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 663
-Depends: libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.38.0), libgtk-3-0t64 (>= 3.21.5), libwnck-3-0 (>= 3.4.7), libx11-6, libxfce4ui-2-0 (>= 4.11.1), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxmu6 (>= 2:1.1.3)
-Filename: ./xfce4-taskmanager_1.5.8-1_amd64.deb
-Size: 119980
-MD5sum: d0dec2adf935b86bf77172edfa351538
-SHA1: f2c5d2cc768f494c228f1ebbcdeb025aaa2d80c6
-SHA256: 52c2c875cb59a6be88fb00466f0e02d52bf1d2d9f23d656ee5442c176ba1a580
-SHA512: 8e8ac0eb4c707afba3cb850f45f39fc292da4a352291ad374a197ef048b246ab3fa91aabadabbb125a0cd11d28ff380a0babfd58fefe5e654dee50aa058b5b7a
+Installed-Size: 756
+Depends: libc6 (>= 2.34), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.56.0), libgtk-3-0t64 (>= 3.21.5), libwnck-3-0 (>= 3.4.7), libx11-6, libxfce4ui-2-0 (>= 4.11.1), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxmu6 (>= 2:1.1.3)
+Filename: ./xfce4-taskmanager_1.6.1-1_amd64.deb
+Size: 134036
+MD5sum: 66ca838826883daea31eda7fa1593339
+SHA1: 01b0a77578cd8a89eb775f2a2f1c3855f284ab70
+SHA256: 58fcf1fbd57a1855e5380d2945d0fe4562b42ce49aed9a4dbe23ed7f1c5aa596
+SHA512: aff41dd309f3e4feadee39deab09200651e4b970408ec293dd1831ad81f2874fdda81a9c88b5a50fd721876dd7fc9ab769f5cf726fb5de605b2cd74dffc5b896
 Homepage: https://docs.xfce.org/apps/xfce4-taskmanager/start
 Description: process manager for the Xfce4 Desktop Environment
  A GUI application for monitoring and controlling running processes,
@@ -73880,6 +73884,7 @@ Description: process manager for the Xfce4 Desktop Environment
   * monitors the CPU and memory usage
   * tree view columns can be reordered
   * display window icons/names.
+Commands: xfce4-taskmanager
 
 Package: xfce4-terminal
 Architecture: amd64
@@ -74172,21 +74177,21 @@ Description: Breeze theme files for xfwm4
 
 Package: xfwm4
 Architecture: amd64
-Version: 4.20.0-1
+Version: 4.21.0-3
 Priority: optional
 Section: xfce
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 2999
+Installed-Size: 3819
 Provides: x-window-manager
-Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libepoxy0 (>= 1.5.2), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstartup-notification0 (>= 0.7), libwnck-3-0 (>= 2.91.6), libx11-6 (>= 2:1.2.99.901), libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6 (>= 2:1.3.0), libxfce4ui-2-0 (>= 4.11.0), libxfce4util7 (>= 4.9.0), libxfconf-0-3 (>= 4.6.0), libxfixes3 (>= 1:4.0.1), libxinerama1 (>= 2:1.1.4), libxpresent1 (>= 1.0.1), libxrandr2 (>= 2:1.2.99.3), libxrender1, libxres1 (>= 2:1.2.1)
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libepoxy0 (>= 1.5.2), libgdk-pixbuf-2.0-0 (>= 2.25.2), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstartup-notification0 (>= 0.7), libx11-6 (>= 2:1.2.99.901), libxcomposite1 (>= 1:0.4.6), libxdamage1 (>= 1:1.1), libxext6 (>= 2:1.3.0), libxfce4ui-2-0 (>= 4.11.0), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.19.4), libxfconf-0-3 (>= 4.6.0), libxfixes3 (>= 1:4.0.1), libxinerama1 (>= 2:1.1.4), libxpresent1 (>= 1.0.1), libxrandr2 (>= 2:1.2.99.3), libxrender1 (>= 1:0.9.13), libxres1 (>= 2:1.2.1)
 Recommends: librsvg2-common
 Suggests: xfce4
-Filename: ./xfwm4_4.20.0-1_amd64.deb
-Size: 478972
-MD5sum: f58495db5765d6790a1d78896d0e2616
-SHA1: 04970879f3ec41481184fafccae43c6f70ff1f24
-SHA256: 2ead801170cada27a19e4a8e273b4260ebe39d97c1aefe1d97f47c65e7d5bec2
-SHA512: a32c72ca043fbdcb432f6028107da0b5bfdbdf451a926de391bd0f92a3829dcbed0760bf369347a958d49c67b0ad1f186d18957c4eecef652a880f93c41a2d37
+Filename: ./xfwm4_4.21.0-3_amd64.deb
+Size: 504280
+MD5sum: 0d1b01d9ec96609c16cae3b868a8a0a2
+SHA1: e0423acc671b4bb6809196f3d3beb47d70770a4a
+SHA256: f9350b8b82e8f88d29784347a57455b95a536068ec3768d8064bcf23bd510a1e
+SHA512: a5beefb56e7a7b9fe0d925ea95fa9dd257a7723710a29a85ac6495be360d9d280d50d492bc63d3e1a2ae767eeda3902b59f7ffc494b44d4cfe391f95587b427d
 Homepage: https://docs.xfce.org/xfce/xfwm4/start
 Description: window manager of the Xfce project
  This package contains xfwm4 which is the window manager for Xfce4.  It is
@@ -74197,6 +74202,7 @@ Description: window manager of the Xfce project
  complies to the standards defined at http://www.freedesktop.org/. Without
  xfce4 installed this only gives you a window manager not the full
  environment.
+Commands: xfwm4, xfwm4-settings, xfwm4-tweaks-settings, xfwm4-workspace-settings
 
 Package: xiccd
 Architecture: amd64
