@@ -8502,7 +8502,7 @@ Description: OpenType text shaping engine (GObject introspection data)
 
 Package: gir1.2-ibus-1.0
 Architecture: amd64
-Version: 1.5.35-1
+Version: 1.5.35-2
 Multi-Arch: same
 Priority: optional
 Section: introspection
@@ -8510,12 +8510,12 @@ Source: ibus
 Maintainer: Debian Input Method Team <debian-input-method@lists.debian.org>
 Installed-Size: 669
 Depends: gir1.2-gio-2.0, gir1.2-glib-2.0, gir1.2-gobject-2.0, libibus-1.0-5 (>= 1.5.34~beta1)
-Filename: ./gir1.2-ibus-1.0_1.5.35-1_amd64.deb
-Size: 404280
-MD5sum: 02c8b537d3f1fb6b64c2721d7911fe97
-SHA1: d9dee8454d47e0b999332cf44fb71003b1dcfd82
-SHA256: 6d84ecb3e70075f793d1502c99bb49ad7379dfe61ecf98ed540aebe5e6ba5274
-SHA512: 62f330f821725872cad6dc91802990a37d16eedc29fb0fb025cc8f6749fb704fa16916e20e0c33a405e21aaf6ea8f51ab34c54fe12d910dc9dc5687d44fff0be
+Filename: ./gir1.2-ibus-1.0_1.5.35-2_amd64.deb
+Size: 404856
+MD5sum: 4c508fcc5f41f49151ba6c062c592155
+SHA1: 1688c750eb6fffd13894e77b39ba78a3d6087414
+SHA256: 0432533f60569d3162facd7574279a9521ca4b533f74ecf968e07b1f05dc3fbf
+SHA512: 99011ce3124d0c26c1f553a7861e1ab5bc0925d07e1870b6eb80499b2fdfa6bbd28aec8c3882e2d0154f004cf5ec7bb996986c509615770306015f03521f3f62
 Homepage: https://github.com/ibus/ibus
 Description: Intelligent Input Bus - introspection data
  IBus is an Intelligent Input Bus. It is a new input framework for the Linux
@@ -13284,22 +13284,22 @@ Description: GUI utilities for Hyprland
 
 Package: hyprland
 Architecture: amd64
-Version: 0.57.2+ds-1+b1
+Version: 0.57.2+ds-1+b2
 Multi-Arch: allowed
 Priority: optional
 Section: x11
 Source: hyprland (0.57.2+ds-1)
 Maintainer: Debian Hyprland Maintainers <team+hyprland@tracker.debian.org>
-Installed-Size: 21306
-Provides: hyprland-abi-5f53af4, hyprland-api-0.2
-Depends: binutils, libgl1-mesa-dri, libaquamarine15 (>= 0.16.0), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcanberra0 (>= 0.2), libdrm2 (>= 2.4.116), libegl1, libeis1 (>= 1.0.0), libgbm1 (>= 7.11~1), libgcc-s1 (>= 13), libgles2 (>= 1.0.0), libglib2.0-0t64 (>= 2.40.0), libhyprcursor0 (>= 0.1.14), libhyprgraphics6 (>= 0.7.0), libhyprutils13 (>= 0.14.4), libhyprwire3 (>= 0.3.1), libinput10 (>= 1.30.0), liblcms2-2 (>= 2.2+git20110628), liblua5.5-0 (>= 5.5.0), libmuparser2v5 (>= 2.3.4), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.11.2), libre2-11-absl20260817, libreadline8t64 (>= 6.0), libstdc++6 (>= 16.2), libtomlplusplus3t64 (>= 3.2.0), libudis86-0 (>= 1.7.2+git20221013.5336633), libuuid1 (>= 2.16), libwayland-server0 (>= 1.23.0), libxcb-composite0, libxcb-errors0 (>= 1.0.1), libxcb-icccm4 (>= 0.4.2), libxcb-render0, libxcb-res0 (>= 1.10), libxcb-xfixes0, libxcb1, libxcursor1 (>> 1.1.2), libxkbcommon0 (>= 1.12.3)
+Installed-Size: 21331
+Provides: hyprland-abi-5b2f927, hyprland-api-0.2
+Depends: binutils, libgl1-mesa-dri, libaquamarine15 (>= 0.16.0), libc6 (>= 2.44), libcairo2 (>= 1.2.4), libcanberra0 (>= 0.2), libdrm2 (>= 2.4.116), libegl1, libeis1 (>= 1.0.0), libgbm1 (>= 7.11~1), libgcc-s1 (>= 13), libgles2 (>= 1.0.0), libglib2.0-0t64 (>= 2.40.0), libhyprcursor0 (>= 0.1.14), libhyprgraphics7 (>= 0.8.0), libhyprutils13 (>= 0.14.5), libhyprwire3 (>= 0.3.1), libinput10 (>= 1.30.0), liblcms2-2 (>= 2.2+git20110628), liblua5.5-0 (>= 5.5.0), libmuparser2v5 (>= 2.3.4), libpango-1.0-0 (>= 1.22.0), libpangocairo-1.0-0 (>= 1.14.0), libpixman-1-0 (>= 0.11.2), libre2-11-absl20260817, libreadline8t64 (>= 6.0), libstdc++6 (>= 16.2), libtomlplusplus3t64 (>= 3.2.0), libudis86-0 (>= 1.7.2+git20221013.5336633), libuuid1 (>= 2.16), libwayland-server0 (>= 1.23.0), libxcb-composite0, libxcb-errors0 (>= 1.0.1), libxcb-icccm4 (>= 0.4.2), libxcb-render0, libxcb-res0 (>= 1.10), libxcb-xfixes0, libxcb1, libxcursor1 (>> 1.1.2), libxkbcommon0 (>= 1.12.3)
 Recommends: libcap2-bin, xdg-desktop-portal-hyprland, xwayland
-Filename: ./hyprland_0.57.2+ds-1+b1_amd64.deb
-Size: 5602884
-MD5sum: a6434b86a7208ce1641ebda8f11e07f4
-SHA1: 8dd19f75d6d57d07ecc82da986bea89acc8bca1d
-SHA256: 3174421b611972c4f3064b88db23e0dfaf63cd5080ff5a4d5fcda006410b2bdb
-SHA512: 061c85d4a4130ea81538d17e92f805aa0beb66998e0aeeb7b99dbef51e4ac9695346732f5337f7b6c0a125f94c94fbbc3e6c827b0e1b2c91b29272b1f0edc129
+Filename: ./hyprland_0.57.2+ds-1+b2_amd64.deb
+Size: 5601680
+MD5sum: 676ed8b1c65e5285dc4c6ac4c7dd043c
+SHA1: 23bf80a72d344434220fbe74179724ae439a426e
+SHA256: 60579f6044e7b88e550d9749c768515ad68eba486e3b41b2b1db35fb7f42e94e
+SHA512: 251240f5309d2383d284d75d6956dd12fb5371dc6bf9240b006324a71146fdd01a6cc2c61d0b776447fb72feb7974e4aa1a7cce9fc4a56579013455f3e225c76
 Homepage: https://hypr.land
 Description: Dynamic tiling Wayland compositor
  Hyprland is a 100% independent, dynamic tiling Wayland compositor that doesn't
@@ -13397,21 +13397,22 @@ Description: popular Othello game for GNOME
 
 Package: ibus-data
 Architecture: all
-Version: 1.5.35-1
+Version: 1.5.35-2
+Static-Built-Using: unicode-cldr-core (= 49+repack-1), unicode-data (= 18.0.0-2)
 Multi-Arch: foreign
 Priority: optional
 Section: utils
 Source: ibus
 Maintainer: Debian Input Method Team <debian-input-method@lists.debian.org>
-Installed-Size: 150558
+Installed-Size: 151696
 Depends: dconf-gsettings-backend | gsettings-backend, librsvg2-common
 Suggests: ibus
-Filename: ./ibus-data_1.5.35-1_all.deb
-Size: 14503360
-MD5sum: 0da2bb17dfc836bf7696d32080baef82
-SHA1: 354ab122ff734e481169c77ae97f188bdef1d49e
-SHA256: a171ee4e65173b267f030d4c4f2bfb18a656226e95136df092483c84436e7c52
-SHA512: c3c5dfb99263085d6ae058d81273bdc40614e7b4a16458b8f7b242fcdb74398177e37e6a69fadf50c76206dcd541c88276f8878dccd8250c678d505996612ac1
+Filename: ./ibus-data_1.5.35-2_all.deb
+Size: 14656396
+MD5sum: 226e6521643495fdcd8883a6afc222ff
+SHA1: aaab09f8a4589f8227189178666b23b68f9c5a2a
+SHA256: bf082671396e6812641133eb98071bc99bd11dba576b36b828541c374ad27d6c
+SHA512: d769bb7d1cf85bf34f4f7a5f8b296f4165ead8dbe4d36fc998517a294e5a79ffc13d9f7d0f0e9621f614a4facbd1a893dc7a86911b181a91d0b61b50c5cdda38
 Homepage: https://github.com/ibus/ibus
 Description: Intelligent Input Bus - data files
  IBus is an Intelligent Input Bus. It is a new input framework for the Linux
@@ -13422,20 +13423,20 @@ Description: Intelligent Input Bus - data files
 
 Package: ibus-gtk3
 Architecture: amd64
-Version: 1.5.35-1
+Version: 1.5.35-2
 Multi-Arch: same
 Priority: optional
 Section: utils
 Source: ibus
 Maintainer: Debian Input Method Team <debian-input-method@lists.debian.org>
-Installed-Size: 397
+Installed-Size: 398
 Depends: libc6 (>= 2.4), libglib2.0-0t64 (>= 2.80.0), libibus-1.0-5 (>= 1.5.33), libpango-1.0-0 (>= 1.14.0)
-Filename: ./ibus-gtk3_1.5.35-1_amd64.deb
-Size: 352524
-MD5sum: ccbd8b7359bf4e9a72cc84ca0086f891
-SHA1: 2d57889aef13b811422627b49627cfa7d52844af
-SHA256: d67c880ade4f3d80cc4553ecb0c1e9d571ba7c65d23f3436e5451becf625c31f
-SHA512: adcbbef1178d93d1a6b663ee1e5c99e3dd54ce52924d9acc3c258cf7a61e595dccb1b35aeb175cee0abd706ed46447eb18e6307d1e9bd91d115c5ac9b8d7c9b1
+Filename: ./ibus-gtk3_1.5.35-2_amd64.deb
+Size: 353140
+MD5sum: 0f993b58818cf0cadb17ff52df017303
+SHA1: 23c6187f215a111c5e0e1efac542191b1173c543
+SHA256: 6c5013aaaaf91a8d66dbd518631408384f0c7fe050449022ef83cab58dcf4b73
+SHA512: c1ccfda8773daecb6b8d4f7c16e4a6a99a13c185ada19e726278e7ddcb004c00c17b4c9867e6df9915ca65719afeaaf0df5e0afb5788084adc1d6bc573d56ed2
 Homepage: https://github.com/ibus/ibus
 Description: Intelligent Input Bus - GTK3 support
  IBus is an Intelligent Input Bus. It is a new input framework for the Linux
@@ -13446,20 +13447,20 @@ Description: Intelligent Input Bus - GTK3 support
 
 Package: ibus-gtk4
 Architecture: amd64
-Version: 1.5.35-1
+Version: 1.5.35-2
 Multi-Arch: same
 Priority: optional
 Section: utils
 Source: ibus
 Maintainer: Debian Input Method Team <debian-input-method@lists.debian.org>
-Installed-Size: 393
+Installed-Size: 398
 Depends: libc6 (>= 2.4), libglib2.0-0t64 (>= 2.80.0), libgraphene-1.0-0 (>= 1.5.4), libibus-1.0-5 (>= 1.5.33), libpango-1.0-0 (>= 1.14.0)
-Filename: ./ibus-gtk4_1.5.35-1_amd64.deb
-Size: 351752
-MD5sum: 8e4669b4af23fa1a7c41888827496a4b
-SHA1: c90143b131394a32da2e7ab110e0be5fc9873fe3
-SHA256: c1e2b20780f37f7039d262565062529d85116700a0fc2ffe424303ac5893cd1b
-SHA512: 586d0c34f0bc05b8a397266b9a7df04c186f302396bfadc78f115bf9ec82a9c13ae52414e0b653d5931373e864417b666bb32d8ddc80fd7208f4fb61ef599d06
+Filename: ./ibus-gtk4_1.5.35-2_amd64.deb
+Size: 352380
+MD5sum: 3e605e332166813ae81b5814b7ee2aa4
+SHA1: 2052cb335f30da1038d7366526d236ece6960452
+SHA256: 7aca12e9d51e33079aade31532d376b0f3eaa4d938fe34e4252dc58ebb979a49
+SHA512: 8e35a9114f5c66b72efe4616708e96a6058f25e0a0eaa207e1e99001ac2f656c271f35e71263852cbb60590232fb9fb352b9f159d48d06b0cbab622c91103798
 Homepage: https://github.com/ibus/ibus
 Description: Intelligent Input Bus - GTK4 support
  IBus is an Intelligent Input Bus. It is a new input framework for the Linux
@@ -13470,21 +13471,21 @@ Description: Intelligent Input Bus - GTK4 support
 
 Package: ibus
 Architecture: amd64
-Version: 1.5.35-1
+Version: 1.5.35-2
 Multi-Arch: foreign
 Priority: optional
 Section: utils
 Maintainer: Debian Input Method Team <debian-input-method@lists.debian.org>
-Installed-Size: 1884
-Depends: init-system-helpers (>= 1.66~), python3:any, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libdbusmenu-glib4 (>= 0.4.2), libdbusmenu-gtk3-4 (>= 0.4.2), libdconf1 (>= 0.14.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.21.5), libibus-1.0-5 (>= 1.5.34~beta1), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libx11-6, libxfixes3 (>= 1:6.0.0), libxi6 (>= 2:1.2.99.4), libxkbcommon0 (>= 0.5.0), adwaita-icon-theme, dconf-cli, ibus-data (= 1.5.35-1), gir1.2-gtk-3.0 (>= 3.8.5), gir1.2-ibus-1.0 (= 1.5.35-1), python3-gi, python3-ibus-1.0 (= 1.5.35-1)
+Installed-Size: 1920
+Depends: init-system-helpers (>= 1.66~), python3:any, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libdbusmenu-glib4 (>= 0.4.2), libdbusmenu-gtk3-4 (>= 0.4.2), libdconf1 (>= 0.14.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.21.5), libibus-1.0-5 (>= 1.5.34~beta1), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.3), libpangocairo-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libx11-6, libxfixes3 (>= 1:6.0.0), libxi6 (>= 2:1.2.99.4), libxkbcommon0 (>= 0.5.0), adwaita-icon-theme, dconf-cli, ibus-data (= 1.5.35-2), gir1.2-gtk-3.0 (>= 3.8.5), gir1.2-ibus-1.0 (= 1.5.35-2), python3-gi, python3-ibus-1.0 (= 1.5.35-2)
 Recommends: im-config
 Suggests: ibus-clutter, ibus-doc
-Filename: ./ibus_1.5.35-1_amd64.deb
-Size: 703276
-MD5sum: 53ff14708f4ef3c4c64175b35fda4ad3
-SHA1: be50ee8e0f42f4b7ab287d82cb5c44f3f1f4bcde
-SHA256: 2931cd6fd039b76e7947cc7ce8878a0cf2a1ac137c23768249a401f1ce722292
-SHA512: 2b0b79037c6c8a22369e81d304f1feabd8107593b2aa374ac5b23fa323a6b23f70f5f54229a960b8d0a920fef231eaf57f9c39d35d3fcc4a95f1fd30b1ef4cb9
+Filename: ./ibus_1.5.35-2_amd64.deb
+Size: 702228
+MD5sum: 1ceaaf664e9d6bda13f26bdbc0f5a989
+SHA1: 63044853bdff7fa12250809993d62090c29086c2
+SHA256: 40d1e100f85603270c1abbe3fc17f462d1ae42c51c773c462452b935c57779b1
+SHA512: ae3fa9868ffd04072bd470f7c3df30277d41373e41046e722058c14f203dc982fb3235a1a9e42bb515c5ce14142a2ad3b8cdb62890f49410ec2d7a267eb364f9
 Homepage: https://github.com/ibus/ibus
 Description: Intelligent Input Bus - core
  IBus is an Intelligent Input Bus. It is a new input framework for the Linux
@@ -18344,19 +18345,19 @@ Description: parsing/manipulation of structured configuration files
 
 Package: libcpupower1
 Architecture: amd64
-Version: 7.3.9-1
+Version: 7.3.11-1
 Priority: optional
 Section: libs
 Source: linux
 Maintainer: Debian Kernel Team <debian-kernel@lists.debian.org>
-Installed-Size: 511
+Installed-Size: 546
 Depends: libc6 (>= 2.38)
-Filename: ./libcpupower1_7.3.9-1_amd64.deb
-Size: 476880
-MD5sum: 2e3666b19b8cdeedefe8c3ab83588e90
-SHA1: d7fa468990bd242bded5af1f2f33afc95ffbb8aa
-SHA256: 6c9566e20674bdc6fa58f4ac3d60725916908292b9de508fac1d465cb5c0654c
-SHA512: bd45be1ba158d003269e2684875fe166e929ccd0ad77eb475aece000b2405d71d9ff03f26f59cd67b4c771fdab6048dc71e3801711e28290ab20cfb4f9b71a49
+Filename: ./libcpupower1_7.3.11-1_amd64.deb
+Size: 511904
+MD5sum: 3a79b9c948bed8bb48d58907777ddff6
+SHA1: cccc48dd1d8fd689011d75f935643a7cdd6d6d81
+SHA256: 4a9928e2ca268ebb58f9b4ba613ff00e986da40b210f52b76df168e5c94884cd
+SHA512: c42e977f9211af3ca27185c0e274f53189e4e5e297709de22fc76a634ebf14bfd32e10d7c545f417b7cecb8c3edecdd0f8005a48f6c37384a0e70ec28d8e26bd
 Homepage: https://www.kernel.org/
 Description: CPU frequency and voltage scaling tools for Linux (libraries)
  libcpupower is a library for inspecting and controlling cpufreq and
@@ -25695,21 +25696,21 @@ Description: Fast and consistent wire protocol for IPC -- binary files
 
 Package: libibus-1.0-5
 Architecture: amd64
-Version: 1.5.35-1
+Version: 1.5.35-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: ibus
 Maintainer: Debian Input Method Team <debian-input-method@lists.debian.org>
-Installed-Size: 920
+Installed-Size: 924
 Depends: libc6 (>= 2.38), libglib2.0-0t64 (>= 2.80.0)
 Breaks: libqt5gui5t64 (<< 5.15.1)
-Filename: ./libibus-1.0-5_1.5.35-1_amd64.deb
-Size: 502476
-MD5sum: 076a159f0c5fc3fdf57c86cc1373fd61
-SHA1: b9af892a5089dc1b98405b4282952d57516c20af
-SHA256: da5699fe2c800a19343c2cdb6ec6d6d2b4ed2a617b585e480b2471d814f3dfbf
-SHA512: e093c0b3e9a4ea95921881424d2f748fc21ba1b3b4049ecc51ef1d8c7a103f26ff8a748f2358bd4f1614d17ec1309ba3660f0ed89571fc781b4f3c73e4bd40c3
+Filename: ./libibus-1.0-5_1.5.35-2_amd64.deb
+Size: 503216
+MD5sum: e221dfbdd131eeb862525617af1eb047
+SHA1: 811daadaabebbb00bf4dbf90d8373bb289f70606
+SHA256: f94ab84758f6cdbb13f2144927a51a3af66c45d6b28de0056188d348854ff919
+SHA512: b56931f4663f08c61013d79f08cf2c56a634eabeb3a30190497729658a47043c5189a4472d313239c8ff9f581595660315d448960eed104481eaed52ccf1186b
 Homepage: https://github.com/ibus/ibus
 Description: Intelligent Input Bus - shared library
  IBus is an Intelligent Input Bus. It is a new input framework for the Linux
@@ -25720,21 +25721,21 @@ Description: Intelligent Input Bus - shared library
 
 Package: libibus-1.0-dev
 Architecture: amd64
-Version: 1.5.35-1
+Version: 1.5.35-2
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: ibus
 Maintainer: Debian Input Method Team <debian-input-method@lists.debian.org>
 Installed-Size: 3193
-Provides: gir1.2-ibus-1.0-dev (= 1.5.35-1)
-Depends: gir1.2-gio-2.0-dev, gir1.2-glib-2.0-dev, gir1.2-gobject-2.0-dev, gir1.2-ibus-1.0 (= 1.5.35-1), libdbus-1-dev, libglib2.0-dev, libibus-1.0-5 (= 1.5.35-1)
-Filename: ./libibus-1.0-dev_1.5.35-1_amd64.deb
-Size: 530896
-MD5sum: fa160a8841e970c75ee625ae8b7ea813
-SHA1: f84c61940adb4692911734d1d1e41fa003905248
-SHA256: 2396e71ff8e96cee7da745d4499b9409c9274a384289589ddd87a4eb1c1b5faa
-SHA512: c2698f02d8c45b1b4bab8bc92a8a51a169a86387b0a60f3c419aed9970749265775d813a21dc00ad167176d503c4e30420e36bdd40a4a6df9dd836edfa92ee29
+Provides: gir1.2-ibus-1.0-dev (= 1.5.35-2)
+Depends: gir1.2-gio-2.0-dev, gir1.2-glib-2.0-dev, gir1.2-gobject-2.0-dev, gir1.2-ibus-1.0 (= 1.5.35-2), libdbus-1-dev, libglib2.0-dev, libibus-1.0-5 (= 1.5.35-2)
+Filename: ./libibus-1.0-dev_1.5.35-2_amd64.deb
+Size: 531516
+MD5sum: 4ee092871c83fae0b988d8d9a5e51a77
+SHA1: aef18598c4faedde252e53b4d08c6b5e4f449b22
+SHA256: 4141f9ff19fe79ac98df69cdcc0cba8675eb96078e16f32b889e57cf752fc364
+SHA512: 41c00870b10445f13f29a7f1c51632a63b6b2f075990f6f99dc1b1c412f8b949599929e4b76631bfffe9ef87fece6b507a3c0406e319da39fe6c148bc0aba96c
 Homepage: https://github.com/ibus/ibus
 Description: Intelligent Input Bus - development file
  IBus is an Intelligent Input Bus. It is a new input framework for the Linux
@@ -34798,20 +34799,20 @@ Description: window and compositing manager (shared library)
 
 Package: libmujs3
 Architecture: amd64
-Version: 1.3.11-1
+Version: 1.3.11-2
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: mujs
 Maintainer: Daniel Echeverri <epsilon@debian.org>
-Installed-Size: 377
+Installed-Size: 381
 Depends: libc6 (>= 2.38)
-Filename: ./libmujs3_1.3.11-1_amd64.deb
-Size: 130428
-MD5sum: 2d7ca78a9b27c9d1f30bbc7030c92817
-SHA1: f86634cad77a10f3f79452a15f7e07e39eaf1936
-SHA256: 89316665f9282f32513bf55ae216632c698d86f95190c18f78e2517b03eeade1
-SHA512: 303fec803eaff2a696e0eded80e5c11e4215f21e313de0ac0db554e7c21cdf98553283ae72bb825de1af5f9a313f07c25834a9a8d19a17aec1771795bf1ad7ff
+Filename: ./libmujs3_1.3.11-2_amd64.deb
+Size: 130792
+MD5sum: e794452a4b3b36bfe14b800dbd578c85
+SHA1: ae970e02132e27c5181e3aef6d9dcb41e67d58a8
+SHA256: 7cc3120f71946161aa4ea00a7f9454079016e4be09b71c1e1027e854c02e1bfe
+SHA512: 3b6bee84119f16df9fd5a408c5b0cdb15c13961454e0f4855470fa4715f05d1ef1f64cd6d0714de1fe980321d6f6cffbac849e38935e5a1000374b24f5e0d4c7
 Homepage: https://mujs.com/
 Description: Lightweight JavaScript interpreter library
  MuJS is a lightweight JavaScript interpreter designed for embedding in other
@@ -51875,21 +51876,21 @@ Description: Utility functions library for Xfce4
 
 Package: libxfce4windowing-0-0
 Architecture: amd64
-Version: 4.20.7-1
+Version: 4.21.0-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libxfce4windowing
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 349
-Depends: libc6 (>= 2.38), libcairo2 (>= 1.2.4), libdisplay-info3 (>= 0.3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.68.0+git20210214), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libwnck-3-0 (>= 3.2.0), libx11-6, libxrandr2 (>= 2:1.5.0), libxfce4windowing-common
+Installed-Size: 325
+Depends: libxfce4windowing-common, libc6 (>= 2.14), libcairo2 (>= 1.2.4), libdisplay-info3 (>= 0.3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.5), libpango-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libwnck-3-0 (>= 43.0), libx11-6, libxext6, libxrandr2 (>= 2:1.5.0)
 Breaks: budgie-core (<< 10.9.2-4~), xfce4-panel (<< 4.19.5~), xfdesktop4 (<< 4.19.5~)
-Filename: ./libxfce4windowing-0-0_4.20.7-1_amd64.deb
-Size: 126900
-MD5sum: ca28ccfa6ed01b1106d0e3e79954856d
-SHA1: 6877a7d275a12e67ada97cab753ab5f1eeef8ea7
-SHA256: f9bab65549b01bc1bfbfdf1aed3afcc0df83691e373d954f2d8c1de42830dfb0
-SHA512: faabbb21f925e4d61a1fbf03e7ddc4d5e3deae222c2ae4de02449c1bd86beaf4cc234007cb7c2e48e0b4c422162579b7dba602e0e25286e5165e54a013628bf2
+Filename: ./libxfce4windowing-0-0_4.21.0-1_amd64.deb
+Size: 88232
+MD5sum: f704f8a24e7ddbf71fe156fc8af0521d
+SHA1: ab493fab010ad66b8b10dcf1ede159e54a963d1e
+SHA256: 7e4e34553cab34c1662fd4dd9b4b61bc8fe01dc4f7ad8c688ec1d8a773ba82df
+SHA512: ea7fd1aaa0514ba78d7b22b2003fd345963584d1317700c08b9a0094ac07fcce8609a3f462f0bdc84ac504dcaf7051c69d62bbffd0df02383b6c661fc9788948
 Homepage: https://docs.xfce.org/xfce/libxfce4windowing/start
 Description: Wayland utility functions library for Xfce4
  an abstraction library that attempts to present windowing concepts (screens,
@@ -51897,19 +51898,19 @@ Description: Wayland utility functions library for Xfce4
 
 Package: libxfce4windowing-common
 Architecture: all
-Version: 4.20.7-1
+Version: 4.21.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: xfce
 Source: libxfce4windowing
 Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
-Installed-Size: 259
-Filename: ./libxfce4windowing-common_4.20.7-1_all.deb
-Size: 63056
-MD5sum: 5ab28966e8704f939693ae1c5610c16d
-SHA1: 0ec46bd87a384f70471ea99cc69c60f43ef6dcc1
-SHA256: 0578f9f7b0121a04877e0a461aff85c7d87c0169ff2f70230c3b0f99bfdcd3e2
-SHA512: 0b963a34649d30db953e5d96f7aaf1a3c03c3a3d9074d49714342d96d61882213f6686ddd25cb5178f5ae9da56c3f90a0e2bfdb9429188aeefcb367ac87693c9
+Installed-Size: 251
+Filename: ./libxfce4windowing-common_4.21.0-1_all.deb
+Size: 25228
+MD5sum: 76eb61abbfe8204b23aea5dfa896c5e8
+SHA1: 64a0b87a9975d67a2d2273144ed44ccbe24a0e99
+SHA256: 93fa9244b6aa366a7bcbe4f0863af3885eb5aa60f325e08b9b00312421c471cf
+SHA512: 797c2e21821519affed06620e2b93d94d8b0131a20187cd09fb2b15d295cd2ec2120d4daa91e53cfcd352852773b39e31ca30d9693e5ddac765300479211303f
 Homepage: https://docs.xfce.org/xfce/libxfce4windowing/start
 Description: common files for libxfce4windowing
  This package contains various architecture-independent common files for
@@ -59489,19 +59490,19 @@ Description: HTML parser/tokenizer based on the WHATWG HTML5 specification
 
 Package: python3-ibus-1.0
 Architecture: all
-Version: 1.5.35-1
+Version: 1.5.35-2
 Priority: optional
 Section: python
 Source: ibus
 Maintainer: Debian Input Method Team <debian-input-method@lists.debian.org>
 Installed-Size: 362
 Depends: python3:any, gir1.2-ibus-1.0, python3-gi
-Filename: ./python3-ibus-1.0_1.5.35-1_all.deb
-Size: 341048
-MD5sum: 2ffb8f8642dca5e2803e6268ef00d260
-SHA1: 9df1d1be40b05c4f1ee8579fae591da4d8330003
-SHA256: cc062215399e1933fa0edda0971f56d945e67049e500c6c39a18768e042e2923
-SHA512: 77cabea88c4c85ffa1e6996c2e7eaa63cc36c4f91e0ab69ac18665e9ff8caed06a23050656d76acdb21fccaab0614bbf5aeb161db6030e7b717b2d056e342fda
+Filename: ./python3-ibus-1.0_1.5.35-2_all.deb
+Size: 341484
+MD5sum: a881cb825b55a6670043adcba31c987c
+SHA1: 34ad33f1fe677cb84469cc6f35feac7c601141ef
+SHA256: 1d98bb143c6e54f36eda1c742b9b97a88e8885fcf1962bd39cca74e865fbb6fb
+SHA512: 0e802e7d680622fd275c692ab39a84c90014506b8ad64f43c8ecc7e2762237e74182a055a8ccb247ae3633625dc55d30b6b718925d185ecd76f019630719d1ab
 Homepage: https://github.com/ibus/ibus
 Description: Intelligent Input Bus - introspection overrides for Python (Python 3)
  IBus is an Intelligent Input Bus. It is a new input framework for the Linux
