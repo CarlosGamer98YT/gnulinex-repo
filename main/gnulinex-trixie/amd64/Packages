@@ -40887,26 +40887,29 @@ Description: office productivity suite -- GTK 4 integration
 
 Package: libreoffice-h2orestart
 Architecture: all
-Version: 0.8.1-1
+Version: 0.9.1-1
 Multi-Arch: foreign
 Priority: optional
 Section: text
 Source: h2orestart
 Maintainer: Debian Korean L10N <debian-l10n-korean@lists.debian.org>
-Installed-Size: 672
-Depends: default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre, liblibreoffice-java, libreoffice-core, libreoffice-java-common
+Installed-Size: 829
+Depends: default-jre-headless | java-runtime-headless (>= 8), liblibreoffice-java, libreoffice-core | libreoffice-core-nogui, libreoffice-java-common
+Recommends: libreoffice-writer | libreoffice-writer-nogui
 Enhances: libreoffice-writer
-Filename: ./libreoffice-h2orestart_0.8.1-1_all.deb
-Size: 595968
-MD5sum: 68e719d72822ff1e6aa0dc29a8b996fe
-SHA1: d2e00b6827bc408d3658024fa5cc07fc9cb252f9
-SHA256: 918f6dec6ebd72b612f8c61412f0cc01f8c713151e0701bd706e2626f03e1455
-SHA512: ae61bf73c2b49967a552e3d1f00a0396a71326513498eab71b75c081e3bddd8e3d9f559753c7125147fc156c36f40361da0186133cf8ad0dbaad0cb80c8c3340
+Filename: ./libreoffice-h2orestart_0.9.1-1_all.deb
+Size: 752480
+MD5sum: fc7cd3833a502f5135ad909dcf112ceb
+SHA1: 2709196cd48edfbae4151163d767963895792173
+SHA256: 2d4d0b8f70c9d02a94238d6f1044643277d8706b457536ced497b46006679a29
+SHA512: 0172aa3b09d69b29a602092f519b5316984b9db7f49c65fe7f3450ce9c0e80e3b64ecbb7fce983f303ef53529d8d90434427c11ab269f1e931ddbdd0226bb3be
 Homepage: https://github.com/ebandal/H2Orestart
 Description: LibreOffice import filter for Hancom HWP/HWPX document
  This enhances LibreOffice Writer to read Hancom Office documents, as known as
  HWP and its successor HWPX, which are widely used in South Korea, especially
  by the government organizations.
+ .
+ It can also save documents as HWPX, which is an experimental feature.
  .
  It supports the HWP v5 format or the HWPX format only. It doesn't work for
  the ancient HWP v3 format.
