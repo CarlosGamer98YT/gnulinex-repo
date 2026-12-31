@@ -26378,20 +26378,20 @@ Description: GLib JSON manipulation library (common files)
 
 Package: libjsoncpp26
 Architecture: amd64
-Version: 1.9.8-2
+Version: 1.9.8-4
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libjsoncpp
 Maintainer: Timo Röhling <roehling@debian.org>
-Installed-Size: 309
+Installed-Size: 380
 Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libstdc++6 (>= 13.1)
-Filename: ./libjsoncpp26_1.9.8-2_amd64.deb
-Size: 87532
-MD5sum: 4e4c3988eed30d8e8adb735e59f06bfc
-SHA1: 78421d41c265e5ed3a8a99311fbbc6eb47b2748b
-SHA256: 4f1b8c1dcf168797bb6933c9411629ed9afe0c064a6b197d9ddf044410a6e084
-SHA512: bf1b348dda9e033427e29960a1d647676af55aa3d403e59957c3709542ab7dac523cf2ffb3cd3d94b2e482d78673e52a875833319b0b50f12d5587bb50c8436c
+Filename: ./libjsoncpp26_1.9.8-4_amd64.deb
+Size: 112280
+MD5sum: 2f688bfea9d1b820a621901a43ce441b
+SHA1: 112eab385ec7944bfae2f603f6917b8d1c840373
+SHA256: d1d03b2c17efefd948d2c4e3508c79e44f73c9435f5a63d1c27f91746d51bd02
+SHA512: 5acf01804fb638c426383da9dceae94073f1af06fecd2eb6b47c94c6cf6b7cd40ec7f1691f63c3b9a78559500b106c058744f6877de2c65cd54cb46261b8a3f3
 Homepage: https://github.com/open-source-parsers/jsoncpp
 Description: library for reading and writing JSON for C++
  jsoncpp is an implementation of a JSON reader and writer in C++. JSON
@@ -47313,20 +47313,20 @@ Description: library to integrate with Cyrus SASL
 
 Package: libsdbus-c++2
 Architecture: amd64
-Version: 2.3.1-1
+Version: 2.4.0-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: sdbus-cpp
 Maintainer: Shengjing Zhu <zhsj@debian.org>
-Installed-Size: 413
+Installed-Size: 447
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 14), libsystemd0 (>= 246)
-Filename: ./libsdbus-c++2_2.3.1-1_amd64.deb
-Size: 123168
-MD5sum: 595c6ac049ccb8ff0fdd940b1b9c7252
-SHA1: 71c0f62e4490d5c6f4da6afc8d0f8ce2a270be69
-SHA256: 563295de0eb9fe2f7ba3cb923d8649f0b551c06865d9c796f8becdfaa506ba92
-SHA512: 85790e770b044169a186e70c18d65b014c040fdbd45e8b14f90e9fcaefda1d73ba8611c2a78ad687184cef8bb7daa8f45867f432c4891ca9b5d8677b886c7e93
+Filename: ./libsdbus-c++2_2.4.0-1_amd64.deb
+Size: 129504
+MD5sum: 1e1155cd07857d7171dcafa3250a759b
+SHA1: c44a8a58e24c888d07f27040a84a767c873dd565
+SHA256: 0b6d5ea5593192cc016a2513d9e08117d0ec3d94deee7aa19258f906b2d7de6c
+SHA512: c1f6186d3ca9e42eb3a37d7b6c288ba0959e3ef2668cdf6d517c893987274c9d3513ff68a925ef83d4811bb01abb9c16ffc3271296d42b41bd1b6b7cb73b6312
 Homepage: https://github.com/Kistler-Group/sdbus-cpp
 Description: High-level C++ D-Bus library for Linux in modern C++ (library)
  sdbus-c++ is a high-level C++ D-Bus library for Linux designed to provide
@@ -47760,20 +47760,20 @@ Description: Fast Unicode validation and transcoding
 
 Package: libsodium26
 Architecture: amd64
-Version: 1.0.22-2
+Version: 1.0.23-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: libsodium
 Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
-Installed-Size: 552
+Installed-Size: 619
 Depends: libc6 (>= 2.34)
-Filename: ./libsodium26_1.0.22-2_amd64.deb
-Size: 210200
-MD5sum: cbfdbc5f21f74156487fd33f7f5218fa
-SHA1: 2649824fc1661ce763e2e37ab24ab69edc9299e3
-SHA256: 18d593b1aaab48f126bd3636f009fc5294f948c4960c171b7e73eab9f814f198
-SHA512: b0a4058291a7b6cece340e7b95efbee3dd21eb13c57026dce4664c51773829ac18c4c9aea4eaaa7a8cc07af6986afc36bd3250c4ad01fe44737e96d3c43bf17d
+Filename: ./libsodium26_1.0.23-1_amd64.deb
+Size: 235684
+MD5sum: 7ae50333b6de7dc7dae4c549f19c8766
+SHA1: 020382095c01dfc67de8893517321d1b601258a8
+SHA256: 26506265c9f51368875d0470690f1bbc97c20a81870c31500f5f3c1c533ea636
+SHA512: 94ce5bed101c1e2b319b952b8fc9fd408d3fe93bc4ae91c031140ab19e99099bd560dc762df4d82c75bdbfa61c47f4eeca1bf64b1d3cc9dd006238f2dd1191e4
 Homepage: https://www.libsodium.org/
 Description: Network communication, cryptography and signaturing library
  NaCl (pronounced "salt") is a new easy-to-use high-speed software library for
@@ -64258,18 +64258,18 @@ Description: window switcher, run dialog and dmenu replacement
 
 Package: ruby-csv
 Architecture: all
-Version: 3.3.7-1
+Version: 3.4.0-1
 Multi-Arch: foreign
 Priority: optional
 Section: ruby
 Maintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 235
-Filename: ./ruby-csv_3.3.7-1_all.deb
-Size: 42412
-MD5sum: 098f95baef5b9f0a5e56c78b9223a1aa
-SHA1: ab52a8fb0748b5e9ba141f5a0a40551f723c2e08
-SHA256: 021fdb6de662ff39f063f5b3630f9995a6ce096db06f3cbe469c5c3e4096eb7c
-SHA512: 5948b7c3bb1cacaf10d68456811c736ce4de18fe67fded0222fb6d98b6cf10669b44049a53872ad3be6279cdd059692173bdfb2db2e55764b862f001e8563546
+Installed-Size: 256
+Filename: ./ruby-csv_3.4.0-1_all.deb
+Size: 46592
+MD5sum: ffff3581873ef9557f29c18398bfafea
+SHA1: 2e02185f2ead8283b2e9382cf7e8fc48542ccc5f
+SHA256: fa35daf8557d329eb47a3baf09f1cfc82703088f24929927d38a1b2c81e6ceda
+SHA512: 03ef8b32063bab153f412aef56100b5838a8341ec6ffd5fecae59bbda528573e4b10e167f4bed1349fb3f60fb58145656d874d5242f74c849fb78332bb90a98a
 Homepage: https://github.com/ruby/csv
 Description: CSV reader and writer
  The CSV library provides a complete interface to CSV files and data. It offers
@@ -64278,18 +64278,18 @@ Description: CSV reader and writer
 
 Package: ruby-did-you-mean
 Architecture: all
-Version: 2.0.0-1
+Version: 2.0.0-2
 Multi-Arch: foreign
 Priority: optional
 Section: ruby
 Maintainer: Debian Ruby Team <pkg-ruby-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 79
-Filename: ./ruby-did-you-mean_2.0.0-1_all.deb
-Size: 21048
-MD5sum: 89b81faa5e6eb90fffdf2d30ccdab511
-SHA1: e65494b216aabbf5ba8f297cc75f23604193c5e3
-SHA256: 8c10af7717c3f11341a00d41675c873e4dfac48583aa0908529cdf746f237114
-SHA512: c94c901972ca8470735f6e47f3f1cba58b5e4817a6b9124d54da8c3311c443aef591ddfbc3c0481995d54d6cc742a6950ac73ecf8dde019af78c72dd3073a5bd
+Installed-Size: 78
+Filename: ./ruby-did-you-mean_2.0.0-2_all.deb
+Size: 20696
+MD5sum: 5a5c84618d9d08af84fec81381d73aaf
+SHA1: 841068a454fc9b97de2b5c0085d857944c200cb0
+SHA256: 3c3b9e496d9d2bc07aa29e5d485fce430c77881fc63e79af1b83c5dcd4a8f861
+SHA512: a93ffab364a5b36661523e697c9d48b6ba87b041ac1e5b441722da1db6f93430a7b11c9e0ddc126bb7ce9bf0e1a57e38dd3b846cdaa372af72a6c6d2d30f2aff
 Homepage: https://github.com/ruby/did_you_mean
 Description: smart error messages for Ruby > 2.3
  This package provides the infrastructure to produce smart error messages on
