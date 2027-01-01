@@ -431,20 +431,20 @@ Description: Apache HTTP Server (modules and other binary files)
 
 Package: appstream
 Architecture: amd64
-Version: 1.2.3-1
+Version: 1.2.4-1
 Multi-Arch: foreign
 Priority: optional
 Section: admin
 Maintainer: Matthias Klumpp <mak@debian.org>
-Installed-Size: 4631
+Installed-Size: 4821
 Depends: shared-mime-info, libappstream5 (>= 1.2.0), libc6 (>= 2.34), libglib2.0-0t64 (>= 2.76.0)
 Suggests: apt-config-icons
-Filename: ./appstream_1.2.3-1_amd64.deb
-Size: 660944
-MD5sum: 954a941bd75e9505411728f4cc685edb
-SHA1: b5fb1124753683c8374430ec9260b4142bbae597
-SHA256: 3d4f860d54f0f79442cd0834fdcde2d82897f0415ea79f5004f45a75ac89eb25
-SHA512: 01ae291e552b56f98e7e8c90ac56e74dae6ee012786e432afc242a32f2ba3a2cfea88628aa5e9bb4382200fad9cd1ef1a347f910d766397fd754fae3e22c0e67
+Filename: ./appstream_1.2.4-1_amd64.deb
+Size: 689104
+MD5sum: 97167032107a7c40b7033d0ba0df9f55
+SHA1: d70dcad6b180248d3d7cd87d757b62510cf975b3
+SHA256: 0afb9163c2b1fb132257ead3a0a8757b483fea50d7104634299b78fbcfb0faba
+SHA512: 1ff0df31425cb698de7ab3301b1d03a4937405254e888cb51d5fc8d7b39048b1908b70af486334a1060be7c40a119b15e3fb96df18585dfcf1bc9d1d6d51a207
 Homepage: https://www.freedesktop.org/wiki/Distributions/AppStream/
 Description: Software component metadata management
  AppStream is a metadata specification which permits software components to
@@ -465,7 +465,7 @@ Commands: appstreamcli
 
 Package: apt-config-icons-hidpi
 Architecture: all
-Version: 1.2.3-1
+Version: 1.2.4-1
 Multi-Arch: foreign
 Priority: optional
 Section: misc
@@ -473,12 +473,12 @@ Source: appstream
 Maintainer: Matthias Klumpp <mak@debian.org>
 Installed-Size: 21
 Depends: apt-config-icons
-Filename: ./apt-config-icons-hidpi_1.2.3-1_all.deb
-Size: 5636
-MD5sum: d3b78810458437f6f963ae492676f520
-SHA1: 4830b73b200e5aa292c743dd8e13b476f5768639
-SHA256: c939c1a12fe7d2f0ae55bd02f560f1120dcdf32c2ec62a19845a9a2c7367cb4f
-SHA512: b4c9f3d5579139b260645b7a326d8a412f62f5221e0916c317b96d0642014edf315c4ba1609687e465cb339612ee63df637b0fc8410e578e4c80b2c2b7a2c368
+Filename: ./apt-config-icons-hidpi_1.2.4-1_all.deb
+Size: 5664
+MD5sum: 8baa7d8c9fe1e9451d2da05f65cb5f60
+SHA1: 9363dc6fbaad31c06e58f4efe66bcc07668917c9
+SHA256: 57736a1151dcff1c81d01af9b3024dc56a00b1cb709dfa19f765ae3e2fb527e0
+SHA512: cfb1946a3eb4c81597c06463a504d6b460ff8fb5921da331da19541a55827b381ae8b361ff247cda592b1eefda0cb7a525879adbcdd3f1b8fec9397540e4e3d8
 Homepage: https://www.freedesktop.org/wiki/Distributions/AppStream/
 Description: APT configuration snippet to enable HiDPI icon downloads
  This package contains an APT configuration snippet that enables the
@@ -492,7 +492,7 @@ Description: APT configuration snippet to enable HiDPI icon downloads
 
 Package: apt-config-icons-large-hidpi
 Architecture: all
-Version: 1.2.3-1
+Version: 1.2.4-1
 Multi-Arch: foreign
 Priority: optional
 Section: misc
@@ -500,12 +500,12 @@ Source: appstream
 Maintainer: Matthias Klumpp <mak@debian.org>
 Installed-Size: 21
 Depends: apt-config-icons-large
-Filename: ./apt-config-icons-large-hidpi_1.2.3-1_all.deb
-Size: 5724
-MD5sum: 25459b3f0f814df4b071581e6d9a8353
-SHA1: eae59c844d53eca1cafcadca4bdf010400fb8c9a
-SHA256: 8b70a91757136c7673a7d6247d602a409a012745f72092d2a9c793de84cba704
-SHA512: b929eebd58aa03072d089f8032cee1e772d3aecd1b9e4b2f836a57a0c5faa36140db2b20d3014423e0f02e5d2d1b15d01be9a50b83b0a16031f4b876e9332356
+Filename: ./apt-config-icons-large-hidpi_1.2.4-1_all.deb
+Size: 5752
+MD5sum: 71d3325acec317e865f52b75a7463e6e
+SHA1: c1d8d33869b1329bc4cae52df545b6d45ca0697e
+SHA256: 14d43f5f2cd4908ac24ac548c8f6931a997f8374354f8570bf7f2a1951bc6dd2
+SHA512: 07d2cc1e8e59c9cc637cf3a08511eaadb665544774631a281487bfa94368f77782e07fd0f873f550f019a5d8dd21890aeab7565a241fb515fa6504fa85fd95c9
 Homepage: https://www.freedesktop.org/wiki/Distributions/AppStream/
 Description: APT configuration snippet to enable large HiDPI icon downloads
  This package contains an APT configuration snippet that enables the
@@ -521,7 +521,7 @@ Description: APT configuration snippet to enable large HiDPI icon downloads
 
 Package: apt-config-icons-large
 Architecture: all
-Version: 1.2.3-1
+Version: 1.2.4-1
 Multi-Arch: foreign
 Priority: optional
 Section: misc
@@ -529,12 +529,12 @@ Source: appstream
 Maintainer: Matthias Klumpp <mak@debian.org>
 Installed-Size: 21
 Depends: apt-config-icons
-Filename: ./apt-config-icons-large_1.2.3-1_all.deb
-Size: 5724
-MD5sum: 7ffa4f57d6a4f8b0caf6fe4b1627f9b2
-SHA1: 85d7957b03bb3f922a699f563865d2f5c3db5fdd
-SHA256: 0119158920f2d899b3487a9ea0143ff0a9b80da68a9c012487bd1bfc524ccea8
-SHA512: 66f5dcfa0e595313abbd90e677aae89ce9b08dcfebd3123d8877331cc5366fc749206dcef51baea515f11101f82791ee877fd6eaece0b7daa20e59cd1e4bc406
+Filename: ./apt-config-icons-large_1.2.4-1_all.deb
+Size: 5748
+MD5sum: 8aad4e6c0894ae153d8b308ee6b7aa44
+SHA1: b22930e9080d81fec2334dd4e30640725e7b3961
+SHA256: 6db8ac2f36169705ac7b8c2fd1c7b72ef34a6c0e5f96c57b05167f5310bc49bf
+SHA512: 3507818425f241396e0af9e11c76614f380af3a8bf2f7ca55cacb2c965588709a8be30c9c8e3e9cf8d5be73c9b16b1f073da455a4d92d6123a9c0cefbd9607c7
 Homepage: https://www.freedesktop.org/wiki/Distributions/AppStream/
 Description: APT configuration snippet to enable large icon downloads
  This package contains an APT configuration snippet that enables the
@@ -549,7 +549,7 @@ Description: APT configuration snippet to enable large icon downloads
 
 Package: apt-config-icons
 Architecture: all
-Version: 1.2.3-1
+Version: 1.2.4-1
 Multi-Arch: foreign
 Priority: optional
 Section: misc
@@ -557,12 +557,12 @@ Source: appstream
 Maintainer: Matthias Klumpp <mak@debian.org>
 Installed-Size: 21
 Depends: appstream
-Filename: ./apt-config-icons_1.2.3-1_all.deb
-Size: 5724
-MD5sum: 6024119d64fe97c89d4d92fadd2aca45
-SHA1: 5f6774c61a37e234723bfdcf3ed1106304ca585f
-SHA256: 67ec1c85afea1e9e87e6be9cf9a3345398d8548edf890f634e2f0de208b29369
-SHA512: c424020824c53211544d432b90f2f4ec9901220ec62f95e074086e444e6c5f904c3bcb45c1f83817de9f634b7331d3821ea7eed5307e692f0b37eb42dcc3b067
+Filename: ./apt-config-icons_1.2.4-1_all.deb
+Size: 5744
+MD5sum: 4d8732adb07c92a6c587284bdb666698
+SHA1: 144cccfe0ee0d3c3c2c2243410a236c4798fee29
+SHA256: 4a37d6a59d282571fa46dbf3784aa734aeac0785fa9bcdd4c0ac250292c3db4d
+SHA512: f180a71a7d024c905f69f3097ae2550ba6dd48f94ce536fda50903d74613c5f2564d6effe7e54802315944e1416d2d81f6920bb89735648aecd727ce9fb43969
 Homepage: https://www.freedesktop.org/wiki/Distributions/AppStream/
 Description: APT configuration snippet to enable icon downloads
  This package contains an APT configuration snippet that enables the
@@ -13495,22 +13495,22 @@ Commands: ibus, ibus-daemon, ibus-setup
 
 Package: icu-devtools
 Architecture: amd64
-Version: 78.3-2
+Version: 78.3-3
 Multi-Arch: foreign
 Priority: optional
 Section: libdevel
 Source: icu
 Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
-Installed-Size: 718
+Installed-Size: 731
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libicu78 (>= 78.1-1~), libstdc++6 (>= 13.1)
-Breaks: icu-tools (<< 78.1-1~), libicu-dev (<< 78.3-2)
-Replaces: icu-tools (<< 78.1-1~), libicu-dev (<< 78.3-2)
-Filename: ./icu-devtools_78.3-2_amd64.deb
-Size: 212020
-MD5sum: 05071fd453fca8b5b32809ed9c8a372a
-SHA1: 58d6a103e572d64c3577ccf737e9e4dfb08f0281
-SHA256: d98112f0418e47faaddc35cc346531a73b0d0b3fbfa069f84190462e66ef6350
-SHA512: c5373f6f344e4aac6c6ed693fd6e462a853ef47821dae154d538625eac012e9dcf5dc2e3a8d7bfe9bfe4d9504e41aad852a5fbd4079e4699b65137c88a29f961
+Breaks: icu-tools (<< 78.1-1~), libicu-dev (<< 78.3-3)
+Replaces: icu-tools (<< 78.1-1~), libicu-dev (<< 78.3-3)
+Filename: ./icu-devtools_78.3-3_amd64.deb
+Size: 219572
+MD5sum: 5b04cd35da228a443aafe13a201d6a4a
+SHA1: d85033af54df1d43f32c92cc0605807e3c9253b8
+SHA256: a3f9e9a04aefb2141e0e35228b9f1b22af9b0e7d3aad075e6ed72a983f21a0ef
+SHA512: b3df796ede914f9512a428fe49758504c4c73c8ddf01a58667cb8c34b753fdfaf1e114e0e8458edc944ac8afadb2d7278dae4c5c94689ce47d302bc0ce29ea95
 Homepage: https://icu.unicode.org/
 Description: Development utilities for International Components for Unicode
  ICU is a C++ and C library that provides robust and full-featured
@@ -15597,20 +15597,20 @@ Description: Zeroconf support for Apache 2 via avahi
 
 Package: libappstream5
 Architecture: amd64
-Version: 1.2.3-1
+Version: 1.2.4-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: appstream
 Maintainer: Matthias Klumpp <mak@debian.org>
-Installed-Size: 900
-Depends: libc6 (>= 2.38), libcurl4-gnutls (>= 8.20.0-3~), libfyaml0 (>= 0.9.4), libglib2.0-0t64 (>= 2.80.0), libstemmer0d (>= 0+svn527), libsystemd0 (>= 242), libxml2-16 (>= 2.14.1), libxmlb2 (>= 0.3.13), libzstd1 (>= 1.5.5)
-Filename: ./libappstream5_1.2.3-1_amd64.deb
-Size: 269880
-MD5sum: 142fe1fb4f6895a3b35e59234c812b0d
-SHA1: 12b5640a44564e7085f801b70375b65a204ed521
-SHA256: 4942e8875f8b58e57888802df34d7c91d560c0854970b1fc63aa581f22843f47
-SHA512: 47e20a6973e3bbb52e42ea1aa953bfe6694a780805dc5c270d159fc65b81d901ac28452e79e27b722c78a5d3913762f68525d73801f400c09d3225ac5fb6d447
+Installed-Size: 904
+Depends: libc6 (>= 2.38), libcurl4-gnutls (>= 8.20.0-3~), libfyaml0 (>= 0.9.4), libglib2.0-0t64 (>= 2.80.0), libstemmer0d (>= 0+svn527), libsystemd0 (>= 242), libxml2-16 (>= 2.14.1), libxmlb2 (>= 0.3.13), libzstd1 (>= 1.5.4)
+Filename: ./libappstream5_1.2.4-1_amd64.deb
+Size: 273220
+MD5sum: 78e6f81066f4855a36f060bf5db3d97b
+SHA1: 4675357b17ed44216602f3f7549658ad02f57d29
+SHA256: 4529f339369bff6fb22d626a5590fa305636a0b6ebb5eb091f14cf6a10d8edcd
+SHA512: 6a6a22cf46d8ad7abb9eed804bac4b11a0c94191593b7dd5f6e271c848b2f266d06778ded0a25ed44593583f248aa8e3b03163afd34d62f9f27f18478aded8b2
 Homepage: https://www.freedesktop.org/wiki/Distributions/AppStream/
 Description: Library to access AppStream services
  AppStream is a metadata specification which permits software components to
@@ -15627,20 +15627,20 @@ Description: Library to access AppStream services
 
 Package: libappstreamqt3
 Architecture: amd64
-Version: 1.2.3-1
+Version: 1.2.4-1
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: appstream
 Maintainer: Matthias Klumpp <mak@debian.org>
-Installed-Size: 721
+Installed-Size: 725
 Depends: libappstream5 (>= 1.2.2), libc6 (>= 2.14), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.62), libqt6core6t64 (>= 6.11.2), libstdc++6 (>= 5)
-Filename: ./libappstreamqt3_1.2.3-1_amd64.deb
-Size: 123968
-MD5sum: 0d8ec68f3e86c19e388d4f50fe4b3346
-SHA1: 5c08b26314cc592d7ea94bc504d30fb667b0157c
-SHA256: 247caa9fcd0256c158f4ed400f8a54a0ac7c839a5d67c7c0f0c118b0c3f817bd
-SHA512: 1c4d925fdd1961262adb76aa093c800cfd3110a209b93e6765d9942fb4c2abe6004f682b071afbffa33b1e09d4ce8f8ac438e1158cbf57f50ab3fbfcc112891f
+Filename: ./libappstreamqt3_1.2.4-1_amd64.deb
+Size: 123804
+MD5sum: 6f6981f7bf219ca3ac092ea2395047c6
+SHA1: 4d1ade9fc282949cddb0145fa925c0ca0ba3cfeb
+SHA256: 84291539d53071584e23cfaff5e2e2bb51582cda21565d3276f775754f062861
+SHA512: 8efc04b16333d593463c8432cf32647f905d439bb8feb2873769107928592d7829ce515f3ce173b04f8fd5261e6bc0ec700d0a18c1ab200f86c024af3e44dca7
 Homepage: https://www.freedesktop.org/wiki/Distributions/AppStream/
 Description: Qt6 library to access AppStream services
  AppStream is a metadata specification which permits software components to
@@ -25747,23 +25747,23 @@ Description: Intelligent Input Bus - development file
 
 Package: libicu-dev
 Architecture: amd64
-Version: 78.3-2
+Version: 78.3-3
 Multi-Arch: same
 Priority: optional
 Section: libdevel
 Source: icu
 Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
-Installed-Size: 50334
-Depends: libicu78 (= 78.3-2), icu-devtools (>= 78.3-2), libc6-dev | libc-dev
+Installed-Size: 50605
+Depends: libicu78 (= 78.3-3), icu-devtools (>= 78.3-3), libc6-dev | libc-dev
 Suggests: icu-doc
 Breaks: icu-devtools (<< 78.1-1~)
 Replaces: icu-devtools (<< 78.1-1~)
-Filename: ./libicu-dev_78.3-2_amd64.deb
-Size: 11066248
-MD5sum: df1509fa30c4a958e912fc105a7cc273
-SHA1: 34b302e7ac971d0485c2e1e598f0fcbad6197be1
-SHA256: 2fbc73a73057a6fbd8a2b6f2331f7fe8d35b7866c1ec4c71bc4f84f5f3c39b93
-SHA512: 98717a567968be46b51c62ac4084ad0aa9ce90b5d52c531aa2e25ba8a481dd0e17659490e3636eeb9330e65a7639aba5f2fe847cc6ca668661aad6f1e6b4263c
+Filename: ./libicu-dev_78.3-3_amd64.deb
+Size: 11195492
+MD5sum: 677579bfd378d21656a908ea5e7613cd
+SHA1: 5dfbe9485d354dbfd729ffe1943985212f412401
+SHA256: 8b9aae5619278a8a87060b4467a8bbbecf108d0aec8a29523178deb0bc24e944
+SHA512: ca34ad3c36fd53da149435f13b2498bf0de71281ec537a0672a5bdadd70165ee1b7da5f31bcb8e68a79d837dad873fc0c7caff44bf2599a2bb5afb1689a13d20
 Homepage: https://icu.unicode.org/
 Description: Development files for International Components for Unicode
  ICU is a C++ and C library that provides robust and full-featured
@@ -25772,20 +25772,20 @@ Description: Development files for International Components for Unicode
 
 Package: libicu78
 Architecture: amd64
-Version: 78.3-2
+Version: 78.3-3
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: icu
 Maintainer: Laszlo Boszormenyi (GCS) <gcs@debian.org>
-Installed-Size: 38710
+Installed-Size: 38931
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
-Filename: ./libicu78_78.3-2_amd64.deb
-Size: 10035420
-MD5sum: e5093fe4b314bd9e1ddff79a6e322f35
-SHA1: 00abb94caf96072fc7b0f4c4e3e006ec667991d6
-SHA256: dc918ea6cbe7bb6feea43aac3920a86a29dcc5faf4c56d8f0948408f9076d866
-SHA512: 614f8b777502fa33da43668d6025ad88c5f46c7fbcc0b6bbf94be009ad91669b67630884e15da9b73b095322cd0d9401e7030b6ad6039d55a87b2105484f4cd4
+Filename: ./libicu78_78.3-3_amd64.deb
+Size: 10145136
+MD5sum: 434d5f66a05b13b064dc4dd75dd7b92d
+SHA1: e3ddcfe3b196b54688e2db817299f4a6e674d88d
+SHA256: 0ce8bf54dc37b470281583c0e7d8208e85454fcd76cf980a7fab12fa536eed6e
+SHA512: da781d90bbad425d53692f107523625ee908e0a0d7a60c2a24a0d48bef386a963a081eb52e7ddcafdc1121d832b4c2905ba22bc018b8cb6ead556462bf262ffb
 Homepage: https://icu.unicode.org/
 Description: International Components for Unicode
  ICU is a C++ and C library that provides robust and full-featured
@@ -60139,19 +60139,19 @@ Description: module for manipulating POSIX.1e ACLs (Python3 version)
 
 Package: python3-pyqt6.sip
 Architecture: amd64
-Version: 13.13.1-1
+Version: 13.13.2-1
 Priority: optional
 Section: python
 Source: pyqt6-sip
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
-Installed-Size: 331
+Installed-Size: 339
 Depends: python3 (<< 3.16), python3 (>= 3.14~), libc6 (>= 2.4)
-Filename: ./python3-pyqt6.sip_13.13.1-1_amd64.deb
-Size: 68320
-MD5sum: 784203ebff1f39ec86d1281f6d07c989
-SHA1: a5216e397d8e75f2198b9e70b29a22c2153f3b6f
-SHA256: 2ffe63b6c6f3d09ca256b75ac55901f22c8f441cbf17f9f88f97cd0e80e7f4b4
-SHA512: ee05fb3ed90b56b3a27126c04f719c0199722443490a6e1697e96f65f0b7e4aae0b376d3f987b8bbe7a6c605819eb6092bb6a59975243d0c9b519020ac5f67ea
+Filename: ./python3-pyqt6.sip_13.13.2-1_amd64.deb
+Size: 69132
+MD5sum: 711d7598d2c3e33c7629c3a6d04fbb57
+SHA1: 2e1c52318d1d92187573ebc8d5bb379763dcae80
+SHA256: 1aaf9d04e83b69f2ce43f8c8406bd0c21a552dd8a17f84cc54243061db955a6c
+SHA512: a4b93ee514e7a0deebe12f09b44c75dc428769df70aa6853938c03af6c697ad103aefc18df4883f42a0a9bf488d3b705f711f8d353e35d7ba47c95ea77ba09f9
 Homepage: https://github.com/Python-SIP/sip
 Description: runtime module for Python extensions using SIP
  SIP is a collection of tools that makes it very easy to create Python bindings
