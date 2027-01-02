@@ -12641,25 +12641,26 @@ Description: GTK+ utility for computing checksums and more
 
 Package: gucharmap
 Architecture: amd64
-Version: 1:17.0.2-2
+Version: 1:18.0.0-2
 Priority: optional
 Section: gnome
 Maintainer: Debian GNOME Extras Maintainers <pkg-gnome-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 4428
-Depends: libgucharmap-2-90-7 (= 1:17.0.2-2), dconf-gsettings-backend | gsettings-backend, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.3.16), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0)
+Installed-Size: 4521
+Depends: libgucharmap-2-90-7 (= 1:18.0.0-2), dconf-gsettings-backend | gsettings-backend, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.3.16), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0)
 Recommends: yelp
-Filename: ./gucharmap_1%3a17.0.2-2_amd64.deb
-Size: 1169656
-MD5sum: 85852a7a6435cf1882c3ae4eb4cd4f73
-SHA1: 135cc8238db6557c0557cf09e9b4e2f883eaf6ff
-SHA256: 4c002fe05f5e484f6aa677a561aa168ec90797543d9da99c501a32d68d29fa84
-SHA512: 03170bbc44e9d9e165c346ddf164fd102a729a94c37da546a3863daf45be996293aea5df60dcadbf586f55e9c258340a0495b3b782f64fde541e59c57bd99d9f
+Filename: ./gucharmap_1%3a18.0.0-2_amd64.deb
+Size: 1181140
+MD5sum: ea5080974ad33b436101064f557dfb47
+SHA1: ec3361a860a5659f4fda708bddd0045c36443851
+SHA256: 919bc5f4c845a6c1619dc3da18ef65a471198cf3dca7d87cd7cc36e2176938fb
+SHA512: 6f7cfad4e4758a0b37c72096293c77d315ed7f29b5d04edf894ee7b21546ade2ac6cfc1693c1d2da38760665983b2a16b3774f49c95b3618c74353e19fc8e165
 Homepage: https://wiki.gnome.org/Apps/Gucharmap
 Description: Unicode character picker and font browser
  This program allows you to browse through all the available Unicode
  characters and categories for the installed fonts, and to examine
  their detailed properties.  It is an easy way to find the character
  you might only know by its Unicode name or code point.
+Commands: charmap, gucharmap
 
 Package: guile-3.0-libs
 Architecture: amd64
@@ -24808,21 +24809,21 @@ Description: gtop system monitoring library (common)
 
 Package: libgucharmap-2-90-7
 Architecture: amd64
-Version: 1:17.0.2-2
-Built-Using: unicode-data (= 17.0.0-2)
+Version: 1:18.0.0-2
+Built-Using: unicode-data (= 18.0.0-2)
 Multi-Arch: same
 Priority: optional
 Section: libs
 Source: gucharmap
 Maintainer: Debian GNOME Extras Maintainers <pkg-gnome-extras-maintainers@lists.alioth.debian.org>
-Installed-Size: 5678
-Depends: libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.16.2), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libpcre2-8-0 (>= 10.22)
-Filename: ./libgucharmap-2-90-7_1%3a17.0.2-2_amd64.deb
-Size: 1200188
-MD5sum: c3b5c3c05c8c9aa534bfb77b7563a902
-SHA1: 8011856f67baaeae17cd8395824bf285dc1b6132
-SHA256: 66879da2fe40309db49189e9d10e2290ae1190d20730bc9090b30f917e5f7ee3
-SHA512: 6e39c4b437d90acc4719ac208620237584c9d698585d4ccaba5b4291f2ca3406c1af1a1a883af24edbe8ae1445caecf5f4e4f1a14120aca02b939629a5c6fc5d
+Installed-Size: 5735
+Depends: libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.38), libcairo2 (>= 1.10.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.16.2), libpango-1.0-0 (>= 1.18.0), libpangocairo-1.0-0 (>= 1.14.0), libpcre2-8-0 (>= 10.47)
+Filename: ./libgucharmap-2-90-7_1%3a18.0.0-2_amd64.deb
+Size: 1211092
+MD5sum: a2013f2933f2ba779c3c34b2f262c9a8
+SHA1: 3e5360ebd06cf92b16750aa6b44f76ffcd00987e
+SHA256: 562b25d1c4f5c048eafba083b823adbfcca1091c76a07ebbe87dc59545fee49e
+SHA512: a4610364f845b295bc4b8873217185d22abedb0610ea05d10330dd97f0bfeff05f9648830f314e9a04b967176e7105b2f75c3c8cbf98ac1e4e7e7199563849d3
 Homepage: https://wiki.gnome.org/Apps/Gucharmap
 Description: Unicode browser widget library (shared library)
  The libgucharmap library contains a Unicode browser widget; it is
@@ -40261,22 +40262,22 @@ Description: Remote Desktop Awareness (shared library)
 
 Package: libre2-11
 Architecture: amd64
-Version: 20251105-2+b1
-Built-Using: unicode-data (= 17.0.0-2)
+Version: 20261208-1+b1
+Built-Using: unicode-data (= 18.0.0-2)
 Multi-Arch: same
 Priority: optional
 Section: libs
-Source: re2 (20251105-2)
+Source: re2 (20261208-1)
 Maintainer: Debian Commons <re2@packages.debian.org>
-Installed-Size: 461
+Installed-Size: 465
 Provides: libre2-11-absl20260817
 Depends: libabsl20260817 (>= 20260817.0-0~), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14)
-Filename: ./libre2-11_20251105-2+b1_amd64.deb
-Size: 174928
-MD5sum: 65ccda0512811e849cd4029b72d3a630
-SHA1: 0e692faca986017db2ff6b11c550af9a74d9ff39
-SHA256: 24fbdee36e39da0e47e23bcd21af14f930dcb7c20fb3d96fb81baa9c247179bb
-SHA512: 1b6cbac77146a0606b05f2d129fc507ac179ae6d75d2893f10db4151ec7499fd56589486d3eae62abf20a354f57acfeec94d640b49e47ff71dfcac4eb7c0953a
+Filename: ./libre2-11_20261208-1+b1_amd64.deb
+Size: 175112
+MD5sum: 9fe62bd35534ca07204d3865fb7fdfc1
+SHA1: 61238a276ebd5ebd6829be6bf79a820a75abdc10
+SHA256: a344d7b5a82598775f889cf8e8c403c0288f7369ff19c07f694c7550a5968993
+SHA512: 85f0760e6620826d51e695e9d2185c5e4be2c1df62a416296fd3fd213c31fcc95a9575cce567a2b478ec3dc81f4c30091e2d9d0d5a339e9ffc87d4c2185fc195
 Homepage: https://github.com/google/re2
 Description: efficient, principled regular expression library
  RE2 is a fast, safe, thread-friendly alternative to backtracking regular
